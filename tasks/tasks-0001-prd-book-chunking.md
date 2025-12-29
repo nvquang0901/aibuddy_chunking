@@ -1,0 +1,165 @@
+# Tasks: Book Chunking System
+
+## Relevant Files
+
+- `backend/app/main.py` - FastAPI application entry point
+- `backend/app/core/config.py` - Application configuration and settings
+- `backend/app/core/database.py` - PostgreSQL database connection and session management
+- `backend/app/core/logging.py` - Logging configuration
+- `backend/app/middleware/` - Error handling and request logging middleware
+- `backend/app/db/models/` - SQLAlchemy ORM models for 6-level hierarchy
+- `backend/app/models/` - Pydantic schemas for API request/response
+- `backend/app/api/v1/` - API route handlers
+- `backend/app/api/v1/books.py` - Book management endpoints
+- `backend/app/api/v1/hierarchy.py` - Hierarchy browsing endpoints (series, grades, chapters, sections)
+- `backend/app/api/v1/jobs.py` - Processing job status endpoints
+- `backend/app/api/v1/search.py` - Search and chat endpoints
+- `backend/app/api/v1/health.py` - Health check endpoint
+- `backend/app/services/pdf_processor.py` - PDF extraction and OCR service
+- `backend/app/services/extractor.py` - LangExtract integration service
+- `backend/app/services/entity_service.py` - Entity extraction and management
+- `backend/app/services/chunker/` - Multi-strategy chunking module
+- `backend/app/services/chunker/strategies/base.py` - Abstract base class for chunking strategies
+- `backend/app/services/chunker/strategies/hybrid.py` - Hybrid chunking implementation
+- `backend/app/services/chunker/strategies/semantic.py` - Semantic chunking implementation
+- `backend/app/services/chunker/strategies/agentic.py` - Agentic chunking implementation
+- `backend/app/services/chunker/strategies/recursive.py` - Recursive chunking implementation
+- `backend/app/services/chunker/strategies/factory.py` - Strategy factory pattern
+- `backend/app/services/embedder.py` - Embedding service with bge-m3
+- `backend/app/services/vector_store.py` - Qdrant vector store service
+- `backend/app/services/retriever.py` - Multi-level retrieval service
+- `backend/app/services/llm_service.py` - Multi-LLM provider service
+- `backend/app/services/rag_service.py` - RAG pipeline orchestration
+- `backend/app/services/summarizer.py` - Summarization service
+- `backend/app/services/cleanup_service.py` - Version cleanup scheduler
+- `backend/app/repositories/` - PostgreSQL repository layer
+- `backend/tests/` - Unit and integration tests
+- `frontend/src/` - React frontend source code
+- `frontend/src/pages/` - Page components (Upload, Library, Search, Chat, Settings)
+- `frontend/src/components/` - Reusable UI components
+- `frontend/src/services/api.ts` - API client service
+- `docker-compose.yml` - Docker services configuration
+- `backend/Dockerfile` - Backend container configuration
+- `frontend/Dockerfile` - Frontend container configuration
+- `backend/alembic/` - Database migrations
+- `backend/pyproject.toml` - Python dependencies (Poetry)
+- `.env.example` - Environment variables template
+
+### Notes
+
+- Unit tests should be placed alongside code files (e.g., `pdf_processor.py` and `test_pdf_processor.py`)
+- Use `pytest backend/tests/` to run all backend tests
+- Use `npm test` in frontend directory to run frontend tests
+- Database migrations use Alembic: `alembic upgrade head`
+- Health check endpoint: `GET /api/v1/health` for Docker healthcheck
+
+## Tasks
+
+- [x] 1.0 Project Setup & Infrastructure Configuration
+  - [x] 1.1 Initialize Python backend project with Poetry, create `pyproject.toml` with dependencies (fastapi, uvicorn, langchain, qdrant-client, sentence-transformers, pymupdf, paddleocr, asyncpg, sqlalchemy, langextract, tiktoken)
+  - [x] 1.2 Create project directory structure following PRD spec (`backend/app/api/`, `backend/app/core/`, `backend/app/models/`, `backend/app/services/`, `backend/app/db/`, `backend/app/repositories/`, `backend/app/middleware/`)
+  - [x] 1.3 Setup FastAPI application entry point (`main.py`) with CORS, middleware, and API router mounting
+  - [x] 1.4 Create configuration module (`core/config.py`) with Pydantic Settings for environment variables (database URLs, API keys, chunking defaults)
+  - [x] 1.5 Create `.env.example` template with all required environment variables
+  - [x] 1.6 Setup logging configuration (`core/logging.py`) with structured JSON logging for production
+  - [x] 1.7 Create error handling middleware with proper error responses and logging
+  - [x] 1.8 Setup Docker Compose with services: PostgreSQL, Qdrant, Backend (FastAPI), Frontend (React)
+  - [x] 1.9 Create Dockerfiles for backend and frontend containers with health checks
+  - [x] 1.10 Setup Alembic for database migrations with initial migration script
+  - [x] 1.11 Initialize React frontend project with Vite, install dependencies (axios, react-router-dom, tailwindcss)
+  - [x] 1.12 Configure TailwindCSS and create base layout component with Vietnamese language support
+  - [x] 1.13 Create `data/uploads/` directory structure for PDF storage
+  - [x] 1.14 Create health check endpoint `GET /api/v1/health` returning service status (DB, Qdrant, disk space)
+
+- [x] 2.0 Core Backend - PDF Processing & Text Extraction
+  - [x] 2.1 Create PDF processor service (`pdf_processor.py`) with auto-detection of PDF type (text-based vs scanned)
+  - [x] 2.2 Implement text extraction from text-based PDFs using PyMuPDF with page-level metadata
+  - [x] 2.3 Implement OCR for scanned PDFs using PaddleOCR with Vietnamese language support
+  - [x] 2.4 Create file upload API endpoint (`POST /api/v1/books/upload`) with 100MB limit, strategy parameter, and progress tracking
+  - [x] 2.5 Create batch upload API endpoint (`POST /api/v1/books/upload/batch`) for multiple PDFs with shared settings
+  - [x] 2.6 Implement filename parser to extract series/grade/book_type from PDF filename pattern (e.g., `TTNT/LT_01.pdf`)
+  - [x] 2.7 Create LangExtract service (`extractor.py`) for intelligent structure extraction (chapters, sections, headings)
+  - [x] 2.8 Implement book metadata extraction (title, author, total pages) using LangExtract
+  - [x] 2.9 Implement entity/concept extraction service (`entity_service.py`) with source grounding (position in original text)
+  - [x] 2.10 Create automatic summary generation for each hierarchy level (series, grade, book, chapter, section)
+  - [x] 2.11 Create background task system for async PDF processing with job status tracking (processing_jobs table)
+  - [x] 2.12 Create job status API endpoints: `GET /api/v1/jobs` (list) and `GET /api/v1/jobs/{id}` (detail with progress)
+  - [ ] 2.13 Write unit tests for PDF processor service (text extraction, OCR, type detection)
+
+- [x] 3.0 Multi-Strategy Chunking Service with 6-Level Hierarchy
+  - [x] 3.1 Create PostgreSQL schema with Alembic migration for 6-level hierarchy (series, grades, books, chapters, sections, chunks, entities, processing_jobs) including versioning fields
+  - [x] 3.2 Create SQLAlchemy ORM models for all tables with proper relationships and cascading deletes
+  - [x] 3.3 Create Pydantic schemas for API request/response models for each hierarchy level
+  - [x] 3.4 Create abstract base class `ChunkingStrategy` with interface methods (chunk, get_config, name property)
+  - [x] 3.5 Implement `HybridChunkingStrategy` - structure-based splitting followed by semantic splitting for large blocks (>800 tokens)
+  - [x] 3.6 Implement `SemanticChunkingStrategy` - embedding similarity-based topic boundary detection with configurable threshold
+  - [x] 3.7 Implement `AgenticChunkingStrategy` - LLM-powered intelligent chunking with configurable provider (OpenAI/Gemini/Claude/Ollama)
+  - [x] 3.8 Implement `RecursiveChunkingStrategy` - hierarchical separators splitting with configurable chunk size and overlap
+  - [x] 3.9 Create `StrategyFactory` for instantiating chunking strategies by name with configuration
+  - [x] 3.10 Implement token counting for chunks using tiktoken (for token_count field)
+  - [x] 3.11 Implement chunk metadata enrichment (position_in_section, semantic_topic, parent_ids, strategy_used, version)
+  - [x] 3.12 Implement overlap handling between consecutive chunks (configurable 50-200 tokens)
+  - [x] 3.13 Create re-chunking service with soft delete (is_active=false) and version increment
+  - [x] 3.14 Create API endpoint `POST /api/v1/rechunk` with scope options (section, chapter, book, series)
+  - [x] 3.15 Implement rollback functionality to restore previous chunk versions
+  - [x] 3.16 Create version cleanup service (`cleanup_service.py`) to delete old versions after configurable N days
+  - [ ] 3.17 Write unit tests for each chunking strategy with sample Vietnamese text
+
+- [x] 4.0 Embedding & Vector Storage (Qdrant + PostgreSQL)
+  - [x] 4.1 Create embedding service (`embedder.py`) using BAAI/bge-m3 model with batch processing support
+  - [x] 4.2 Setup Qdrant client with connection pooling and error handling
+  - [x] 4.3 Create 6 Qdrant collections with proper schemas: series_embeddings, grade_embeddings, book_embeddings, chapter_embeddings, section_embeddings, chunk_embeddings
+  - [x] 4.4 Implement vector upsert operations for all 6 hierarchy levels with full parent_ids in payload
+  - [x] 4.5 Implement vector search with filtering by hierarchy level (series_id, grade_id, book_id, etc.)
+  - [x] 4.6 Add `is_active` filter to chunk searches for versioning support
+  - [x] 4.7 Create PostgreSQL repository layer (`repositories/`) for CRUD operations on all hierarchy tables
+  - [x] 4.8 Implement batch embedding with configurable batch_size (32-64) for performance
+  - [x] 4.9 Create database seeding script for 4 initial series (HTLT, SĐ, TTNT, VHNT) with descriptions
+  - [x] 4.10 Implement cascade delete for vectors when deleting books/chapters/sections from PostgreSQL
+  - [ ] 4.11 Write integration tests for Qdrant operations (upsert, search, filter, delete)
+
+- [x] 5.0 RAG & Search Services with Multi-LLM Support
+  - [x] 5.1 Create LLM service (`llm_service.py`) with provider abstraction supporting OpenAI, Gemini, Claude, Ollama
+  - [x] 5.2 Implement provider factory pattern with configurable model selection per provider
+  - [x] 5.3 Create multi-level retriever service (`retriever.py`) with hierarchical search strategy
+  - [x] 5.4 Implement query analyzer to determine appropriate search level based on query complexity
+  - [x] 5.5 Implement "expand to parent" functionality - fetch section/chapter/book context when needed
+  - [x] 5.6 Create RAG pipeline service (`rag_service.py`) orchestrating retrieval, prompt construction, and LLM call
+  - [x] 5.7 Implement prompt templates optimized for Vietnamese Q&A with citation formatting
+  - [x] 5.8 Create search API endpoint `GET /api/v1/search` with filters (level, series_id, grade_id, book_id, strategy)
+  - [x] 5.9 Create chat API endpoint `POST /api/v1/chat` with streaming response support (SSE)
+  - [x] 5.10 Implement cross-level search for comparing concepts across grades/series
+  - [x] 5.11 Create summarization service (`summarizer.py`) with configurable length (short/medium/long)
+  - [x] 5.12 Create summary API endpoint `GET /api/v1/summary/{level}/{id}` supporting all hierarchy levels
+  - [ ] 5.13 Implement response caching for similar queries (optional, for performance)
+  - [ ] 5.14 Write integration tests for RAG pipeline with mock LLM responses
+
+- [x] 6.0 Book & Hierarchy Management APIs
+  - [x] 6.1 Create book management endpoints: `GET /api/v1/books` (list with filters), `GET /api/v1/books/{id}` (detail)
+  - [x] 6.2 Create book delete endpoint `DELETE /api/v1/books/{id}` with cascade delete (chunks, vectors, entities)
+  - [x] 6.3 Create book reprocess endpoint `POST /api/v1/books/{id}/reprocess` with strategy parameter
+  - [x] 6.4 Create hierarchy browsing endpoints: `GET /api/v1/series`, `GET /api/v1/series/{id}`
+  - [x] 6.5 Create grade endpoints: `GET /api/v1/series/{id}/grades`, `GET /api/v1/grades/{id}`
+  - [x] 6.6 Create chapter endpoints: `GET /api/v1/books/{id}/chapters`, `GET /api/v1/chapters/{id}`
+  - [x] 6.7 Create section endpoints: `GET /api/v1/chapters/{id}/sections`, `GET /api/v1/sections/{id}`
+  - [x] 6.8 Create chunk endpoints: `GET /api/v1/sections/{id}/chunks` with version filter
+  - [x] 6.9 Create entity endpoints: `GET /api/v1/entities` (search by name), `GET /api/v1/chunks/{id}/entities`
+  - [ ] 6.10 Write API tests for all book and hierarchy endpoints
+
+- [x] 7.0 Web UI Development (React Frontend)
+  - [x] 7.1 Create React Router configuration with routes for Upload, Library, Search, Chat, Settings, BookDetail pages
+  - [x] 7.2 Create API client service (`services/api.ts`) with Axios for all backend endpoints
+  - [x] 7.3 Build Upload page with drag-and-drop (single & multi-file), auto-detect series/grade, strategy selection dropdown, progress bar
+  - [x] 7.4 Build Library page displaying hierarchy tree (Series -> Grade -> Books) with expand/collapse and processing status indicators
+  - [x] 7.5 Implement book management in Library: delete confirmation dialog, reprocess button with strategy selection
+  - [x] 7.6 Build Search page with search input, multi-level results display, faceted filtering (series, grade, book, strategy)
+  - [x] 7.7 Build Chat page with RAG Q&A interface, scope selection (series/grade/book), LLM provider selector, streaming responses
+  - [x] 7.8 Build BookDetail page showing full hierarchy (chapters -> sections -> chunks) with breadcrumb navigation
+  - [x] 7.9 Build Settings page for LLM provider configuration (API keys), default chunking strategy, cleanup settings
+  - [x] 7.10 Create reusable components: Breadcrumb, HierarchyTree, ChunkCard, CitationList, ProgressBar, ConfirmDialog, StatusBadge
+  - [ ] 7.11 Implement job status polling/display for processing books
+  - [x] 7.12 Implement responsive design for desktop and tablet viewports
+  - [x] 7.13 Add Vietnamese language labels and messages throughout UI
+  - [x] 7.14 Implement dark mode toggle (optional enhancement)
+  - [x] 7.15 Create Swagger/OpenAPI documentation page integration
+  - [ ] 7.16 Write component tests for key UI components
