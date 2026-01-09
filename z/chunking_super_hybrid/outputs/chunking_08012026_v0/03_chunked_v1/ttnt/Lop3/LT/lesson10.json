@@ -1,0 +1,132 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "623514e13fdf2a364063dba300db5796d734dcf6",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 592,
+      "length_token": 311,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "included_subheadings": [
+        "Khởi động"
+      ]
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Mục tiêu:\nBÀI 10. HOẠT ĐỘNG CỦA MÁY SUY LUẬN\nMAY SUY LUAN\n\n\n\nSau bài học này, em sẽ:\n- Mô phỏng được cách hoạt động của mô hình máy suy luận.\n- Nhận biết được cách máy bắt chước suy luận như con người.\n\n## Khởi động:\nỞ bài học trước, em đã làm được một chiếc máy suy luận bằng hộp giấy. Em đặt vào bên Nếu một thẻ có hình trời nắng, sau đó tìm thẻ Thì có nội dung phù hợp (ví dụ: đội mũ).\nHình 1. Bạn nhỏ với chiếc máy suy luận\n\n## Câu hỏi:\n\nTheo em, chiếc máy suy luận của mình đã hoạt động như thế nào để đưa ra quyết định?"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "91fb5cbf67b914b05e51b6407c4210a25cb2d65c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 926,
+      "length_token": 474,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "13dafa7a1ecbee1db15ce1c54e4479570b4eab5a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Khám phá:\n1. Mô phỏng cách hoạt động của máy suy luận\nTên trò chơi:\nMáy suy luận Nếu - thì\nChuẩn bị:\nMáy suy luận bằng giấy và bộ thẻ dữ liệu đã làm trong bài học trước\nCách chơi:\n- Chia lớp thành các nhóm đôi. Một bạn đóng vai người cung cấp dữ liệu, một bạn đóng vai máy suy luận.\nBước 1: Người cung cấp dữ liệu rút ngẫu nhiên một thẻ và đặt vào ô Đầu vào .\n- Bước 2: Máy suy luận suy nghĩ theo quy tắc đã học (ví dụ: Nếu trời mưa thì cầm ô) rồi chọn thẻ phù hợp, đặt vào ô Đầu ra .\n- Hai bạn đổi vai để thực hành.\nHình 2. Trò chơi với mô hình máy suy luận\nQua trò chơi trên, em hãy mô phỏng cách mô hình máy suy luận hoạt động.\n## Câu hỏi:\n2. Cách máy bắt chước suy luận như con người\nCon người cần dựa trên thông tin để ra quyết định. Cũng giống như con người, máy sẽ dùng dữ liệu được cung cấp để đưa ra quyết định dựa trên quy tắc Nếu - thì .\nVí dụ:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5c58c84745c365465049fbcffaa5377df1ab2c5f",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1263,
+      "length_token": 636,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "13dafa7a1ecbee1db15ce1c54e4479570b4eab5a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Khám phá:\n...\nCũng giống như con người, máy sẽ dùng dữ liệu được cung cấp để đưa ra quyết định dựa trên quy tắc Nếu - thì . Ví dụ:\n- Nếu trời mưa thì cầm ô\n- Nếu trời nắng thì đội mũ\n- Nếu đói bụng thì ăn cơm\nTương tự với mô hình máy suy luận em đã tạo trong phần mềm Scratch , em sử dụng câu lệnh Nếu - thì để tạo chương trình điều khiển nhân vật Mèo máy phản hồi theo một điều kiện cho trước.\nPhản hồi của Mèo máy sẽ được mô tả như sau:\n- Nếu nhập 'trời mưa' thì Mèo nói 'cầm ô'.\n- Nếu nhập 'trời nắng' thì Mèo nói 'đội mũ'\n- Nếu nhập 'đói bụng' thì Mèo nói 'ăn cơm'\nHình 3. Mèo máy phản hồi theo một điều kiện cho trước\nViệc sử dụng câu lệnh Nếu - thì trong Scratch cho thấy: Máy đưa ra quyết định bằng cách kiểm tra điều kiện và phản hồi phù hợp.\nĐiều này cũng giống như cách em làm khi chơi với mô hình máy suy luận bằng hộp giấy: nhận dữ liệu đầu vào, rồi suy nghĩ và chọn ra thẻ quyết định đúng theo quy tắc.\n## Câu hỏi:\nDựa trên quy tắc Nếu - thì, em hãy hoàn thành bảng dưới đây:\n| Dữ liệu đầu vào (nếu) | Quyết định (thì) |\n|--------------------------------|--------------------|\n| Nếu trời lạnh | ? |\n| ? | Thì mở cửa |\n| ? | Thì em làm bài tập |\n| Nếu học sinh giơ tay phát biểu | ? |"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d5308a7369f7530235fda230b6e97456cc583db7",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 833,
+      "length_token": 438,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Em hãy chọn câu trả lời đúng cho các câu hỏi sau:\nBuổi tối, An đi chơi về. Khi vừa đến trước cửa nhà, đèn tự bật sáng. Loại đèn có thể tự bật sáng cũng là một máy suy luận. Trong tình huống này:\n- a) Dữ liệu đầu vào là gì?\n- A. Trời sáng.\n- B. An đến trước cửa nhà.\n- C. An bật công tắc đèn.\n- b) Máy đã suy luận thế nào để đưa ra quyết định?\n- A. Nếu trời mưa thì đèn sáng.\n- B. Nếu có người đến thì đèn sáng.\n- C. Nếu hết pin thì đèn sáng.\n- c) Kết quả đầu ra là gì?\n- A. Cửa mở.\n- B. Đèn sáng.\n- C. Có tiếng chuông.\n2. Tưởng tượng em có một chiếc máy thông minh giúp em chọn quần áo phù hợp với thời tiết. Máy cần dữ liệu nào để đưa ra quyết định?\n- A. Sở thích ăn sáng của em.\n- B. Thời tiết hôm nay.\n- C. Màu sắc yêu thích của bạn em."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4592a615741e5931f16bfd4d8675bfb27db77024",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 142,
+      "length_token": 66,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Ghi nhớ:\nDữ liệu và chương trình giúp máy bắt chước suy luận như con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c77b3ee2bd43e5b68fcc93940196585d0724f60a",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 458,
+      "length_token": 239,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson10/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 10\"]\n### Vận dụng:\nEm muốn dạy máy cách suy luận nhận biết các mùa trong năm dựa trên đặc điểm của cây cối trong từng mùa như sau:\n- -mùa xuân: Cây lá đâm chồi, nảy lộc.\n- -mùa hè: Cây cối xanh tốt, rợp bóng.\n- -mùa thu: Lá cây chuyển màu vàng.\n- -mùa đông: Cành cây trơ trụi, khẳng khiu.\nEm hãy:\n- Cho biết dữ liệu đầu vào mà máy cần thu thập là gì.\n- Viết các câu lệnh suy luận theo mẫu: Nếu - thì."
+  }
+]

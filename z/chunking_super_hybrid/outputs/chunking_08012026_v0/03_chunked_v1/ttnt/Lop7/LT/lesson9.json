@@ -1,0 +1,221 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ac43e9efa5db8b5e8da6c989102b99c6849be9fb",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 618,
+      "length_token": 317,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong buổi học về chăm sóc sức khoẻ học đường, giáo viên nói: 'ngủ đủ giấc giúp cơ thể hồi phục và tỉnh táo hơn'. Giả sử mức độ tỉnh táo được chấm điểm từ 1 đến 10 điểm (1 là rất buồn ngủ, 10 là hoàn toàn tỉnh táo).\n1. Em hãy lập bảng ghi lại số giờ ngủ và mức độ tỉnh táo mỗi sáng của các bạn trong lớp. Giả định rằng mỗi ngày, số giờ ngủ trong khoảng từ 4 đến 8 giờ.\n2. Dựa trên dữ liệu đó, hãy cho biết mức độ tỉnh táo nếu ngủ 6,25 giờ (6 giờ 15 phút) trong một ngày. Nêu một quy tắc dự đoán mức độ tỉnh táo theo số giờ ngủ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "729248b2d3d70437c84a19b67c0a03e80bfb9252",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 286,
+      "length_token": 141,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được quy tắc dự đoán dựa trên xu hướng tăng/giảm đã quan sát từ biểu đồ.\n- Tạo được chương trình dự đoán đơn giản bằng phần mềm lập trình trực quan dựa vào điều kiện đầu vào."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f131620c58bb1e38b3a3cb3902ce8ff3e9c971f3",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 979,
+      "length_token": 485,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c0a5319b80401ead3530ae1a1fc288c587e9c864",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Khám phá:\n1. Phát hiện quy luật và quy tắc dự đoán\nSau khi khảo sát nhiều học sinh trong lớp, một nhóm học sinh đã lập được bảng dữ liệu (bảng 9.1) thống kê thời gian ngủ trung bình mỗi ngày và mức độ tỉnh táo vào buổi sáng (do học sinh tự đánh giá trên thang điểm 10).\nBảng 9.1. Bảng dữ liệu số giờ ngủ mỗi ngày và mức độ tỉnh táo\n| Thời gian ngủ (giờ) | 4 | 5 | 6 | 7 | 8 |\n|-------------------------------|-----|-----|-----|-----|-----|\n| Mức độ tỉnh táo (1 - 10 điểm) | 3 | 4,5 | 7,5 | 9 | 10 |\nBiểu đồ giúp chúng ta dễ dàng nhìn thấy mối quan hệ giữa số giờ ngủ và mức độ tỉnh táo. Biểu đồ trong Hình 9.1 được xây dựng từ dữ liệu trong Bảng 9.1. So với bảng số, biểu đồ trực quan và dễ nhận ra quy luật hơn.\nHình 9.1. Biểu đồ mối quan hệ giữa số giờ ngủ mỗi ngày và mức độ tỉnh táo\nDựa trên dữ liệu đã có, ba bạn học sinh đưa ra những cách suy luận khác nhau về mức độ tỉnh táo nếu ngủ 6,25 giờ mỗi ngày:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "67430832bab088680733b82a3b45bf1237bfc6e7",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 943,
+      "length_token": 470,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c0a5319b80401ead3530ae1a1fc288c587e9c864",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Khám phá:\n...\nBiểu đồ mối quan hệ giữa số giờ ngủ mỗi ngày và mức độ tỉnh táo Dựa trên dữ liệu đã có, ba bạn học sinh đưa ra những cách suy luận khác nhau về mức độ tỉnh táo nếu ngủ 6,25 giờ mỗi ngày:\n- Nam chọn theo mức giờ gần nhất nhưng không vượt quá 6,25, là 6 giờ, nên dự đoán mức độ tỉnh táo là 7,5 điểm.\n- Mai chọn theo mức giờ gần nhất không nhỏ hơn 6,25 là 7 giờ, nên dự đoán mức độ tỉnh táo là 9 điểm.\n- Bình chọn theo mức giờ gần 6,25 nhất, là 6 giờ nên nên dự đoán mức độ tỉnh táo là 7,5 điểm.\nMỗi cách tính mức độ tỉnh táo là một quy tắc khác nhau, dẫn đến những kết quả khác nhau. Tuy các bạn đều dựa vào dữ liệu gần với số giờ ngủ cần dự đoán, nhưng quy tắc chọn giá trị không giống nhau. Những quy tắc đó là những mô hình dự đoán đơn giản, giúp suy ra giá trị mới từ dữ liệu đã có. Dù còn thô sơ, chúng thể hiện tư duy mô hình hoá trong Khoa học dữ liệu và AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a41ffd3c6e4b4db7f7055e0d5d9027157e1ad2be",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 295,
+      "length_token": 147,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Ghi nhớ:\nQuan sát xu hướng tăng/giảm của dữ liệu là cách đơn giản để xây dựng quy tắc dự đoán giá trị mới, giải bài toán dự đoán trong thực tế.\n2. Thực hành mô phỏng dự đoán mức độ tỉnh táo theo số giờ ngủ bằng phần mềm trực quan"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "189c82473e5f87870a1373713156062aa725f0b0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1020,
+      "length_token": 499,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\nNhiệm vụ: Hãy sử dụng phần mềm trực quan để tạo một chương trình dự đoán mức độ tỉnh táo theo số giờ ngủ. Chương trình sẽ chọn số giờ ngủ gần nhất nhưng không lớn hơn số giờ được đưa ra (ví dụ, nếu ngủ 6,25 giờ thì chọn mức 6 giờ), giống như cách tính của bạn Nam.\nHướng dẫn:\n(hình ảnh và hướng dẫn thực hành sau đây sử dụng phần mềm lập trình trực quan Scratch.)\nBước 1. Tạo danh sách và biến.\n- Tạo hai danh sách Số giờ ngủ và Mức độ tỉnh táo có độ dài bằng nhau (hình 9.2).\n- Nhập dữ liệu cho hai danh sách dựa trên bảng dữ liệu đã cho. Lưu ý dữ liệu được nhập theo thứ tự tăng dần của Số giờ ngủ.\n- Tạo các biến:\n+ n lưu độ dài danh sách;\n+ x và y lần lượt lưu giá trị số giờ ngủ cho trước và mức độ tỉnh táo cần dự đoán;\n+ i là biến chạy qua các vị trí của danh sách để so sánh.\nBước 2. Tạo khối lệnh gán giá trị ban đầu.\nHình 9.2. Khối lệnh gán giá trị ban đầu\nBước 3. Tạo khối lệnh lặp tìm kiếm.\nHình 9.3. Tạo khối lệnh lặp tìm kiếm\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "66dc2c6764ea8e7a1775683601e8553c60efb4ac",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1069,
+      "length_token": 550,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\n...\nHình 9.3. Tạo khối lệnh lặp tìm kiếm\n- Biến i được gán giá trị ban đầu bằng 0.\n- Lặp cho đến khi thấy phần tử tiếp theo lớn hơn x hoặc đến vị trí cuối cùng mà vẫn không tìm thấy.\n- Vị trí tìm được sẽ là phần tử gần x nhất nhưng không vượt quá x.\nBước 4. Tạo thông báo kết quả.\n- Nếu i = 0, nghĩa là số giờ ngủ x quá ít, nhỏ hơn cả giá trị nhỏ nhất trong bảng dữ liệu.\n- Khi đó thông báo độ tỉnh táo nhận giá trị thấp nhất.\n- Trường hợp còn lại thông báo mức độ tỉnh táo tương ứng với ngưỡng giờ ngủ tìm được.\nHình 9.4. Tạo thông báo kết quả\nBước 5. Ghép các khối lệnh thành chương trình hoàn chỉnh như Hình 9.5.\nHình 9.5. Ghép các lệnh để tạo chương trình hoàn chỉnh\nLưu ý:\n- Khi xây dựng một mô hình dự đoán hoặc phân loại, việc thay đổi ngưỡng (khoảng chia) sẽ ảnh hưởng đến kết quả. Ví dụ, nếu ta đặt ngưỡng phân loại ở mức 5,5 thay vì 5, thì kết quả mà máy đưa ra cho cùng một dữ liệu có thể khác. Điều này cho thấy việc chọn ngưỡng ảnh hưởng trực tiếp đến quyết định của mô hình.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e687b1e3738a8e7821030303df1a8bf3ff027476",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 614,
+      "length_token": 295,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\n...\nVí dụ, nếu ta đặt ngưỡng phân loại ở mức 5,5 thay vì 5, thì kết quả mà máy đưa ra cho cùng một dữ liệu có thể khác. Điều này cho thấy việc chọn ngưỡng ảnh hưởng trực tiếp đến quyết định của mô hình.\n- Ngoài ra, trong các chương trình tương tác, ta cũng có thể thiết kế phản hồi khác nhau tuỳ theo đối tượng sử dụng. Ví dụ, chương trình có thể nói lời chào khác nhau nếu người dùng là bạn nam hoặc bạn nữ. Đây là một dạng điều chỉnh phổ biến trong lập trình và cũng là cách để mô hình trở nên thân thiện và phù hợp hơn với người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e854c42488500b14e6314db78e1f44c894951dfb",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 618,
+      "length_token": 306,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "included_subheadings": [
+        "Luyện tập"
+      ]
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Ghi nhớ:\nTrong Scratch, ta có thể mô phỏng việc dự đoán bằng cách dùng các lệnh kiểm tra và thuật toán tìm kiếm. Quy tắc càng rõ ràng, máy tính càng phản hồi chính xác.\n\n## Luyện tập:\n1. Sử dụng chương trình tạo được ở Mục 2, tính mức độ tỉnh táo với số giờ ngủ trong ngày là:\n- a) 4,8 giờ.\n- b) 5,6 giờ.\n2. Em hãy thực hiện các yêu cầu sau:\n- a) Chia thời gian ngủ theo cách riêng của mình (chẳng hạn chia thành ba mức).\n- b) Trình bày lại quy tắc đó bằng lời để một người chưa biết về phần mềm lập trình cũng có thể hiểu được quy tắc em đang áp dụng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "88fa7b6d568d78ad0b2e74a7a18e8357168c9547",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 236,
+      "length_token": 114,
+      "title": "",
+      "heading_path": "ttnt/Lop7/LT/lesson9/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Vận dụng:\nTrở lại Mục 1, hãy lập trình để dự đoán theo cách của bạn Mai, bạn Bình và trung bình cộng cách tính của cả ba bạn Nam, Mai và Bình.\n- c) 6,9 giờ.\n- d) 7,5 giờ."
+  }
+]

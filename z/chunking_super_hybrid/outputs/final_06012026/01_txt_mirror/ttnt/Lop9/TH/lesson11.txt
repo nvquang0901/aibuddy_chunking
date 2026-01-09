@@ -1,0 +1,158 @@
+BÀI 11. XÂY DỰNG SẢN PHẨM
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thực hiện được việc lập trình hoặc huấn luyện mô hình AI đơn giản.
+- Lập trình và tích hợp được mô hình AI vào môi trường lập trình trực quan.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+-   Có nhiều công cụ hỗ trợ huấn luyện mô hình AI trực quan (chẳng hạn Teachable Machine). Mô hình sau huấn luyện có thể được xuất để kết nối, sử dụng trong những ứng dụng khác nhau.
+- Các mô hình AI được huấn luyện bằng các công cụ hỗ trợ huấn luyện mô hình AI trực quan (teachable Machine) có thể được nhúng hoặc kết nối vào môi trường lập trình (RAISE Playground), giúp em tạo ra các ứng dụng AI tương tác và trực quan.
+
+## Heading: Câu hỏi và bài tập
+
+CÂU HỎI VÀ BÀI TẬP
+- 11.1. Bạn An muốn tạo một mô hình AI nhận dạng các loại trái cây trong nhà. An đã thu thập dữ liệu và sử dụng Teachable Machine. Việc đầu tiên An cần làm trong phần mềm là gì?
+- A. Xuất mô hình để sử dụng.
+- B. Tạo các lớp dữ liệu (class) tương ứng với từng loại trái cây.
+- C. Lập trình phần phát âm.
+- D. Đánh giá dữ liệu đầu vào.
+- 11.2. Trong quá trình huấn luyện mô hình AI bằng Teachable Machine, An chỉ dùng ảnh chụp từ một góc duy nhất. Điều gì có thể xảy ra khi An huấn luyện mô hình AI?
+- A. AI học nhanh hơn.
+- B. AI không cần thêm ảnh khác.
+- C. AI khó nhận dạng chính xác khi thay đổi góc chụp.
+- D. AI tự động tạo thêm ảnh từ nhiều góc chụp.
+- 11.3. Sau khi huấn luyện mô hình AI nhận dạng các loại trái cây, An kiểm tra kết quả với camera thật và thấy mô hình nhận dạng sai khi ảnh chụp có ánh sáng yếu. An nên làm gì?
+- A. Bỏ qua vì chỉ sai một lần.
+- B. Thêm ảnh mới có ánh sáng yếu và huấn luyện lại.
+- C. Xoá toàn bộ dữ liệu cũ.
+- D. Đổi tên lớp dữ liệu.
+- 11.4. Minh đã huấn luyện mô hình AI phân biệt các loại đồ dùng học tập. Tuy nhiên khi đưa vào ứng dụng, chương trình không phản hồi nhận dạng đúng đồ vật. Nguyên nhân nào sau đây có thể là lí do khiến chương trình không phản hồi?
+- A. Chưa bật camera khi kiểm thử ứng dụng.
+- B. Mô hình chưa được huấn luyện đủ dữ liệu.
+- C. Mô hình chưa được kết nối vào chương trình.
+- D. Tất cả các ý trên.
+- 11.5. Bạn Mai muốn xuất mô hình từ Teachable Machine để dùng trong RAISE Playground. Tệp dữ liệu mô hình nào sau đây phù hợp để kết nối với RAISE Playground?
+- A. Định dạng .docx.
+- B. Định dạng .jpg.
+- C. Liên kết web (URL).
+- D. Định dạng .mp3.
+- 11.6. Trong lập trình ứng dụng nhận dạng hình ảnh, Mai muốn AI phản hồi bằng cách phát âm tên đồ vật. Lệnh nào phù hợp trong kịch bản lập trình?
+- A. Khi nhận dạng thành công thì "phát âm bằng loa".
+- B. Gửi dữ liệu về máy chủ.
+- C. Lưu dữ liệu lại.
+- D. Chuyển ảnh thành văn bản.
+- 11.7. Dữ liệu huấn luyện của bạn Mai có 80 ảnh cái bút, 20 ảnh cái cốc và 20 ảnh quyển sách. Điều gì có thể xảy ra trong quá trình AI học?
+- A. AI học đều các nhóm dữ liệu.
+- B. AI ưu tiên nhận dạng cái bút nhiều hơn.
+- C. AI từ chối học nhóm cái cốc.
+- D. AI học chậm hơn.
+- 11.8. Giáo viên yêu cầu học sinh kiểm tra mô hình AI với dữ liệu mới chưa dùng trong huấn luyện. Mục đích của bước kiểm tra là gì?
+- A. Tăng tốc độ máy tính.
+- B. Thêm chức năng mới cho mô hình.
+- C. Đánh giá độ chính xác của mô hình trong thực tế.
+- D. Giảm số lượng dữ liệu.
+- 11.9. Lớp 9A thực hiện dự án xây dựng sản phẩm AI giúp nhận dạng các đồ vật quen thuộc trong lớp học như thước kẻ, bút, sách, vở. Các bạn sử dụng Teachable Machine để huấn luyện mô hình và dùng RAISE Playground để lập trình phản hồi bằng giọng nói. Tuy nhiên, khi kiểm thử, một số đồ vật bị nhận dạng sai hoặc không có phản hồi. Cả lớp phải tìm nguyên nhân và cải tiến mô hình.
+Mỗi phát biểu sau đây về tình huống trên là đúng hay sai?
+| Phát biểu                                                                                                          | Đúng   | Sai   |
+|--------------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Việc sử dụng ảnh từ nhiều góc chụp và ánh sáng khác nhau giúp mô hình AI nhận dạng chính xác hơn trong thực tế. |        |       |
+| b) Sau khi huấn luyện mô hình AI, không cần kiểm thử mà có thể tích hợp trực tiếp vào ứng dụng.                    |        |       |
+| c) RAISE Playground là một công cụ lập trình phù hợp để tích hợp mô hình AI đã huấn luyện và tạo phản hồi.         |        |       |
+| d) Nếu mô hình AI nhận dạng sai đồ vật, cách duy nhất là xoá toàn bộ dữ liệu và bắt đầu lại từ đầu.                |        |       |
+- 11.10. Em hãy nêu 2 việc cần làm sau khi huấn luyện mô hình AI để đưa vào ứng dụng thực tế.
+
+## Heading: Thực hành
+
+Nhiệm vụ 11.1. Huấn luyện mô hình AI hỗ trợ trẻ mầm non tập đếm
+Tạo một mô hình AI đơn giản giúp trẻ mầm non học đếm bằng cách nhận dạng số lượng ngón tay giơ ra. Mô hình sẽ được huấn luyện để phân biệt từ 1 đến 5 ngón tay và phản hồi bằng âm thanh tương ứng. Qua nhiệm vụ này, em sẽ thực hiện đầy đủ các bước huấn luyện mô hình bằng Teachable Machine và sẵn sàng tích hợp vào ứng dụng lập trình như RAISE Playground.
+Hãy làm theo hướng dẫn từng bước dưới đây và trả lời các câu hỏi gợi ý để hoàn thiện sản phẩm của mình. Liên hệ huấn luyện mô hình AI đơn giản.
+Bước 1. Tạo dự án mới và chọn loại mô hình
+Trả lời các câu hỏi sau:
+- -em muốn tạo mô hình AI để làm gì?
+- -em cần chọn loại mô hình nào nếu muốn AI nhìn được hình ảnh bàn tay?
+Gợi ý trả lời câu hỏi:
+- -em cần tạo một mô hình AI nhận dạng hình ảnh để phân biệt số ngón tay từ 1 đến 5.
+- -truy cập trang https://teachablemachine.withgoogle.com/, chọn Image Project → Standard image model .
+Bước 2. Tạo các lớp dữ liệu (class) và tải hình ảnh lên lớp dữ liệu.
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -mỗi lớp dữ liệu sẽ tương ứng với điều gì trong dự án này?
+- -làm thế nào để dữ liệu huấn luyện đa dạng và chính xác?
+Gợi ý trả lời câu hỏi:
+- -em tạo 5 lớp: 'one', 'two', 'three', 'four', 'five' tương ứng với số ngón tay giơ ra.
+- -em có thể dùng điện thoại, máy tính bảng hoặc webcam để chụp ảnh, số lượng ảnh của mỗi lớp giống nhau với góc chụp đa dạng.
+Bước 3. Huấn luyện mô hình
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -khi dữ liệu đã sẵn sàng, em làm gì để bắt đầu huấn luyện AI?
+- -em cần kiểm tra điều gì trong quá trình huấn luyện?
+Gợi ý trả lời câu hỏi:
+- -chọn Train Model để hệ thống bắt đầu học từ ảnh đã tải lên.
+- -trong quá trình huấn luyện, quan sát tiến trình, xem có lỗi hoặc lớp nào thiếu ảnh không.
+Bước 4. Kiểm tra nhanh mô hình
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -em thử mô hình bằng cách nào?
+- -nếu AI nhận sai số ngón tay, em sẽ làm gì?
+Gợi ý trả lời câu hỏi:
+- -bật webcam ở phần Preview , giơ ngón tay thật để kiểm tra xem mô hình AI đoán đúng chưa.
+- -nếu mô hình AI đoán sai, bổ sung thêm ảnh ở lớp tương ứng rồi huấn luyện lại để cải thiện.
+Hình 11.1. Mô hình nhận dạng đếm số ngón tay
+Bước 5. Xuất mô hình
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -sau khi mô hình đã hoạt động tốt, làm sao để lưu lại?
+- -em có thể dùng mô hình này để làm gì tiếp theo?
+Gợi ý trả lời câu hỏi:
+- -chọn Export Model → Upload my model rồi sao chép liên kết mô hình.
+- -liên kết này sẽ được dán vào RAISE Playground hoặc công cụ lập trình khác để tạo ứng dụng đếm và phát âm số bằng tiếng Anh hoặc tiếng Việt.
+Bước 6. Chia sẻ và phản biện
+- -trình bày ý kiến trước tập thể.
+- -trả lời các câu hỏi phản biện theo các gợi ý sau:
++ Điều gì xảy ra khi mô hình hoạt động sai hoặc không phản hồi? Em đã xử lí như thế nào?
++ Nếu tích hợp mô hình không đúng hoặc sai lớp tên, ứng dụng sẽ hoạt động ra sao?
+Nhiệm vụ 11.2. Lập trình ứng dụng kết nối với mô hình AI
+Trong Nhiệm vụ 11.1, em đã biết cách thu thập dữ liệu, tạo các lớp, huấn luyện và kiểm tra mô hình AI để nhận dạng số lượng ngón tay. Tuy nhiên, mô hình mới chỉ hoạt động độc lập trong Teachable Machine.
+Nhiệm vụ 11.2, em sẽ kết nối mô hình AI đã huấn luyện vào một ứng dụng lập trình thực tế sử dụng camera để nhận dạng ngón tay và phản hồi bằng cách phát âm số tương ứng, hỗ trợ trẻ em học đếm một cách sinh động.
+Hướng dẫn:
+Bước 1. Chọn nền tảng lập trình phù hợp
+Trả lời các câu hỏi sau:
+- -em sẽ chọn công cụ lập trình nào để xây dựng ứng dụng tương tác với mô hình AI mà không cần viết mã phức tạp?
+- -công cụ này có đặc điểm gì phù hợp với học sinh lớp 9?
+Gợi ý trả lời câu hỏi:
+- -em có thể chọn RAISE Playground, một công cụ lập trình trực quan dễ sử dụng, phù hợp với người mới bắt đầu, có khả năng kết nối mô hình AI thông qua liên kết URL.
+- -RAISE Playground hoạt động trực tuyến, miễn phí và có thư viện khối lệnh hỗ trợ sẵn mô hình nhận dạng hình ảnh, âm thanh, văn bản.
+Thao tác thực hiện với phần mềm lập trình trực quan RAISE Playground:
++ Mở trình duyệt, truy cập https://playground.raise.mit.edu/httyr/.
++ Giao diện sẽ có ba phần: khối lệnh (blocks), sân khấu (stage), nhân vật (sprite).
+Bước 2. Kết nối mô hình AI đã huấn luyện
+Trả lời các câu hỏi sau:
+- -em đã huấn luyện mô hình AI nhận dạng hình ảnh về đối tượng nào?
+- -làm sao để tích hợp mô hình AI đã huấn luyện từ Teachable Machine vào RAISE Playground?
+Gợi ý trả lời câu hỏi:
+- -em đã dùng Teachable Machine để huấn luyện mô hình phân biệt số lượng ngón tay (từ 1 đến 5).
+- -sau khi huấn luyện, em xuất mô hình và sao chép đường liên kết (URL) để dán vào lệnh use model ... trong RAISE Playground theo các thao tác sau:
++ Truy cập https://teachablemachine.withgoogle.com/.
++ Chọn mô hình đã tạo rồi chọn Export Model .
++ Chọn Upload (shareable link) , sau đó sao chép đường liên kết.
++ Quay lại RAISE Playground và dán đường liên kết.
++ Đảm bảo đã bật camera để mô hình hoạt động.
+Hình 11.2. Kết nối mô hình vào RAISE Playground
+Bước 3. Lập trình nhận dạng hình ảnh và xử lí kết quả
+Trả lời các câu hỏi sau:
+- -em muốn ứng dụng phản hồi như thế nào khi AI nhận dạng một số ngón tay?
+- -em cần dùng những khối lệnh nào để lập trình phần phản hồi?
+Gợi ý trả lời câu hỏi:
+- -khi mô hình dự đoán là '3', nhân vật trong RAISE Playground sẽ nói 'three' hoặc phát âm thanh 'three.mp3'.
+- -em cần dùng lệnh nếu prediction is … thì... nói … và có thể thêm start sound để phát âm (hình 11.3).
+Hình 11.3. Đoạn chương trình trình nhận dạng hình ảnh và phản hồi tương ứng
+Bước 4. Kiểm tra và sửa lỗi
+Trả lời các câu hỏi sau:
+- -khi giơ 4 ngón tay trước camera, ứng dụng có phản hồi đúng không?
+- -nếu mô hình không hoạt động đúng, em cần kiểm tra những gì?
+Gợi ý trả lời câu hỏi:
+- -nếu nhân vật không nói đúng số, có thể là do: đường liên kết mô hình dán sai; tên lớp trong RAISE Playground không trùng với nhãn lớp trong mô hình; mô hình AI chưa được huấn luyện đủ ảnh, cần thêm ảnh và huấn luyện lại.
+- -em có thể vào Teachable Machine bổ sung ảnh hoặc kiểm tra logic của khối lệnh.
+Bước 5. Chia sẻ và phản biện
+- -trình bày ý kiến trước tập thể.
+- -trả lời câu hỏi phản biện: Khó khăn gặp phải khi lập trình là gì?

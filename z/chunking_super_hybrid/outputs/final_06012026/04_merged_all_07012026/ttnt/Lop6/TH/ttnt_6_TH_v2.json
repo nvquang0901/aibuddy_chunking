@@ -1,0 +1,2899 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f798f3f273b23283a04546af1678b12b2af84fce",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 245,
+      "length_token": 114,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 1
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Hiểu và vận dụng biến (variables) để lưu trữ.\n- Sử dụng thành thạo các lệnh trong phần mềm lập trình trực quan cơ bản đã học.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3d29deb34beb6f8b6751c74e0e11dff10bc54517",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 207,
+      "length_token": 95,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 2
+    },
+    "page_content": "### Tóm tắt kiến thức:\nBiến được dùng để lưu trữ các giá trị có thể thay đổi, giúp chương trình ghi nhớ và sử dụng những giá trị này khi cần thiết.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e33ce0a9325faf7cc369c94712586de6978f1e8a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 917,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "211fca4f77d1192779ee8c452f02e8a62dc4fc18",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 1.1. An đang lập trình một trò chơi tính nhẩm trong phần mềm lập trình trực quan. Bạn ấy muốn lưu lại kết quả đúng của phép nhân giữa hai số để so sánh với câu trả lời mà người chơi nhập vào. Theo em, An nên dùng công cụ nào trong phần mềm?\n- A. Hình nền.\n- B. Nhân vật.\n- C. Biến.\n- D. Âm thanh.\n- 1.2. Bình viết chương trình để mỗi lần chơi, trò chơi sẽ tự tạo hai số mới. Khi chạy thử, bạn nhận ra câu hỏi thay đổi liên tục, không giống nhau ở mỗi lượt. Điều đó có thể được thực hiện nhờ sử dụng lệnh nào sau đây?\n- A. Liên tục.\n- B. Lấy ngẫu nhiên từ 1 đến 10.\n- C. Đặt hiệu ứng màu bằng 0.\n- D. Khi bấm vào\n.\n- 1.3. Cô giáo yêu cầu học sinh tạo một chương trình hiển thị phép tính như '5 × 2 = ?' và sau đó đợi người dùng nhập câu trả lời. Học sinh nên sử dụng lệnh nào để vừa hiển thị phép toán vừa nhận được câu trả lời?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cea397f92c1676564ed10c0eb25e39f9346a0dd7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 836,
+      "length_token": 452,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "fb215e7b509eb953c880ebdf72c08ea2fd87467b",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ. Viết chương trình trò chơi giúp luyện tập phép tính nhân hai số ngẫu nhiên từ 1 đến 10.\nMô tả chương trình:\nEm tạo phép tính nhân và yêu cầu người chơi nhập đáp án. Nếu nhập đáp án đúng thì người chơi sẽ được cộng 1 điểm. Người chơi được chơi 10 lượt. Khi kết thúc, chương trình sẽ thông báo người chơi được bao nhiêu điểm.\nHướng dẫn\n( Phần hướng dẫn dưới đây sử dụng phần mềm lập trình trực quan Scratch .)\nBước 1. Khởi tạo các biến số của trò chơi (hình 1.1).\n- -điểm số;\n- -số thứ 1;\n- -số thứ 2.\nHình 1.1. Tạo các biến số\nBước 2. Khi bấm vào bằng 0 (hình 1.2).\nHình 1.2. Đặt điểm số thành 0\nBước 3. Em đặt giá trị Số thứ 1 và Số thứ 2 lấy ngẫu nhiên từ 1 đến 10 (hình 1.3).\nHình 1.3. Đặt giá trị Số thứ 1 và Số thứ 2 lấy ngẫu nhiên từ 1 đến 10\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d228a0919e9d46e1d0c2eb803472e1783ac5fcdf",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1164,
+      "length_token": 580,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "211fca4f77d1192779ee8c452f02e8a62dc4fc18",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 1.3. Cô giáo yêu cầu học sinh tạo một chương trình hiển thị phép tính như '5 × 2 = ?' và sau đó đợi người dùng nhập câu trả lời. Học sinh nên sử dụng lệnh nào để vừa hiển thị phép toán vừa nhận được câu trả lời?\n- A. Nói … trong … giây.\n- B. Hỏi … và đợi.\n- C. Lặp lại cho đến khi [phím ...được bấm] .\n- D. Phát tin [tin nhắn 1].\n- 1.4. Trong trò chơi, sau khi người chơi nhập câu trả lời, chương trình sẽ đưa ra nhận xét 'đúng rồi!' hoặc 'sai rồi!'. Theo em, phương án nào sau đây là cách hiệu quả nhất để kiểm tra xem người chơi trả lời có đúng không?\n- A. So sánh biến Đáp án đúng và câu trả lời của người chơi.\n- B. Tạo hiệu ứng âm thanh đúng/sai.\n- C. Dùng lệnh thay đổi phông nền.\n- D. Nhân vật nhảy lên nếu đúng.\n- 1.5. Trong một chương trình luyện tập phép cộng và phép trừ, sau khi người chơi trả lời, chương trình cần tự động tạo phép toán mới mà không phải bấm lại lá cờ xanh. Em nên lập trình như thế nào?\n- A. Dùng lệnh lặp lại cho đến khi để các câu hỏi liên tục xuất hiện.\n- B. Dùng lệnh liên tục để lặp lại việc hỏi và kiểm tra đáp án trong một vòng lặp.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "4641555b90ad7749b4685d3fdaed656c8958b8ae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 884,
+      "length_token": 444,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "fb215e7b509eb953c880ebdf72c08ea2fd87467b",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 6
+    },
+    "page_content": "### Thực hành:\n...\nHình 1.3. Đặt giá trị Số thứ 1 và Số thứ 2 lấy ngẫu nhiên từ 1 đến 10\nBước 4. Đưa ra câu hỏi ' Số thứ 1 nhân Số thứ 2 = ? '.\nNếu người chơi trả lời đúng thì tăng điểm số thêm 1 (hình 1.4).\nHình 1.4. Đưa ra câu hỏi và thiết lập điều kiện được cộng điểm\nBước 5. Đưa toàn bộ các lệnh từ lệnh đặt Số thứ 1 thành lấy ngẫu nhiên từ 1 đến 10 đến lệnh thay đổi Điểm số vào trong lệnh lặp lại 10 để đưa ra câu hỏi 10 lần. Sau đó thêm lệnh nói… để thông báo điểm số cuối cùng (hình 1.5).\nHình 1.5. Đưa các lệnh tạo câu hỏi vào trong vòng lặp liên tục\na) Chạy chương trình và nhập câu trả lời đúng\nBước 6. Chạy chương trình và xem kết quả (hình 1.6).\nb) Thông báo về điểm số\nHình 1.6. Chạy chương trình\nEm có thể trải nghiệm chương trình ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1198622754/fullscreen/\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a2fe23138dc9787ee553b07ba0717c462a65f5a2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1162,
+      "length_token": 509,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "211fca4f77d1192779ee8c452f02e8a62dc4fc18",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 7
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. Dùng lệnh liên tục để lặp lại việc hỏi và kiểm tra đáp án trong một vòng lặp.\n- C. Thêm nhiều nhân vật, mỗi nhân vật sẽ hỏi một phép toán.\n- D. Dùng lệnh đổi màu nền mỗi lượt chơi để tạo hiệu ứng làm mới.\n- 1.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------------------------------------------------|--------|-------|\n| a) Một biến trong phần mềm lập trình trực quan chỉ có thể lưu số, không thể lưu chữ. | | |\n| b) Để người chơi nhập câu trả lời và lưu lại kết quả nhập, học sinh có thể dùng lệnh hỏi …và đợi . | | |\n- c) Biến trong phần mềm lập trình trực quan có thể thay đổi giá trị trong quá trình chương trình chạy.\n- d) Lệnh đặt [biến] thành… dùng để tạo ra biến mới trong chương trình.\nChọn từ/ cụm từ thích hợp thay vào chỗ trống trong các câu 1.7 đến 1.10.\n- 1.7. Một học sinh đang lập trình trò chơi luyện tập phép tính. Học sinh này muốn mỗi lần chơi sẽ đưa ra một cặp số mới. Học sinh này cần dùng lệnh \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ để tạo các cặp số khác nhau trong mỗi lượt chơi.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "995a98574152b7c1748fdfc1d8ee14f2716f188b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 805,
+      "length_token": 387,
+      "source_file": "ttnt\\Lop6\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "211fca4f77d1192779ee8c452f02e8a62dc4fc18",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 8
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 1.7. Một học sinh đang lập trình trò chơi luyện tập phép tính. Học sinh này muốn mỗi lần chơi sẽ đưa ra một cặp số mới. Học sinh này cần dùng lệnh \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ để tạo các cặp số khác nhau trong mỗi lượt chơi.\n- 1.8. Trong chương trình luyện tập toán, sau khi người chơi nhập kết quả, để kiểm tra tính đúng sai, chương trình cần so sánh với giá trị \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ đã lưu trước đó.\n- 1.9. Trong phần mềm lập trình trực quan, để nhớ lại dữ liệu mà người chơi đã nhập (ví dụ câu trả lời), chương trình sử dụng biến có tên là \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_.\n- 1.10. Khi học sinh lập trình trò chơi cộng điểm hoặc trừ điểm sau mỗi lượt chơi, em nên sử dụng lệnh \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ để thay đổi giá trị của biến điểm.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "47afc4d1d1a4d162becc5b62166d16a72690a420",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 317,
+      "length_token": 171,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 9
+    },
+    "page_content": "### Mục tiêu:\nBÀI 2. TÌM HIỂU VỀ THUẬT TOÁN\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết khái niệm thuật toán là một dãy các bước để giải quyết vấn đề.\n- Sử dụng các cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) để xây dựng thuật toán đơn giản.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3f9a98665a7be8fd80856a347d4ce703b0ca2ad6",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 1113,
+      "length_token": 551,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 10
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Thuật toán là một dãy chỉ dẫn rõ ràng, có trình tự giúp người hoặc máy tính giải quyết vấn đề hoặc nhiệm vụ.\n- Cấu trúc tuần tự là cách viết chương trình mà các lệnh được thực hiện theo đúng thứ tự, từ trên xuống dưới. Lệnh nào viết trước thì máy tính thực hiện trước, lệnh nào viết sau thì thực hiện sau. Trong cấu trúc này, không có bước nào bị bỏ qua, không lặp lại và cũng không rẽ hướng sang việc khác.\n- Cấu trúc lặp là cách viết chương trình để một hoặc nhiều lệnh được thực hiện lặp lại nhiều lần. Máy tính sẽ lặp lại các lệnh đó cho đến khi đủ số lần hoặc khi một điều kiện nào đó xảy ra. Nhờ cấu trúc này, chương trình sẽ ngắn gọn hơn và dễ chỉnh sửa hơn.\n- Cấu trúc rẽ nhánh là cách viết chương trình để máy tính chọn thực hiện một trong nhiều lệnh, tùy theo điều kiện đúng hay sai. Giống như khi em quyết định mang áo mưa hay đội mũ tùy vào thời tiết, máy tính cũng kiểm tra điều kiện trước, rồi chọn đúng việc cần làm. Nhờ cấu trúc này, chương trình có thể xử lí các tình huống một cách linh hoạt.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "23d887d8d5b0dac6007f624e9dc7f7a4367529ed",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 882,
+      "length_token": 458,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "91391004e261785527ad8869fae2e889e4ccbb46",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 11
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 2.1. Sáng thứ Hai, Nam thường thực hiện chuỗi hành động:\n<!-- formula-not-decoded -->\nTình huống trên đây là ví dụ cho cấu trúc điều khiển nào trong thuật toán?\n- A. Rẽ nhánh.\n- B. Tuần tự.\n- C. Lặp.\n- D. Ngẫu nhiên.\n5. 2.2. Trong Scratch, Mai muốn nhân vật Mèo nói 'xin chào' 5 lần liên tiếp khi nhấn vào lá cờ xanh.\nMai nên dùng cấu trúc nào sau đây để thực hiện điều này?\n- A. Tuần tự.\n- B. Rẽ nhánh.\n- C. Lặp.\n- D. Điều kiện.\n5. 2.3. Bình viết chương trình 'khi nhấn phím cách, nhân vật nhảy lên; nếu không nhấn thì nhân vật đứng yên.'\nBình nên sử dụng cấu trúc điều khiển nào sau đây?\n- A. Tuần tự.\n- B. Lặp.\n- C. Rẽ nhánh.\n- D. Dữ liệu.\n5. 2.4. Trong một thử thách nấu ăn, nhóm học sinh thực hiện theo các bước:\n- (1) Cho mì khô vào tô;\n- (2) Đun sôi nước;\n- (3) Đổ nước nóng vào tô mì;\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4ac89f332d032ce9724ad2a65dd130e1df632a4b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 866,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d7e96262207e17f0bfa82d527d515e24ce2eb7a4",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 12
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ.\nEm hãy áp dụng kiến thức về thuật toán và cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) để tạo chương trình bằng phần mềm Scratch có các chức năng như sau:\nNhấn phím số 1 → vẽ hình vuông.\nNhấn phím số 2 → vẽ hình tròn.\nNhấn phím số 3 → vẽ hình tam giác đều.\nHướng dẫn\n( Phần hướng dẫn dưới đây sử dụng phần mềm lập trình trực quan Scratch.\nCác em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự.\n)\nBước 1.\nThay thế nhân vật Mèo ban đầu bằng nhân vật Bút chì (pencil) (hình 2.1).\nHình 2.1.\nChọn nhân vật Bút chì\nBước 2.\nVào phần nhóm lệnh mở rộng, lựa chọn Bút vẽ (hình 2.2).\nHình 2.2.\nThêm phần mở rộng Bút vẽ\nBước 3.\nĐoạn lệnh sau gồm tuần tự các lệnh: khi người dùng nháy chuột vào lá cờ xanh thì đặt kích thước nhân vật Bút chì thành 20%.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d2c0af8a32af7890a5d22f65f6915c68be745c05",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 918,
+      "length_token": 494,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "91391004e261785527ad8869fae2e889e4ccbb46",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 13
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- (3) Đổ nước nóng vào tô mì;\n- (4) Nêm gia vị.\nNếu nhóm học sinh đổi thứ tự bước (1) và (2) thì mì sẽ không chín.\nMô tả các bước trên là ví dụ minh hoạ cho tầm quan trọng của cấu trúc nào?\n- A. Tuần tự.\n- B. Lặp.\n- C. Rẽ nhánh.\n- D. Không phải thuật toán.\n- 2.5. Trong trò chơi 'vẽ hình tròn' bằng Scratch, bạn Linh tạo đoạn chương trình 'lặp 36 lần: đi 10 bước, quay phải 10° '. Kết quả là Linh vẽ ra một đường tròn.\nBạn Linh đã sử dụng cấu trúc nào sau đây?\n- A. Tuần tự.\n- B. Rẽ nhánh.\n- C. Lặp.\n- D. Biến.\n5. 2.6. Khi lập trình trong Scratch, nếu em đảo thứ tự giữa lệnh nhấc bút và di chuyển 50 bước , nhân vật sẽ di chuyển mà không vẽ gì cả.\nĐiều này nhấn mạnh tầm quan trọng của cấu trúc nào sau đây?\n- A. Tuần tự.\n- B. Lặp.\n- C. Rẽ nhánh.\n- D. Hàm.\n2.7. Em hãy ghép mỗi tình huống với một cấu trúc điều khiển phù hợp:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ce17b6edac8c1e6dd6d951d75d3faf0dfc67a534",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1004,
+      "length_token": 537,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d7e96262207e17f0bfa82d527d515e24ce2eb7a4",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 14
+    },
+    "page_content": "### Thực hành:\n...\nĐoạn lệnh sau gồm tuần tự các lệnh: khi người dùng nháy chuột vào lá cờ xanh thì đặt kích thước nhân vật Bút chì thành 20%.\nSau đó là lệnh Xóa tất cả các nét vẽ và nhấc bút .\nTiếp đó, nhân vật Bút chì đi tới điểm chính giữa màn hình (x:0, y:0) (hình 2.3).\nBước 4.\nĐoạn chương trình sau thực gồm các lệnh thực hiện: khi nhấn phím 1 thì thực hiện lệnh Xóa tất cả và đặt bút.\nSau đó vẽ hình vuông bằng cách lặp lại 4 lần hành động di chuyển 100 bước và xoay 90 độ (hình 2.4).\nHình 2.3.\nKhối lệnh cài đặt cho nhân vật Bút chì\nHình 2.4.\nKhối lệnh vẽ hình vuông\nBước 5.\nKhi nhấn phím 2, thực hiện các lệnh Xóa tất cả và đặt bút.\nSau đó vẽ hình tròn bằng cách lặp lại 36 lần hành động di chuyển 10 bước và xoay 10 độ (hình 2.5).\nHình 2.5.\nKhối lệnh vẽ hình tròn\nBước 6.\nKhi nhấn phím 3, thực hiện các lệnh Xóa tất cả và đặt bút.\nSau đó vẽ tam giác bằng cách lặp lại ba lần hành động di chuyển 100 bước và xoay 120 độ (hình 2.6).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "3d1ad589c479cdb171266c931c3e9abb0f1157e2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1257,
+      "length_token": 557,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "91391004e261785527ad8869fae2e889e4ccbb46",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 15
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2.7. Em hãy ghép mỗi tình huống với một cấu trúc điều khiển phù hợp:\n| Tình huống |\n|--------------------------------------------------------------------------|\n| a) Nếu trời mưa thì mang ô, nếu trời không mưa thì đội mũ. |\n| b) Nhảy tại chỗ 15 lần. |\n| c) Chuẩn bị cặp đi học: kiểm tra thời khoá biểu - lấy sách - bỏ vào cặp. |\n2.8. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Trong thuật toán 'nấu mì', nếu em bỏ bước 'đun sôi nước' ra khỏi chuỗi tuần tự thì mì vẫn chín bình thường. | | |\n| b) Cấu trúc rẽ nhánh cho phép chương trình chạy đi chạy lại cùng một nhóm lệnh đến khi điều kiện dừng xuất hiện. | | |\n| c) Trong cấu trúc tuần tự, thứ tự thực hiện lệnh là rất quan trọng vì máy tính làm đúng từng bước từ trên xuống. | | |\n| d) Cấu trúc lặp thường dùng khi muốn một hành động thực hiện nhiều lần, như vẽ hình tròn hoặc lặp lời chào. | | |\n- 2.9. Em hãy kể một hoạt động hằng ngày (ví dụ: đánh răng, chuẩn bị cặp sách, gấp quần áo) và liệt kê ít nhất ba bước trong đúng thứ tự mà em thường làm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cdf487bc670670dee25b5419ca8831c9eb9fb47e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 467,
+      "length_token": 222,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d7e96262207e17f0bfa82d527d515e24ce2eb7a4",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 16
+    },
+    "page_content": "### Thực hành:\n...\nSau đó vẽ tam giác bằng cách lặp lại ba lần hành động di chuyển 100 bước và xoay 120 độ (hình 2.6).\nHình 2.6.\nKhối lệnh vẽ hình tam giác\nBước 7.\nChạy thử chương trình.\nEm lần lượt nhấn các phím 1, 2 và 3 và quan sát kết quả (hình 2.7).\nHình 2.7.\nChạy chương trình và kết quả\nEm có thể trải nghiệm chương trình ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1200000831/fullscreen/\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "843358fa2ceec3eb102e1dde1ae62eca59f8e6cc",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 313,
+      "length_token": 168,
+      "source_file": "ttnt\\Lop6\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "91391004e261785527ad8869fae2e889e4ccbb46",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 17
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 2.9. Em hãy kể một hoạt động hằng ngày (ví dụ: đánh răng, chuẩn bị cặp sách, gấp quần áo) và liệt kê ít nhất ba bước trong đúng thứ tự mà em thường làm.\n| Cấu trúc |\n|-------------|\n| 1. Rẽ nhánh |\n| 2. Lặp |\n| 3. Tuần tự |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "da7910812f44342dbce8b539d072b0312841285a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 460,
+      "length_token": 225,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 18
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được bốn tiêu chí về chất lượng hình ảnh, giúp máy tính nhận dạng hiệu quả, gồm ánh sáng, góc chụp, hình nền, độ nét.\n- Thu thập được dữ liệu dạng hình ảnh đảm bảo chất lượng để máy tính có thể nhận dạng đúng đối tượng.\n- Sử dụng được dữ liệu dạng hình ảnh để huấn luyện máy tính nhận dạng hình ảnh của một số đối tượng khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ae7a600a2dfa903c01f2598bb8223c80020e3ffe",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 465,
+      "length_token": 237,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 19
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Bốn yếu tố giúp máy tính hoặc con người dễ dàng nhận ra một đối tượng trong hình ảnh gồm: ánh sáng, góc chụp, hình nền và độ nét.\n- Để dạy máy tính phân loại một số đối tượng, em cần thực hiện qua những bước sau:\n- a) Nhập tên đối tượng và một số ảnh mẫu;\n- b) Huấn luyện máy tính phân loại các đối tượng qua hình ảnh;\n- c) Thử nghiệm mô hình đã được huấn luyện.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "24c011f7657e0890e481870cdb51cd1a7b22e39a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 950,
+      "length_token": 469,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "f69558ca8cf5a8803abc2994551e3fe00f383856",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 20
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 3.1. Khi bắt đầu dự án nhận dạng hình ảnh cái cốc, em cần làm gì đầu tiên?\n- A. Nháy chọn nút Train Model .\n- B. Tải ảnh mẫu lên hoặc chụp bằng webcam.\n- C. Chọn Preview để thử nghiệm.\n- D. Xuất mô hình.\n- 3.2. Bạn An ghi 15 ảnh cái cốc và 15 ảnh cái li. An đang ở bước nào trong quy trình học máy?\n- A. Thu thập dữ liệu.\n- B. Huấn luyện mô hình.\n- C. Thử nghiệm mô hình.\n- D. Triển khai mô hình.\n- 3.3. Trong Teachable Machine, khi em nháy nút Train Model , phần mềm sẽ thực hiện việc gì?\n- A. Lưu ảnh mẫu.\n- B. Huấn luyện mô hình từ ảnh đã thu thập.\n- C. Xuất mô hình.\n- D. Thêm lớp mới.\n- 3.4. Sau khi huấn luyện xong, để kiểm tra xem mô hình phân loại đối tượng đúng hay không, em chọn chức năng nào?\n- A. Nháy vào nút lệnh Export Model và lấy liên kết.\n- B. Nháy vào nút lệnh Train Model .\n- C. Nháy chuột chọn Preview và thử nghiệm với các đối tượng mới.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "db83ca631d901030fe4284cef214a5528c8f537d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 917,
+      "length_token": 501,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "3eb54ad778dc763f016fca913bbf8d4264f79a2e",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 21
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 3.1.\nĐể kiểm tra năng lực học của máy tính, em hãy chụp ảnh mẫu của một số đối tượng (bút, vở, thước kẻ) trong điều kiện kém thuận lợi.\nHướng dẫn\nEm sẽ cần máy ảnh (có thể là từ điện thoại) để chụp hình vật thể.\nLưu ý chụp từ 10 đến 20 ảnh cho mỗi bước phía dưới.\nBước 1.\nEm chụp ảnh các đối tượng bút, vở, thước kẻ trong điều kiện thiếu sáng: tắt bớt đèn, chỉ dùng ánh sáng từ màn hình hoặc một bóng đèn nhỏ (hình 3.1).\nHình 3.1.\nHình ảnh chụp đồ vật trong các điều kiện thiếu sáng.\nBước 2.\nEm chụp ảnh bút, vở, thước kẻ trong điều kiện nền phức tạp: đặt sách, đồ chơi, tranh ảnh phía sau vật thể (hình 3.2).\nHình 3.2.\nHình ảnh chụp đồ vật trong các điều kiện nền phức tạp\nBước 3.\nEm chụp ảnh bút, vở, thước kẻ trong điều kiện góc chụp nghiêng: xoay đồ vật nghiêng khoảng 45°, hoặc chụp từ trên/dưới so với góc thẳng (hình 3.3).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3ad67726db0b2c6f97f7148581bcfd014c0b1218",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 919,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "f69558ca8cf5a8803abc2994551e3fe00f383856",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 22
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Nháy chuột chọn Preview và thử nghiệm với các đối tượng mới.\n- D. Nháy nút Add a class .\n- 3.5. Nếu em thấy mô hình nhận dạng kém với ảnh có góc chụp nghiêng, thì cần làm tiếp bước nào sau đây?\n- A. Tắt chế độ xem trước Preview .\n- B. Thêm ảnh mẫu với góc chụp nghiêng vào lớp.\n- C. Đổi tên lớp.\n- D. Giảm số lượng ảnh.\n- 3.6. Ảnh mẫu để huấn luyện cần đảm bảo điều kiện nào?\n- A. Mờ và thiếu sáng.\n- B. Ảnh rõ nét, đủ sáng, nền đơn giản.\n- C. Màu sắc rực rỡ.\n- D. Có nhiều hiệu ứng filter.\n- 3.7. Bạn Quân muốn dùng mô hình đã huấn luyện máy học, được tích hợp vào lập trình trực quan Scratch, thì cần phải thực hiện thao tác:\n- A. Chọn Preview .\n- B. Nháy vào nút lệnh Export Model và lấy liên kết.\n- C. Nháy vào nút lệnh Train Model lần nữa.\n- D. Xoá lớp mẫu.\n- 3.8. Em hãy ghép mỗi thao tác với bước học máy tương ứng:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bdfa7097e0c2f831385b9dbb8a54afb5099de672",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1100,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "3eb54ad778dc763f016fca913bbf8d4264f79a2e",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 23
+    },
+    "page_content": "### Thực hành:\n...\nEm chụp ảnh bút, vở, thước kẻ trong điều kiện góc chụp nghiêng: xoay đồ vật nghiêng khoảng 45°, hoặc chụp từ trên/dưới so với góc thẳng (hình 3.3).\nHình 3.3.\nHình ảnh chụp vật thể trong các điều kiện góc chụp nghiêng\nBước 4.\nEm chụp ảnh bút, vở, thước kẻ trong điều kiện độ phân giải thấp và di chuyển bút xa camera (hình 3.4).\nHình 3.4.\nHình ảnh chụp đồ vật trong điều kiện độ phân giải thấp và di chuyển bút xa camera\nNhiệm vụ 3.2.\nHuấn luyện máy học về các đối tượng mà em đã chụp.\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm dạy máy học Teachable Machine.)\nBước 1.\nTruy cập ứng dụng trực tuyến phần mềm dạy máy tính học của Google tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Image Project → Embedded image model để hiển thị các bước dạy máy tính nhận dạng (hình 3.5).\nHình 3.5.\nBa bước dạy máy tính nhận dạng hình ảnh.\nBước 2.\nĐặt tên cho đối tượng (bút, vở, thước kẻ) và chọn Upload để nhập vào các hình mà em đã chụp (hình 3.6).\nHình 3.6.\nĐổi tên cho các lớp đối tượng\nBước 3.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "dad6e5b4e187b177a25f3361757cd46ca7868531",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 931,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "f69558ca8cf5a8803abc2994551e3fe00f383856",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 24
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 3.8. Em hãy ghép mỗi thao tác với bước học máy tương ứng:\nThao tác\nBước học máy\n- a) Tải ảnh mẫu lên từ máy tính.\n1. Thu thập dữ liệu.\n- b) Nháy nút Train Model .\n2. Huấn luyện mô hình.\n- c) Vào Preview và thử ảnh mới.\n3. Thử nghiệm mô hình.\n- d) Nháy vào nút lệnh Export Model lấy liên kết.\n4. Xuất mô hình.\n- 3.9. Em hãy ghép mỗi đặc điểm dữ liệu với tác dụng tương ứng:\nĐặc điểm\nTác dụng\n- a) Ảnh rõ nét, đủ sáng\n1. Tăng độ chính xác khi huấn luyện.\n- b) Ảnh mờ, thiếu sáng\n2. Gây nhầm lẫn, giảm khả năng phân biệt đối tượng của mô hình.\n- c) Góc chụp đa dạng\n3. Giúp mô hình tổng quát tốt hơn.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 3.10 và 3.11.\n- 3.10. Khi mô hình phân loại hoạt động chưa chính xác do ảnh có nền phức tạp, em cần thực hiện bước \\_\\_\\_\\_\\_\\_\\_\\_ để bổ sung thêm ảnh mẫu giúp mô hình học tốt hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7af363f4b49a08d33a2f71e20b72665ff0524426",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 667,
+      "length_token": 300,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "3eb54ad778dc763f016fca913bbf8d4264f79a2e",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 25
+    },
+    "page_content": "### Thực hành:\n...\nĐổi tên cho các lớp đối tượng\nBước 3.\nSau khi nhập đủ dữ liệu cho các lớp, nháy chuột vào nút Training để máy học và biết cách phân loại đối tượng qua hình ảnh (hình 3.7).\nHình 3.7.\nHuấn luyện mô hình bằng nút Train Model\nBước 4.\nSau khi máy tính học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy bằng cách chọn thiết bị vào (webcam, tệp hay thiết bị khác) và chuyển Input từ OFF thành ON (hình 3.8).\nHình 3.8.\nChọn mục Preview để thử nghiệm với các đối tượng mới.\nBước 5.\nĐặt một đối tượng trước camera và quan sát tỉ lệ cho biết khả năng máy nhận ra đối tượng đó.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "08754845a94805d405136cfa93f92a9001995add",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 630,
+      "length_token": 321,
+      "source_file": "ttnt\\Lop6\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "f69558ca8cf5a8803abc2994551e3fe00f383856",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 26
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 3.10. Khi mô hình phân loại hoạt động chưa chính xác do ảnh có nền phức tạp, em cần thực hiện bước \\_\\_\\_\\_\\_\\_\\_\\_ để bổ sung thêm ảnh mẫu giúp mô hình học tốt hơn.\n- 3.11. Khi em đã kiểm tra và thấy mô hình hoạt động đúng như mong muốn, em cần chọn chức năng \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ để lấy liên kết (link) của mô hình và sử dụng trong phần mềm lập trình.\n- 3.12. Em hãy liệt kê ba tiêu chí trong 'bốn yếu tố chất lượng hình ảnh' (ánh sáng, góc chụp, hình nền, độ nét) và giải thích ngắn vì sao mỗi yếu tố đó quan trọng cho mô hình nhận dạng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d2558f221135790331173e0748a91b62e437a0d2",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 742,
+      "length_token": 364,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 27
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Thu thập và huấn luyện được mô hình nhận dạng âm thanh đơn giản.\n- Nhận biết được tiếng ồn làm giảm độ chính xác nhưng lớp tiếng ồn nền giúp tăng khả năng chống nhiễu của mô hình.\n- Thêm được lớp 'tiếng ồn nền' để cải thiện mô hình.\n- Tích hợp mô hình âm thanh vào phần mềm lập trình trực quan để tạo phản hồi khác nhau.\n- Ba yếu tố ảnh hưởng đến chất lượng âm thanh:\n- Tiếng ồn môi trường.\n- Phát âm không rõ ràng.\n- Khoảng cách và hướng micro.\n- Ba bước dạy máy tính nhận dạng âm thanh:\n- Ghi âm mẫu cho từng loại âm thanh.\n- Huấn luyện máy tính phân loại âm thanh.\n- Thử nghiệm khả năng nhận dạng âm thanh của máy tính.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4de5171d915ea68dbafd88f3da0f9d1e7d1e992a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 855,
+      "length_token": 452,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ba6b7b8086c2a2ae3cd3b1fadc62dff3215c7078",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 28
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 4.1. Trong điều kiện nào trợ lí ảo có thể thu lệnh chính xác nhất?\n- A. Ở nơi yên tĩnh.\n- B. Khi có nhiều tiếng quạt.\n- C. Khi micro đặt quá xa.\n- D. Khi nhiều người nói cùng một lúc.\n- 4.2. Micro ghi lại sóng âm thành dạng nào sau đây để máy tính xử lí?\n- A. Sóng ánh sáng.\n- B. Tín hiệu điện.\n- C. Chuỗi kí tự.\n- D. Hình ảnh.\n- 4.3. Yếu tố nào sau đây không ảnh hưởng đến chất lượng âm thanh?\n- A. Khoảng cách từ miệng đến micro.\n- B. Tiếng ồn nền.\n- C. Cường độ âm thanh.\n- D. Màu sắc micro.\n- 4.4. Khi tạo lớp tiếng ồn nền trong Teachable Machine, mục đích chính là gì?\n- A. Tăng âm lượng phản hồi.\n- B. Giúp mô hình im lặng khi gặp tạp âm.\n- C. Tạo ra âm thanh vui tai.\n- D. Tự động phát nhạc nền.\n- Để mô hình nhận dạng ổn định trong môi trường ồn ào, em cần:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "40300931793ae693ecca431ce8dca0d3cafebe59",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1036,
+      "length_token": 493,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "57f2e55e4f9ea9e0d01ac1f8a3bc02f0c7186029",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 29
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 4.1. Trong phần mềm học máy, ghi âm mẫu giọng nói của bản thân với các cụm từ ' Tiến lên ', ' Lùi lại ' và tiếng ồn nền (tiếng quạt, tiếng nhạc, tiếng vỗ tay) để tạo ba lớp: Tiến lên , Lùi lại và Background Noise (tiếng ồn nền).\nChú ý: Lớp Background Noise không cho phép đổi tên nên để nguyên tiếng Anh như mặc định.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.)\nBước 1. Truy cập phần mềm học máy Teachable Machine tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Audio Project để hiển thị các bước huấn luyện máy tính\nnhận dạng (hình 4.1).\nHình 4.1. Khởi tạo mô hình nhận dạng âm thanh\nBước 2. Chuẩn bị lớp tiếng ồn nền để huấn luyện máy tính (hình 4.2).\nHình 4.2. Ba bước huấn luyện máy tính nhận dạng âm thanh với công cụ Teachable Machine\nBước 3. Thêm lớp thứ ba (có tên mặc định là Class 3 ), sau đó đổi tên lớp Class 2 thành Tiến lên , đổi tên lớp Class 3 thành Lùi lại (hình 4.3).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d5da9e851c4dac007fe869e8c83b43515ce8c857",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 901,
+      "length_token": 492,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ba6b7b8086c2a2ae3cd3b1fadc62dff3215c7078",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 30
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- Để mô hình nhận dạng ổn định trong môi trường ồn ào, em cần:\n- 4.5.\n- A. Giảm số lượng lớp.\n- B. Huấn luyện thêm với dữ liệu tiếng ồn nền.\n- C. Tắt chế độ xem trước Preview .\n- D. Đổi tên lớp thành ' Tạp âm '.\n- 4.6. Số mẫu ghi âm tối thiểu của mỗi lớp nền là bao nhiêu?\n- A. 1 đến 2 mẫu.\n- B. 5 đến 8 mẫu.\n- C. 5 đến 7 mẫu.\n- D. 10 mẫu trở lên.\n4.7. Em hãy ghép mỗi thao tác với bước tương ứng trong quy trình học máy:\nThao tác\nBước học máy\n- a) Ghi âm 20 đoạn 'xin chào' và 20 đoạn tiếng ồn nền\n1. Thử nghiệm mô hình\n- b) Nháy nút Train Model để mô hình học cách phân loại\n2. Huấn luyện mô hình.\n- c) Vào mục Preview và phát thử âm thanh mới\n- 3.thu thập dữ liệu.\n- 4.8. Em hãy ghép mỗi đặc điểm âm thanh với tác dụng tương ứng trong quá trình huấn luyện mô hình:\nĐặc điểm\nTác dụng\n- a) Âm thanh rõ và to.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "99b514953dde94bf08f51c385b3e40182b5f59f0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1167,
+      "length_token": 569,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "57f2e55e4f9ea9e0d01ac1f8a3bc02f0c7186029",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 31
+    },
+    "page_content": "### Thực hành:\n...\nThêm lớp thứ ba (có tên mặc định là Class 3 ), sau đó đổi tên lớp Class 2 thành Tiến lên , đổi tên lớp Class 3 thành Lùi lại (hình 4.3).\nHình 4.3 . Thêm lớp mới và đổi tên các lớp\nBước 4. Xử lí lớp Background Noise .\nBackground Noise (lớp tiếng ồn nền) là lớp đặc biệt để huấn luyện máy tính nhận ra khi không có âm thanh cần thiết. Cần ít nhất 20 bản ghi tiếng ồn nền như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,… Có thể thu trực tiếp bằng micro (chọn nút lệnh Mic ) hoặc tải tệp âm thanh lên bằng nút lệnh Upload . Lưu ý, sử dụng thu âm bằng micro dễ sử dụng hơn.\nKhi chọn thu âm bằng micro, cần chọn đúng đầu vào âm thanh trong máy tính để có thể thu nhận được âm thanh. Chọn nút lệnh Record 20 Seconds để thu âm. Sau đó chọn nút lệnh Extract Sample để tách các mẫu âm thanh (hình 4.4).\nHình 4.4. Chuẩn bị lớp tiếng ồn nền\nBước 5. Chuẩn bị lớp âm thanh Tiến lên. Em chọn nút lệnh Record 2 Seconds , sau đó liên tục nói ' Tiến lên ' trong 2 giây. Cần ít nhất 8 bản ghi cho âm thanh chính. Có thể thu trực tiếp bằng micro hoặc tải tệp âm thanh lên bằng nút lệnh Upload .\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "4dd5cdd29589183cd0c2fe853fcda6016207dac4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 587,
+      "length_token": 307,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ba6b7b8086c2a2ae3cd3b1fadc62dff3215c7078",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 32
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- a) Âm thanh rõ và to.\n1. Gây nhầm lẫn, giảm khả năng phân biệt đối tượng của mô hình.\n- b) Âm thanh nhỏ và nhiễu.\n2. Dễ nhận dạng, tăng độ chính xác.\n- c) Ghi âm trong nhiều môi trường khác nhau.\n3. Giúp mô hình tổng quát tốt hơn.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 4.9 và 4.10.\n- 4.9. Bước \\_\\_\\_\\_\\_\\_\\_\\_\\_ trong quy trình học máy giúp mô hình học đặc trưng của tiếng ồn nền.\n- 4.10. Lớp tiếng ồn nền dạy mô hình biết khi nào cần \\_\\_\\_\\_\\_\\_\\_\\_\\_ để không phản hồi sai.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7eba336e64442254faf38f964ba31661eb8d6eca",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1042,
+      "length_token": 505,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "57f2e55e4f9ea9e0d01ac1f8a3bc02f0c7186029",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 33
+    },
+    "page_content": "### Thực hành:\n...\nCó thể thu trực tiếp bằng micro hoặc tải tệp âm thanh lên bằng nút lệnh Upload .\nDo mỗi phần thu âm chỉ được 2 giây nên khi chọn thu âm bằng micro cần thực hiện thao tác thu âm và tách mẫu âm thanh (bằng nút lệnh Extract Sample ) 4 lần (mỗi lần tách 1 bản ghi được 2 mẫu) (hình 4.5).\nHình 4.5. Chuẩn bị lớp âm thanh Tiến lên.\nBước 6. Làm tương tự với lớp âm thanh Lùi lại . Em chọn nút lệnh Record 2 Seconds , liên tục nói ' Lùi lại ' trong 2 giây. Thực hiện việc này 4 lần để lấy đủ 8 bản ghi.\nBước 7. Sau khi chuẩn bị đủ dữ liệu, em nháy chuột vào nút lệnh Train Model để bắt đầu huấn luyện máy tính biết cách phân loại các âm thanh (hình 4.6).\nHình 4.6. Hướng dẫn máy tính học phân loại âm thanh\nBước 8. Sau khi máy tính học xong, chuyển sang chế độ Preview để kiểm tra khả năng nhận dạng âm thanh của máy tính bằng cách bật Input từ OFF thành ON (hình 4.7).\nBước 9. Phát âm thanh và quan sát tỉ lệ cho biết khả năng máy tính nhận dạng âm thanh (hình 4.8).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "00397f60500f73e90342d43b396ba69cf3a49fa2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1078,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "57f2e55e4f9ea9e0d01ac1f8a3bc02f0c7186029",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 34
+    },
+    "page_content": "### Thực hành:\n...\nPhát âm thanh và quan sát tỉ lệ cho biết khả năng máy tính nhận dạng âm thanh (hình 4.8).\nHình 4.7. Bật chế độ thử nghiệm khả năng nhận dạng âm thanh của máy tính\nHình 4.8. Kiểm tra khả năng nhận dạng âm thanh của máy tính\nNhiệm vụ 4.2. Tích hợp mô hình âm thanh vào phần mềm lập trình trực quan để tạo phản hồi khác nhau.\nHướng dẫn\nBước 1. Chọn nút lệnh Export Model để xuất mô hình đã huấn luyện tạo liên kết (hình 4.9).\nHình 4.9. Nút xuất mô hình để tạo liên kết\nBước 2. Chọn Upload (shareable link) → Upload my model → Sao chép đường liên kết (hình 4.10).\nHình 4.10. Sao chép liên kết của mô hình\nBước 3. Truy cập trang web của phần mềm lập trình trực quan RAISE Playground: https://playground.raise.mit.edu/httyr/\nBước 4. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model ... và dán đường dẫn liên kết của mô hình nhận dạng âm thanh đã tạo vào ô use model (hình 4.11).\nHình 4.11. Hướng dẫn sử dụng cảm biến video\nBước 5. Sử dụng các lệnh để giúp nhân vật có phản hồi tương ứng (hình 4.12).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "4d69b599a785f2803a23016690e4bf24ffdda8e9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 515,
+      "length_token": 256,
+      "source_file": "ttnt\\Lop6\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "57f2e55e4f9ea9e0d01ac1f8a3bc02f0c7186029",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 35
+    },
+    "page_content": "### Thực hành:\n...\nSử dụng các lệnh để giúp nhân vật có phản hồi tương ứng (hình 4.12).\nHình 4.12. Chương trình sử dụng mô hình nhận dạng âm thanh\nBước 6. Chạy chương trình và kiểm tra kết quả. Khi em hô 'tiến lên' liên tục thì nhân vật sẽ di chuyển lên phía trên màn hình; khi em hô 'lùi lại' liên tục thì nhân vật sẽ di chuyển xuống phía dưới màn hình (hình 4.13).\na) Em hô 'tiến lên' b) Em hô 'lùi lại'\nHình 4.13. Chạy chương trình và kiểm tra kết quả.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "26a5f3edb760a3cfd90b456342a65cfee49ae457",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 370,
+      "length_token": 192,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 36
+    },
+    "page_content": "### Mục tiêu:\nBÀI 5. NHẬN DẠNG TƯ THẾ VÀ CHUYỂN ĐỘNG\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được yếu tố ảnh hưởng như ánh sáng, khoảng cách, trang phục.\n- Tạo được mô hình nhận dạng tư thế và chuyển động cơ bản trên phần mềm học máy.\n- Cải thiện được mô hình bằng cách thêm dữ liệu đa dạng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "869125f442393bce69afd1719970644340bea9bc",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 623,
+      "length_token": 331,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 37
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Để AI nhận dạng đúng tư thế và chuyển động cần đảm bảo: ánh sáng rõ; khoảng cách phù hợp; trang phục đơn giản khi thu thập dữ liệu.\n- Ba bước dạy máy tính nhận dạng tư thế và chuyển động:\n- Bước 1. Nhập hình ảnh mẫu;\n- Bước 2. Huấn luyện máy tính phân loại các đối tượng qua hình ảnh;\n- Bước 3. Thử nghiệm kiến thức máy tính đã học được.\n- 5.1. Yếu tố nào sau đây quan trọng nhất để AI nhận dạng chính xác tư thế?\n- A. Ánh sáng đầy đủ.\n- B. Số lượng màu của trang phục.\n- C. Màu nền sặc sỡ.\n- D. Tốc độ kết nối Internet.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "884c7bcab09c0828d98bb95eeace12d18589863b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 953,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 38
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 5.2. Nếu hình ảnh tư thế bị mờ do thiếu ánh sáng, kết quả thử nghiệm mô hình thường là:\n- A. Nhận dạng chính xác hơn.\n- B. Nhận dạng sai hoặc không nhận dạng được.\n- C. Mô hình tự động điều chỉnh.\n- D. Không ảnh hưởng.\n- 5.3. Khi người mẫu đứng quá gần hoặc quá xa camera, AI dễ gặp vấn đề gì?\n- A. Nhận dạng sai tư thế.\n- B. Tăng tốc độ xử lí.\n- C. Tự động phóng to ảnh.\n- D. Hiển thị cảnh báo 'thành công'.\n- 5.4. Bạn Minh thấy AI nhầm tư thế 'giơ tay' khi mặc trang phục hoạ tiết phức tạp. Để khắc phục, em nên:\n- A. Thêm ảnh mẫu với trang phục đơn giản.\n- B. Giảm độ nhạy của camera.\n- C. Đổi tên lớp tư thế.\n- D. Tắt camera.\n- 5.5. Để tạo lớp mới Ngồi tập trung trong Teachable Machine, em chọn:\n- A. Add a class .\n- B. Train Model .\n- C. Preview .\n- D. Export Model .\n- 5.6. Sau khi đã thu thập đủ ảnh mẫu cho các lớp, em chọn nút nào để bắt đầu huấn luyện?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2e8fa2d089320d38b3589862a4fbadefffdfe56b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 975,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 39
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ. Lớp học của em đang thử nghiệm một hệ thống hỗ trợ giáo viên quan sát học sinh bằng camera để nhận biết khi nào học sinh đang ngồi học tập trung và khi nào các bạn giơ tay xin phát biểu. Tuy nhiên, hệ thống gặp khó khăn khi ánh sáng trong lớp bị yếu, ví dụ như vào cuối buổi chiều hoặc khi có sự cố mất điện.\nXây dựng mô hình nhận dạng hành động Ngồi tập trung và Giơ tay phát biểu trong điều kiện thiếu sáng .\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.)\nBước 1. Truy cập phần mềm học máy Teachable Machine tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Pose Project để hiển thị các bước dạy máy nhận dạng (hình 5.1).\nHình 5.1. Ba bước dạy máy tính nhận dạng tư thế trên Teachable Machine\nBước 2. Đặt tên cho lớp dữ liệu Class 1 thành Ngồi tập trung (thiếu sáng) và Class 2 thành Giơ tay phát biểu (thiếu sáng) (hình 5.2).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "82dbe12de3653ff732db95dcd64f3048bab9b5fe",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1021,
+      "length_token": 505,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 40
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 5.6. Sau khi đã thu thập đủ ảnh mẫu cho các lớp, em chọn nút nào để bắt đầu huấn luyện?\n- A. Preview .\n- B. Train Model\n- .\n- C. Add a class .\n- D. Clear Data .\n- 5.7. Muốn thử xem AI phân loại tư thế đúng hay không, em sử dụng tính năng:\n- A. Export Model .\n- B. Preview .\n- C. Add a class .\n- D. Clear Data .\n5.8. Em hãy ghép mỗi thao tác với bước tương ứng trong quy trình học máy:\nThao tác\n- a) Chụp và tải 50 ảnh mẫu tư thế giơ tay trái.\n- b) Nháy nút Train Model .\n- c) Vào mục Preview và thử giơ tay.\n- d) Nháy nút Export Model để lấy link mô hình.\nBước học máy\n1. Thu thập dữ liệu.\n2. Xuất mô hình.\n3. Thử nghiệm mô hình.\n4. Huấn luyện mô hình.\n5.9. Em hãy ghép mỗi yếu tố với tác dụng tương ứng khi quay video nhận dạng tư thế:\nYếu tố\n- a) Ánh sáng đầy đủ.\n- b) Khoảng cách phù hợp.\n- c) Trang phục đơn giản.\n- d) Trang phục họa tiết rối.\nTác dụng\n1. Tránh lẫn nền với người mẫu.\n2. AI thu đủ toàn bộ hình dáng cơ thể.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "de6407c31181b70e1b7360e7f74b4879cf82a550",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 990,
+      "length_token": 525,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 41
+    },
+    "page_content": "### Thực hành:\n...\nĐặt tên cho lớp dữ liệu Class 1 thành Ngồi tập trung (thiếu sáng) và Class 2 thành Giơ tay phát biểu (thiếu sáng) (hình 5.2).\nHình 5.2. Tạo các lớp nhận dạng tư thế\nTrong bài học này, chúng ta sẽ thực hành với việc nhập hình ảnh đã chụp sẵn từ ở nhà, do trên lớp học có thể không có sẵn các điều kiện thiếu sáng phù hợp (hình 5.3).\na) Ngồi tập trung trong điều kiện thiếu sáng\nb) Giơ tay phát biểu trong điều kiện thiếu sáng\nHình 5.3. Ảnh chuẩn bị sẵn cho các lớp dữ liệu\nBước 3. Nháy nút Upload để tải lên ảnh đã chụp sẵn ở nhà với tư thế ngồi tập trung trong điều kiện thiếu sáng. Cần chuẩn bị từ 15 - 20 ảnh chụp ở nhà (hình 5.4).\nHình 5.4. Tải hình ảnh lên\nBước 4. Sau khi tải lên số lượng ảnh vừa đủ (15-20 mẫu ảnh), ta có lớp (class) đầu tiên Ngồi tập trung (thiếu sáng) (hình 5.5).\nHình 5.5. Lớp đầu tiên Ngồi tập trung (thiếu sáng)\nBước 5. Tương tự với lớp Giơ tay phát biểu (thiếu sáng) (hình 5.6).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "94fbd713b01416d3ec1f592eb5f521eb2ff052b8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 701,
+      "length_token": 365,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 42
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2. AI thu đủ toàn bộ hình dáng cơ thể.\n3. Giúp AI dễ dàng nhận biết vị trí tay, chân và các bộ phận cơ thể.\n4. Gây nhầm lẫn khi phân tích hình dáng.\nChọn từ/ cụm từ thích hợp thay vào chỗ trống trong các câu 5.10 và 5.11.\n- 5.10. Bước \\_\\_\\_\\_\\_\\_\\_\\_ giúp máy học cách phân biệt các tư thế dựa trên ảnh mẫu.\n- 5.11. Khi muốn đánh giá ngay khả năng phân loại tư thế của mô hình, em sử dụng chức năng \\_\\_\\_\\_\\_\\_\\_\\_.\n- 5.12. Em hãy liệt kê ba yếu tố quan trọng cần lưu ý khi thu thập ảnh mẫu cho mô hình nhận dạng tư thế (ánh sáng, khoảng cách, trang phục) và giải thích ngắn vì sao mỗi yếu tố đó lại quan trọng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "184ff2b94e925d475f108bd2292f52bc7d37826e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 916,
+      "length_token": 443,
+      "source_file": "ttnt\\Lop6\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 43
+    },
+    "page_content": "### Thực hành:\n...\nBước 5. Tương tự với lớp Giơ tay phát biểu (thiếu sáng) (hình 5.6).\nHình 5.6. Tạo lớp thứ hai Giơ tay phát biểu (thiếu sáng)\nBước 6. Nháy chuột vào nút Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh của chúng (hình 5.7).\nHình 5.7. Máy tính học để phân loại đối tượng\nBước 7. Sau khi máy học xong, em thực hiện các tư thế trong các điều kiện ánh sáng bình thường để kiểm tra khả năng phân loại tư thế của máy, bằng cách bật Input từ OFF thành ON (hình 5.8).\nNgoài việc tạo mô hình nhận dạng tư thế và chuyển động trong điều kiện thiếu sáng, em có thể thực hành tại nhà với các điều kiện khác như:\nHình 5.8. Bật thiết bị nhập để kiểm thử khả năng nhận dạng tư thế của máy tính\n- 1) Trang phục phức tạp (trang phục nhiều màu sắc sặc sỡ).\n- 2) Khoảng cách không phù hợp (người ở rất gần hoặc rất xa góc camera).\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "542b649f2a243401aec65ba5cf5f611a13d50277",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 431,
+      "length_token": 201,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 44
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Nêu được ba bước cơ bản của máy học: Thu thập - Huấn luyện - Thử nghiệm.\n- Thực hiện được mô hình đơn giản để phân biệt đồ vật.\n- Nêu được ví dụ cho thấy vai trò của số lượng và chất lượng dữ liệu đối với kết quả học máy.\n- Kết hợp được mô hình phần mềm học máy vào phần mềm lập trình trực quan để tạo phản hồi.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d60cbaf8781a1a84453f4ab3b41eee0e27ce6f3a",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 627,
+      "length_token": 314,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 45
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Máy tính cũng cần học từ nhiều ví dụ giống như con người. Khi huấn luyện máy tính, em cần cung cấp nhiều dữ liệu, ví dụ để máy tính 'ghi nhớ' và học cách nhận biết.\nQuá trình học gồm ba bước:\n- (1) Thu thập dữ liệu\n- (2) Huấn luyện mô hình\n- (3) Thử nghiệm mô hình\n- Mô hình học máy hoạt động hiệu quả khi được cung cấp dữ liệu huấn luyện chất lượng cao và đa dạng.\nDữ liệu đầu vào cần được chụp rõ nét, từ nhiều góc chụp và trong điều kiện ánh sáng khác nhau để giúp mô hình nhận diện chính xác các đối tượng trong thực tế.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "668865459ec79bc3deae53ffb5977556654257b4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 875,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "efb7f0f0c291a226f9770f2747a5c143fa458390",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 46
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 6.1. Trong dự án 'nhận dạng cốc' với Teachable Machine, bạn Minh thu thập 50 hình ảnh khác nhau của chiếc cốc để làm dữ liệu mẫu. Minh đã làm bước nào trong quy trình học máy?\n- A. Thử nghiệm mô hình.\n- B. Huấn luyện mô hình.\n- C. Thu thập dữ liệu.\n- D. Xuất mô hình.\n- 6.2. Khi dữ liệu huấn luyện gồm hình ảnh mờ, góc chụp nghiêng và thiếu ánh sáng, kết quả thử nghiệm mô hình trên mẫu mới của mô hình có thể là:\n- A. Chạy nhanh hơn.\n- B. Nhận dạng sai hoặc nhầm lẫn.\n- C. Kết quả luôn rất tốt.\n- D. Không ảnh hưởng gì.\n- 6.3. Sau khi thu thập dữ liệu và huấn luyện, em đưa một bức ảnh mới vào và thấy mô hình dự đoán không chính xác. Em nên thực hiện bước nào tiếp theo?\n- A. Xoá toàn bộ dữ liệu.\n- B. Huấn luyện lại với dữ liệu tốt hơn.\n- C. Tắt phần mềm học máy.\n- D. Đổi máy tính.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b95a41fdeaf11ff115fe249cc891b905b2508208",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "99695287866ce8cc2bea4f17022a6cf7ac00c6d3",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 47
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 6.1. Sử dụng phần mềm máy học để tạo ra một chương trình sử dụng camera để kiểm tra các đối tượng bút, sách và vở.\nHướng dẫn\n( Phần hướng dẫn dưới đây sử dụng phần mềm máy học Teachable Machine. Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự. )\nBước 1. Truy cập phần mềm máy học tại địa chỉ:\nhttps://teachablemachine.withgoogle.com/.\nChọn Get Started → Image Project → Standard image model (hình 6.1).\nHình 6.1. Chọn dự án máy học về ảnh\nBước 2. Sau khi nháy chuột chọn Standard image model ở Bước 1, giao diện phần mềm có thể như Hình 6.2.\nHình 6.2. Giao diện huấn luyện mô hình nhận dạng hình ảnh\nBước 3. Nháy chuột vào Add a class để thêm một lớp mới Class 3 (hình 6.3).\nHình 6.3. Thêm lớp mới ►\nBước 4. Đổi tên các lớp Class 1 thành Bút , Class 2 thành Thước và Class 3 thành Vở (hình 6.4).\nHình 6.4. Các lớp của mô hình\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "75fa03266d815184c7c2b7c2ed7fbc085ad06e26",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 919,
+      "length_token": 460,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "efb7f0f0c291a226f9770f2747a5c143fa458390",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 48
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- D. Đổi máy tính.\n- 6.4. Trong Teachable Machine, mỗi 'lớp' (class) nên có ít nhất bao nhiêu ảnh để mô hình học tốt?\n- A. Từ 1 đến 2 ảnh.\n- B. Từ 3 đến 5 ảnh.\n- C. 10 ảnh trở lên.\n- D. Không cần ảnh.\n- 6.5. Trong dự án phát hiện thước kẻ, em gắn liên kết mô hình vào chương trình trong phần mềm lập trình trực quan Scratch và dùng lệnh use model …. Khi chạy chương trình trong phần mềm lập trình trực quan Scratch, nhân vật nói ' Đây là thước ' nếu camera chụp đúng đối tượng. Đây là bước nào trong quy trình học máy?\n- A. Thu thập dữ liệu.\n- B. Huấn luyện mô hình.\n- C. Thử nghiệm mô hình.\n- D. Không đúng bước nào trong quy trình học máy.\n- 6.6. Em thử nghiệm mô hình với ba điều kiện: đủ sáng, thiếu sáng, góc chụp ng -hiêng. Nếu chỉ 3/10 lần nhận đúng khi thiếu sáng, em sẽ ghi nhận chất lượng mô hình yếu ở điều kiện nào?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "85b66f00684c848eeeb3031ef0cb93519f096cae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1091,
+      "length_token": 527,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "99695287866ce8cc2bea4f17022a6cf7ac00c6d3",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 49
+    },
+    "page_content": "### Thực hành:\n...\nCác lớp của mô hình\nBước 5. Sử dụng camera để chụp từ 30 trở lên cho mỗi lớp. Nhấn giữ nút Hold to Record để chụp liên tiếp từ nhiều góc chụp khác nhau (hình 6.5).\nHình 6.5. Chụp ảnh các đối tượng bút, thước,vở\nBước 6. Sau khi chụp xong, nháy nút Train Model để bắt đầu huấn luyện mô hình (hình 6.6).\nHình 6.6. Huấn luyện mô hình bằng nút Train Model\nBước 7. Sau khi đã hoàn thành việc huấn luyện mô hình, chuyển sang mục Preview để kiểm tra khả năng hoạt động của hệ thống. Chọn thiết bị đầu vào phù hợp ( Webcam ) trong mục Input , sau đó bật công tắc Input từ chế độ OFF sang ON (hình 6.7).\nHình 6.7. Kiểm tra mô hình: bật Input và chọn Webcam để kiểm tra nhận dạng\nBước 8. Đưa từng đối tượng thật (bút, thước, vở) lần lượt trước camera và theo dõi phản hồi của mô hình về tên lớp và tỉ lệ phần trăm nhận dạng. Ghi lại các trường hợp mô hình nhận đúng (trên 10), phân tích nguyên nhân có thể đến từ dữ liệu huấn luyện chưa đầy đủ, hình ảnh thiếu ánh sáng, hoặc góc chụp chưa phù hợp vào bảng theo mẫu sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "8968e9063c58c85e137e78e83faa8988419e607d",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1274,
+      "length_token": 642,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "efb7f0f0c291a226f9770f2747a5c143fa458390",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 50
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 6.6. Em thử nghiệm mô hình với ba điều kiện: đủ sáng, thiếu sáng, góc chụp ng -hiêng. Nếu chỉ 3/10 lần nhận đúng khi thiếu sáng, em sẽ ghi nhận chất lượng mô hình yếu ở điều kiện nào?\n- A. Đủ sáng.\n- B. Thiếu sáng.\n- C. Góc chụp nghiêng.\n- D. Cả ba đều tốt.\n- 6.7. Em hãy ghép mỗi tình huống với bước tương ứng trong quy trình học máy:\nTình huống\n- a) Ghi âm 20 đoạn tiếng nói và tiếng ồn nền để làm dữ liệu mẫu.\n- b) Nháy chuột vào nút Train Model để máy tính bắt đầu học.\n- c) Thử phát âm thanh mới xem máy có phân loại đúng 'vỗ tay' hay không.\nCác bước máy học\n1. Thu thập dữ liệu.\n2. Huấn luyện mô hình.\n3. Thử nghiệm mô hình.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 6.8 và 6.9.\n- 6.8. Bước \\_\\_\\_\\_\\_\\_ trong quy trình học máy giúp chúng ta đánh giá xem mô hình đã phân loại chính xác trên dữ liệu mới hay chưa.\n- 6.9. Khi đã hài lòng về kết quả kiểm thử, em chọn chức năng \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ trong Teachable Machine để xuất mô hình sang phần mềm khác.\n- 6.10. Em hãy nêu ba yếu tố quan trọng cần chú ý khi thu thập dữ liệu hình ảnh cho mô hình nhận dạng (ví dụ số lượng ảnh, góc chụp, ánh sáng) và giải thích ngắn gọn vì sao mỗi yếu tố đó quan trọng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e104fa964ff11b2700418bcdff9722e5d2a297cc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1244,
+      "length_token": 563,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "99695287866ce8cc2bea4f17022a6cf7ac00c6d3",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 51
+    },
+    "page_content": "### Thực hành:\n...\nGhi lại các trường hợp mô hình nhận đúng (trên 10), phân tích nguyên nhân có thể đến từ dữ liệu huấn luyện chưa đầy đủ, hình ảnh thiếu ánh sáng, hoặc góc chụp chưa phù hợp vào bảng theo mẫu sau:\n| Đối tượng thử nghiệm | Số lần đúng (trên 10) | Phân tích nguyên nhân |\n|------------------------|-------------------------|-------------------------|\n| Bút | ... | ... |\n| Thước | ... | ... |\n| Vở | ... | ... |\nNhiệm vụ 6.2. Thử nghiệm mô hình với các đồ vật thật để đánh giá khả năng nhận dạng của máy.\nHướng dẫn\nBước 1. Truy cập lại phần mềm học máy, chọn Export Model , sau đó chọn Upload my model để tạo và sao chép đường liên kết (link) mô hình chia sẻ (hình 6.8).\nHình 6.8. Xuất mô hình từ phần mềm học máy để lấy đường liên kết tích hợp vào phần mềm lập trình trực quan\nBước 2. Truy cập phần mềm lập trình trực quan RAISE Playground tại địa chỉ: https://playground.raise.mit.edu/httyr/\n- Bước 3. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model… và dán đường liên kết tới mô hình vào ô liên kết (hình 6.9).\nHình 6.9. Sử dụng liên kết trong phần mềm lập trình trực quan\nBước 4. Sử dụng các lệnh lập trình cho nhân vật phản hồi các tình huống như Hình 6.10.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "850a86916053761c451a2b808084b672e2ac768e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 611,
+      "length_token": 263,
+      "source_file": "ttnt\\Lop6\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "99695287866ce8cc2bea4f17022a6cf7ac00c6d3",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 52
+    },
+    "page_content": "### Thực hành:\n...\nBước 4. Sử dụng các lệnh lập trình cho nhân vật phản hồi các tình huống như Hình 6.10.\nHình 6.10. Khối lệnh lập trình cho nhân vật\nBước 5. Chạy chương trình và kiểm tra.\n- -cho phép Scratch truy cập vào camera.\n- -đưa ra trước camera lần lượt các đối tượng bút, thước, vở.\n- -ghi nhận mức độ chính xác của chương trình vào bảng theo mẫu sau đây:\n| Đối tượng thử nghiệm | Số lần đúng (trên 10) | Nhận xét |\n|------------------------|-------------------------|------------|\n| Bút | ... | ... |\n| Thước | ... | ... |\n| Vở | ... | ... |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b0607ae8e525922dee177eef038cf38a64ffe97d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 233,
+      "length_token": 115,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 53
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Làm quen với cách hoạt động của mô hình tư thế trong dự án.\n- Lập trình được một trò chơi điều khiển bằng tư thế.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "de7501f7023b18b96c775b422202ac548afc3da4",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 795,
+      "length_token": 389,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 54
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Mô hình nhận dạng tư thế sử dụng camera để ghi lại các tư thế, chuyển động của người chơi, sau đó phân loại các tư thế, chuyển động này và thực hiện hành động trong phần mềm, như di chuyển nhân vật trong trò chơi.\n- Nhóm lệnh mở rộng Cảm biến Video cho phép nhận diện hình ảnh từ camera và sử dụng các tư thế, chuyển động cơ thể để điều khiển nhân vật trong trò chơi.\n- 7.1. Khi bắt đầu trò chơi điều khiển bằng tư thế trong Scratch, em cần cho phép phần mềm truy cập webcam để AI nhận dạng chuyển động. Trong nhóm lệnh mở rộng Cảm biến Video , lệnh nào sau đây dùng để bật hoặc tắt webcam?\n- A. mở video [bật/tắt]\n- B. khi nhấn phím [mũi tên]\n- C. bắt đầu âm thanh ...\n- D. dừng lại [tất cả]\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9bfdd32a136ff9ea61cf49ac826685a7d290b504",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 997,
+      "length_token": 505,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50a92697b9b7f51b1df815be0145316ad07c8fbc",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 55
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 7.2. Trong trò chơi bắt bóng lập trình bằng phần mềm Scratch, để điều chỉnh độ nhạy của AI khi nhận diện vung tay chạm bóng có sử dụng lệnh\nkhi chuyển động của video &gt; [ giá trị]\nNếu đặt giá trị là 50 thay cho 20 thì điều gì sẽ xảy ra?\n- A. AI nhạy với mọi chuyển động nhỏ.\n- B. AI chỉ phản ứng khi vung tay mạnh.\n- C. Video webcam sẽ mờ dần.\n- D. Bóng rơi nhanh hơn.\n5. 7.3. Em muốn chỉ cho một nhân vật nhất định (ví dụ nhân vật bóng) sử dụng cảm biến video để nhận dạng chuyển động. Lệnh nào trong nhóm lệnh Cảm biến Video (scratch) thực hiện chức năng này?\n- A. mở [chuyển động] trên [nhân vật]\n- B. xoá hiệu ứng âm thanh\n- C. đặt độ trong suốt của video thành [giá trị]\n- D. tạo bản sao của [bản thân tôi]\n10. 7.4. Giả sử em đã huấn luyện mô hình AI nhận dạng tư thế 'giơ tay trái' và gán cho nhân vật người chơi lệnh di chuyển sang trái. Lệnh nào dưới đây tương ứng với việc kích hoạt hành động đó?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5f487bdbc2753589b61339738b0f7de53fbf53a7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 927,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9a95f2fc371a2dfe539fcc40a3c679f079648697",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 56
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ.\nEm hãy thiết kế một trò chơi đơn giản trong đó người chơi điều khiển một chú bọ di chuyển để 'bắt' các loại hoa quả rơi xuống màn hình bằng cách di chuyển tay, đầu hoặc người trước camera, không dùng chuột hay bàn phím.\nHướng dẫn\n( Phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.\n)\nBước 1.\nTạo nhân vật Bọ (beetle) và nhân vật Táo (apple).\nEm xoá nhân vật Mèo mặc định, sau đó vào Chọn một nhân vật , lần lượt nhập Bettle và Apple (hình 7.1).\nHình 7.1.\nChọn nhân vật Beetle và nhân vật Apple\nBước 2.\nĐổi tên nhân vật Bettle thành Bọ, Apple thành Táo (hình 7.2).\nHình 7.2.\nĐổi tên nhân vật\nBước 3.\nEm tạo hai biến Điểm và Thời gian (hình 7.3).\nHình 7.3.\nBiến Điểm và Thời gian.\n►\nBước 4.\nNháy chuột chọn phần nhóm lệnh mở rộng → chọn Cảm biến Video .\nKhi đó các lệnh thuộc nhóm lệnh Cảm biến Video xuất hiện (hình 7.4).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c6e14d716b60af4a006ebee4d496b5acb739d6fb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1214,
+      "length_token": 611,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50a92697b9b7f51b1df815be0145316ad07c8fbc",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 57
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n10. 7.4. Giả sử em đã huấn luyện mô hình AI nhận dạng tư thế 'giơ tay trái' và gán cho nhân vật người chơi lệnh di chuyển sang trái. Lệnh nào dưới đây tương ứng với việc kích hoạt hành động đó?\n- A. khi chuyển động của video &gt; 10\n- B. khi nhận dạng 'giơ tay trái'\n- C. khi bấm phím [mũi tên trái]\n- D. khi bấm vào nhân vật này\n15. 7.5. Trong môi trường trò chơi, khi em muốn làm trong suốt hình ảnh webcam sau khi đã huấn luyện xong để không che mất background, em sẽ dùng lệnh nào?\n- A. đặt độ trong suốt của video thành [giá trị]\n- B. mở video [bật/tắt]\n- C. Preview\n- D. Train Model\n20. 7.6 . Chương trình trò chơi 'bắt bóng' lập trình bằng phần mềm Scratch có biến Điểm để cộng thêm mỗi lần nhân vật bóng bị chạm vào nhân vật Bát. Em sẽ đặt điều kiện nào để tăng biến này?\n- A. khi đang chạm [cạnh]\n- B. khi đang chạm [nhân vật]\n- C. khi thời gian = 0\n- D. khi bấm phím [phím trắng]\n- 7.7. Trong cùng trò chơi, em tạo biến Thời gian khởi tạo 30 giây và cho đếm ngược. Khi biến này về 0, em muốn dừng tất cả hoạt động và hiển thị 'hết giờ'. Lệnh nào sau đây kết hợp với điều kiện 'thời gian = 0' sẽ làm được việc đó?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "206f3ef6886edfa2e2fb12217491e5af1a4a5a88",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 992,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9a95f2fc371a2dfe539fcc40a3c679f079648697",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 58
+    },
+    "page_content": "### Thực hành:\n...\nKhi đó các lệnh thuộc nhóm lệnh Cảm biến Video xuất hiện (hình 7.4).\nHình 7.4.\nNhóm lệnh Cảm biến Video\nBước 5.\nLập trình vị trí cho nhân vật Bọ.\nKhi bắt đầu chương trình, video được mở lên với độ trong suốt là 50 (hình ảnh camera mờ) nhân vật Bọ ở giữa màn hình (hình 7.5).\nHình 7.5.\nLập trình cho camera mở và nhân vật ở giữa màn hình\nBước 6.\nLập trình hành động cho nhân vật Bọ.\nPhần đầu của nhân vật liên tục hướng tới bộ phận cơ thể đang di chuyển.\nNhân vật di chuyển với tốc độ bằng tốc độ di chuyển của các bộ phần cơ thể chia cho 3, để nhân vật không di chuyển quá nhanh.\nNếu nhân vật chạm cạnh sẽ bật lại (hình 7.6).\nHình 7.6.\nLập trình hành động của nhân vật Bọ.\n►\nBước 7.\nLập trình thời gian cho chương trình.\nKhi bắt đầu chương trình, đặt biến Điểm và biến Thời gian thành 0.\nLập trình để chương trình diễn ra trong 30 giây bằng khối lệnh lặp lại 30 lần việc tăng thời gian thêm 1 giây (hình 7.7).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "675a2d841779da93365c47a95a9ae605496cd8fb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1149,
+      "length_token": 594,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50a92697b9b7f51b1df815be0145316ad07c8fbc",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 59
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 7.7. Trong cùng trò chơi, em tạo biến Thời gian khởi tạo 30 giây và cho đếm ngược. Khi biến này về 0, em muốn dừng tất cả hoạt động và hiển thị 'hết giờ'. Lệnh nào sau đây kết hợp với điều kiện 'thời gian = 0' sẽ làm được việc đó?\n- A. dừng lại [tất cả]\n- B. tạo bản sao của [bản thân tôi]\n- C. phát âm thanh\n- D. Train Model\n- 7.8. Trong Scratch, em hãy ghép mỗi lệnh với chức năng phù hợp:\nLệnh trong Scratch\n- a) mở video bật\n- b) khi chuyển động của video &gt; 20\n- c) đặt độ trong suốt của video thàn h 50\n- d) mở cảm biến Video trên nhân vật\nChức năng\n1. Kích hoạt khi phát hiện chuyển động mạnh.\n2. Hiển thị hình ảnh từ webcam lên sân khấu.\n3. Điều chỉnh độ mờ của khung hình webcam.\n4. Cho phép nhân vật nhận diện chuyển động qua AI.\n5. 7.9. Cho trò chơi 'bắt bóng' lập trình bằng phần mềm Scratch. Em hãy ghép mỗi điều kiện với hiệu ứng mô tả tương ứng:\nĐiều kiện\n- a) nhân vật bóng chạm nhân vật bát.\n- b) nhân vật bóng chạm cạnh dưới.\n- c) biến Thời gian = 0.\nHiệu ứng\n1. Biến Điểm tăng lên 1.\n2. Gửi tin nhắn ' Hết giờ ' và dừng mọi hoạt động.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "972e09bff7d4502d8d8ae9cb87706c83b9a7ddd5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 885,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9a95f2fc371a2dfe539fcc40a3c679f079648697",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 60
+    },
+    "page_content": "### Thực hành:\n...\nLập trình để chương trình diễn ra trong 30 giây bằng khối lệnh lặp lại 30 lần việc tăng thời gian thêm 1 giây (hình 7.7).\nHình 7.7.\nLập trình biến Điểm và Thời gian.\nBước 8.\nLập trình nhân vật Táo liên tục tạo bản sao.\nKhi bắt đầu chương trình, nhân vật Táo bị ẩn đi.\nNhân vật Táo tạo bản sao trong thời gian 30 giây của chương trình (hình 7.8).\nHình 7.8.\nLập trình nhân vật Táo liên tục tạo bản sao.\nBước 9.\nLập trình bản sao nhân vật Táo xuất hiện ở các vị trí ngẫu nhiên.\nBản sao của nhân vật Táo đi tới vị trí ngẫu nhiên và hiện ra.\nNếu bản sao chạm vào nhân vật Bọ thì sẽ bị xoá và người chơi được cộng 1 điểm (hình 7.9).\nHình 7.9.\nLập trình bản sao nhân vật Táo chạm vào Bọ sẽ biến mất.\nBước 10.\nChạy chương trình và kiểm tra sản phẩm (hình 7.10).\nHình 7.10.\nĐiều khiển con bọ bằng cử chỉ của bàn tay\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5f5d1bf33d241445e9ec7cfdadcf3bf9d9fb43a0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 674,
+      "length_token": 323,
+      "source_file": "ttnt\\Lop6\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50a92697b9b7f51b1df815be0145316ad07c8fbc",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 61
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2. Gửi tin nhắn ' Hết giờ ' và dừng mọi hoạt động.\n3. Không cộng điểm.\nChọn từ/ cụm từ thích hợp thay vào chỗ trống trong các câu 7.10 và 7.11.\n- 7.10. Sau khi huấn luyện xong mô hình AI và muốn thử nghiệm ngay khả năng nhận dạng tư thế trong phần mềm Scratch, em sẽ sử dụng lệnh \\_\\_\\_\\_\\_\\_\\_\\_.\n- 7.11. Lệnh \\_\\_\\_\\_\\_\\_\\_\\_ trong Scratch cho phép nhân vật tạo ra nhiều bản sao của chính nó để mô phỏng các đối tượng rơi liên tục.\n- 7.12. Em hãy nêu ba khối lệnh cần thiết của nhóm lệnh Cảm biến Video trong Scratch mà em cần dùng để tạo các chương trình sử dụng camera của máy tính.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f9a620ba55ad0b909546d8739bed939ed08dc7e8",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 326,
+      "length_token": 146,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 62
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Thêm và dùng được nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan.\n- Lập trình được nhân vật dịch câu đơn giản từ tiếng Việt sang tiếng Anh và ngược lại.\n- Tạo được sản phẩm nhỏ có chức năng dịch.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9a63526c665344421d2cf164fac616a113dd2ac8",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 208,
+      "length_token": 108,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 63
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\nNhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan dùng để dịch văn bản giữa các ngôn ngữ khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "efa19012afac7466b54a0325dfa4c69996efe3fb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 886,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "150b3ecdf5b7c144bb21399b6e225a227996a8df",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 64
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 8.1. Em đang tạo một chương trình dịch tiếng Việt sang tiếng Anh trên phần mềm lập trình trực quan Scratch với nhóm lệnh Dịch . Lệnh nào sau đây dùng để dịch văn bản?\n- A. dịch [văn bản] sang ngôn ngữ [tên ngôn ngữ].\n- B. nói [văn bản] trong 2 giây .\n- C. hỏi... và đợi .\n- D. đặt biến [văn bản] thành [ngôn ngữ].\n- 8.2. Trong lệnh Dịch 'xin chào' sang ngôn ngữ Anh (phần mềm lập trình trực quan Scratch), nếu em thay 'anh' bằng 'pháp', chương trình sẽ:\n- A. Dịch 'xin chào' sang tiếng Pháp.\n- B. Dịch 'xin chào' sang tiếng Anh.\n- C. Báo lỗi vì không nhận ngôn ngữ.\n- D. Giữ lại nguyên tiếng Việt.\n- 8.3. Em sử dụng lệnh nào sau đây để nhân vật đọc to nội dung 'dịch Xin chào sang ngôn ngữ Pháp'.\n- A. nói ( Dịch 'xin chào' sang ngôn ngữ Pháp) trong 2 giây . (lệnh nói trong nhóm lệnh Hiển thị ).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6faa551579ab1849419b5b933cd93276efeeccc5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 905,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "957612e87a06e9bd63c8c41c0f162cd8aa2f89d1",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 65
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ.\nSử dụng nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan để xây dựng một chương trình dịch thuật đơn giản.\nKhi người dùng nhập vào một câu bằng tiếng Việt, người dùng sẽ được lựa chọn dịch nội dung câu đó ra một trong ba ngôn ngữ là tiếng Anh, tiếng Pháp hoặc tiếng Tây Ban Nha.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.\n)\nBước 1.\nVào mục Thêm phần mở rộng , chọn nhóm lệnh Dịch .\nHình 8.1.\nHình ảnh minh hoạ các bước thêm nhóm lệnh Dịch\nBước 2.\nLập trình cho hoạt động của nhân vật Mèo khi bắt đầu chương trình.\nNhân vật Mèo nói:\n'hãy viết một câu đơn giản và tôi sẽ dịch nó giúp bạn'.\nSau khi em nhập câu đơn giản thì nhân vật Mèo sẽ hỏi:\n'bạn muốn dịch sang ngôn ngữ nào?\nBấm số 1 chọn tiếng Anh, số 2 chọn tiếng Pháp, số 3 chọn tiếng Tây Ban Nha.'\nHình 8.2.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1f88be36d9373485417d20de021c6df03325e7e6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 996,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "150b3ecdf5b7c144bb21399b6e225a227996a8df",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 66
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- A. nói ( Dịch 'xin chào' sang ngôn ngữ Pháp) trong 2 giây . (lệnh nói trong nhóm lệnh Hiển thị ).\n- B.\n- nói ( Dịch 'xin chào' sang ngôn ngữ Pháp) trong 2 giây . (lệnh nói trong nhóm lệnh Text to Speech ).\n- C. hỏi … và đợi .\n- D. tạo biến kết quả dịch.\n- 8.4. Trong chương trình dịch theo lệnh người dùng, em dùng lệnh nào sau đây để nhận [nội dung] mà người dùng nhập từ bàn phím?\n- A. hỏi [nội dung] và đợi .\n- B. nói [nội dung].\n- C. dịch [nội dung] sang ngôn ngữ Anh.\n- D. thêm biến Nội dung.\n- 8.5. Để cho phép người dùng chọn ngôn ngữ, em tạo biến Ngôn ngữ và gán bằng lệnh nào?\n- A. đặt Ngôn ngữ thành tiếng Anh.\n- B. dịch 'xin chào' sang ngôn ngữ [tên ngôn ngữ].\n- C. nói 'ngôn ngữ'.\n- D. hỏi 'ngôn ngữ' và đợi .\n- 8.6. Ghép mỗi lệnh trong Scratch với một chức năng tương ứng.\nLệnh\n- a) dịch 'xin chào' sang ngôn ngữ Anh\n- b) nói kết quả trong 2 giây (lệnh nói trong nhóm lệnh Text to Speech )\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d82ee6835084593d88a54baa8bb4a81c62c1bb2b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1010,
+      "length_token": 503,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "957612e87a06e9bd63c8c41c0f162cd8aa2f89d1",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 67
+    },
+    "page_content": "### Thực hành:\n...\nBấm số 1 chọn tiếng Anh, số 2 chọn tiếng Pháp, số 3 chọn tiếng Tây Ban Nha.'\nHình 8.2.\nĐoạn chương trình: nhập câu đơn giản và chọn ngôn ngữ dịch\nBước 3.\nLập trình để khi em bấm phím số 1 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Anh.\nHình 8.3.\nĐoạn chương trình: bấm số 1 để dịch câu đơn giản sang tiếng Anh\nBước 4.\nLập trình để khi em bấm phím số 2 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Pháp.\nHình 8.4.\nĐoạn chương trình: bấm số 2 để dịch câu đơn giản sang tiếng Pháp.\nBước 5.\nLập trình để khi em bấm phím số 3 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Tây Ban Nha.\nHình 8.5.\nĐoạn chương trình: bấm số 3 sẽ dịch câu đơn giản sang tiếng Tây Ban Nha Bước 6.\nChạy chương trình và kiểm tra kết quả.\nKhi bấm phím 1\nKhi bấm phím 2\nHình 8.6.\nKết quả chạy chương trình\nEm có thể tham khảo sản phẩm ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1202424240\nKhi bấm phím 3\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "57907eb9728e6107bed730cd2cafa7a4b9904ee4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1039,
+      "length_token": 538,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "150b3ecdf5b7c144bb21399b6e225a227996a8df",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 68
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- b) nói kết quả trong 2 giây (lệnh nói trong nhóm lệnh Text to Speech )\n- c) hỏi [từ dịch] và đợi\n- d) đặt Ngôn ngữ thành Pháp\nChức năng\n- 1) Chọn ngôn ngữ đích cho chức năng dịch.\n- 2) Nhân vật đọc to đoạn văn bản.\n- 3) Cho phép nhập từ cần dịch từ bàn phím.\n- 4) Dịch từ tiếng Việt sang tiếng Anh.\n- 8.7. Ghép mỗi yêu cầu sau với một lệnh tương ứng trong Scratch.\nYêu cầu\n- a) Khởi đầu chương trình với lời chào\n- b) Dịch câu được nhập\n- c) Gợi ý người dùng nhập từ hoặc câu cần dịch\n- d) Cho phép chọn ngôn ngữ\nLệnh\n- 1) đặt Ngôn ngữ thành tiếng Anh\n- 2) nói 'hello!' tr o ng 1 giây\n- 3) nói ( dịch Trả lời sang ngôn ngữ [tên ngôn ngữ])\n- 4) hỏi 'bạn muốn dịch gì?' và đợi\n5. 8.8. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong đoạn văn bản sau:\nTrong phần mềm Scratch, để dịch từ hoặc câu được người dùng nhập từ biến Trả lời, em sử dụng lệnh \\_\\_\\_\\_(1)\\_\\_\\_\\_\\_. Lệnh \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_ giúp nhân vật đọc kết quả dịch bằng giọng nói.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "3ac090cd7eb4dc8ffcf597bf42471b06377916d9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 414,
+      "length_token": 203,
+      "source_file": "ttnt\\Lop6\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "150b3ecdf5b7c144bb21399b6e225a227996a8df",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 69
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nTrong phần mềm Scratch, để dịch từ hoặc câu được người dùng nhập từ biến Trả lời, em sử dụng lệnh \\_\\_\\_\\_(1)\\_\\_\\_\\_\\_. Lệnh \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_ giúp nhân vật đọc kết quả dịch bằng giọng nói.\n- 8.9. Em hãy trình bày ba bước để lập trình một trợ lí ảo dịch thuật trên Scratch, từ bước nhập câu cần dịch đến hiển thị kết quả.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6bf4f74255f9174965ed60c0ec5a94f12d8dad51",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 307,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 70
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Thêm và sử dụng được nhóm lệnh mở rộng Text to Speech trong phần mềm lập trình trực quan.\n- Lập trình được nhân vật phát âm một đoạn văn bản.\n- Thử được nhiều giọng và ngôn ngữ khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fb7b597e19bcc2d74bfc49d4c485cc2f95c91654",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 878,
+      "length_token": 407,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 71
+    },
+    "page_content": "### Tóm tắt kiến thức:\nNgày nay, công nghệ cho phép máy tính có thể phát âm giống như con người thông qua kĩ thuật chuyển văn bản thành giọng nói (text to Speech - TTS). Đây là công nghệ giúp máy 'đọc' nội dung văn bản mà không cần con người trực tiếp ghi âm. Phần mềm lập trình trực quan cung cấp nhóm lệnh Text to Speech , hỗ trợ học sinh lập trình để nhân vật có thể nói chuyện như thật. Các khối lệnh chính gồm:\n- speak : để phát âm nội dung văn bản;\n- set voice to : chọn giọng nói (nam/nữ, cao/thấp);\n- set language to : chọn ngôn ngữ phát âm.\nHọc sinh có thể ứng dụng nhóm lệnh này để tạo các chương trình nhân vật tự động nói chuyện, kể chuyện, hay chào hỏi bằng nhiều thứ tiếng khác nhau. Em có thể lựa chọn các ngôn ngữ như tiếng Anh, tiếng Pháp, tiếng Đức,... tuy nhiên phần mềm hiện chưa hỗ trợ tiếng Việt.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "665732fa9a9db20119e6365230fd4ba0c5f273de",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1318,
+      "length_token": 662,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 72
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 9.1. Công nghệ Text to Speech giúp máy tính làm việc gì sau đây?\n- A. Viết văn bản thay con người.\n- B. Chuyển văn bản thành giọng nói.\n- C. Dịch ngôn ngữ tự động.\n- D. Nhận dạng khuôn mặt.\n- 9.2. Lệnh set language to [ngôn ngữ] có chức năng nào sau đây?\n- A. Đổi màu nền cho nhân vật.\n- B. Chọn nội dung để nói.\n- C. Chọn ngôn ngữ phát âm.\n- D. Tạo hiệu ứng âm thanh.\n- 9.3. Điều nào sau đây là đúng về nhóm lệnh Text to Speech ?\n- A. Chỉ phát âm bằng tiếng Việt.\n- B. Giúp nhân vật di chuyển.\n- C. Phát âm văn bản bằng giọng máy.\n- D. Chuyển đổi hình ảnh thành âm thanh.\n- 9.4. Học sinh có thể làm điều gì sau đây với nhóm lệnh Text to Speech ?\n- A. Tạo trò chơi hành động.\n- B. Lập trình nhân vật phát âm lời chào.\n- C. Gửi tin nhắn văn bản.\n- D. Thiết kế giao diện web.\n- 9.5. Mô tả nào sau đây là đúng về giọng nói được tạo ra trong phần mềm?\n- A. Do người thật thu âm toàn đoạn văn.\n- B. Do máy ghép các âm nhỏ thành câu.\n- C. Do camera nhận dạng giọng.\n- D. Do cảm biến ánh sáng.\n- 9.6. Trong nhóm lệnh Text to Speech , lệnh nào sau đây giúp người dùng chọn giọng nói?\n- A. set voice to [giọng].\n- B. speak [văn bản].\n- C. say [văn bản].\n- D. translate [văn bản].\n9.7. Ghép mỗi lệnh trong Scratch với một chức năng tương ứng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "51a6db2816bbfe3403c623c2e8e0eda008cab11d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 880,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 73
+    },
+    "page_content": "### Thực hành:\nLệnh\nChức năng\n- a) set voice to [giọng]\n- 1) Hiển thị văn bản trong bong bóng lời thoại.\n- b) nói [văn bản] (trong nhóm lệnh Text to Speech )\n- 2) Nhân vật phát âm văn bản ra loa.\n- c) nói [văn bản] trong 2 giây\n- 3) Chọn giọng nói cho chức năng đọc văn bản.\n- d) set language to [ngôn ngữ] (trong nhóm lệnh Text to Speech )\n- 4) Chọn ngôn ngữ đầu ra cho chức năng đọc văn bản.\n- 9.8. Ghép mỗi tình huống với một cách xử lí phù hợp.\nTình huống\nCách xử lí\n- a) Đoạn văn bản quá dài để lệnh speak đọc hết một lần.\n- 1) Dùng lệnh nói [văn bản] trong 2 giây để hiển thị cùng lúc với âm thanh.\n- b) Muốn nhân vật vừa nói ra văn bản vừa hiển thị trên màn hình.\n- 2) Sử dụng lệnh set language to [ngôn ngữ].\n- c) Muốn thay đổi ngôn ngữ phát âm cho nhân vật.\n- 3) Chia đoạn văn thành nhiều lệnh nói ngắn hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c21ea3c2d9ad72f964fd1d1c26e312dd411dd524",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 991,
+      "length_token": 502,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 74
+    },
+    "page_content": "### Thực hành:\n...\n- 3) Chia đoạn văn thành nhiều lệnh nói ngắn hơn.\n- 9.9. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong câu sau:\nTrong phần mềm Scratch, để nhân vật bắt đầu phát âm nội dung [văn bản], em sử dụng lệnh \\_\\_\\_\\_\\_\\_\\_ .\n- 9.10. Em hãy trình bày ba bước chính để lập trình một trợ lí ảo phát lời chào bằng nhiều ngôn ngữ trên Scratch, từ khởi tạo ngôn ngữ đến phát âm nội dung.\nNhiệm vụ. Em hãy xây dựng một chương trình để mỗi khi em nhập một câu bằng tiếng Việt, chương trình sẽ tự động dịch câu đó sang tiếng Anh và nói câu đó. Khi em bấm một phím cụ thể (ví dụ, phím 1) thì chương trình sẽ dừng lại.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch. )\nBước 1. Mở nhóm lệnh mở rộng bằng cách nháy chuột chọn rồi chọn Text to Speech (hình 9.1).\nThực HÀNH\nHình 9.1. Cách mở nhóm lệnh Text to Speech .\nBước 2. Lập trình để dừng chương trình khi bấm phím số 1 (hình 9.2).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "05367a9daad24f30a5636c524cc2298d0b3e1f52",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1020,
+      "length_token": 503,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 75
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Lập trình để dừng chương trình khi bấm phím số 1 (hình 9.2).\nHình 9.2. Chương trình dừng lại khi phím số 1 được bấm\nBước 3. Lập trình để nhân vật Mèo nói: 'hãy kể một câu chuyện bằng cách viết từng câu, mình sẽ kể lại chuyện đó bằng tiếng Anh'. Đoạn chương trình có thể như Hình 9.3.\nHình 9.3. Lập trình giới thiệu về cách hoạt động của chương trình\nBước 4. Lập trình nhân vật Mèo nói: 'hãy viết câu chuyện của bạn. Bấm phím số 1 để dừng chương trình'.\nMỗi khi em nhập vào một câu và bấm vào nút thì nhân vật Mèo sẽ kể lại câu chuyện bằng tiếng Anh và hiển thị câu tiếng Anh đó trên màn hình (hình 9.4).\nHình 9.4. Chương trình phản hồi của nhân vật mỗi khi người dùng nhập vào một câu tiếng Việt.\nBước 5. Chạy chương trình và kiểm tra chương trình với một câu chuyện đơn giản (hình 9.5).\n'xin chào, mình là học sinh lớp 6. Hôm nay mình được học về bài máy biết nói. Máy biết nói giúp mình dịch các câu tiếng Việt sang tiếng Anh'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5fa18a98ebeadff880bf1a74c10c2e9b0c36f706",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 483,
+      "length_token": 219,
+      "source_file": "ttnt\\Lop6\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 76
+    },
+    "page_content": "### Thực hành:\n...\nMáy biết nói giúp mình dịch các câu tiếng Việt sang tiếng Anh'.\nEm hãy nhập từng câu để tạo thành câu chuyện, rồi nghe nhân vật kể lại câu chuyện đó bằng tiếng Anh. Nếu muốn kết thúc chương trình, em nháy chuột ra phía bên ngoài khung điền nội dung, sau đó bấm phím 1.\nHình 9.5. Minh hoạ kết quả chương trình\nEm có thể tham khảo sản phẩm ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1202450028\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "275606298c76faefe5723d62a5d4a7c8a90cb652",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 353,
+      "length_token": 160,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 77
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Trình bày được các chức năng cơ bản của trợ lí ảo.\n- Dùng được lệnh hỏi - chờ và điều kiện để kiểm tra từ khoá.\n- Lập trình được nhân vật trả lời câu hỏi bằng giọng nói (text to Speech).\n- Trình bày được sản phẩm trợ lí ảo của nhóm.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9e6eecdf84286cdd23b6aab0e36a5e423d20d183",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 260,
+      "length_token": 125,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 78
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTrợ lí ảo có các chức năng cơ bản như:\n- Trả lời câu hỏi;\n- Kể chuyện hoặc cung cấp thông tin giải trí;\n- Điều khiển các thiết bị thông minh;\n- Phản hồi khi không hiểu yêu cầu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "12964e67fb929edb8f381f7263a6dce47a29cd53",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 930,
+      "length_token": 486,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "5e530bc5d32a876a827902a8cc4850cbdbeebe7c",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 79
+    },
+    "page_content": "### Câu hỏi và bài tập:\n10.1. Trợ lí ảo có thể giúp người dùng làm việc nào dưới đây?\n- A. Nấu ăn thay người dùng.\n- B. Giao tiếp và trả lời câu hỏi.\n- C. Đi học thay người dùng.\n- D. Vẽ tranh bằng tay.\n- 10.2. Trong Scratch, lệnh nào sau đây dùng để nhận câu hỏi từ người dùng và lưu vào biến Trả lời?\n- A. khi bấm vào\n.\n- B. hỏi 'bạn cần gì?' và đợi .\n- C. nếu...thì... .\n- D. phát âm thanh [bài nhạc].\n4. 10.3. Trong Scratch, lệnh\nnếu Trả lời chứa [từ khoá] thì … nếu không …\nđược dùng để làm gì?\n- A. Hiển thị hình nền.\n- B. Kiểm tra xem câu hỏi có chứa từ khoá hay không.\n- C. Chơi game.\n- D. Lưu điểm số.\n5. 10.4. Nhóm lệnh mở rộng Text to Speech trên Scratch cho phép trợ lí ảo\n- A. gửi thư điện tử.\n- B. hiển thị thông báo.\n- C. nói bằng giọng máy.\n- D. vẽ nhân vật hoạt hình.\n10. 10.5. Nếu biến Trả lời không chứa bất kì từ khoá hợp lệ nào thì trợ lí ảo sẽ\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "72c340b81f6dfabd981033c78c6b49532591cea0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 970,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9c4acb4a4365c7599c89ddc41eead2830a5eeec7",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 80
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ.\nLập trình một trợ lí ảo bằng phần mềm lập trình trực quan Scratch để giúp tra cứu từ vựng.\nHướng dẫn:\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.\n)\nBước 1.\nXoá nhân vật Mèo mặc định, thay thế bằng ba nhân vật: Laptop, Abby và Avery (hình 10.1).\nHình 10.1.\nCác nhân vật trong chương trình\nBước 2.\nThêm các nhóm lệnh mở rộng Text to Speech và Dịch (hình 10.2).\nHình 10.2.\nThêm phần mở rộng Text to Speech và Dịch.\nBước 3.\nLập trình cho nhân vật Laptop (hình 10.3).\nKhi bắt đầu chương trình, Laptop sẽ nói: 'nhấn vào Abby để dịch tiếng Việt sang tiếng Anh.\nNhấn vào Avery để dịch tiếng Việt sang tiếng Pháp.'\nHình 10.3.\nĐoạn chương trình hiển thị câu nói mở đầu của nhân vật Laptop\nBước 4.\nLập trình cho nhân vật Abby (hình 10.4).\nKhi nháy chuột vào nhân vật Abby, nhân vật này sẽ hỏi: 'hãy nói một từ vựng tiếng Việt và tôi sẽ dịch sang tiếng Anh'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fb08dd7c56ce9cb9f0bfa474851567d0e72bbc9a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1060,
+      "length_token": 531,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "5e530bc5d32a876a827902a8cc4850cbdbeebe7c",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 81
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n10. 10.5. Nếu biến Trả lời không chứa bất kì từ khoá hợp lệ nào thì trợ lí ảo sẽ\n- A. tự động tắt chương trình.\n- B. phát nhạc ngẫu nhiên.\n- C. nói 'xin lỗi, tôi không hiểu'.\n- D. hiển thị danh sách câu hỏi.\n15. 10.6. Trong bài học lập trình trợ lí ảo, em muốn thiết kế trợ lí ảo để chỉ phát nhạc khi người dùng nhập đúng yêu cầu 'phát nhạc'. Em hãy ghép mỗi thao tác lập trình trong bảng dưới đây với một kết quả tương ứng.\nThao tác lập trình\n- a) Kiểm tra nội dung người dùng nhập, nếu có từ 'phát nhạc' thì phát âm thanh\n- b) Chỉ hỏi 'bạn muốn gì?' và chờ người dùng nhập\n- c) Đổi ngôn ngữ lập trình sang tiếng Anh\nKết quả\n- 1) Trợ lí chỉ hỏi người dùng muốn gì, không tự động phát nhạc.\n- 2) Trợ lí đổi ngôn ngữ chương trình, không phát nhạc.\n- 3) Trợ lí chỉ phát nhạc đúng khi người dùng nhập 'phát nhạc'.\n10.7. Ghép mỗi lệnh trong Scratch với chức năng tương ứng.\nLệnh\n- a) hỏi 'bạn cần gì?' và đợi\n- b) nếu Trả lời chứa 'phát nhạc' thì phát âm thanh [bài nhạc]\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c9b6ee3efef5338da6a97c82aef0f4a74c483520",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 720,
+      "length_token": 357,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9c4acb4a4365c7599c89ddc41eead2830a5eeec7",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 82
+    },
+    "page_content": "### Thực hành:\n...\nKhi nháy chuột vào nhân vật Abby, nhân vật này sẽ hỏi: 'hãy nói một từ vựng tiếng Việt và tôi sẽ dịch sang tiếng Anh'.\nNếu em nhập một từ tiếng Việt thì nhân vật Abby sẽ dịch và đọc từ đó bằng tiếng Anh.\nHình 10.4.\nMô tả các lệnh của nhân vật Abby\nBước 5.\nLập trình cho nhân vật Avery (hình 10.5).\nKhi nháy chuột vào nhân vật Avery, nhân vật này sẽ hỏi: 'hãy nói một từ vựng tiếng Việt và tôi sẽ dịch sang tiếng Pháp'.\nNếu người dùng nhập một từ tiếng Việt thì nhân vật Avery sẽ dịch và đọc từ đó bằng tiếng Pháp.\nHình 10.5.\nMô tả các lệnh của nhân vật Avery\nBước 6.\nChạy chương trình và kiểm tra kết quả.\nHình 10.6.\nThử nghiệm chương trình\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "41ca15d6ddbac7ab112ee870b053eda0cbeddc66",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 779,
+      "length_token": 378,
+      "source_file": "ttnt\\Lop6\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "5e530bc5d32a876a827902a8cc4850cbdbeebe7c",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 83
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- b) nếu Trả lời chứa 'phát nhạc' thì phát âm thanh [bài nhạc]\n- c) đặt ngôn ngữ thành Tiếng Anh\nChức năng\n- 1) Chọn ngôn ngữ xuất (cho giao tiếp hoặc phát âm).\n- 2) Nhận thông tin người dùng nhập và lưu vào biến.\n- 3) Kiểm tra nội dung nhập, thực hiện hành động phù hợp.\n4. 10.8. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu sau:\nTrong phần mềm Scratch, khi muốn trợ lí ảo thông báo giờ hiện tại, em sử dụng lệnh \\_\\_\\_\\_(1)\\_\\_\\_. Khi muốn trợ lí ảo lưu lại thông tin mà người dùng vừa nhập, em sử dụng biến \\_\\_\\_\\_(2)\\_\\_\\_\\_\n- 10.9. Em hãy liệt kê ba bước chính để lập trình một trợ lí ảo đơn giản bằng Scratch, từ khởi động chương trình đến khi nhân vật phát câu trả lời.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a3528be8b6cbe3ed7d59aa6caf6f5283f9e792e0",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 316,
+      "length_token": 156,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 84
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Kể được một số ứng dụng AI trong các lĩnh vực như nông nghiệp, y tế, giáo dục.\n- Nêu được ít nhất một lợi ích và một khó khăn khi sử dụng AI.\n- Thảo luận được tác động của một ứng dụng AI cụ thể.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b06f591180742924821c352361175ff419446cf8",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 1278,
+      "length_token": 649,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 85
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\nNgày nay, AI không chỉ xuất hiện trong các trò chơi, điện thoại hay máy tính. AI còn được ứng dụng đa dạng trong nhiều lĩnh vực của cuộc sống. Ở mỗi lĩnh vực, AI đều giúp con người làm việc hiệu quả và sáng tạo hơn;\n- AI giúp tối ưu hoá quy trình sản xuất nông nghiệp, giảm chi phí và tự động hoá từ gieo trồng đến thu hoạch. Nhờ đó, nông dân giảm lãng phí phân bón, thuốc trừ sâu và nước, đồng thời tăng năng suất và hướng tới canh tác thông minh, bền vững.\n- AI phân tích hình ảnh y tế, dự báo nguy cơ và tự động đề xuất phác đồ điều trị. Nhờ đó, bác sĩ phát hiện bệnh sớm, nâng cao độ chính xác chẩn đoán, giảm thời gian chờ và cải thiện hiệu quả chăm sóc sức khoẻ.\n- AI có thể hỗ trợ cá nhân hoá học tập theo trình độ của từng học sinh, tự động điều chỉnh bài học và phát hiện điểm yếu để hỗ trợ kịp thời. Nhờ đó, việc học trở nên linh hoạt, hiệu quả và phù hợp hơn với mỗi học sinh.\nAI hỗ trợ ra quyết định nhanh, chính xác nhờ xử lí khối lượng dữ liệu lớn và cá nhân hoá theo nhu cầu người dùng. Tuy vậy, lạm dụng AI sẽ làm giảm kĩ năng tự suy nghĩ, sự sáng tạo, thiếu sự đồng cảm. AI cũng dần thay thế một số công việc đơn giản gây ra nguy cơ thất nghiệp cho con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c63e54f138ce52f0c23538d057a24a2f2ed95ab4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 907,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "de2e74fbc47ab205967a8ee2d4abde4675388b97",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 86
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 11.1. Trong một nông trại thông minh, người nông dân sử dụng AI để theo dõi mùa vụ. Theo em, AI hỗ trợ họ hiệu quả nhất ở việc nào sau đây?\n- A. Phát nhạc thư giãn trong khi làm việc.\n- B. Chơi game giải trí trên điện thoại khi làm việc.\n- C. Dự báo thời tiết, phát hiện sâu bệnh bằng drone.\n- D. Dạy trẻ em cách bón phân.\n- 11.2. Tại một bệnh viện lớn, bác sĩ sử dụng AI để hỗ trợ chẩn đoán bệnh. Chức năng nào sau đây là vai trò đặc biệt của AI?\n- A. Tự học để thi vào đại học Y.\n- B. Phân tích hình ảnh y tế giúp phát hiện bệnh sớm.\n- C. Kể chuyện cười để làm bệnh nhân vui.\n- D. Phẫu thuật hoàn toàn mà không cần bác sĩ theo dõi.\n- 11.3. Trong một ứng dụng học tập thông minh tích hợp AI, hệ thống có thể tự điều chỉnh bài học cho từng học sinh. Tuy nhiên, hệ thống AI không thể thực hiện được điều nào dưới đây?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cf437b5a4cc8647f6c89a0036a0def27f6826995",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 873,
+      "length_token": 448,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 1,
+      "subchunk_total": 6,
+      "global_order": 87
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ. Em hãy chọn một ứng dụng AI trong cuộc sống (ví dụ: ứng dụng học tiếng Anh, trợ lí ảo, camera thông minh,...) mà em đã sử dụng hoặc tìm hiểu, sau đó thực hiện các yêu cầu dưới đây:\n1. Mô tả quá trình em trải nghiệm ứng dụng.\n2. Ghi lại những đặc điểm thông minh của ứng dụng.\n3. Thảo luận:\n4. -tổng hợp nội dung các phần trước và giới thiệu sản phẩm AI mà mình đã trải nghiệm trước cả lớp.\n- Sau phần trình bày, em trao đổi với các bạn trong lớp về mức độ tác động của sản phẩm AI đó đến với cuộc sống của em (tác động rõ rệt, tác động vừa phải, chưa có nhiều tác động,…)\nHướng dẫn\n( Hướng dẫn dưới đây sử dụng ứng dụng học tiếng Anh tích hợp AI như một ví dụ để em tham khảo về cách tìm hiểu công cụ AI. )\nBước 1. Để mô tả quá trình em trải nghiệm ứng dụng, hãy trả lời hai câu hỏi:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0d0528c7f5162367005a846215ca141bb7ab9b03",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1189,
+      "length_token": 587,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "de2e74fbc47ab205967a8ee2d4abde4675388b97",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 88
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 11.3. Trong một ứng dụng học tập thông minh tích hợp AI, hệ thống có thể tự điều chỉnh bài học cho từng học sinh. Tuy nhiên, hệ thống AI không thể thực hiện được điều nào dưới đây?\n- A. Gợi ý bài học phù hợp với từng bạn.\n- B. Tự động chấm bài tập trắc nghiệm.\n- C. Nhắc nhở học sinh khi quên học.\n- D. Cấm học sinh truy cập Internet.\n- 11.4. Một thành phố áp dụng hệ thống giao thông thông minh sử dụng camera và cảm biến. Lợi ích nào sau đây là do hệ thống này mang lại?\n- A. Làm tắc đường để xử phạt nhiều hơn.\n- B. Tự động chuyển đèn sau mỗi 10 phút.\n- C. Điều chỉnh đèn theo lượng xe để giảm ùn tắc.\n- D. Tự động phạt người đi bộ băng qua đường.\n- 11.5. Khi sử dụng AI trong cuộc sống hằng ngày, chúng ta có thể gặp khó khăn gì sau đây?\n- A. AI tự đi học ban đêm mà không cần ai dạy.\n- B. AI dễ xúc động và hay thay đổi cảm xúc.\n- C. AI có thể thiếu cảm xúc và chưa hiểu đạo đức.\n- D. AI từ chối làm việc nếu bị chê bai.\n- 11.6. Tại một trường học, giáo viên được hỗ trợ bởi hệ thống AI phân tích tiến trình học tập của học sinh. Vậy AI giúp giáo viên hiệu quả nhất trong việc nào sau đây?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cfbe891f7393c6cef1179bcff86f649972139b65",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 934,
+      "length_token": 490,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 2,
+      "subchunk_total": 6,
+      "global_order": 89
+    },
+    "page_content": "### Thực hành:\n...\nBước 1. Để mô tả quá trình em trải nghiệm ứng dụng, hãy trả lời hai câu hỏi:\n- Em biết đến ứng dụng này từ đâu? (ví dụ: người thân giới thiệu, xem trên mạng, tải về dùng thử…).\n- Khi mở ứng dụng và sử dụng lần đầu tiên, điều gì làm em thấy ấn tượng nhất? (ví dụ: giao diện, âm thanh, nhân vật hoạt hình, các tính năng…).\nVí dụ: Em từng dùng ứng dụng học tiếng Anh có biểu tượng chú chim xanh. Trong ứng dụng, em chọn phần 'bài học đầu tiên' để luyện từ vựng, nghe, nói và dịch. Khi trả lời đúng hoặc hoàn thành bài, chú chim xanh vỗ cánh chúc mừng và tặng em ngôi sao. Nhờ vậy, em cảm thấy hào hứng và dễ nhớ bài hơn.\nBước 2. Ghi lại những đặc điểm thông minh của ứng dụng bằng cách trả lời các câu hỏi:\n- -ứng dụng sử dụng trí tuệ nhân tạo (AI) để làm những việc gì?\n- AI có thể:\n+ Nhận dạng giọng nói hoặc khuôn mặt?\n+ Gợi ý bài học phù hợp với em?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c698f3da53b9d0ec62eb5ab17dd2915d663059fc",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1139,
+      "length_token": 548,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "de2e74fbc47ab205967a8ee2d4abde4675388b97",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 90
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 11.6. Tại một trường học, giáo viên được hỗ trợ bởi hệ thống AI phân tích tiến trình học tập của học sinh. Vậy AI giúp giáo viên hiệu quả nhất trong việc nào sau đây?\n- A. Phát quà vào ngày sinh nhật của học sinh.\n- B. Phát hiện học sinh có dấu hiệu học yếu để hỗ trợ kịp thời.\n- C. Quản lí lớp thay giáo viên mỗi khi vắng mặt.\n- D. Kiểm tra đồng phục học sinh mỗi sáng.\n- 11.7. Khi em xem video trên Youtube và AI tự động gợi ý video em thích, đó là ví dụ về dạng AI nào?\n- A. Hệ thống giáo dục thông minh.\n- B. Giao tiếp bằng giọng nói.\n- C. Gợi ý thông minh (hệ thống đề xuất).\n- D. Phân tích thị trường sản phẩm.\n- 11.8. Ghép mỗi lợi ích của AI với một ví dụ minh hoạ tương ứng.\nLợi ích của AI\nVí dụ minh hoạ\n- a) AI cá nhân hoá học tập\n- 1) AI phân tích X-quang, MRI.\n- b) AI hỗ trợ y tế\n- 2) AI điều chỉnh đèn giao thông linh hoạt.\n- c) AI gợi ý thông minh\n- 3) AI đề xuất bài phù hợp với từng học sinh.\n- d) AI hỗ trợ giao thông\n- 4) AI đề xuất sách theo sở thích.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 11.9 và 11.10.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "633884986f73ef4db4914bcf50700bbe69cc98be",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 971,
+      "length_token": 483,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 3,
+      "subchunk_total": 6,
+      "global_order": 91
+    },
+    "page_content": "### Thực hành:\n...\n+ Gợi ý bài học phù hợp với em?\n+ Sửa lỗi, đưa phản hồi, hoặc cá nhân hoá nội dung?\n- AI nghe giọng nói khi người dùng luyện nói tiếng Anh.\nVí dụ, em đọc từ 'hello', ứng dụng sẽ tự động so sánh giọng em với người bản xứ rồi chấm điểm.\n- Khi người dùng làm sai nhiều lần một dạng bài, AI sẽ tự gợi ý ôn tập lại bài đó, chứ không tiếp tục phần mới.\n- AI theo dõi thời gian học mỗi ngày và nhắc nhở nếu người dùng quên học: 'hôm nay bạn chưa hoàn thành mục tiêu!'.\n- Mỗi bạn học đều có lộ trình riêng vì AI tự điều chỉnh độ khó bài học theo năng lực của từng người.\nBước 3. Thảo luận nhóm.\n- a) Tổng hợp nội dung các phần trước và giới thiệu sản phẩm AI mà mình đã trải nghiệm trước cả lớp. Nội dung cần trả lời các câu hỏi sau:\n- Ứng dụng AI đó thuộc lĩnh vực nào?\n- Lợi ích mà AI mang lại cho người sử dụng là gì?\n- Theo em, có khó khăn hoặc hạn chế nào khi sử dụng ứng dụng AI này không?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "98feea8e2e64a0ae9be7bd9682e9c74c87a4d090",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 634,
+      "length_token": 312,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "de2e74fbc47ab205967a8ee2d4abde4675388b97",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 92
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 11.9 và 11.10.\n- 11.9. Hệ thống AI có thể phân tích hình ảnh y tế như ảnh \\_\\_\\_\\_\\_\\_\\_\\_, MRI, CT để hỗ trợ chẩn đoán bệnh sớm.\n- 11.10. AI trong giáo dục có thể \\_\\_\\_\\_\\_\\_\\_\\_\\_ tiến trình học tập và gợi ý bài phù hợp với từng học sinh.\n- 11.11. Một bạn học sinh thường xuyên dùng AI để làm bài tập, tra cứu và dịch văn bản. Theo em, khi sử dụng AI như vậy, nên lưu ý điều gì để học tập hiệu quả mà không bị phụ thuộc quá mức vào công cụ? Trình bày suy nghĩ cá nhân trong 3 - 5 câu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "e7a86cc423d2fa65ab0cb22eadeacf8c500d0be2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1327,
+      "length_token": 556,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 4,
+      "subchunk_total": 6,
+      "global_order": 93
+    },
+    "page_content": "### Thực hành:\n...\n- Theo em, có khó khăn hoặc hạn chế nào khi sử dụng ứng dụng AI này không?\nEm có thể trình bày dưới dạng bài trình bày, sơ đồ tư duy hoặc đơn giản hơn, sử dụng mẫu bảng như sau để ghi lại câu trả lời:\n| Câu hỏi | Câu trả lời (ví dụ với ứng dụng AI học tiếng Anh - biểu tượng chim xanh) |\n|-----------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| 1. Ứng dụng AI đó thuộc lĩnh vực nào? | Giáo dục - học ngoại ngữ. |\n| 2. Lợi ích Màai mang lại cho người sử dụng là gì? | - Giúp luyện nói và phát âm chuẩn hơn. - Gợi ý bài phù hợp theo trình độ của người học. - Tạo hứng thú học nhờ phần thưởng, nhân vật hoạt hình. - Nhắc nhở học đều mỗi ngày. |\n| 3. Theo em, có khó khăn hoặc hạn chế nào khi sử dụng ứng dụng AI này không? | - Cần có kết nối mạng, nếu mất kết nối thì không học được. - Khi nói nhỏ hoặc môi trường ồn, AI dễ nghe nhầm và chấm sai. |\n- b) Chia sẻ trước lớp về trải nghiệm sử dụng ứng dụng học tiếng Anh có biểu tượng chú chim xanh, tập trung vào những tác động mà ứng dụng này mang lại cho quá trình học tập và sinh hoạt hằng ngày.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "57d66e0726be3922d9b9c6bc7f8549b423f99fb0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1137,
+      "length_token": 579,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 5,
+      "subchunk_total": 6,
+      "global_order": 94
+    },
+    "page_content": "### Thực hành:\n...\n- b) Chia sẻ trước lớp về trải nghiệm sử dụng ứng dụng học tiếng Anh có biểu tượng chú chim xanh, tập trung vào những tác động mà ứng dụng này mang lại cho quá trình học tập và sinh hoạt hằng ngày.\nVí dụ, với ứng dụng AI học tiếng Anh - biểu tượng chim xanh, trong phần chia sẻ, em cần nêu rõ:\n- Ứng dụng đã giúp em cảm thấy hứng thú hơn với việc học tiếng Anh nhờ cơ chế thưởng, động viên từ nhân vật hoạt hình và việc cá nhân hoá lộ trình học.\n- -nhờ chức năng chấm điểm phát âm và nhắc nhở học tập, em cải thiện được kĩ năng nói cũng như hình thành thói quen ôn luyện đều đặn mỗi ngày.\n- Tuy nhiên, em cũng nhận thấy một số khó khăn như việc cần kết nối mạng liên tục hoặc đôi lúc AI nhận dạng chưa chính xác trong môi trường ồn ào.\n- c) Sau khi trình bày, em cần chuẩn bị để trả lời các câu hỏi hoặc bình luận các nhận định về mức độ tác động của ứng dụng:\n- Một số ý kiến cho rằng ứng dụng có ảnh hưởng lớn đến việc duy trì động lực học tiếng Anh.\n- Một số ý kiến đánh giá tác động ở mức vừa phải, nhất là với những bạn đã có sẵn thói quen học tập.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "72565b1abf2cbc10fb4ae2e2ae3c3cf3a5e8dbad",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 290,
+      "length_token": 148,
+      "source_file": "ttnt\\Lop6\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "0435ca2707591a75327a305f6bbf3e58877e270e",
+      "subchunk_index": 6,
+      "subchunk_total": 6,
+      "global_order": 95
+    },
+    "page_content": "### Thực hành:\n...\n- Một số ý kiến đánh giá tác động ở mức vừa phải, nhất là với những bạn đã có sẵn thói quen học tập.\n- Một số ý kiến khác cho rằng, với những bạn chưa quen sử dụng công nghệ, ảnh hưởng của ứng dụng còn hạn chế.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "82849dc96d14822d94f9dc2292fb7b6653eac180",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 413,
+      "length_token": 198,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 96
+    },
+    "page_content": "### Mục tiêu:\nBÀI 12. ĐẠO ĐỨC AI - QUYỀN RIÊNG TƯ VÀ CÔNG BẰNG\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được rủi ro khi trí tuệ nhân tạo (AI) thu thập thông tin cá nhân (camera, mạng xã hội, ...).\n- Chỉ ra được vì sao AI có thể không công bằng nếu học từ dữ liệu sai lệch.\n- Thảo luận được ai là người chịu trách nhiệm khi AI làm sai.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "280990a5b19dfea6f372ce450501445c99e39960",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 808,
+      "length_token": 383,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 97
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- AI có thể thu thập dữ liệu từ: lịch sử tìm kiếm, hoạt động trên mạng xã hội, vị trí GPS, hình ảnh và âm thanh từ camera và micro.\n- Việc thu thập dữ liệu có thể dẫn đến các rủi ro: xâm phạm quyền riêng tư, phân loại sai thông tin, quảng cáo phiền toái và tạo cơ hội cho lừa đảo.\n- AI sẽ học theo dữ liệu mà con người cung cấp. Nếu dữ liệu này không đa dạng hoặc thiên vị, AI có thể đưa ra kết quả không công bằng hoặc gây bất lợi cho một số nhóm người dùng.\n- AI chỉ là công cụ do con người thiết kế, lập trình và giám sát. Khi AI đưa ra kết quả sai, các cá nhân và tổ chức chịu trách nhiệm phát triển, triển khai và quản lí phải chịu trách nhiệm cuối cùng. AI không thể tự mình chịu trách nhiệm pháp lí.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "77fed5291704e43e45b1124ec6f9015e056a39b9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 913,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 98
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 12.1. Khi Sơn sử dụng một phần mềm AI và nói 'bật nhạc nhẹ nhàng', thiết bị lập tức phản hồi và mở bài hát phù hợp. AI đã thu thập dữ liệu qua thiết bị nào sau đây?\n- A. Máy in.\n- B. Ti vi.\n- C. Loa thông minh, điện thoại.\n- D. Đồng hồ treo tường.\n- Khi nào AI có thể bị coi là xâm phạm quyền riêng tư?\n- A. Khi người dùng chia sẻ bài viết công khai và AI thu thập thông tin trong bài viết.\n- B. Khi AI thu thập và phân tích dữ liệu cá nhân không được phép.\n- C. Khi người dùng cài mật khẩu quá dài.\n- D. Khi AI bị lỗi kĩ thuật.\n- 12.3. Trong một buổi chụp ảnh nhóm, AI nhận dạng sai khuôn mặt và gắn nhầm\n- tên bạn. Đây là ví dụ về rủi ro gì?\n- A. Quảng cáo sai.\n- B. Dữ liệu lỗi thời.\n- C. Phân loại sai thông tin.\n- D. Kết nối yếu.\n- 12.4. Dữ liệu thiên lệch có thể khiến AI\n- A. tăng tốc độ xử lí.\n- B. dễ bảo trì hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f007ee4301bb61c9d25d1f92a3ed4c433cb13db2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 923,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 99
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ. Phân tích tình huống đạo đức AI - quyền riêng tư và công bằng\nSơn sử dụng một chiếc đồng hồ thông minh để theo dõi sức khoẻ và giấc ngủ hằng ngày. Một buổi sáng, đồng hồ gửi thông báo:\n'bạn thường xuyên đi ngủ sau 12 giờ đêm, có dấu hiệu mất ngủ kéo dài. Chúng tôi đã gửi báo cáo sức khoẻ của bạn đến phụ huynh để được hỗ trợ.'\nSơn rất bất ngờ và không hài lòng:\n'tại sao đồng hồ lại tự gửi thông tin của mình cho người khác?\nNếu mình chỉ đi ngủ muộn vì còn học bài, có phải bị hiểu sai không?'\nHãy phân tích tình huống trên để xác định vấn đề đạo đức AI - quyền riêng tư và công bằng. Từ đó đưa ra hướng giải quyết hợp lí.\nHướng dẫn\nBước 1. Hiểu rõ tình huống.\nĐọc kĩ tình huống và trả lời các câu hỏi sau:\n- AI đang được sử dụng để làm gì?\n- AI đã thu thập những loại dữ liệu nào?\n- -ai là người bị ảnh hưởng bởi quyết định của AI?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e34d851b16b773b41398e3e68d9fdd989f11d635",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 981,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 100
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. dễ bảo trì hơn.\n- C. ra quyết định không công bằng.\n- D. giảm chi phí vận hành.\n- 12.5. AI học từ đâu?\n- A. Dựa trên cảm xúc.\n- B. Từ hành vi con người lặp lại nhiều lần.\n- C. Từ lời nói của lập trình viên.\n- D. Từ các đoạn văn bản có sẵn trong sách.\n- 12.2.\n12.6. Dữ liệu lỗi thời có thể khiến AI\n- A. làm việc hiệu quả hơn.\n- B. ra quyết định sai.\n- C. gợi ý chính xác hơn.\n- D. tránh được sai lệch.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 12.7 và 12.8 .\n- 12.7. AI có thể đưa ra kết quả thiếu công bằng nếu học từ dữ liệu \\_\\_\\_\\_\\_\\_, chẳng hạn, trong một phần mềm về nhận dạng khuôn mặt học sinh trong lớp, chỉ chứa ảnh của các bạn nam mà không có ảnh một bạn nữ nào.\n- 12.8. Hành vi 'AI liên tục đề xuất một kiểu nội dung, bỏ qua các nhóm khác' được gọi là hiện tượng \\_\\_\\_\\_\\_\\_\\_\\_.\n- 12.9. Ghép mỗi loại rủi ro mà AI có thể gây ra với một mô tả tương ứng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bfcd1aa75bd9cee7df6243624dc595d3832aa3c2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1086,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 101
+    },
+    "page_content": "### Thực hành:\n...\n- -ai là người bị ảnh hưởng bởi quyết định của AI?\n- AI đã đưa ra quyết định gì? Có hậu quả gì?\nBước 2. Phát hiện vấn đề đạo đức.\nXác định các vấn đề đạo đức trong tình huống bằng cách trả lời các câu hỏi sau:\n- AI có xâm phạm quyền riêng tư không?\n- AI có đánh giá sai hoặc thiếu công bằng không?\n- Người dùng có được thông báo hoặc cho phép trước khi dữ liệu bị chia sẻ không?\n- Nếu AI sai, ai phải chịu trách nhiệm?\nBước 3. Phân tích nguyên nhân.\n| Nguyên tắc | Câu hỏi gợi ý |\n|----------------|-----------------------------------------------------------------------------------------------|\n| Quyền riêng tư | AI có tự ý chia sẻ dữ liệu không? Người dùng có quyền từ chối không? |\n| Công bằng | Dữ liệu thu thập có thể hiện đúng sự kiện không? Có thể khiến AI hiểu lầm không? |\n| Trách nhiệm | Khi AI gây ra hậu quả (ví dụ: phụ huynh hiểu sai, lo lắng), nhà phát triển có trách nhiệm gì? |\nBước 4. Đề xuất giải pháp.\nTrả lời các câu hỏi:\n- Cần thông báo gì trước khi thu thập hoặc chia sẻ dữ liệu?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5df86a186fe94ad41421044d9478bb975fa4dcfd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1060,
+      "length_token": 538,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 102
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 12.9. Ghép mỗi loại rủi ro mà AI có thể gây ra với một mô tả tương ứng.\nRủi ro do AI gây ra\nMô tả\n- a) Phân loại sai\n- 1) Hiển thị sản phẩm không phù hợp khắp nơi\n- b) Quảng cáo phiền toái\n- 2) Thu thập dữ liệu người dùng không biết\n- c) Xâm phạm quyền riêng tư\n- 3) Gợi sai tên bạn trong ảnh, sai quảng cáo\n12.10. Ghép mỗi đối tượng với một trách nhiệm tương ứng khi AI gây ra sai sót.\nĐối tượng\nTrách nhiệm\n- a) Nhà phát triển ứng dụng\n- 1) Cập nhật thuật toán, kiểm tra dữ liệu đầu vào\n- b) Người dùng\n- 2) Giám sát, ban hành quy định kiểm soát AI\n- c) Cơ quan quản lí\n- 3) Báo lỗi, sử dụng đúng cách, bảo vệ thông tin\n- 12.11. Vì sao AI không thể tự chịu trách nhiệm pháp lí nếu gây ra sai sót? Hãy chọn một lí do chính và giải thích thêm bằng lời của em (2 - 3 câu).\n- 12.12. Bạn An làm bài tập đúng nhưng một ứng dụng chấm điểm bằng AI cho rằng bạn An làm bài sai. Nếu là người thiết kế hệ thống, em sẽ làm gì để tránh tình trạng AI gây thiệt thòi cho người dùng?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6f938c1d04660a45faed6f1b0904e82d980467de",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 667,
+      "length_token": 304,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 103
+    },
+    "page_content": "### Thực hành:\n...\n- Cần thông báo gì trước khi thu thập hoặc chia sẻ dữ liệu?\n- Cần cho phép người dùng điều chỉnh, từ chối hay kiểm tra thông tin không?\n- Có nên để AI tự động cảnh báo phụ huynh không?\n- Làm sao để AI đánh giá đúng và công bằng hơn?\nVí dụ: Thêm tính năng hỏi trước khi chia sẻ thông tin. Cho phép người dùng điều chỉnh đánh giá sai.\nBước 5. Chia sẻ và phản biện.\n- Em có đồng ý để AI gửi dữ liệu sức khoẻ cho người khác không?\n- Nếu một bạn khác nói 'AI làm vậy là tốt cho mình thôi', em sẽ phản hồi ra sao?\n- Theo em, có nên để con người kiểm tra lại trước khi AI gửi đi cảnh báo không?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "24c19cd8265477fbaedbfd0cbd57ad0c1092772f",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 296,
+      "length_token": 135,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 104
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Chọn được chủ đề cho dự án AI của nhóm.\n- Thực hiện được một phần sản phẩm như huấn luyện AI, lập trình Scratch.\n- Trình bày được dự án trước lớp, nói rõ sản phẩm giúp ích gì.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "74fe0156c0d2efdb84cfaece610b2ac8d1c78696",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 229,
+      "length_token": 119,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 105
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\nKhi bắt đầu một dự án AI nhóm, cần xác định rõ chủ đề, ý tưởng sản phẩm, đối tượng sử dụng và các chức năng chính của sản phẩm.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "18ab7b01e0cb094e434a172f04eaa68d2c136557",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1079,
+      "length_token": 531,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9f393ffe54b7f0ab9451a09eff1eee4fd9a95a86",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 106
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 13.1. Trong buổi giới thiệu dự án AI, bạn Chi trình bày mô hình 'robot dọn rác thông minh' sử dụng AI nhận dạng tư thế người điều khiển. Việc nào sau đây là việc đầu tiên bạn Chi cần làm để bắt đầu dự án?\n- A. Chạy thử trò chơi có sẵn.\n- B. Xác định rõ vấn đề thực tế cần giải quyết.\n- C. Chụp ảnh robot và đối tượng Milk.\n- D. Lập trình ngay nhân vật chuyển động.\n- 13.2. Để dạy robot phản ứng với các cử chỉ như 'giơ tay trái', 'giơ tay phải', bạn An đã dùng phần mềm Teachable Machine. Trong phần mềm này, mỗi tư thế được đưa vào một lớp dữ liệu. Cần chụp nhiều ảnh khác nhau cho cùng một lớp nhằm mục đích gì sau đây?\n- A. Để làm mô hình sinh động hơn.\n- B. Để phần mềm không báo lỗi.\n- C. Để AI học được đặc điểm đa dạng, giúp nhận dạng chính xác hơn.\n- D. Để giảm thời gian huấn luyện mô hình.\n- 13.3. Sau khi huấn luyện mô hình, bạn Bình nháy nút Export Model để xuất mô hình. Để tích hợp mô hình AI vào phần mềm lập trình trực quan bạn Bình cần tiếp tục thực hiện việc gì sau đây?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "786a4d2e01c705dca0a1b939a4eda154ec467bf7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 915,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 1,
+      "subchunk_total": 10,
+      "global_order": 107
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 13.1. Em hãy cùng nhóm mình xây dựng một ý tưởng sản phẩm ứng dụng AI để giải quyết một vấn đề đơn giản trong học tập hoặc cuộc sống hằng ngày của học sinh lớp 6.\nSản phẩm có thể là bản vẽ mô tả, bài trình bày ý tưởng, hoặc một mô hình đơn giản (nếu có thể).\nHướng dẫn\nBước 1. Xác định vấn đề và ý tưởng sản phẩm.\nTrả lời các câu hỏi sau:\n- Em muốn sản phẩm AI này giải quyết điều gì trong thực tế?\n- Sản phẩm sẽ được dùng trong tình huống nào? Ai là người sử dụng?\n- Sản phẩm có liên quan đến học tập, sinh hoạt, an toàn, trò chơi hay lĩnh vực khác?\nEm có thể tham khảo một số ý tưởng sau đây:\n- Trợ lí nhắc học bài hoặc giờ đi ngủ.\n- Phân loại đồ dùng học tập (vở, thước, bút…).\n- Trò chơi luyện tư thế (giơ tay để điều khiển nhân vật).\n- Cảnh báo khi có người lạ bước vào phòng.\n- Nhận dạng từ vựng tiếng Anh bằng hình ảnh.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7086c770cdb47162fc9a42024f950adfad4f04e9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1230,
+      "length_token": 582,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9f393ffe54b7f0ab9451a09eff1eee4fd9a95a86",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 108
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 13.3. Sau khi huấn luyện mô hình, bạn Bình nháy nút Export Model để xuất mô hình. Để tích hợp mô hình AI vào phần mềm lập trình trực quan bạn Bình cần tiếp tục thực hiện việc gì sau đây?\n- A. Vẽ lại nhân vật robot.\n- B. Dán đường dẫn mô hình vào lệnh use model trong nhóm lệnh Cảm biến video .\n- C. Nhập lại toàn bộ ảnh một lần nữa.\n- D. Dán đường dẫn mô hình vào lệnh phát âm thanh để thử phản hồi.\n- 13.4. Trong chương trình điều khiển robot bằng tư thế, Phương sử dụng mô hình AI có tên 'huấn luyện ba tư thế: Giơ tay trái, Giơ tay phải, Đứng yên' với đoạn mã sau:\nnếu [dự đoán tư thế Giơ tay phải] &gt; 0.8 thì robot di chuyển sang phải.\nnếu [dự đoán tư thế Giơ tay trái] &gt; 0.8 thì robot di chuyển sang trái.\nKhi bạn Phương giơ tay phải trước camera, điều nào sau đây xảy ra?\n- A. Robot dừng lại.\n- B. Robot di chuyển sang phải.\n- C. Robot lặp lại âm thanh cảnh báo.\n- D. Không có gì xảy ra.\n5. 13.5. Trong trò chơi của Chi, robot thu gom các đồ vật có dạng hình hộp sữa (tên nhân vật là Milk) và hiển thị số đồ vật thu gom được. Khi bản sao của Milk chạm vào robot, bạn Chi cần lập trình chương trình thực hiện điều gì sau đây?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0cef11d453627d869d9ecbf5b05549f9ced0ac42",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 998,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 2,
+      "subchunk_total": 10,
+      "global_order": 109
+    },
+    "page_content": "### Thực hành:\n...\n- Nhận dạng từ vựng tiếng Anh bằng hình ảnh.\nBước 2. Lựa chọn loại AI và dữ liệu đầu vào.\nXác định loại dữ liệu đầu vào sẽ dùng để huấn luyện mô hình AI:\n- Hình ảnh: dùng camera để phân biệt đồ vật, cử chỉ, người chơi,…\n- Âm thanh: dùng micro để nhận dạng lệnh nói, tiếng động,…\n- Tư thế/chuyển động: ghi lại hành động cơ thể như giơ tay, cúi đầu,…\n- Văn bản: dùng AI để dịch từ hoặc kiểm tra chính tả đơn giản.\nEm có thể sử dụng phần mềm Teachable Machine để huấn luyện mô hình AI với các lớp dữ liệu tương ứng.\nBước 3. Thiết kế và lập trình sản phẩm AI.\nSử dụng phần mềm lập trình trực quan (như Scratch, RAISE Playground) để tạo ra sản phẩm:\n- Tạo nhân vật chính và các đối tượng tương tác.\n- Gán phản hồi cho nhân vật khi AI phát hiện đúng tín hiệu từ camera, micro hoặc mô hình học máy.\n- Kết hợp điều kiện, biến số, lệnh chờ, điểm số,… nếu cần thiết.\nEm có thể tham khảo một số phản hồi cho nhân vật như sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "bf6a3a37baaa1bd1a6202e948a47e0fc32f5f0ff",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1286,
+      "length_token": 631,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9f393ffe54b7f0ab9451a09eff1eee4fd9a95a86",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 110
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n5. 13.5. Trong trò chơi của Chi, robot thu gom các đồ vật có dạng hình hộp sữa (tên nhân vật là Milk) và hiển thị số đồ vật thu gom được. Khi bản sao của Milk chạm vào robot, bạn Chi cần lập trình chương trình thực hiện điều gì sau đây?\n- A. Đối tượng Milk phát sáng.\n- B. Điểm sẽ được cộng thêm vào biến Điểm.\n- C. Màn hình chuyển sang cảnh báo đỏ.\n- D. Nhân vật đứng yên.\n- 13.6. Ý nghĩa của dự án 'robot dọn rác bằng cử chỉ' mà Hải thực hiện là:\n- A. Làm trò chơi để luyện tốc độ.\n- B. Giúp học sinh hiểu cách kết nối cảm biến âm thanh.\n- C. Gắn kết kiến thức AI với hành động bảo vệ môi trường.\n- D. Minh hoạ hiệu ứng đồ hoạ trong hoạt hình.\n- 13.7. Bạn Hà nhận thấy mô hình AI của mình hoạt động chưa chính xác trong một số trường hợp. Phương án nào sau đây là nguyên nhân có thể khiến AI dự đoán sai tư thế?\n- A. Ảnh huấn luyện có độ sáng không đều.\n- B. Người chơi mặc áo trùng màu với phông nền.\n- C. Góc quay camera quá lệch.\n- D. Cả ba ý trên đều đúng.\n- 13.8. Trong phần thử nghiệm, Huyền nhận thấy máy không phân biệt được hai tư thế 'giơ tay phải' và 'giơ tay trái' khi bạn Minh mặc áo có sọc rối và phông nền lộn xộn. Bạn Huyền nên cải thiện điều gì sau đây để tăng độ chính xác?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c58d87c44061e5897d394e86c9a33fc9a93af3de",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1057,
+      "length_token": 475,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 3,
+      "subchunk_total": 10,
+      "global_order": 111
+    },
+    "page_content": "### Thực hành:\n...\nEm có thể tham khảo một số phản hồi cho nhân vật như sau:\n- Nhân vật di chuyển khi người chơi giơ tay.\n- Nhân vật nói khi nhận lệnh âm thanh.\n- Trò chơi tính điểm khi nhận dạng đúng đồ dùng học tập.\nBước 4. Kiểm thử và đánh giá sản phẩm.\nChạy thử sản phẩm để kiểm tra:\n- AI có nhận dạng đúng như mong đợi không?\n- Chương trình có phản hồi đúng khi AI phát hiện đầu vào hay không?\n- Có lỗi gì xảy ra khi điều kiện thay đổi (ánh sáng yếu, âm thanh nhỏ, camera lệch)?\nGhi lại nhận xét:\n- Những điểm sản phẩm hoạt động tốt.\n- -những tình huống sản phẩm chưa ổn định.\n- Điều chỉnh nào giúp sản phẩm chạy chính xác hơn.\nBước 5. Giới thiệu và chia sẻ sản phẩm.\nMỗi cá nhân hoặc nhóm chuẩn bị phần giới thiệu sản phẩm:\n- Tên sản phẩm.\n- Vấn đề thực tế sản phẩm muốn giải quyết.\n- Loại AI đã sử dụng và cách phản hồi trong chương trình.\n- Lợi ích sản phẩm mang lại.\n- Điều em học được sau khi thực hiện sản phẩm.\nCó thể thuyết trình trước lớp hoặc ghi lại video ngắn mô tả sản phẩm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "61a0c61c744f417bcf909dd702ebe9e888c4766d",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1208,
+      "length_token": 556,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9f393ffe54b7f0ab9451a09eff1eee4fd9a95a86",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 112
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 13.8. Trong phần thử nghiệm, Huyền nhận thấy máy không phân biệt được hai tư thế 'giơ tay phải' và 'giơ tay trái' khi bạn Minh mặc áo có sọc rối và phông nền lộn xộn. Bạn Huyền nên cải thiện điều gì sau đây để tăng độ chính xác?\n- A. Đổi mô hình từ Teachable Machine sang Powerpoint.\n- B. Giảm số ảnh huấn luyện xuống còn 5 mỗi lớp.\n- C. Yêu cầu người chơi mặc áo trơn, chọn nền đơn giản và đủ sáng khi thu thập ảnh.\n- D. Tắt camera khi chơi.\n- 13.9. Ghép mỗi thành phần trong dự án với một vai trò tương ứng.\n- 13.10. Em hãy mô tả một ý tưởng mới cho dự án AI sáng tạo. Hãy nêu rõ:\n- Vấn đề muốn giải quyết.\n- Loại dữ liệu hoặc mô hình AI cần dùng.\n- Cách sản phẩm hoạt động trong phần mềm lập trình trực quan.\n| Thành phần | Vai trò |\n|---------------------------|-----------------------------------------------------|\n| a) Mô hình AI 'ba tư thế' | 1) Ghi lại số rác thu gom được để chấm điểm |\n| b) Biến Điểm | 2) Giúp máy tính phân biệt hành động của người chơi |\n| c) Nhóm lệnh Khi bắt đầu | 3) Làm rác trong trò chơi để robot tìm và xử lí |\n| d) Đối tượng Milk | 4) Khởi tạo trò chơi, mở camera và gán mô hình |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "cd9500bca981d0e8312e840f8fd68915a8be81fd",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1102,
+      "length_token": 477,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 4,
+      "subchunk_total": 10,
+      "global_order": 113
+    },
+    "page_content": "### Thực hành:\n...\nCó thể thuyết trình trước lớp hoặc ghi lại video ngắn mô tả sản phẩm.\nMột số sản phẩm phù hợp với học sinh lớp 6:\n| Tên sản phẩm | Mô tả chức năng chính |\n|---------------------------------------------|----------------------------------------------------------------|\n| Trợ lí học bài bằng giọng nói. | Nghe câu lệnh \"học Toán\", hiển thị bài tập phù hợp. |\n| Robot nhắc giờ ngủ. | Nếu sau 22 giờ thì cảnh báo bằng hình ảnh, âm thanh. |\n| Nhận dạng đồ dùng học tập. | Dùng camera nhận biết bút, vở, thước để kiểm tra chuẩn bị bài. |\n| Game điều khiển robot nhặt rác bằng tư thế. | Giơ tay trái/phải để điều khiển nhân vật dọn rác. |\n| Giao tiếp đơn giản bằng tiếng Anh. | Nhận dạng hình ảnh →dịch sang tiếng Anh →nhân vật nói lại. |\nNhiệm vụ 13.2. Huấn luyện một mô hình nhận dạng bàn tay nắm vào hoặc xoè ra.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine. )\nBước 1. Truy cập ứng dụng trực tuyến Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "52e961151099f75949195445011e9ed3d1874095",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1017,
+      "length_token": 493,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 5,
+      "subchunk_total": 10,
+      "global_order": 114
+    },
+    "page_content": "### Thực hành:\n...\nTruy cập ứng dụng trực tuyến Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Pose Project để khởi tạo mô hình AI nhận dạng tư thế, chuyển động. Cửa sổ tạo các lớp dữ liệu mở ra như Hình 13.1.\n, Class 2 thành\nHình 13.1. Tạo mô hình nhận dạng tư thế, chuyển động bằng Teachable Machine Bước 2. Đổi tên cho lớp đối tượng từ Class 1 thành Xoè bàn tay Nắm bàn tay (hình 13.2).\nHình 13.2. Các lớp của mô hình\nBước 3. Đặt hình ảnh hoặc người mẫu ở tư thế xoè bàn tay trước camera. Nhấn giữ chuột trên nút Hold to Record để chụp liên tiếp nhiều ảnh (hình 13.3).\nHình 13.3. Chụp nhiều ảnh liên tiếp\nBước 4. Sau khi chụp được một số lượng ảnh vừa đủ (tối thiểu 50 mẫu ảnh), nháy chuột vào nút × ở bên phải Webcam để dừng chụp. Ta đã có dữ liệu cho lớp đầu tiên Xoè bàn tay (hình 13.4).\nHình 13.4. Tạo lớp Xoè bàn tay\nBước 5. Thực hiện tương tự để tạo lớp thứ hai Nắm bàn tay (hình 13.5).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "3d61d4d577b3226eec040a7b896506735fbb9899",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1072,
+      "length_token": 514,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 6,
+      "subchunk_total": 10,
+      "global_order": 115
+    },
+    "page_content": "### Thực hành:\n...\nThực hiện tương tự để tạo lớp thứ hai Nắm bàn tay (hình 13.5).\nHình 13.5. Tạo lớp Nắm bàn tay\nNhiệm vụ 13.3. Huấn luyện cho máy tính phân loại các lớp Xoè bàn tay và Nắm bàn tay . Sau đó xuất mô hình để sử dụng trong phần mềm lập trình trực quan RAISE Playground: nếu bàn tay xoè thì nhân vật sẽ thực hiện các thao tác múa, còn bàn tay nắm thì nhân vật đứng yên.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine. )\nBước 1. Nháy chuột vào nút Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh (hình 13.6).\nHình 13.6. Máy tính học để phân loại đối tượng\nBước 2. Chọn Export Model → Upload my model để tạo và sao chép đường liên kết (link) mô hình (hình 13.7). Đường liên kết này sẽ được tích hợp vào phần mềm lập trình trực quan.\nHình 13.7. Xuất mô hình từ phần mềm học máy để lấy đường liên kết tích hợp vào phần mềm lập trình trực quan\nNhiệm vụ 13.4. Lập trình phần mềm 'nhân vật múa ba lê khi xoè tay, đứng yên khi nắm tay'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "4a1f0cea2cbdf432c7bf3351bfca63c6f38dc958",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1022,
+      "length_token": 484,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 7,
+      "subchunk_total": 10,
+      "global_order": 116
+    },
+    "page_content": "### Thực hành:\n...\nLập trình phần mềm 'nhân vật múa ba lê khi xoè tay, đứng yên khi nắm tay'.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan RAISE Playground. )\nBước 1. Truy cập phần mềm lập trình trực quan RAISE Playground tại địa chỉ: https://playground.raise.mit.edu/httyr/.\nBước 2. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model ... và dán đường liên kết tới mô hình vào ô liên kết (hình 13.8).\nHình 13.8. Sử dụng liên kết trong phần mềm lập trình trực quan\nBước 3. Thay thế nhân vật mặc định bằng nhân vật Ballerina (hình 13.9).\nHình 13.9 . Sử dụng nhân vật Ballerina\nBước 4. Lập trình cho nhân vật Ballerina để khi bắt đầu chương trình sẽ mở camera của máy tính và sử dụng mô hình đã huấn luyện (hình 13.10).\nHình 13.10. Đoạn chương trình của nhân vật sử dụng mô hình và mở camera\nBước 5. Sử dụng các lệnh lập trình cho nhân vật Ballerina như Hình 13.11.\nSử dụng cấu trúc vòng lặp và rẽ nhánh để kiểm tra điều kiện:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "72f894f124a0da408c966343831e00c06f18b2ce",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 945,
+      "length_token": 489,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 8,
+      "subchunk_total": 10,
+      "global_order": 117
+    },
+    "page_content": "### Thực hành:\n...\nSử dụng cấu trúc vòng lặp và rẽ nhánh để kiểm tra điều kiện:\nnếu mô hình dự đoán tư thế Xoè bàn tay lớn hơn 0.8 thì nhân vật liên tục thay đổi trang phục;\nnếu mô hình dự đoán tư thế Nắm bàn tay lớn hơn 0.8 thì nhân vật trở về trang phục mặc định đầu tiên.\nHình 13.11. Đoạn chương trình cho nhân vật di chuyển sang trái\nBước 6. Chạy chương trình để quan sát kết quả (hình 13.13).\na) Nhân vật liên tục thay đổi trang phục tạo cảm giác đang nhảy\nb) Nhân vật đứng yên\nHình 13.12 . Kết quả chạy chương trình\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH\nPhó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 9,
+      "chunk_id": "54663cc91489b7d847d09b8849684911a97eacbe",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 954,
+      "length_token": 480,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 9,
+      "subchunk_total": 10,
+      "global_order": 118
+    },
+    "page_content": "### Thực hành:\n...\nPhó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: ĐẶNG THỊ MINH THU - VŨ THỊ VÂN Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: ĐẶNG THỊ MINH THU - VŨ THỊ VÂN\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 6\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 10,
+      "chunk_id": "c12f88a5ef7d7dc41b872bd7d5e31c36a8f6f062",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 218,
+      "length_token": 107,
+      "source_file": "ttnt\\Lop6\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b448132bb03abe0b236782cf189552e30469803f",
+      "subchunk_index": 10,
+      "subchunk_total": 10,
+      "global_order": 119
+    },
+    "page_content": "### Thực hành:\n...\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 13]"
+  }
+]

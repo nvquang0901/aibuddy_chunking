@@ -1,0 +1,85 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Giải thích được khái niệm danh sách (list) trong lưu trữ, quản lí dữ liệu trong phần mềm lập trình trực quan.
+- Mô tả được ý tưởng của thuật toán tìm kiếm tuần tự và một thuật toán sắp xếp đơn giản.
+- Nhận biết được vai trò của tìm kiếm và sắp xếp trong Trí tuệ nhân tạo (AI).
+
+## Heading: Khởi động
+
+Trong một lớp có 30 học sinh, giáo viên cần viết chương trình máy tính để quản lí dữ liệu về học sinh. Giáo viên quyết định lưu trữ tên các bạn bằng 30 biến khác nhau, đặt tên là hs1, hs2, hs3, ..., hs30, trong đó mỗi biến lưu tên một học sinh.
+Giả sử, để kiểm tra xem trong lớp có bạn nào tên là Minh hay không, giáo viên phải thực hiện tuần tự tối đa 30 bước so sánh. Công việc này vừa tốn nhiều thời gian, vừa dễ bỏ sót hoặc nhầm lẫn nếu số lượng học sinh nhiều hơn nữa.
+Có cách nào khác gọn gàng và thuận tiện hơn để lưu trữ và tìm kiếm tên học sinh hay không?
+
+## Heading: Khám phá
+
+1. Khái niệm danh sách
+Trong cuộc sống và tin học, danh sách là tập hợp các phần tử có thứ tự, như danh sách lớp hay video trên Youtube. Trong lập trình, danh sách là kiểu dữ liệu lưu nhiều giá trị trong một biến, mỗi giá trị có chỉ số riêng. Nhờ đó, ta dễ dàng thêm, xoá, tìm kiếm, sắp xếp dữ liệu bằng cấu trúc lặp, giúp chương trình ngắn gọn và dễ theo dõi hơn.
+Ví dụ: Danh sách tên học sinh trong lớp: [hùng, Mai, Minh, An, Khoa]. Tên từng bạn có thể được truy cập thông qua chỉ số trong danh sách.
+Trong Scratch, em có thể tạo một danh sách bằng cách nháy chuột vào nút Tạo một danh sách để đặt tên cho một danh sách mới. Hình 1.1 minh hoạ danh sách học sinh có 5 phần tử.
+Hình 1.1. Tạo danh sách trong Scratch
+Sau khi tạo danh sách, em có thể nháy chuột vào danh sách hiển thị trên màn hình để nhập dữ liệu. Trong ngôn ngữ lập trình trực quan còn có những thao tác khác trên danh sách như mô tả trong Hình 1.2.
+Hình 1.2. Một số thao tác trên danh sách trong Scratch
+
+## Heading: Ghi nhớ
+
+Danh sách là cách lưu trữ nhiều giá trị cùng loại trong một cấu trúc duy nhất, mang cùng một tên và được truy cập theo chỉ số.
+2. Bài toán tìm kiếm
+Khi đã có danh sách, đôi khi ta muốn biết một phần tử nào đó có xuất hiện trong danh sách hay không. Ví dụ, giáo viên muốn kiểm tra xem tên Minh có trong danh sách lớp hay không. Đây chính là bài toán tìm kiếm trong danh sách .
+Yêu cầu: Cho một danh sách các phần tử (ví dụ: tên học sinh), hãy kiểm tra xem một phần tử cụ thể (ví dụ: Minh) có nằm trong danh sách không.
+Để giải bài toán này, ta có thể thực hiện cách tìm kiếm tuần tự: kiểm tra lần lượt từng phần tử từ đầu đến cuối danh sách cho đến khi tìm thấy hoặc hết danh sách mà vẫn không tìm thấy phần tử đó.
+Ví dụ: Với danh sách [hùng, Mai, Minh, An, Khoa], nếu cần tìm Minh, ta sẽ so sánh lần lượt Hùng → Mai → Minh. Khi gặp Minh, ta dừng lại và kết luận tìm thấy.
+Trong Scratch, việc tìm kiếm được cho sẵn như đã được mô tả trong Hình 1.2. Ví dụ với dữ liệu đã cho trong Hình 1.1, khối kiểm tra học sinh chứa phần tử "minh" cho kết quả đúng (true) và số thứ tự của "minh" trong học sinh cho kết quả bằng 3.
+
+## Heading: Ghi nhớ
+
+- Bài toán tìm kiếm: Cho một danh sách các phần tử, hãy kiểm tra xem một phần tử cụ thể có xuất hiện trong danh sách đó hay không.
+- Tìm kiếm tuần tự thực hiện tìm lần lượt từ đầu danh sách cho đến khi thấy phần tử cần tìm hoặc hết danh sách mà vẫn không tìm thấy.
+3. Bài toán sắp xếp
+Trong nhiều trường hợp, chỉ lưu danh sách chưa đủ, mà ta cần sắp xếp chúng theo một trật tự để tìm kiếm được nhanh hơn. Ví dụ, danh sách tên học sinh cần được sắp xếp theo bảng chữ cái từ A đến Z để tiện điểm danh. Đây là bài toán sắp xếp trong danh sách .
+Yêu cầu: Cho một danh sách các phần tử, hãy sắp xếp chúng theo thứ tự nhất định như từ nhỏ đến lớn (tăng dần) hoặc từ lớn đến nhỏ (giảm dần). Ví dụ: Với danh sách [ 3 , 5, 4 , 1, 2 ], sau khi sắp xếp theo thứ tự tăng dần, ta thu được [1, 2 , 3 , 4 , 5].
+Có nhiều cách để máy tính thực hiện sắp xếp danh sách một cách tự động. Những thuật toán đơn giản nhất để sắp xếp là sắp xếp nổi bọt (bubble sort), sắp xếp chọn (selection sort) và sắp xếp chèn (insertion sort).
+Chẳng hạn, thuật toán nổi bọt hoạt động bằng cách so sánh từng cặp phần tử liền kề, nếu chúng sai thứ tự thì đổi chỗ cho nhau. Sau nhiều lượt, các phần tử sẽ dần được sắp xếp đúng vị trí.
+a) Sắp xếp nổi bọt
+Sap xep chon
+２84
+b) Sắp xếp chọn
+Hình 1.3. Mô phỏng thuật toán sắp xếp
+Em có thể xem chương trình mô phỏng các thuật toán sắp xếp tại các đường liên kết hoặc mã QR sau:
+
+## Heading: Ghi nhớ
+
+Bài toán sắp xếp: Cho một danh sách các phần tử, hãy sắp xếp chúng theo một trật tự nhất định (tăng dần hoặc giảm dần).
+Máy tính có thể sắp xếp danh sách một cách tự động bằng nhiều thuật toán khác nhau. Trong số đó, các thuật toán đơn giản nhất là sắp xếp nổi bọt, sắp xếp chọn và sắp xếp chèn.
+K》
+4. Vai trò của tìm kiếm và sắp xếp trong AI
+Trong xử lí thông tin hằng ngày, tìm kiếm giúp chúng ta tìm ra thông tin cần thiết, còn sắp xếp giúp đưa những thông tin quan trọng hoặc thú vị nhất lên trước. Ví dụ, Youtube hay Tiktok không chỉ tìm video phù hợp mà còn sắp xếp video nào nên hiển thị đầu tiên. Như vậy, trong AI, tìm kiếm và sắp xếp có vai trò như thế nào?
+Ví dụ: AI phân loại thư điện tử.
+- -giả sử AI được giao nhiệm vụ phân loại thư điện tử thành 'quan trọng', 'không quan trọng' và hiển thị những thư điện tử 'quan trọng' trước những thư điện tử khác. Hệ thống dùng một số quy tắc:
++ Nếu thư điện tử có từ bài kiểm tra, lịch học, báo cáo thì cộng 3 điểm.
++ Nếu thư điện tử được gửi từ giáo viên hoặc bố mẹ thì cộng 5 điểm.
++ Nếu thư điện tử quảng cáo, khuyến mãi thì cộng 1 điểm.
+- -khi đó, AI có thể thực hiện theo các bước sau: 1) tìm kiếm các từ khoá trong mỗi thư điện tử và tính điểm cho chúng; 2) sắp xếp thư điện tử theo điểm số từ cao xuống thấp; 3) đánh dấu những thư điện tử đạt từ 5 điểm trở lên là quan trọng, còn lại là không quan trọng.
+Qua ví dụ trên, ta thấy: tìm kiếm giúp AI phát hiện đặc điểm dữ liệu (như từ khoá trong thư điện tử), còn sắp xếp giúp AI chọn dữ liệu ưu tiên. Ngoài phân loại theo quy tắc (rule-based), nhiều kĩ thuật AI khác cũng cần tìm kiếm và sắp xếp, như lọc cộng tác (gợi ý phim, nhạc, trò chơi dựa trên những người có sở thích giống nhau) và lọc theo nội dung (gợi ý nội dung tương tự dựa trên đặc điểm của chúng).
+
+## Heading: Ghi nhớ
+
+Tìm kiếm và sắp xếp là  hai  thuật toán cơ bản nhưng rất  quan  trọng  trong  AI.  Chúng  giúp  AI  xử  lí  dữ  liệu khổng lồ hiệu quả hơn và đưa ra quyết định phù hợp để hỗ trợ con người.
+
+## Heading: Luyện tập
+
+1. Thực hiện thuật toán tìm kiếm tuần tự, cho biết số 9 xuất hiện ở vị trí thứ mấy trong danh sách [ 3 , 1, 4 , 1, 5, 9, 2 , 8 ].
+2. Thực hiện thuật toán nổi bọt để sắp xếp danh sách [ 3 , 1, 4 , 2 , 5].
+3. Em hãy thực hiện phân loại thư điện tử theo quy tắc trong ví dụ của mục 4 với bộ dữ liệu sau:
+| Thư điện tử   | Đặc điểm                             |
+|---------------|--------------------------------------|
+| Thư điện tử 1 | Gửi từ giáo viên, có từ bài kiểm tra |
+| Thư điện tử 2 | Gửi từ bố, nhắc lịch học             |
+| Thư điện tử 3 | Quảng cáo giảm giá                   |
+| Thư điện tử 4 | Báo cáo nhóm học tập                 |
+| Thư điện tử 5 | Khuyến mãi mua hàng                  |
+
+## Heading: Vận dụng
+
+1. Trình bày thuật toán tìm kiếm tuần tự và sắp xếp nổi bọt bằng sơ đồ khối.
+2. Thuật toán sắp xếp chìm dần (sinking sort) được xem là một cách mô tả khác của thuật toán sắp xếp nổi bọt. Em hãy tìm hiểu thuật toán chìm dần và nêu điểm khác biệt của nó so với thuật toán sắp xếp nổi bọt.

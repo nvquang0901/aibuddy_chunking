@@ -1,0 +1,212 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bbe5abe5044afe69bc0429c487539788052b4593",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 341,
+      "length_token": 162,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Giải thích được máy có thể dự đoán điều gì sẽ xảy ra tiếp theo dựa trên dữ liệu đã học.\n- Thực hiện được các tình huống dự đoán đơn giản bằng quan sát mẫu dữ liệu.\n- Nhận biết được vai trò của dự đoán trong Học máy.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b405e454f8ad59c22658c4aea00271a4d4442771",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 553,
+      "length_token": 270,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Bài toán dự đoán là bài toán ước lượng giá trị của một đại lượng chưa biết, dựa vào dữ liệu và quy luật đã có từ trước.\n- Bài toán dự đoán xuất hiện rất nhiều trong cuộc sống hằng ngày. Nhờ biết dự đoán, chúng ta có thể chuẩn bị tốt hơn cho những việc sắp xảy ra.\n- Dự đoán dựa trên dữ liệu thường chính xác hơn vì sử dụng thông tin quan sát được để nhận ra quy luật. Ngược lại, dự đoán không có dữ liệu dễ mang tính cảm tính và thiếu căn cứ rõ ràng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6b3779ac32d73a1d87dca0482b099f9174c881b6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 849,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "90dafc3eb4b9ec5de3bd716e2b4fa7750b0b2308",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 8.1. Máy có thể dự đoán điều gì sẽ xảy ra tiếp theo nhờ vào\n- A. trực giác giống con người.\n- B. sự may mắn.\n- C. sự ra lệnh của người dùng.\n- D. dữ liệu mà nó đã học.\n3. 8.2. Hành động nào dưới đây là ví dụ cho việc máy đang thực hiện dự đoán?\n- A. Điện thoại gợi ý từ tiếp theo khi bạn nhắn tin.\n- B. Học sinh làm bài kiểm tra.\n- C. Mở sách ra để học.\n- D. Chơi trò chơi điện tử.\n8. 8.3. Ví dụ nào sau đây không là tình huống máy dùng dữ liệu để dự đoán?\n- A. Dự báo thời tiết ngày mai.\n- B. Đèn giao thông bật đỏ.\n- C. Gợi ý video trên nền tảng mạng xã hội như Tiktok hoặc Youtube.\n- D. Máy đoán người dùng sẽ nhập từ gì tiếp theo.\n13. 8.4. Điều gì sau đây không đúng khi máy học từ dữ liệu?\n- A. Máy sẽ luôn dự đoán chính xác tuyệt đối.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f1f45cc02dedff3e05c1deb1be7695cded038e66",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1159,
+      "length_token": 500,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "90dafc3eb4b9ec5de3bd716e2b4fa7750b0b2308",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- A. Máy sẽ luôn dự đoán chính xác tuyệt đối.\n- B. Máy có thể học sai nếu dữ liệu không đầy đủ.\n- C. Máy tìm ra quy luật từ dữ liệu để dự đoán.\n- D. Máy cần dữ liệu để hoạt động tốt hơn.\n8.5. Mỗi phát biểu sau đây về khả năng dự đoán của máy là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------------------------------------|--------|-------|\n| a) Máy chỉ có thể dự đoán khi được cung cấp dữ liệu học tập trước đó. | | |\n| b) Máy có thể tự suy nghĩ và đưa ra dự đoán giống như con người, không cần dữ liệu. | | |\n| c) Dự đoán của máy dựa vào việc phân tích các mẫu dữ liệu đã học từ trước. | | |\n| d) Nếu không có dữ liệu đầu vào, máy vẫn có thể dự đoán chính xác nhờ trí tưởng tượng. | | |\n8.6. Mỗi phát biểu sau đây về khả năng suy nghĩ như con người của máy là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------|--------|-------|\n| a) Máy học giống như con người bằng cách sử dụng trực giác. | | |\n| b) Máy cần nhiều dữ liệu để học và đưa ra dự đoán. | | |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c5917d68569a03c421f82a73c9456b1713acd67b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 765,
+      "length_token": 395,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "90dafc3eb4b9ec5de3bd716e2b4fa7750b0b2308",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| b) Máy cần nhiều dữ liệu để học và đưa ra dự đoán. | | |\n| c) Dự đoán của máy hoàn toàn ngẫu nhiên và không cần phân tích. | | |\n| d) AI sử dụng các quy luật rút ra từ dữ liệu để dự đoán. | | |\n- 8.7. Hãy nêu một ví dụ trong cuộc sống mà máy (hoặc ứng dụng) đang sử dụng dữ liệu để dự đoán điều gì đó.\n- 8.8. Hãy giải thích ngắn gọn vì sao máy cần học từ dữ liệu mới có thể dự đoán.\n- 8.9. Nếu đóng vai là một chiếc máy dự đoán, em sẽ cần loại dữ liệu nào để đoán được:\n- a) Hôm nay học sinh nào đến muộn?\n- b) Ngày mai trời có mưa không?\n- 8.10. Em hãy tưởng tượng mình thiết kế một robot có khả năng dự đoán. Robot của em sẽ dự đoán điều gì? Nó sẽ cần học những dữ liệu gì?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f32e32753f3539c5912dfa400b67da0f507b6c28",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 890,
+      "length_token": 442,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d8a011d6ff8deca2feec71f9caca3a0320ee4f6e",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 8.1. Dự đoán điểm bài kiểm tra tiếp theo của một học sinh\nEm hãy quan sát bảng điểm các bài kiểm tra Toán gần đây của một học sinh. Từ dữ liệu đó, em sẽ tính điểm trung bình và sử dụng kết quả này để dự đoán điểm bài kiểm tra tiếp theo (theo thang điểm 10). Sau đó, em sẽ được yêu cầu phân biệt giữa dự đoán dựa trên dữ liệu (có cơ sở) và dự đoán không dựa trên dữ liệu (dựa vào cảm tính hoặc suy đoán).\nBảng 8.1. Bảng điểm của một học sinh trong 5 bài kiểm tra gần nhất\n| Bài kiểm tra | 1 | 2 | 3 | 4 | 5 |\n|----------------|-----|-----|-----|-----|-----|\n| Điểm | 6 | 7,5 | 8,5 | 9 | 7,5 |\nHướng dẫn:\nBước 1. Quan sát dữ liệu.\n- Em hãy quan sát bảng điểm của một học sinh trong 5 bài kiểm tra gần nhất.\n- Trả lời câu hỏi: Điểm trung bình của 5 bài kiểm tra đó là bao nhiêu?\nBước 2. Thực hiện dự đoán.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "57c5ec3041d37b42cc8fdabac34e89df3e184d53",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 997,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d8a011d6ff8deca2feec71f9caca3a0320ee4f6e",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Thực hiện dự đoán.\n- Dựa trên điểm trung bình vừa tính, em hãy dự đoán điểm của bài kiểm tra tiếp theo của học sinh đó.\n- Trả lời câu hỏi: Em dự đoán bạn ấy sẽ được bao nhiêu điểm trong bài kiểm tra tiếp theo? Vì sao?\nBước 3. Phân biệt loại dự đoán.\n- Em hãy so sánh hai cách dự đoán:\n+ Cách 1: Dự đoán điểm dựa trên trung bình các điểm trước.\n+ Cách 2: Dự đoán 'bạn ấy sẽ được 10 vì bạn ấy may mắn'.\n- Trả lời câu hỏi: Theo em, cách dự đoán nào là dự đoán dựa trên dữ liệu? Cách dự đoán nào không không dựa trên dữ liệu?\nNhiệm vụ 8.2. Em đóng vai làm người máy dự đoán\nEm sẽ đóng vai một 'người máy thông minh'. Em sẽ quan sát bảng dữ liệu về mối quan hệ giữa số ngày luyện tập và thời gian chạy 100 m (tính bằng giây) của một học sinh, sau đó dự đoán kết quả nếu luyện tập 6 ngày. Qua đó, em hiểu rằng để đưa ra một dự đoán chính xác, cần phải dựa vào dữ liệu thực tế và phát hiện quy luật trong dữ liệu.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5fdc8e1202760da18f0c459b60e7fd3fb328a072",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1224,
+      "length_token": 619,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d8a011d6ff8deca2feec71f9caca3a0320ee4f6e",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nEm sẽ đóng vai một 'người máy thông minh'. Em sẽ quan sát bảng dữ liệu về mối quan hệ giữa số ngày luyện tập và thời gian chạy 100 m (tính bằng giây) của một học sinh, sau đó dự đoán kết quả nếu luyện tập 6 ngày. Qua đó, em hiểu rằng để đưa ra một dự đoán chính xác, cần phải dựa vào dữ liệu thực tế và phát hiện quy luật trong dữ liệu.\nBảng 8.2. Bảng thể hiện mối quan hệ giữa số ngày luyện tập và thời gian chạy 100 m (đơn vị: giây) của một học sinh\n| Số ngày luyện tập | 1 | 2 | 3 | 4 | 5 |\n|----------------------------|------|------|-----|------|------|\n| Thời gian chạy 100 m(giây) | 18,5 | 17,2 | 16 | 15,4 | 14,8 |\nHướng dẫn:\nBước 1. Quan sát bảng dữ liệu và biểu đồ.\n- Em đọc kĩ bảng dữ liệu thể hiện mối quan hệ giữa số ngày luyện tập và thời gian chạy ở trên.\n- Trả lời câu hỏi:\n+ Em có nhận xét gì về sự thay đổi thời gian chạy khi số ngày luyện tập tăng lên?\n+ Theo em, thời gian chạy giảm nhanh hay giảm chậm dần?\nBước 2. Dự đoán thời gian chạy nếu luyện tập 6 ngày.\n- Dựa vào quy luật em quan sát được, em hãy dự đoán thời gian chạy 100 m nếu luyện tập 6 ngày.\n- Trả lời câu hỏi:\n+ Em dự đoán thời gian chạy là bao nhiêu giây?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "dacb78f6a531fef060aa70a349cc0e2d2c06883a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 491,
+      "length_token": 244,
+      "source_file": "ttnt\\Lop7\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d8a011d6ff8deca2feec71f9caca3a0320ee4f6e",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\n+ Em dự đoán thời gian chạy là bao nhiêu giây?\n+ Em dự đoán kết quả đó dựa vào cách nào?\nBước 3 . Giải thích lí do em chọn con số đó.\n- Em suy nghĩ và giải thích lí do mình đưa ra con số dự đoán ở Bước 2.\n- Trả lời câu hỏi:\n+ Em có thấy dữ liệu giảm đều không? Hay giảm dần theo cách khác?\n+ Theo em, dữ liệu đang theo quy luật nào?\n+ Em nghĩ nếu luyện tập thêm nữa thì thời gian chạy có tiếp tục giảm mãi không?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 8]"
+  }
+]

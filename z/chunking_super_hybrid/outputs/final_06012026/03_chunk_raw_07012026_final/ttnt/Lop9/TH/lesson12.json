@@ -1,0 +1,284 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d8c9d17a1c98734bc836199ed588e3764b57c3dd",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 181,
+      "length_token": 80,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Kiểm thử được tính năng và hiệu quả của sản phẩm AI.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3824e35799e37fe43010f337c8eaef200a73c2bc",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 661,
+      "length_token": 330,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Kiểm thử sản phẩm AI gồm 4 bước: (1) Chuẩn bị dữ liệu kiểm thử → (2) Thử nghiệm mô hình → (3) Ghi lại kết quả → (4) Phân tích kết quả.\n- Việc kiểm thử, phân tích lỗi và cải tiến mô hình giúp sản phẩm AI ngày càng chính xác, hiệu quả và phù hợp hơn với nhu cầu thực tế.\n- 12.1. Một học sinh muốn kiểm tra độ chính xác của mô hình AI nhận dạng đồ vật đã huấn luyện. Học sinh này cần thực hiện bước nào đầu tiên để kiểm thử mô hình?\n- A. Phát hành mô hình ra cộng đồng.\n- B. Huấn luyện lại mô hình.\n- C. Chuẩn bị dữ liệu kiểm thử.\n- D. Viết báo cáo sản phẩm.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b8a7580771e80094ea46ee3a3b966e8d557034c0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 967,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4ee6100ef38f29b860393810c75b122abc54e0d1",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 12.2. Mô hình AI của Minh thường nhận nhầm 'bút' thành 'cốc'. Đâu là giải pháp phù hợp nhất để cải thiện mô hình này?\n- A. Xoá toàn bộ dữ liệu cũ và bắt đầu lại từ đầu.\n- B. Bổ sung thêm dữ liệu hình ảnh 'cốc' và 'bút' để huấn luyện lại.\n- C. Tăng độ sáng của ảnh trong thư mục 'sách'.\n- D. Giảm số lượng lớp (class) trong mô hình.\n- 12.3. Trong quá trình kiểm thử sản phẩm AI nhận dạng rác thải, nhóm của Vy nhận thấy AI không phản hồi khi gặp một số ảnh đầu vào. Trường hợp AI không phản hồi khi kiểm thử có thể do nguyên nhân nào sau đây?\n- A. Giao diện lập trình thiếu màu sắc bắt mắt.\n- B. Dữ liệu kiểm thử bị trùng với dữ liệu huấn luyện.\n- C. AI không được huấn luyện với loại đối tượng đó nên không nhận dạng được.\n- D. Thiết bị máy tính có bộ nhớ quá lớn.\n- 12.4. Trong bảng kết quả kiểm thử, nhiều mẫu ảnh 'sách' bị nhận sai. Nguyên nhân nào dưới đây không hợp lí?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "9c4f52bf6a71b17609f53e903d0ea368b0774785",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1021,
+      "length_token": 511,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4ee6100ef38f29b860393810c75b122abc54e0d1",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 12.4. Trong bảng kết quả kiểm thử, nhiều mẫu ảnh 'sách' bị nhận sai. Nguyên nhân nào dưới đây không hợp lí?\n- A. Hình ảnh bị mờ hoặc che khuất.\n- B. Dữ liệu huấn luyện thiếu đa dạng.\n- C. Giao diện ứng dụng không đẹp.\n- D. Mô hình chưa được huấn luyện đủ.\n- 12.5. Sau khi kiểm thử, nhóm của Minh nhận thấy mô hình AI chỉ hoạt động chính xác với các đồ vật quen thuộc, còn những đồ vật có hình dạng hoặc màu sắc khác một chút thì thường bị nhận sai. Nguyên nhân của tình trạng trên là gì?\n- A. Mô hình AI chưa được huấn luyện đủ với dữ liệu đa dạng.\n- B. Giao diện người dùng chưa đẹp và dễ sử dụng.\n- C. Phần mềm lập trình chưa được cập nhật.\n- D. Ứng dụng AI thiếu chức năng lưu trữ dữ liệu.\n- 12.6. Mô hình nhận dạng sai nhiều khi ánh sáng yếu. Điều này cho thấy cần cải thiện gì?\n- A. Giảm số lớp dữ liệu.\n- B. Thay đổi thuật toán AI.\n- C. Tăng số lượng ảnh trong điều kiện ánh sáng khác nhau.\n- D. Không cần thay đổi gì.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a0b6f3399fd678382be38d51706850165486e8a2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1233,
+      "length_token": 599,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4ee6100ef38f29b860393810c75b122abc54e0d1",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- D. Không cần thay đổi gì.\n- 12.7. Sau khi kiểm thử mô hình AI, bạn Lan ghi lại kết quả vào bảng gồm các cột: 'tên ảnh', 'dự đoán của AI', 'đúng/sai'. Mục đích chính của việc ghi lại kết quả kiểm thử vào bảng là gì?\n- A. Để chấm điểm bài làm của nhóm.\n- B. Để biết giao diện sản phẩm có đẹp không.\n- C. Để phân tích hiệu quả mô hình và tìm điểm cần cải thiện.\n- D. Để trang trí báo cáo cho đẹp mắt.\n- 12.8. Một bạn muốn đánh giá hiệu quả mô hình AI sau khi huấn luyện lại. Bước nào dưới đây là cần thiết?\n- A. Gửi bài cho giáo viên chấm điểm.\n- B. Kiểm thử lại với dữ liệu mới.\n- C. Viết báo cáo cảm nhận.\n- D. Tạo thêm nhiều class.\n- 12.9. Sau khi huấn luyện mô hình AI nhận dạng đồ vật, nhóm của An bắt đầu tiến hành kiểm thử. Các bạn sử dụng nhiều hình ảnh mới chưa từng dùng để huấn luyện trước đó, bao gồm ảnh chụp trong điều kiện ánh sáng yếu, vật thể bị che khuất một phần. Trong quá trình kiểm thử, AI nhận đúng khoảng 60% số lần. Nhóm phát hiện mô hình thường nhầm 'sách' thành 'hộp giấy'. Sau khi phân tích, các bạn quyết định chụp thêm ảnh sách với nhiều góc chụp khác nhau và huấn luyện lại mô hình để cải thiện độ chính xác.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "7a58490e795c9d5b6eecdb86de2245af46d6563f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1289,
+      "length_token": 567,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4ee6100ef38f29b860393810c75b122abc54e0d1",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 12.9. Sau khi huấn luyện mô hình AI nhận dạng đồ vật, nhóm của An bắt đầu tiến hành kiểm thử. Các bạn sử dụng nhiều hình ảnh mới chưa từng dùng để huấn luyện trước đó, bao gồm ảnh chụp trong điều kiện ánh sáng yếu, vật thể bị che khuất một phần. Trong quá trình kiểm thử, AI nhận đúng khoảng 60% số lần. Nhóm phát hiện mô hình thường nhầm 'sách' thành 'hộp giấy'. Sau khi phân tích, các bạn quyết định chụp thêm ảnh sách với nhiều góc chụp khác nhau và huấn luyện lại mô hình để cải thiện độ chính xác.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Sử dụng lại ảnh đã huấn luyện để kiểm thử giúp đánh giá chính xác khả năng hoạt động thực tế của AI. | | |\n| b) Tỉ lệ nhận dạng đúng 60% cho thấy mô hình AI cần được cải thiện thêm. | | |\n| c) Bổ sung ảnh mới và huấn luyện lại là bước hợp lí sau khi AI nhận sai nhiều lần. | | |\n| d) AI nhận nhầm 'sách' thành 'hộp giấy' là do thuật toán không phù hợp, không liên quan đến dữ liệu. | | |\n- 12.10. Em hãy nêu hai bước cần làm sau khi phát hiện mô hình AI nhận dạng sai nhiều mẫu.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c8455fcc9db356b40195f965af1fb35078a91f31",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 909,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 12.1. Kiểm thử sản phẩm\nSau khi em đã huấn luyện mô hình AI và lập trình ứng dụng để nhận dạng số lượng ngón tay ở Bài 11, sản phẩm đã có thể hoạt động. Tuy nhiên, để biết sản phẩm đó có chính xác, hiệu quả và sẵn sàng sử dụng trong thực tế hay chưa, em cần tiến hành kiểm thử. Liên hệ kiểm thử và hiệu quả của sản phẩm\nHướng dẫn:\nBước 1. Chuẩn bị dữ liệu kiểm thử\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -em có thể dùng lại ảnh huấn luyện để kiểm thử không?\n- -em nên chuẩn bị dữ liệu kiểm thử như thế nào cho hợp lí?\nGợi ý trả lời câu hỏi:\n- -không nên dùng lại ảnh đã huấn luyện vì mô hình đã học thuộc những ảnh đó.\n- -cần chuẩn bị ảnh mới: tay của người khác hoặc từ nhiều góc khác nhau, chụp trong điều kiện ánh sáng và nền khác với ảnh ban đầu.\nHình 12.1. Chuẩn bị dữ liệu kiểm thử\nBước 2. Thử nghiệm mô hình\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "223a8923448d9792329ae06d736608b0972f1fcc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 945,
+      "length_token": 473,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Thử nghiệm mô hình\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -em sẽ kiểm thử mô hình ở đâu và bằng cách nào?\n- -làm sao biết mô hình đoán đúng hay sai?\nGợi ý trả lời câu hỏi:\n- -em có thể kiểm thử trong Teachable Machine (với chức năng Preview ) hoặc kiểm thử trong ứng dụng lập trình như RAISE Playground nếu mô hình đã được tích hợp.\n- -so sánh kết quả AI dự đoán với số ngón tay thực tế trong ảnh để xác định đúng hay sai.\nVí dụ, giơ 4 ngón tay, nhân vật nói 'four' là đúng; giơ 2 ngón tay, nhân vật nói 'three' là sai.\nBước 3. Ghi lại kết quả\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -em cần ghi lại những thông tin gì để có thể phân tích kết quả?\n- -em sẽ ghi kết quả vào đâu?\nGợi ý trả lời câu hỏi:\n- -em cần ghi: tên ảnh, số ngón tay thật, kết quả AI dự đoán, và đúng/sai.\n- -có thể ghi vào bảng, vở hoặc tạo bảng trên máy tính theo mẫu sau.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "b86f5147572ecf18a76446b4f941355c77fac134",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1037,
+      "length_token": 480,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- -có thể ghi vào bảng, vở hoặc tạo bảng trên máy tính theo mẫu sau.\nBảng 12.1. Thống kê kết quả kiểm thử\n| STT | Số ngón thật | Kết quả nhận dạng | Độ chính xác |\n|-------|------------------------------------------------|----------------------------------|----------------------------------------------|\n| 1 | Số ngón tay thật giơ lên là mấy ngón? Ví dụ: 2 | Kết quả trả về là gì? Ví dụ: two | Kết quả dự đoán là đúng hay sai? Ví dụ: Đúng |\n| … | … | … | … |\nBước 4. Phân tích kết quả\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -kết quả kiểm thử cho thấy mô hình có chính xác không?\n- -mô hình thường nhầm ở số nào? Nguyên nhân là gì?\n- -em cần làm gì để cải thiện?\nGợi ý trả lời câu hỏi:\n- -tính tỉ lệ chính xác: (số dự đoán đúng / tổng số thử nghiệm) × 100%.\n- -quan sát xem AI thường nhầm số nào, ví dụ thường nhầm 2 thành 3.\n- -cải thiện bằng cách bổ sung thêm ảnh cho lớp bị nhầm hoặc đa dạng hoá dữ liệu huấn luyện.\nBước 5. Chia sẻ và phản biện\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "a2112ffae63541c6c37e51a9f31860bf1279f027",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 938,
+      "length_token": 458,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\nBước 5. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo các gợi ý sau:\n+ Nếu em chỉ dùng dữ liệu giống nhau (tay của một người, chụp cùng một chỗ), điều gì sẽ xảy ra khi dùng tay người khác?\n+ Theo em, tại sao phải kiểm thử mô hình trước khi dùng trong thực tế?\nNhiệm vụ 12.2. Hoàn thiện và cải tiến sản phẩm\nSau khi kiểm thử, em có thể thấy sản phẩm AI vẫn còn sai sót như dự đoán sai hoặc hoạt động chưa ổn định nên cần hoàn thiện và cải tiến sản phẩm bằng cách phân tích lỗi, bổ sung dữ liệu, huấn luyện lại và kiểm thử lại. Liên hệ để hoàn thiện và cải tiến sản phẩm\nHướng dẫn:\nBước 1. Phân tích lỗi và nguyên nhân\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -kết quả kiểm thử ở Nhiệm vụ 12.1 cho thấy mô hình thường nhận sai ở lớp nào?\n- -nguyên nhân có thể dẫn đến lỗi đó là gì?\nGợi ý trả lời câu hỏi:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "d5e5b19387d63b5ff17be48af6ad1243d451eb87",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\nGợi ý trả lời câu hỏi:\nVí dụ: Mô hình thường nhầm lẫn giữa số '2' và '3'. Một số nguyên nhân dẫn tới lỗi có thể như sau:\n+ Lớp '2' có ít ảnh hơn so với các lớp khác.\n+ Các ảnh chưa đa dạng (chụp cùng người, cùng góc độ, ánh sáng giống nhau).\n+ Tay bị nghiêng hoặc che khuất khiến mô hình AI khó nhận dạng.\nBước 2. Bổ sung dữ liệu và huấn luyện lại\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -em cần bổ sung bao nhiêu ảnh cho lớp bị nhầm để cải thiện mô hình?\n- -sau khi bổ sung ảnh, em đã huấn luyện lại mô hình như thế nào?\nGợi ý trả lời câu hỏi:\n- -bổ sung ít nhất 10 ảnh cho mỗi lớp sai nhiều, hình ảnh cần đa dạng về các ngón tay của nhiều người, góc chụp, ánh sáng, màu nền.\n- -truy cập trang của ứng dụng Teachable Machine → Tải ảnh mới vào đúng lớp → Chọn Train Model để huấn luyện lại → Xuất mô hình mới → Sao chép đường liên kết (URL) để dùng cho bước tiếp theo.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "7d489aa3764999f3b52cbf150cd5ed3223582c18",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1048,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop9\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a603a5d95d8825c1daed9c453c964c5d7a315f89",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- -truy cập trang của ứng dụng Teachable Machine → Tải ảnh mới vào đúng lớp → Chọn Train Model để huấn luyện lại → Xuất mô hình mới → Sao chép đường liên kết (URL) để dùng cho bước tiếp theo.\nBước 3. Cải tiến và kiểm thử lại\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -sau khi huấn luyện lại mô hình, em có cần cập nhật lại đường liên kết vào chương trình không?\n- -khi kiểm thử lại, mô hình có hoạt động chính xác hơn không? Em thấy kết quả có cải thiện gì?\nGợi ý trả lời câu hỏi:\n- -cần cập nhật và sao chép đường liên kết mới trong phần Export model và dán lại vào lệnh use model ... trong RAISE Playground.\n- -tỉ lệ dự đoán đúng có tăng lên không? Các lớp bị nhầm đã được cải thiện chưa?\nBước 4. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo các gợi ý sau:\n+ Việc bổ sung thêm dữ liệu và huấn luyện lại có làm kết quả tốt hơn không? Vì sao?\n- -theo em, khi nào nên huấn luyện lại mô hình thay vì chỉ sửa lập trình?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 12\"]"
+  }
+]

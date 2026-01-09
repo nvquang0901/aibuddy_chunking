@@ -1,0 +1,322 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ed80dc1d7e1b64cf46ea2be4ec5b1ba84b4e8e52",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 824,
+      "length_token": 389,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Mục tiêu:\n\n## Khởi động:\nAn đã tạo được một trợ lí ảo cho cửa hàng tạp hoá. Trợ lí ảo có thể trả lời các câu hỏi về sản phẩm dựa trên tệp dữ liệu có sẵn. Xét tình huống trợ lí ảo phải trả lời hai câu hỏi khác nhau:\nVới câu hỏi thứ nhất: Sữa tươi có đường hết chưa?, trợ lí ảo phải kiểm tra hàng còn hay hết trong kho. Với câu hỏi thứ hai: Tôi cần sữa không đường, ít béo dành cho cho người ăn kiêng. Cửa hàng có không?, trợ lí ảo phải hiểu nhu cầu chi tiết và gợi ý sản phẩm phù hợp, thậm chí phải tìm thêm thông tin ngoài cửa hàng.\nTrong tình huống trên, vì sao An chỉ sử dụng một công cụ như Langchain hoặc Llamaindex là chưa đủ? Langchain và Llamaindex có thể phối hợp như thế nào để trợ lí ảo vừa hiểu yêu cầu của khách vừa tìm đúng thông tin cần thiết?"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cac8052767e8781446cbd5f9fa400e919d75c8a4",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 235,
+      "length_token": 115,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Phân biệt được điểm khác nhau và khả năng bổ trợ giữa thư viện nguồn mở quản lí luồng và thư viện nguồn mở truy xuất, xử lí dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a8c758cd1a50948215f8622c77f9721a8de5a99a",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1451,
+      "length_token": 684,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "7ea6d7caf59c4c2846e3d331e37ae167663797d1",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Khám phá:\n1.\nLangchain và Llamaindex:\nHai chuyên gia, một mục tiêu\nTrong tình huống của An, chỉ dùng một công cụ là chưa đủ vì mỗi câu hỏi của khách lại cần xử lí theo một cách khác nhau.\nCâu hỏi thứ nhất cần truy cập dữ liệu trong kho, còn câu hỏi thứ hai yêu cầu hiểu ý định phức tạp và lọc thông tin phù hợp.\nTrợ lí ảo phải vừa hiểu ngôn ngữ tự nhiên vừa tìm đúng dữ liệu từ nhiều nguồn.\nLangchain là công cụ giúp điều phối quá trình xử lí:\nnhận yêu cầu, lên kế hoạch các bước và gọi các công cụ cần thiết.\nTrong khi đó, Llamaindex chuyên dùng để tìm kiếm thông tin từ dữ liệu văn bản như tệp sản phẩm, hoá đơn, hoặc tài liệu khác.\nLangchain điều khiển dòng xử lí, Llamaindex tập trung tìm thông tin trong dữ liệu.\nVí dụ:\nKhi An muốn trợ lí ảo có thể trả lời câu hỏi, đặt hàng hoặc liên hệ nhà cung cấp, Langchain sẽ thiết kế \"bộ não\" điều phối các tác vụ đó.\nLangchain giống như kiến trúc sư thiết kế toàn bộ ngôi nhà.\nHay để trả lời Sữa tươi có đường còn bao nhiêu hộp?, Llamaindex sẽ giúp An thu thập thông tin tồn kho, sắp xếp chúng và tìm kiếm chính xác số lượng cần.\nLlamaindex giống như thủ kho sắp xếp hàng hoá trong kho, giúp em tìm đúng sản phẩm cần thiết.\nKhi kết hợp, Langchain đóng vai trò người tổ chức thông minh, còn Llamaindex giống như kho tra cứu.\nLangchain sẽ biết lúc nào cần dùng Llamaindex để tìm dữ liệu, rồi tiếp tục xử lí và tạo ra câu trả lời hợp lí.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3a5ccd7c81145091639e8763b9710d0a9a9809c0",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 351,
+      "length_token": 177,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "7ea6d7caf59c4c2846e3d331e37ae167663797d1",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Khám phá:\n...\nLangchain sẽ biết lúc nào cần dùng Llamaindex để tìm dữ liệu, rồi tiếp tục xử lí và tạo ra câu trả lời hợp lí.\nNhờ sự phối hợp này, trợ lí ảo của An mới có thể trả lời linh hoạt cả câu hỏi đơn giản lẫn yêu cầu phức tạp.\nHình 5.1.\nMối quan hệ giữa Langchain và Llamaindex"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1e440ff315952b0282307915a21b3974d2c4a71b",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2065,
+      "length_token": 968,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Ghi nhớ:\n- Langchain: Tập trung vào logic và luồng ứng dụng, kết nối LLM với các công cụ. Giống như kiến trúc sư xây dựng tổng thể.\n- Llamaindex: Tập trung vào quản lí và truy xuất dữ liệu cho LLM, đặc biệt cho RAG. Giống như thủ kho chuyên nghiệp của kho dữ liệu.\n2. Khả năng bổ trợ nhau trong xây dựng ứng dụng LLM\nLangchain và Llamaindex là hai công cụ bổ trợ đắc lực cho nhau. Chúng ta có thể kết hợp chúng trong cùng một ứng dụng để tạo ra giải pháp mạnh mẽ hơn.\nĐể trợ lí ảo của An hoạt động trơn tru và thông minh, hai thư viện Llamaindex và Langchain phối hợp nhịp nhàng qua 6 bước sau:\n- -bước 1. Nạp dữ liệu (load): Llamaindex bắt đầu vai trò \"thủ kho\" bằng cách thu thập tất cả dữ liệu gốc của cửa hàng (từ Excel, PDF,...).\n- -bước 2. Chia nhỏ nội dung (chunking): Llamaindex tiếp tục chia nhỏ các tài liệu lớn thành từng đoạn văn bản ngắn gọn, dễ quản lí hơn.\n- -bước 3. Biểu diễn vector (embedding): Mỗi đoạn văn bản nhỏ sẽ được Llamaindex chuyển hoá thành \"mã số\" đặc biệt mà máy tính có thể hiểu và so sánh.\n- -bước 4. Tác nhân quyết định (agent Decide): Đây là bước cốt lõi do Agent (được điều khiển bởi Langchain) thực hiện. Khi khách hàng đặt câu hỏi, Langchain (người quản lí) sẽ nhận câu hỏi và \"ra lệnh\": cần truy vấn thông tin trong kho của Llamaindex hay cần tìm kiếm từ các nguồn bên ngoài.\n- -bước 5. Lập luận (reason): Nếu cần thông tin nội bộ, Langchain sẽ nhận các đoạn văn bản liên quan từ Llamaindex và đưa chúng cùng câu hỏi cho LLM để lập luận và tổng hợp câu trả lời nháp.\n- -bước 6. Trả lời (answer): Cuối cùng, Langchain sẽ điều phối để LLM tạo ra câu trả lời hoàn chỉnh, tự nhiên và chuyển đến khách hàng, đồng thời ghi nhớ ngữ cảnh cuộc trò chuyện.\nHình 5.2. Sáu bước trong quy trình từ dữ liệu đến câu trả lời\nTóm lại, Llamaindex chuyên về việc hiểu và cung cấp dữ liệu, còn Langchain chuyên về việc lập luận và điều phối các hành động của trợ lí ảo dựa trên dữ liệu đó. Cả hai cùng làm việc để tạo ra một trợ lí thông minh và hiệu quả giúp An xử lí công việc."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "9253ec5a3c803c46066bb6639d1b7f4d01d3b493",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 446,
+      "length_token": 208,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Ghi nhớ:\nLangchain và Llamaindex bổ trợ lẫn nhau. Llamaindex chuyên về dữ liệu: tải, lập chỉ mục, truy xuất thông tin cho LLM. Langchain chuyên về logic ứng dụng: điều phối LLM, sử dụng công cụ, quản lí hội thoại. Em có thể kết hợp cả hai trong một dự án để tận dụng tối đa sức mạnh của mỗi thư viện nguồn mở.\n3. Thực hành: Xây dựng cơ sở dữ liệu sản phẩm đơn giản với Llamaindex"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5bb3d5e4cd8fe70c34647a0a631ae7ec6553ef08",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1453,
+      "length_token": 597,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\nNhiệm vụ:\n- a) Tải thông tin sản phẩm và chương trình khuyến mãi từ các tệp khác nhau. Tạo một chỉ mục dữ liệu bằng Llamaindex.\n- b) Xây dựng một Agent Langchain có khả năng sử dụng chỉ mục của Llamaindex như một công cụ để trả lời câu hỏi về sản phẩm.\nHướng dẫn:\n(hướng dẫn sau đây sử dụng ngôn ngữ lập trình Python 3.9+ và thư viện Langchain cùng Llamaindex (phiên bản mới nhất cài đặt mặc định trong bước chuẩn bị môi trường). Các em cần có kiến thức cơ bản về Python và cách cài đặt thư viện.)\nChuẩn bị môi trường\nTrước khi cài đặt thư viện, em cần chắc chắn rằng Python và Pip (công cụ quản lí các gói thư viện của Python) đã có trên máy. Nếu em thấy thông báo lỗi như command not found hoặc tương tự, em cần cài đặt Python trước. Hãy tìm kiếm hướng dẫn cách cài đặt Python trên Windows/macos/linux trên Google. Sau khi cài Python, Pip thường sẽ được cài đặt kèm theo.\nĐầu tiên, cần cài đặt thư viện Llamaindex và một LLM mẫu (chẳng hạn như Ollama để chạy LLM cục bộ). Chạy lệnh sau thông qua Command Prompt/powershell (trên Windows):\npip install -U llama-index llama-index-embeddings-huggingface 1lamaindex-llms-ollama langchain langchain-community pypdf transformers sentence-transformers bitsandbytes accelerate openai\nSau đó, cần tải một LLM về máy nếu dùng Ollama thông qua Command Prompt/ Powershell (trên Windows). Ví dụ:\nollama run 1lama2#hoacollama run phi3\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6837317d462f890a682c046762c46dae688dcb7d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 2546,
+      "length_token": 895,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n...\nviện của Python) đã có trên máy. Nếu em thấy thông báo lỗi như command not found hoặc tương tự, em cần cài đặt Python trước. Hãy tìm kiếm hướng dẫn cách cài đặt Python trên Windows/macos/linux trên Google. Sau khi cài Python, Pip thường sẽ được cài đặt kèm theo. Đầu tiên, cần cài đặt thư viện Llamaindex và một LLM mẫu (chẳng hạn như Ollama để chạy LLM cục bộ). Chạy lệnh sau thông qua Command Prompt/powershell (trên Windows): pip install -U llama-index llama-index-embeddings-huggingface 1lamaindex-llms-ollama langchain langchain-community pypdf transformers sentence-transformers bitsandbytes accelerate openai Sau đó, cần tải một LLM về máy nếu dùng Ollama thông qua Command Prompt/ Powershell (trên Windows). Ví dụ: ollama run 1lama2#hoacollama run phi3\na) Tải thông tin và tạo chỉ mục Llamaindex\nTạo hai tệp văn bản trong cùng thư mục với đoạn mã Python và điền thông tin sản phẩm vào đó.\n```\nFile:\nsan_pham.txt\n```\n```\nSura turoi Vinamilk c6 duong:\n25 0oo Vnd/lit.\nHan sur dung 6 thang.\nBanh quy Kinh D6 Marie:\n15 000 Vnd/g0i 200g.\nMi tom Hao Hao goi:\n5 00o Vnd/g6i.\nNuoc ngot Coca-cola lon:\n10 0oo Vnd/lon.\nGao ST25:\n120 000 Vnd/5kg.\n```\n```\nFile:\nkhuyen_mai.txt\n```\n```\nn 1 o o n n 7 1 9 Giam gia 10% cho tat ca cac san pham sura khi mua hoa don trén 100 000 VND.\n```\nDùng Llamaindex để tải và tạo một chỉ mục từ các tệp trên.\nTạo một tệp main.py có nội dung như sau:\n```\nfrom 1llama_index.llms.ollama importollama from llama_index.core.tools import Queryenginetool, Toolmetadata from llama_index.core.agent import Reactagent from langchain.agents import Agentexecutor, create_react_agent from nlangchain_core.prompts import Prompttemplate from langchain_core.messages import Aimessage, Humanmessage 并 Cau hinh chung #bat logging dé xem qua trinh xir ly cua Llamaindex Logging.basicconfig(stream=sys.stdout, Level=logging.info) Logging.getlogger().addhandler(logging.streamhandler(sys.stdout)) A)tai thong tin san pham va chuong trinh khuyén mai ti cac tép khac nhau Print(\"dang tai di liéu tu cac tép...\") #tai tat ca cac tép tu thu muc hién tai documents = Simpledirectoryreader(\"./\").load_data() Print(f\"dä tai {len(documents)} tai lieu.\") 世 b) Tao mot chi muc di liéu bang Llamaindex Print(\"dang tao chi muc du liéu...\") #1.\nCau hinh mo hinh nhung (embedding Model) # Su dung mo hinh nhung cua Hugging Face dé tao vector bieu dien ngu nghia cho van ban.\n# M6 hinh \"sentence-transformers/paraphrase-multilingual-minilm-ll2-v2\" h6 trg da ngon ngu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7eb92eeb4ea64160f362619d201916f2f26b04df",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 875,
+      "length_token": 303,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n...\n# M6 hinh \"sentence-transformers/paraphrase-multilingual-minilm-ll2-v2\" h6 trg da ngon ngu.\nSettings.embed_model = Huggingfaceembedding( Model_name=\"sentence-transformers/paraphrase-multilingual-minilm-l12v2\" # Su dung CPU de dam bao chay dugc tren moi may tinh khong co GPU manh device=\"cpu\" #2.cau hinh Mo hinh ngon ngu lon (LLM) # Su dung Ollama voi m6 hinh \"llama2\" chay cuc bo.\n#dambaobandacaidatollamavakéomohinhllama2:\n# Tai ollama ti https://ollama.com/ #chay lénh:\nollama run llama2 Settings.llm =ollama(model=\"llama2\",request_timeout=360.0) # Tang timeout cho cac cau traloi dai #3.xay dung chi muc vector # Chi muc nay se giup chung ta tim kiém thong tin nhanh chong va hiéu qua.\nindex = Vectorstoreindex.from_documents(documents) Print(\"da tao chi muc dα liéu thanh cong.\")\n```\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "bfd5e2f16c75e10f0e04ba34ddcbbdfcbec37d55",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 2000,
+      "length_token": 707,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n...\nindex = Vectorstoreindex.from_documents(documents) Print(\"da tao chi muc dα liéu thanh cong.\")\n```\nb) Xây dựng Agent Langchain sử dụng Llamaindex làm công cụ\nChúng ta sẽ tạo một công cụ (tool) từ Query Engine của Llamaindex và sau đó tích hợp vào một Agent của Langchain.\nAgent này sẽ biết khi nào cần sử dụng công cụ đó để tìm kiếm thông tin trong kho dữ liệu của cửa hàng.\nTiếp tục đưa phần mã dưới đây vào tệp main.py.\n```\nLlamaindex nhu mot cong cu -print(\"dang xay dung Agent Langchain...\") #1.tao Query Engine ti chi muc # Query Engine giup chung ta hoi cac cau hoi vé chi muc.\nquery_engine = index.as_query_engine(similarity_top_k=3) # Lay 3 két qua tuong dong nhat #2.dinh nghia cong cu (tool) cho Agent # Cong cu nay cho phep Agent su dung Query Engine dé tim kiem thong tin san pham.\nquery_engine_tool = Queryenginetool( query_engine=query_engine, Metadata=toolmetadata( name=\"thong_tin_san_pham_va_khuyen_mai\" Description=\"\"\"day la mot cong cu rat huu ich de tim kiém va cung cap cac thong tin chi tiét ve san pham va cac chuong trinh khuyén mai hién co.\nSu dung cong cu nay khi nguoi dung hoi vé:\nGia ca cua san pham (vi Du:\"giasua Vinamilkla baonhiéu?\") Thong tin chi tiét vé san pham (vi du:\n\"banh quy Kinh Do Marie co gi dac biét?\") Cac chuong trinh khuyén mai，uu däi (vi Du:\"mi tom Hao Hao co khuyén mai gi khong?\", \"khuyén mai thang 6 la gi?\").\nBan PHAI su dung cong cu nay dé truy van thong tin truoc khi tra loi cac cau hoi lien quan dén san pham va khuyén mai.\nⅡⅡ ⅡI #3.khoi tao Agent # Chung ta sé su dung Reactagent cua Llamaindex vi no tich hop tot voi cac cong cu cua Llamaindex # va co kha nang suy luan de chon cong cu phi hop.\nsystem_prompt_vi = 1 Ban la mot trg ly ao thong minh,than thién va hiu ich,chuyén cung cap thong tin ve san pham va cac chuong trinh khuyén mai.\nNhiém vu cua ban la tra loi cac cau hoi cua nguoi ding mot cach chinh xac va day du, dua tren cac thong tin ban co.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "8a610b8a1fd47736638f735a9c5a601f6fded307",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1242,
+      "length_token": 436,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n...\nNhiém vu cua ban la tra loi cac cau hoi cua nguoi ding mot cach chinh xac va day du, dua tren cac thong tin ban co.\nKhi nguoi dung hoi vé san phám, gia ca, hoac cac chuong trinh khuyén mäi, ban PHAI Su Dung cong cu 'thong_tin_san_pham_va_khuyen_mai' de lay du liéu.\nLuon tra loi bang TIENG Viet.\nagent =reactagent.from_tools( tools=[query_engine_tool], Llm=settings.llm, Verbose=true, system_prompt=system_prompt_vi，# Them system prompt tieng Viet Print(\"da xay dung Agent Langchain thanh cong.\") Phantuong tac voi nguoi dung Print(\"\\n--san sang tra loi cau hoi cua ban!\n---\") Print(\"ban co the hoi vé thong tin san pham, gia ca, hoac cac chuong trinh khuyén mai.\") Print(\"g 'thoat' dé thoat.\") while True:\nquestion = Input(\"\\nban hoi:\") if question.lover() =='thoat':\nprint(\"cam on ban da su dung!\") break try:\nresponse = agent.chat(question) Print(f\"agent tra loi:(response}\") except Exception as e:\nprint(f\"c6 l6i xay ra:\n{e}.\nVui long thu lai hoac kiém tra lai cai dat ollama.\")\n```\nChạy tệp main.py bằng Terminal hoặc Command Prompt đã dùng ở trên (lưu ý truy cập đúng thư mục chứa tệp main.py và các tệp dữ liệu) và thử hỏi trợ lí ảo các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "9b6e40eb96a61866122ba49c22d1b7dc76638bb2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 948,
+      "length_token": 431,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8f68b567862e280beee6050094ca40ac2fca733b",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n...\nVui long thu lai hoac kiém tra lai cai dat ollama.\")\n```\nChạy tệp main.py bằng Terminal hoặc Command Prompt đã dùng ở trên (lưu ý truy cập đúng thư mục chứa tệp main.py và các tệp dữ liệu) và thử hỏi trợ lí ảo các câu hỏi sau:\n- -sữa tươi Vinamilk có đường giá bao nhiêu? (agent sẽ dùng Llamaindex Tool).\n- -cửa hàng có khuyến mãi gì không? (agent sẽ dùng Llamaindex Tool).\n- -hôm nay là thứ mấy? (agent sẽ tự trả lời mà không cần dùng Tool vì đây là kiến thức chung của LLM).\nHình 5.3. Hình ảnh câu hỏi của người dùng được nhập vào trợ lí ảo\nEm sẽ thấy ở đầu ra có phần cho biết Agent đã suy nghĩ và gọi công cụ như thế nào để tìm kiếm thông tin từ chỉ mục Llamaindex. Điều này minh hoạ rõ ràng sự kết hợp giữa khả năng điều phối của Langchain và khả năng truy xuất dữ liệu chuyên biệt của Llamaindex.\nHình 5.4. Hình ảnh kết quả Agent trả lời câu hỏi của người dùng"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9988fc5f8fa83eda0002d5da9f76ba62aa77f54b",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 805,
+      "length_token": 359,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Thực hành:\n\n## Luyện tập:\n1. Trong ví dụ ở phần thực hành, thành phần nào của Langchain giúp LLM quyết định khi nào cần sử dụng công cụ truy xuất thông tin từ Llamaindex?\n- A. Chains.\n- B. Memory.\n- C. Agents.\n- D. Output Parsers.\n2. Việc Llamaindex tổ chức dữ liệu sản phẩm thành một chỉ mục (index) có vai trò nào là quan trọng nhất trong quá trình RAG?\n- A. Giúp LLM ghi nhớ lịch sử hội thoại.\n- B. Giúp LLM ra quyết định các bước hành động tiếp theo.\n- C. Đảm bảo thông tin được truy xuất nhanh chóng và chính xác khi cần.\n- D. Định dạng lại đầu ra của LLM thành JSON.\n3. Hãy giải thích tại sao việc kết hợp Langchain và Llamaindex lại hiệu quả hơn so với việc chỉ sử dụng một trong hai cho một ứng dụng trợ lí ảo phức tạp như của An."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5d6aaa190182958cfa457c53ede2958dd36ac62b",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 542,
+      "length_token": 251,
+      "source_file": "ttnt\\Lop12\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson5/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 5\"]\n### Vận dụng:\nAn muốn nâng cấp để trợ lí ảo của mình có khả năng:\n- Tóm tắt một báo cáo doanh thu dài (tệp PDF) thành các gạch đầu dòng chính.\n- Khi khách hàng hỏi về một sản phẩm cụ thể, trợ lí không chỉ nói giá mà còn có thể so sánh giá đó với giá trung bình trên thị trường (bằng cách tìm kiếm trên mạng).\nTheo em, để thực hiện các tính năng này, Langchain và Llamaindex sẽ cùng nhau đóng vai trò như thế nào? Em hãy hình dung luồng xử lí và các thành phần chính được sử dụng."
+  }
+]

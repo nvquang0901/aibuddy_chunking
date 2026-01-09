@@ -1,0 +1,109 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ae03ae531ec374b2952fb50cadaf3f7d7628740f",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 645,
+      "length_token": 340,
+      "source_file": "ttnt\\Lop1\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/LT/lesson7/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n1000:\nBÀI 7. NÓI CHO MÁY HIỂU\n13:54\n\n\n\nSau bài học này, em sẽ:\n- Nhận ra được cần phải nói rõ ràng, ngắn gọn để máy hiểu và làm theo.\n- Nói được lệnh để máy thực hiện đúng yêu cầu.\n\n## Khởi động:\nSáng nay, Minh dậy sớm để tập thể dục. Minh nói với máy chạy bộ thông minh: 'máy ơi, cho mình bài tập giống hôm qua nhưng nhẹ hơn một chút!'.\nChiếc máy vẫn đứng yên. Minh băn khoăn tự hỏi: 'máy làm sao thế nhỉ?'.\nHình 1. Minh nói nhưng máy không hoạt động.\n\n## Câu hỏi:\n\n- Vì sao chiếc máy không hoạt động?\n- Nếu là Minh, em sẽ nói gì để máy hiểu và thực hiện đúng yêu cầu?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 1 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "01165ef20c97b544ef808c02e719376d95c4945f",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 805,
+      "length_token": 404,
+      "source_file": "ttnt\\Lop1\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/LT/lesson7/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Cách để máy hiểu yêu cầu\nMinh nói dài,\nMáy không hiểu.\nMinh ra lệnh,\nMáy làm ngay.\nHình 2. Máy thực hiện theo yêu cầu của Minh.\n\n## Câu hỏi:\n\n- a) b) Hình 3. Thu ra lệnh cho nồi cơm thông minh nấu cơm.\n- Trong hình 3 a), vì sao nồi cơm không nấu?\n- Trong hình 3 b), vì sao nồi cơm tự động nấu?\nHình 4. Giường thông minh thực hiện yêu cầu của Vũ.\n\n## Câu hỏi:\n\n- Bạn Vũ yêu cầu giường thông minh làm gì?\n- Giường thông minh đã làm gì khi nghe Vũ yêu cầu?\n- Vì sao giường thông minh làm được theo lệnh của Vũ?\nHình 5. Bạn Khoa hỏi điện thoại thông minh về thời tiết.\n\n## Câu hỏi:\n\n- Bạn Khoa hỏi điện thoại thông minh câu gì?\n- Điện thoại đã trả lời Khoa thế nào?\n- Điện thoại trả lời có đúng với câu hỏi của Khoa không? Vì sao?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 1 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0280e3d7325697bed737c4b1e8d99ae51153e708",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 913,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop1\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/LT/lesson7/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Chọn phương án đúng cho các câu hỏi dưới đây:\nCâu 1: Để máy tính tự động tắt, em cần nói câu lệnh gì?\n- A. Tắt máy đi!\n- B. Đóng lại nhé!\n- C. Máy ơi, sáng quá!\n- A. Hỏi một câu thật dài.\n- B. Hỏi rõ ràng, đơn giản.\n- C. Hỏi nhiều câu liên tục cùng một lúc.\nHình 7. Bạn Nam yêu cầu tắt máy tính.\nCâu 2: Để máy hiểu, em cần hỏi như thế nào?\nHình 9. Cách hỏi máy ngày mai là thứ mấy\n2. Trò chơi 'nói cho máy hiểu'.\nCách chơi:\nBước 1: Một bạn đặt câu hỏi về câu lệnh cho máy. Các bạn dưới lớp giơ tay phát biểu.\nBước 2: Bạn nào giơ tay và trả lời đúng sẽ được lên trước lớp đặt câu hỏi tiếp theo.\nHình 8. Hỏi đơn giản, rõ ràng để máy hiểu\nCâu 3: Muốn biết ngày mai là thứ mấy, em sẽ hỏi thế nào?\n- A. Ngày mai là ngày gì?\n- B. Ngày mai là thứ mấy?\n- C. Mai có phải là ngày đi học không?\nHình 10. Trò chơi 'nói cho máy hiểu'\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 1 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "37c16005823ff440ec7a91faeb194fa827fe4e24",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 334,
+      "length_token": 186,
+      "source_file": "ttnt\\Lop1\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nEm cần nói rõ ràng, ngắn gọn để máy hiểu và làm theo.\n2. Trò chơi 'hỏi sao cho đúng?'\nCách chơi:\nNgười chơi 1: Rút 1 thẻ hình, nhìn hình và đặt câu hỏi.\nNgười chơi 2: Trả lời nếu câu hỏi phù hợp, còn không, nói \"lệnh sai\".\nHình 6. Trò chơi 'hỏi sao cho đúng?'\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 1 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a53d4b81e7a79af6b433f3aceb5cf1785d756ab0",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 147,
+      "length_token": 78,
+      "source_file": "ttnt\\Lop1\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/LT/lesson7/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nỞ nhà, em có một chiếc máy biết nghe và trả lời. Em sẽ hỏi máy điều gì?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 1 Bài 7\"]"
+  }
+]

@@ -1,0 +1,110 @@
+Mother
+BÀI 7. LẬP TRÌNH AI CHUYỂN VĂN BẢN THÀNH GIỌNG NÓI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Trình bày được ý tưởng lập trình AI cho sản phẩm của mình.
+- Sử dụng được phần mở rộng chuyển văn bản thành giọng nói.
+
+## Heading: Khởi động
+
+Nam thích học tiếng Anh và đam mê công nghệ. Một lần, nghe phát âm từ vựng trên một phần mềm máy tính, Nam nghĩ ra ý tưởng: 'mình sẽ tự làm một phần mềm AI để luyện nghe - nói tiếng Anh!'.
+Nam dùng ngôn ngữ lập trình trực quan Scratch , kết hợp với phần mở rộng chuyển văn bản thành giọng nói ( Text to Speech ) để tạo ra một phần mềm luyện nghe nói tiếng Anh cho riêng mình. Chỉ cần nhập vào máy một câu hay một từ tiếng Anh bất kì, lập tức máy sẽ chuyển thành giọng nói tiếng Anh chuẩn, đúng ngữ điệu. Nhờ phần mềm đó, Nam nâng cao được kĩ năng nghe - nói tiếng Anh.
+Hình 1. Nam tự làm phần mềm luyện nghe - nói tiếng Anh.
+
+## Heading: Câu hỏi
+
+Nếu tự tạo ra một phần mềm AI để luyện nghe - nói tiếng Anh, em  muốn  nó  hoạt  động  như thế nào?
+
+## Heading: Khám phá
+
+1. Trình bày ý tưởng lập trình AI cho sản phẩm
+Em cũng có thể tạo ra một phần mềm AI luyện nghe - nói tiếng Anh cho riêng mình bằng cách sử dụng ngôn ngữ lập trình trực quan Scratch , kết hợp với phần mở rộng Text to Speech . Text to Speech là phần mở rộng chuyển văn bản thành giọng nói. Khi nhập văn bản vào, nhân vật trong máy sẽ đọc nội dung văn bản đó bằng âm thanh thật.
+Trước tiên, em cần nêu ý tưởng về phần mềm mà em muốn tạo. Việc này sẽ giúp em biết mình đang định làm gì, phần mềm đó dùng để làm gì và cần những gì để làm được. Nhờ vậy, em sẽ lập trình đúng hướng và hiệu quả hơn.
+Các bước trình bày ý tưởng lập trình AI cho sản phẩm:
+Bước 1: Trả lời các câu hỏi để làm rõ ý tưởng
+-  Phần mềm của em dùng để làm gì?
+-  Phần mềm sẽ hoạt động như thế nào?
+-  Em sẽ lập trình bằng công cụ nào?
+-  Ai sẽ sử dụng phần mềm này?
+-  Phần mềm có điểm gì thú vị?
+Ví dụ, trước khi thực hiện tạo phần mềm, Nam đã trả lời các câu hỏi để làm rõ ý tưởng như sau:
+| Câu hỏi                            | Gợi ý câu trả lời                                                                               |
+|------------------------------------|-------------------------------------------------------------------------------------------------|
+| Phần mềm của em dùng để làm gì?    | Để luyện nghe - nói tiếng Anh.                                                                  |
+| Phần mềm sẽ hoạt động như thế nào? | Khi người dùng nhập văn bản tiếng Anh, nhân vật trong máy sẽ chuyển văn bản đó thành giọng nói. |
+| Emsẽ lập trình bằng công cụ nào?   | Scratch và phần mở rộng Text to Speech .                                                        |
+| Ai sẽ sử dụng phần mềm này?        | Học sinh tiểu học muốn luyện nghe - nói tiếng Anh.                                              |
+| Phần mềm có điểm gì thú vị?        | Nhân vật đọc to nội dung tiếng Anh, giúp người dùng luyện nghe - nói.                           |
+Hoặc có thể trả lời các câu hỏi dưới dạng sơ đồ:
+Hình 2. Trả lời các câu hỏi để làm rõ ý tưởng.
+Bước 2: Trình bày ý tưởng
+Sau khi trả lời các câu hỏi ở bước 1, em cần trình bày được ý tưởng của mình một cách rõ ràng, bằng cách nói, viết hoặc bằng sơ đồ đơn giản.
+Ví dụ, sau khi trả lời các câu hỏi, bạn Nam đã trình bày ý tưởng của mình: 'khi người dùng nhập vào máy một câu tiếng Anh bất kì, phần mềm lập trình trực quan Scratch kết hợp cùng phần mở rộng Text to Speech sẽ chuyển văn bản thành giọng nói tiếng Anh chuẩn. Máy sẽ phát âm câu tiếng Anh đó rõ ràng, đúng ngữ điệu, giúp người dùng nghe và luyện phát âm theo, từ đó nâng cao kĩ năng nghe - nói tiếng Anh'.
+Hoặc ý tưởng đó cũng có thể được trình bày dưới dạng sơ đồ:
+Hình 3. Trình bày ý tưởng bằng sơ đồ đơn giản.
+
+## Heading: Ghi nhớ
+
+-  Trước  khi  lập  trình  phần  mềm AI,  em  cần  có  ý tưởng rõ ràng.
+- Trả lời các câu hỏi để làm rõ ý tưởng và trình bày ý tưởng bằng lời.
+2. Thực hành: Tạo chương trình luyện nghe - nói tiếng Anh sử dụng phần mở rộng Text to Speech
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Sử dụng phần mở rộng Text to Speech trong Scratch Hướng dẫn:
+Bước 1: Khởi động phần mềm Scratch hoặc  truy  cập  vào  đường  link  https:// scratch.mit.edu. Nháy chuột vào nút Tạo (create) để bắt đầu dự án.
+Bước 2: Thêm phần mở rộng Text to Speech
+-  Ở góc dưới bên trái màn hình, nháy chuột vào biểu tượng
+-  Chọn Text to Speech trong danh sách phần mở rộng.
+Hình 4. Chọn Text to Speech
+Bước 2: Kiểm tra nhóm lệnh
+được thêm vào
+-  Nháy chuột vào nhóm lệnh để thấy các lệnh
+Hình 5. Các lệnh trong khối lệnh mở rộng Text to Speech.
+menu bên tay trái
+
+## Heading: Thực hành
+
+Nhiệm vụ 2: Tạo chương trình luyện nghe - nói tiếng Anh
+Hướng dẫn:
+Bước 1: Khởi động Scratch và tạo nhân vật. Xoá nhân vật mèo và chọn nhân vật em yêu thích (ví dụ: nhân vật rô-bốt).
+Bước 2: Viết lệnh cho nhân vật rô-bốt.
+-  Chọn lệnh để bắt đầu và cho rô-bốt chào khi bắt đầu chương trình. Khibamvao
+-  Dùng lệnh liên tục để lặp lại việc nhập nội dung tiếng Anh cho rô-bốt đọc.
+Hình 6. Các lệnh trong phần mềm luyện nghe - nói tiếng Anh.
+Bước 3: Chạy thử chương trình
+-  Nháy chuột vào nút lệnh để bắt đầu.
+-  Nhập nội dung câu tiếng Anh và nháy chuột vào dấu tích ở góc phải (hình 7) hoặc nhấn phím Enter.
+-  Nghe câu tiếng Anh mà rô-bốt đọc để luyện tập.
+Lưu ý: Bật loa của máy tính để nghe được âm thanh.
+Hình 7. Phần nhập nội dung
+Bước 4: Lưu chương trình
+Ở thanh menu phía trên cùng của trang, em đặt tên cho dự án là Chương trình phát âm . Sau đó, chọn mục File (tập tin) để lưu lại chương trình của mình (xem Hình 8).
+Hình 8. Đặt tên dự án
+Trong mục File chọn Save now (lưu ngay) để  lưu  dự  án  online  hoặc  chọn Save  to your  computer (lưu về máy tính) để lưu dự án về máy tính (hình 9).
+
+## Heading: Luyện tập
+
+1. Việc trình bày ý tưởng trước khi lập trình sản phẩm có tác dụng gì?
+- A. Giúp em biết phần mềm hoạt động như thế nào.
+- B. Để phần mềm tự tạo ra ý tưởng.
+- C. Để phần mềm tự chạy mà không cần lập trình.
+- D. Giúp em xác định mục tiêu và các yêu cầu của sản phẩm.
+2. Trong phần mềm Scratch , phần mở rộng nào giúp nhân vật có thể nói được?
+- A. Video Sensing
+- B. Pen
+- C. Text to Speech
+- D. Music
+Hình 9. Lưu dự án
+3. Ghép các lệnh với ý nghĩa sao cho phù hợp.
+| Ý nghĩa                              |
+|--------------------------------------|
+| Chọn giọng nói cho nhân vật          |
+| Chọn ngôn ngữ mà nhân vật sẽ sử dụng |
+| Nhân vật nói nội dung được nhập vào  |
+
+## Heading: Vận dụng
+
+Em hãy trình bày ý tưởng thiết kế một phần mềm đơn giản bằng cách sử dụng phần mở rộng Text to Speech trong Scratch . Trong phần mềm này, nhân vật sẽ kể một câu chuyện ngắn bằng giọng nói, dựa trên nội dung văn bản mà em nhập vào.

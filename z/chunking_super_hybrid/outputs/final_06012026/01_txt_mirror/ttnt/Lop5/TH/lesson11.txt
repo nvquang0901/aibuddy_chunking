@@ -1,0 +1,154 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Trình bày được trò chơi hoặc mô hình AI.
+- Chỉ ra được lợi ích của AI trong dự án đối với con người.
+- Trình bày sản phẩm sử dụng mô hình AI là giới thiệu quá trình tạo ra sản phẩm, mô tả cách AI hoạt động trong sản phẩm và nêu được lợi ích của sản phẩm.
+- AI giúp các sản phẩm hoạt động thông minh hơn, tiện lợi hơn và giúp con người học tập, làm việc hiệu quả hơn.
+1. Khi trình bày sản phẩm của mình trước lớp, em cần lưu ý điều gì?
+- A. Nói thật nhanh để kết thúc sớm.
+- B. Dùng nhiều từ ngữ khó để gây ấn tượng.
+- C. Nói to, rõ ràng, mạch lạc, dễ hiểu, nhìn thẳng vào người nghe.
+- D. Nói nhỏ vừa đủ nghe, không cần nhìn người nghe.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+2. Trước khi giới thiệu sản phẩm trước lớp, Hùng đứng trước gương và tập nói nhiều lần. Việc làm của Hùng giúp ích gì?
+- A. Giúp Hùng tự tin hơn khi trình bày trước lớp.
+- B. Giúp nội dung bài thuyết trình của Hùng hay hơn.
+- C. Giúp sản phẩm của Hùng hoạt động tốt hơn.
+- D. Không giúp được gì, chỉ làm tốn thời gian.
+3. Trước buổi trình bày, nhóm của Mai cho sản phẩm chạy thử để kiểm tra. Điều này giúp ích gì cho nhóm của Mai?
+- A. Đảm bảo sản phẩm hoạt động tốt trước khi trình bày.
+- B. Giúp cho máy chạy tốt hơn khi trình bày.
+- C. Không giúp ích gì vì sản phẩm chắc chắn sẽ hoạt động.
+- D. Giúp nhóm Mai có thêm thời gian tạo chương trình.
+4. Điều nào sau đây giúp bài trình bày sản phẩm hấp dẫn hơn?
+- A. Sử dụng hình vẽ hoặc sơ đồ minh hoạ rõ ràng.
+- B. Viết thật nhiều chữ trên bảng.
+- C. Nhiều người lên trình bày.
+- D. Trình bày dài dòng.
+16. Trong phần luyện tập trình bày, Lan nói quá nhỏ và không nhìn vào người nghe.
+Theo em, Lan nên làm gì để lúc trình bày được tốt hơn?
+- A. Chỉ cần luyện tập nói to.
+- B. Luyện tập nói to, rõ ràng và nhìn vào người nghe.
+- C. Nhờ bạn khác trong nhóm trình bày giúp.
+- D. Đọc thật nhanh cho xong.
+6. Trong khi thuyết trình, nếu em quên mất một phần, em nên làm gì?
+- A. Ngừng lại và xin phép trình bày lại từ đầu.
+- B. Hỏi bạn đứng gần mình.
+- C. Bình tĩnh nhớ lại và tiếp tục nói.
+- D. Bỏ qua luôn phần đó.
+7. Khi trình diễn sản phẩm AI, em nên làm gì để người nghe hiểu rõ cách hoạt động của sản phẩm?
+- A. Chỉ nói mà không cho ai xem hoạt động của sản phẩm.
+- B. Cho mọi người xem sản phẩm hoạt động và giải thích từng bước.
+- C. Đưa sản phẩm cho bạn khác trình bày.
+- D. Che sản phẩm lại để giữ bí mật.
+15. 5.
+8. Trong nhóm trình bày sản phẩm, em cần phân công nhiệm vụ như thế nào?
+- A. Phân công một bạn làm tất cả mọi việc.
+- B. Các bạn đều làm công việc giống nhau.
+- C. Mỗi bạn được phân công một việc cụ thể và phù hợp.
+- D. Không cần phân công, để mọi người tự nhận.
+9. Khi có bạn trong lớp hỏi em: 'sản phẩm của bạn làm được gì?', em nên trả lời như thế nào?
+- A. Trả lời rõ ràng, dễ hiểu về chức năng của sản phẩm.
+- B. Chỉ nói cho bạn tên gọi của sản phẩm.
+- C. Không trả lời vì không liên quan.
+- D. Nói chung chung: 'nó giúp được nhiều việc cho con người'.
+10. Sau khi em hoàn thành bài trình bày, có bạn góp ý rằng phần giới thiệu còn thiếu ví dụ minh hoạ. Em nên phản hồi thế nào ?
+- A. Buồn và không nói gì.
+- B. Cho rằng bài của mình đã tốt, không cần sửa chữa.
+- C. Cảm ơn bạn đã góp ý và sửa lại bài cho tốt hơn.
+- D. Nói với bạn điều đó là không cần thiết.
+11. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+12. Chọn các từ ngữ: thông minh, trình bày, học tập để điền vào chỗ trống phù hợp.
+- a) Em cần \_\_\_\_\_\_\_\_(1)\_\_\_\_\_\_\_ sản phẩm bằng cách giới thiệu cách tạo ra và cách AI hoạt động.
+- b) AI giúp các sản phẩm hoạt động \_\_\_\_\_\_\_(2)\_\_\_\_\_\_\_  hơn và dễ sử dụng hơn.
+- c) AI còn có thể hỗ trợ con người trong việc \_\_\_\_\_\_\_(3)\_\_\_\_\_\_\_  như làm bài tập hay tra cứu thông tin.
+| Phát biểu                                                                                                       | Đúng   | Sai   |
+|-----------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Khi trình bày về sản phẩm, em chỉ cần nói tên sản phẩm, không cần giải thích sản phẩm hoạt động như thế nào. |        |       |
+| b) Cần nêu được lợi ích của sản phẩmtrong bài trình bày sản phẩm.                                               |        |       |
+| c) Khi trình bày về sản phẩm, em có thể cho người khác thử thực hiện sản phẩm để họ hiểu rõ hơn.                |        |       |
+| d) Khi trình bày về sản phẩm, em chỉ cần cho mọi người xem sản phẩm mà không cần giới thiệu.                    |        |       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Chuẩn bị cho việc trình bày trò chơi hoặc mô hình AI Hướng dẫn:
+Em đã biết cách chia sẻ với người nghe về quá trình nhóm mình đã tạo ra sản phẩm, mô tả hoạt động của sản phẩm và nêu được lợi ích của sản phẩm trong cuộc sống. Để chuẩn bị tốt cho phần trình bày, em thực hiện theo 4 bước:
+Bước 1: Chuẩn bị nội dung.
+Để chuẩn bị các nội dung trình bày, các em hãy trả lời các câu hỏi trong các bảng thông tin sau. Việc trả lời câu hỏi trong bảng thông tin giúp các em sắp xếp ý tưởng rõ ràng cho nội dung cần trình bày.
+Bảng 1. Bảng thông tin giới thiệu sản phẩm:
+| Câu hỏi gợi ý                     | Câu trả lời của em   |
+|-----------------------------------|----------------------|
+| Tên sản phẩm là gì?               | ?                    |
+| Sản phẩm dùng để làm gì?          | ?                    |
+| Sản phẩm giúp con người việc gì ? | ?                    |
+Bảng 2. Bảng thông tin về cách thu thập dữ liệu, sắp xếp dữ liệu:
+| Câu hỏi gợi ý                                                                          | Câu trả lời của em   |
+|----------------------------------------------------------------------------------------|----------------------|
+| Em đã sử dụng những loại dữ liệu nào? (có thể chọn nhiều loại: hình ảnh, âm thanh,...) | ?                    |
+| Dữ liệu được chia thành mấy nhóm?                                                      | ?                    |
+| Tên các nhóm dữ liệu là gì ?                                                           | ?                    |
+Bảng 3. Bảng mô tả cách dạy máy học:
+| Câu hỏi gợi ý                                                      | Câu trả lời của em   |
+|--------------------------------------------------------------------|----------------------|
+| Em đã dùng phần mềm nào để dạy máy? (ví dụ Teachable Machine ,..)  | ?                    |
+| Máy học từ dữ liệu như thế nào? (từ hình ảnh vẽ tay, ảnh chụp, …). | ?                    |
+Bảng 4. Bảng mô tả hoạt động của sản phẩm (có thể sử dụng sơ đồ hoặc hình vẽ để mô tả):
+| Câu hỏi gợi ý                                      | Câu trả lời của em   |
+|----------------------------------------------------|----------------------|
+| AI trong sản phẩm giúp làm việc gì?                | ?                    |
+| Khi người dùng thao tác, máy phản hồi như thế nào? | ?                    |
+Bảng 5. Bảng mô tả lợi ích của AI trong sản phẩm:
+Bước 2: Phân công nhiệm vụ.
+| Câu hỏi                                                                 | Câu trả lời của em                                                         |
+|-------------------------------------------------------------------------|----------------------------------------------------------------------------|
+| 1. Sản phẩm dùng để làm gì?                                             | Ví dụ: giúp phân loại đồ ăn, nhận dạng biển báo, luyện tập học tập,...     |
+| 2. AI trong trò chơi/mô hình giúp thực hiện nhiệm vụ gì?                | Ví dụ: nhận dạng hình ảnh, phân loại đồ vật, phản hồi bằng âm thanh,...    |
+| 3. Sản phẩm có giúp ích gì cho việc học hoặc sinh hoạt hằng ngày không? | Ví dụ: làm bài học sinh động hơn, dễ ghi nhớ, hỗ trợ học tập nhanh hơn,... |
+Bước 3: Luyện tập trình bày.
+| Nhiệm vụ                          | Người thực hiện   |
+|-----------------------------------|-------------------|
+| Chuẩn bị nội dung bài trình bày   | ?                 |
+| Trình bày / trình diễn sản phẩm   | ?                 |
+| Trả lời câu hỏi từ bạn và thầy cô | ?                 |
+Cả nhóm nên cùng nhau luyện tập trình bày nhiều lần để thêm tự tin khi đứng trước lớp. Em luyện tập và kiểm tra lại:
+-  Cả nhóm đã luyện tập mấy lần?
+-  Em đã luyện nói phần của mình mấy lần ?
+-  Em đã tự tin khi trình bày trước lớp chưa?
+Nhiệm vụ 2: Thực hành trình bày trước lớp
+Bước 1: Trình bày trước lớp.
+-  Em chọn trình bày sản phẩm bằng cách nào ?
+-  Mở sản phẩm trên máy tính: Nếu sản phẩm được làm bằng phần mềm (ví dụ: phần mềm lập trình trực quan, Teachable Machine ), em mở chương trình và thao tác trực tiếp để người xem thấy rõ cách hoạt động.
+-  Trình chiếu bản trình bày: Nếu có bản trình chiếu (slide), em dùng để minh hoạ các phần: giới thiệu, mục đích, cách hoạt động...
+-  Kết hợp cả hai: Vừa trình chiếu, vừa thao tác sản phẩm.
+-    Trình bày dự án trước lớp với các phần nội dung đã chuẩn bị.
+-  Lắng nghe góp ý và ghi lại theo bảng mẫu sau:
+Bước 3: Trả lời các ý kiến đóng góp.
+| Người góp ý   | Nội dung góp ý   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   | Câu trả lời dự kiến   |
+|---------------|------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+Sau khi trình bày và lắng nghe các ý kiến đóng góp, em trả lời các câu hỏi và điều chỉnh chương trình cho tốt hơn.
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên -tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH
+Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: LẠI THỊ MAI HƯƠNG - LÊ HOÀI THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LẠI THỊ MAI HƯƠNG - LÊ HOÀI THU
+Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+THỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 5
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...

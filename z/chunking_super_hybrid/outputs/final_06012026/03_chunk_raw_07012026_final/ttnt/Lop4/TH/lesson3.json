@@ -1,0 +1,212 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "54b1a7ae27b4316b9631f29d5b961f612809a652",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 344,
+      "length_token": 162,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được những việc cụ thể mà công cụ AI đã giúp em trong quá trình học tập.\n- Sử dụng được các chức năng cơ bản của một ứng dụng AI dịch thuật (như Google Dịch ) để hỗ trợ việc học ngoại ngữ.\ntóm Tắt Kiến Thức\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3076b63718c6ce309698ae45b1a17086e870de99",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 586,
+      "length_token": 279,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\n- AI giúp em học tập tốt hơn mỗi ngày.\n- Ứng dụng Google Dịch (google Translate) do trí tuệ nhân tạo (AI) điều khiển, có thể dịch hàng trăm ngôn ngữ khác nhau.\n1. Khi gặp một từ tiếng Anh mới, em dùng một ứng dụng AI để tra từ. Công dụng quan trọng nhất của ứng dụng trong trường hợp này là gì?\n- A. Giúp em kiểm tra lỗi chính tả của từ đó.\n- B. Giúp em hiểu được nghĩa và cách phát âm đúng của từ đó.\n- C. Giúp em tìm các bài hát có chứa từ đó.\n- D. Giúp em tạo ra các câu đố vui liên quan đến từ đó.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "897251d6a042270591242d50c2a9b828908a5370",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 905,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4b2b8bc2f6934f10ac67985fd00efde7813f0b82",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Bạn An đang làm bài tập làm văn về chủ đề 'mùa hè của em'. để bài văn sinh động hơn, An đã dùng một công cụ AI. Theo em, trường hợp nào dưới đây cho thấy AI đã hỗ trợ học tập một cách hiệu quả nhất?\n- A. AI giúp tìm kiếm hình ảnh một bãi biển để An quan sát và miêu tả.\n- B. AI giúp định dạng lại trang văn bản với cỡ chữ to và đẹp hơn.\n- C. AI giúp kiểm tra và gợi ý sửa các lỗi chính tả, lỗi diễn đạt trong bài văn của An.\n- D. AI giúp mở một bản nhạc không lời để An có thêm cảm hứng viết bài.\n3. Một bạn học sinh đang chuẩn bị cho một bài thuyết trình về chủ đề 'các loài động vật sống dưới biển'. Những công việc nào dưới đây bạn ấy có thể nhờ một trợ lí AI giúp đỡ?\n- A. Tìm kiếm và tóm tắt thông tin về đặc điểm của cá heo.\n- B. Tạo ra những hình ảnh minh hoạ độc đáo về san hô và các loài cá đầy màu sắc.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "db045b02861c67871986b82e6c3741677e4ba5c7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1121,
+      "length_token": 520,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4b2b8bc2f6934f10ac67985fd00efde7813f0b82",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. Tạo ra những hình ảnh minh hoạ độc đáo về san hô và các loài cá đầy màu sắc.\n- C. Sắp xếp các ý chính thành một dàn bài hợp lí cho bài nói.\n- D. đi đến thư viện và mượn sách về đại dương giúp bạn ấy.\n4. AI có thể đóng vai trò như một gia sư bằng những cách nào?\n- A. Chấm điểm bài kiểm tra trắc nghiệm của em và chỉ ra ngay những câu em làm chưa đúng.\n- B. Ngồi học bên cạnh và cầm tay chỉ cho em cách viết từng chữ.\n- C. Lắng nghe em đọc một đoạn văn bằng tiếng Anh và chấm điểm phát âm.\n- D. Dựa vào những câu em hay làm sai, AI sẽ tạo thêm các bài tập tương tự để em luyện tập.\n5. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------|--------|-------|\n| a) Em có thể nhờ AI làm hết bài tập về nhà cho mình. | | |\n| b) AI có thể giúp em luyện phát âm ngoại ngữ chuẩn hơn. | | |\n- c) Một chiếc máy tính bỏ túi thông thường là một thiết bị có AI.\n- d) AI có thể gợi ý những ý tưởng mới để bài văn của em trở nên hay và sáng tạo hơn.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e360308d5742c81a340fcccd053d61dc6935f3c4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 947,
+      "length_token": 464,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4b2b8bc2f6934f10ac67985fd00efde7813f0b82",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- d) AI có thể gợi ý những ý tưởng mới để bài văn của em trở nên hay và sáng tạo hơn.\n6. Ghép mỗi khó khăn gặp phải trong học tập với công cụ AI có thể giúp đỡ tương ứng.\nKhó khăn gặp phải\n1. Em không biết từ 'bông hoa' trong tiếng Anh là gì.\n2. Em viết một câu văn nhưng không chắc có đúng ngữ pháp không.\n3. Em cần một bức tranh về con khủng long cho bài thuyết trình.\n4. Em có nhiều ý tưởng cho bài văn nhưng không biết sắp xếp chúng như thế nào.\nAI trợ giúp\n- a) AI kiểm tra lỗi chính tả.\n- b) AI tạo hình ảnh.\n- c) AI dịch thuật.\n- d) AI lập dàn ý.\n7. Tuần sau, bạn An phải thuyết trình trước lớp về chủ đề 'gia đình của em' bằng tiếng Anh. An đã viết xong bài nhưng rất lo lắng về việc mình sẽ phát âm sai và nói không được trôi chảy.\nNếu em có một ứng dụng AI học ngoại ngữ, em sẽ dùng những tính năng thông minh nào của nó để giúp bạn An tự tin hơn?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9e14d9b2e4ec396c0f5935d3f2488c2fed7ae113",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 814,
+      "length_token": 448,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2e844b9ee5c64a7cf8f861b4a8ff12daaebbec2c",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Lên ý tưởng cùng trợ lí AI sáng tạo\nAI có thể giúp chúng ta tìm kiếm và sắp xếp ý tưởng. hãy tưởng tượng em được giao bài tập làm văn về một chủ đề trong cuộc sống. Em hãy dùng một trợ lí ảo (như Google Gemini, Chat GPT) để tìm ý tưởng.\nHướng dẫn:\nBước 1: Xác định chủ đề và yêu cầu.\nVí dụ:\n- Chủ đề: Bảo vệ môi trường.\n- Yêu cầu: Tìm 3 việc làm cụ thể mà học sinh có thể làm để bảo vệ môi trường.\nBước 2: đặt câu lệnh cho AI.\n- Mở một trợ lí ảo mà em biết.\n- Gõ một câu lệnh thật rõ ràng.\nHình 1. Ứng dụng Gemini 2.5 Flash\nVí dụ: hãy gợi ý cho học sinh lớp Bốn 3 việc làm đơn giản để bảo vệ môi trường.\nHình 2. Sử dụng ứng dụng Gemini 2.5 Flash để tìm gợi ý về cách bảo vệ môi trường\nBước 3: Ghi lại và đánh giá ý tưởng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ae16f5c0af9ab6ec176d6b082d857117005a5ead",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 906,
+      "length_token": 461,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2e844b9ee5c64a7cf8f861b4a8ff12daaebbec2c",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nBước 3: Ghi lại và đánh giá ý tưởng.\n- đọc các gợi ý mà AI đưa ra. Nếu chưa hài lòng, em yêu cầu AI tiếp tục đưa ra các ý tưởng khác.\n- Chọn 3 ý tưởng mà em thấy hay và dễ thực hiện nhất rồi viết lại vào vở.\n- ý tưởng 1: \\_\\_\\_\n- ý tưởng 2: \\_\\_\\_\n- ý tưởng 3: \\_\\_\\_\nBước 4: Chia sẻ.\nSau khi hoàn thành nhiệm vụ, em hãy chia sẻ với với thầy cô và bạn bè: Em thấy AI đã giúp ích cho việc học của mình như thế nào?\nNhiệm vụ 2: Trải nghiệm cùng trợ lí dịch thuật Google\nNhiệm vụ này sẽ giúp các em trải nghiệm các tính năng của Google Dịch . Qua đó, em sẽ hiểu rõ hơn cách một ứng dụng AI có thể trở thành trợ lí học tiếng Anh cho mình.\nHướng dẫn:\nBước 1: Khám phá từ mới.\n- Mở trình duyệt web và truy cập vào trang translate.google.com.\n- ở ô bên trái, hãy gõ một từ mà em cần dịch (ví dụ: máy tính, quyển sách, bạn bè,…).\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "eb3f9c61b10f5b9ea7f130e6749a2aaf5e935608",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 996,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2e844b9ee5c64a7cf8f861b4a8ff12daaebbec2c",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\n- ở ô bên trái, hãy gõ một từ mà em cần dịch (ví dụ: máy tính, quyển sách, bạn bè,…).\nHình 3. Trang web Google Dịch\nHình 4. Giao diện để nhập từ cần dịch\n- Quan sát ô bên phải xem AI đã dịch từ đó sang ngôn ngữ em cần như thế nào.\n- Bấm vào biểu tượng chiếc loa ( ) ở ô bên phải để nghe cách AI phát âm từ đó.\nHình 5. Giao diện cho biết từ mà AI đã dịch\nHình 6. Biểu tượng chiếc loa để nghe phát âm\n- Ghi lại kết quả em tìm được theo mẫu bảng dưới đây:\n| Từ em gõ | Từ AI dịch |\n|------------|--------------|\n| quyển sách | book |\n| ? | ? |\nBước 2: Thử thách dịch câu.\n- Nhấn vào nút mũi tên hai chiều ( ) để đổi ngôn ngữ hoặc tự lựa chọn ngôn ngữ mình cần dịch sang.\n- ở ô bên trái, em hãy gõ câu đơn giản (ví dụ: My name is An. I love my family).\n- ở ô bên phải, quan sát kết quả AI đã dịch.\n- Ghi lại kết quả của em theo mẫu:\nHình 7. Lựa chọn ngôn ngữ\nBước 3: Suy ngẫm và chia sẻ.\n| Câu em gõ | Câu AI dịch |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "838f6d806f33399ea2076648a7409970c70d1493",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 512,
+      "length_token": 215,
+      "source_file": "ttnt\\Lop4\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2e844b9ee5c64a7cf8f861b4a8ff12daaebbec2c",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\n| Câu em gõ | Câu AI dịch |\n|----------------------------------|--------------------------------------|\n| My name is An. I love my family. | Tên tôi là An. Tôi yêu gia đình tôi. |\n| ? | ? |\nSau khi đã trải nghiệm, em hãy trả lời các câu hỏi sau:\n- -google Dịch đã giúp em làm được những gì trong việc học ngoại ngữ?\n- Trong các tính năng của Google Dịch (ví dụ: tra từ, dịch nghĩa, phát âm,..), em thích nhất tính năng nào? Vì sao?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 3\"]"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6d0f0e8048cc8043009a9dd49dbd7f726b46c7bf",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 362,
+      "length_token": 178,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Mục tiêu:\nBài 6. máy Quyết Định có Giống Em Không?\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Quan sát được máy đưa ra quyết định dựa trên đặc điểm của đồ vật.\n- Đưa ra quyết định của chính mình, rồi so sánh với quyết định của máy.\n- Hiểu rằng máy cần dữ liệu rõ ràng để ra quyết định đúng."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dbcf017ad8c75495a2a3baf74dd29b15f03ec4f8",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 640,
+      "length_token": 311,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Máy đưa ra quyết định dựa trên các đặc điểm của đồ vật.\n- Máy dựa vào dữ liệu được học để đưa ra quyết định. Máy có thể quyết định sai với những dữ liệu chưa được học.\n- Con người có thể quyết định đúng ngay cả với những dữ liệu mới.\n1. Dựa vào những đặc điểm dưới đây, em hãy viết đúng tên của từng phương tiện tương ứng vào vở.\n- a) Phương tiện này chạy trên đường, có nhiều bánh xe, chở được khoảng 40 học sinh.\n- b) Phương tiện này có màu đỏ, có còi hú và đèn nháy khi chạy trên đường, dùng để dập lửa và cứu người khi xảy ra cháy."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "798263a711d32f3d463bbf9e980a6f8bea3633e9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1317,
+      "length_token": 646,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Câu hỏi và bài tập:\n- c) Phương tiện này có thể đi trên mặt nước, chở cả người và xe máy qua sông.\n- d) Phương tiện này có 2 bánh, di chuyển bằng cách đạp chân, thường dùng để đi học gần nhà.\n- e) Phương tiện này có thể chở được 1 - 2 người, nhỏ gọn, chạy bằng động cơ.\n- g) Phương tiện này có cánh, bay trên không trung, di chuyển rất nhanh, thường dùng để đi xa, chỉ hoạt động tại sân bay.\n- h) Phương tiện này chạy trên đường ray, chở được rất nhiều người, thường dùng để đi xa.\n- i) Phương tiện này thường dùng trong các chuyến tham quan đông người, có cửa lớn, ghế ngồi cao.\n2. Quan sát hai đồ chơi trong bức tranh dưới đây và thực hiện các yêu cầu sau:\nHình 1. Ô tô đồ chơi\nHình 2. Máy bay đồ chơi\n- a) Viết vào vở 3 đặc điểm giúp em phân biệt ô tô đồ chơi và máy bay đồ chơi trong hai bức tranh trên.\n- b) Theo em, đặc điểm nào giúp máy tính phân biệt được ô tô đồ chơi và máy bay đồ chơi? Vì sao?\n- c) Nếu đồ chơi vừa có bánh xe vừa có cánh, em nghĩ nó là loại gì?\n3. Quan sát kết quả nhận dạng của máy ở Hình 3 và trả lời câu hỏi:\n- Máy dựa vào đặc điểm nào của đồ chơi mới để nhận dạng và cho ra kết quả ở Hình 3a?\n- Máy dựa vào đặc điểm nào của đồ chơi mới để nhận dạng và cho ra kết quả ở Hình 3b?\nHình 3. Kết quả máy nhận dạng đồ chơi mới"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "97f15ff4fb0069e1348242b54ece0d6cdc1378e4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 947,
+      "length_token": 469,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Thực hành:\nNhiệm vụ 1: Thực hiện các bước quan sát - lựa chọn - so sánh để nhận dạng đồ vật mới, so sánh kết quả với máy\nHướng dẫn: Em sử dụng một phần mềm AI để nhận dạng đồ vật (trong bài học sử dụng mô hình nhận dạng ô tô đồ chơi và máy bay đồ chơi đã được học trong bài lí thuyết).\nBước 1: Quan sát dữ liệu học của máy.\nQuan sát lại bộ dữ liệu của Hình 3 (trang 43 - sách Trí tuệ nhân tạo Lớp 3) , gồm những hình ảnh ô tô đồ chơi và máy bay đồ chơi mà máy đã được học.\nHình 4. Bộ dữ liệu máy bay và ô tô đồ chơi dùng để dạy máy học\nBước 2: Chọn một đồ chơi khác hình máy đã được học.\n- Em chọn một đồ chơi khác mà máy chưa được học (ví dụ: Hình 5).\n- Em đoán xem đây là đồ chơi gì.\nHình 5. Hình ảnh đồ chơi mới\nBước 3: Sử dụng hình khác cho máy dự đoán.\n- Em vào mô hình Phân loại đồ chơi theo link:\nHttps://teachablemachine.withgoogle.com/models/g-9dewio5/\nhoặc quét mã QR\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f3a78208bad3462f19d6eee90975fca22ab7f21e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1007,
+      "length_token": 471,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Thực hành:\n...\nHttps://teachablemachine.withgoogle.com/models/g-9dewio5/ hoặc quét mã QR\n- Đưa đồ chơi em vừa chọn lên trước webcam cho máy nhận dạng và phân loại (hình 6).\n- Quan sát kết quả máy nhận dạng.\nHình 6. Kết quả máy nhận dạng đồ chơi mới\nMáy nhận dạng đồ chơi mới là máy bay đồ chơi với tỉ lệ là 65%.\nBước 4: So sánh kết quả.\nSo sánh kết quả lựa chọn giữa em và máy, sau đó, viết vào vở theo mẫu ở Bảng 1. Gợi ý:\n- Kết quả nhận dạng của máy và em giống nhau hay khác nhau?\n- Vì sao máy nhận dạng nhầm?\nBảng 1. Bảng so sánh kết quả lựa chọn của em và máy\n| Câu hỏi | Trả lời của em |\n|--------------------------------------------|------------------|\n| Em chọn món đồ chơi là: | ? |\n| Máy chọn là: | ? |\n| Kết quả có giống nhau không? | ? |\n| Kết quả nhận dạng của em hay của máy đúng? | ? |\n| Nếu khác, vì sao máy nhận dạng không đúng? | ? |\nBước 5: Nêu một số nhận xét.\nGợi ý:\n- Em có thể nhận ra các đồ vật mới bằng cách nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d17aa815646aeec83e56d83deb089145a732802f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 968,
+      "length_token": 489,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Thực hành:\n...\nGợi ý: - Em có thể nhận ra các đồ vật mới bằng cách nào?\n- Máy tính có thể nhận ra một đồ vật mới khi nào?\nMở rộng:\nEm hãy sử dụng các món đồ chơi khác để máy nhận dạng. Em so sánh kết quả nhận dạng của máy với kết quả của em và ghi lại vào vở.\nNhiệm vụ 2: Cho máy nhận dạng một đồ chơi mới và quan sát kết quả nhận dạng của máy\nPhần mềm AI của bạn An đã được học trước các hình ảnh của ô tô đồ chơi và máy bay đồ chơi. Bạn An muốn cho máy nhận dạng một đồ chơi mới. Em hãy quan sát kết quả nhận dạng của máy và nêu nhận xét.\nHướng dẫn:\nBước 1: Nhớ lại các đặc điểm của đồ vật mà máy đã được học.\nEm hãy nhớ lại các đặc điểm mà máy đã học trong bài lí thuyết và cho biết:\n- Máy nhận biết ô tô đồ chơi dựa vào những đặc điểm gì? (gợi ý: có 4 bánh xe, thân dài,…)\n- Máy nhận biết máy bay đồ chơi dựa vào những đặc điểm gì? (gợi ý: có cánh, mũi nhọn,…)\nBước 2: Thử nghiệm máy nhận dạng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "be356d2beb796838c74278d4952c16ad040dc445",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1094,
+      "length_token": 534,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6\"]\n### Thực hành:\n...\n(gợi ý: có cánh, mũi nhọn,…) Bước 2: Thử nghiệm máy nhận dạng.\n- Truy cập vào link của mô hình AI như Bước 3 Nhiệm vụ 1.\n- Chọn một đồ chơi mới cho máy nhận dạng.\n- Quan sát kết quả nhận dạng của máy.\nBước 3: So sánh kết quả và giải thích về lựa chọn của máy.\nEm hãy quan sát đồ chơi mới và điền vào bảng sau để so sánh kết quả nhận dạng đồ chơi giữa em và máy theo bảng dưới đây:\nBảng 2. Bảng so sánh kết quả nhận dạng của em và máy\n| Câu hỏi | Trả lời của em |\n|-------------------------------|------------------|\n| Em nhận dạng đồ chơi là: | ? |\n| Máy nhận dạng là: | ? |\n| Kết quả có giống nhau không? | ? |\n| Đồ chơi mới có bánh xe không? | ? |\n| Đồ chơi mới có cánh không? | ? |\n| Em nghĩ máy chọn sai là vì... | ? |\nBước 4: Nêu một số nhận xét về kết quả nhận dạng.\nEm nhận xét theo gợi ý:\n- Máy nhận dạng nhầm khi nào?\n- Đồ vật mới có đặc điểm giống đồ chơi máy đã học không?\nMở rộng:\nEm hãy sử dụng 1 - 2 đồ chơi khác để máy và em cùng nhận dạng. Sau đó, em ghi lại bảng so sánh kết quả nhận dạng vào vở."
+  }
+]

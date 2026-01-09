@@ -1,0 +1,137 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Giải thích được vai trò của hàm mất mát trong việc định lượng mức sai lệch giữa dự đoán và thực tế.
+- Nhận biết được mục tiêu của quá trình huấn luyện là giảm thiểu giá trị trung bình của hàm mất mát trên toàn bộ dữ liệu.
+
+## Heading: Khởi động
+
+Hãy tưởng tượng trong giờ ra chơi, các em cùng nhau chơi một trò chơi là Đoán cân nặng. Mỗi bạn sẽ ghi lại cân nặng thực tế của mình mà không cho ai biết và nhiệm vụ của em là dự đoán cân nặng của các bạn khác.
+Giả sử em dự đoán bạn Nam nặng 55 kg, nhưng khi Nam đứng lên cân, cân nặng thực tế là 59 kg. Dự đoán của em đã bị lệch.
+1. Theo em, làm thế nào biết được dự đoán của mình sai lệch bao nhiêu?
+2. Để lần sau dự đoán cân nặng bạn Nam chính xác hơn, em cần điều chỉnh cách dự đoán của mình như thế nào? (gợi ý: Nghĩ đến việc tính sự chênh lệch giữa dự đoán và thực tế hoặc cố gắng giảm sai số cho lần sau.)
+
+## Heading: Khám phá
+
+Trong thực tế, khi chúng ta sử dụng AI để dự đoán một điều gì đó (như cân nặng, điểm số, giá cả,...), AI cũng giống như em, ban đầu sẽ có những dự đoán chưa thật sự chính xác. Để AI ngày càng thông minh và dự đoán chuẩn hơn, chúng ta cần:
+-  Một 'thước đo' để biết dự đoán của AI "lệch" so với thực tế bao nhiêu. Thước đo này chính là Hàm mất mát (loss Function).
+-  Một phương pháp để AI tự điều chỉnh, học hỏi từ những sai lệch đó để dự đoán tốt hơn. Phương pháp đó là Kĩ thuật giảm dần độ dốc (gradient Descent).
+1. Hàm mất mát
+a) Định nghĩa
+Hàm mất mát là một công cụ toán học giúp chúng ta đo sự khác biệt giữa điều mà AI dự đoán (gọi là y pred ) và điều thực sự xảy ra (gọi là y true ).
+-  Đầu vào: Hàm mất mát nhận vào hai giá trị:
++ y pred : Giá trị dự đoán (ví dụ: Em đoán bạn Nam nặng 55 kg).
++ y true : Giá trị thực tế (ví dụ: Bạn Nam thực sự nặng 59 kg).
+-  Đầu ra: Hàm mất mát trả về một giá trị không âm:
++  Kết quả là 0: Mô hình dự đoán hoàn toàn chính xác.
++  Kết quả lớn hơn 0: Dự đoán có sai lệch, giá trị càng lớn thì sai lệch càng nhiều.
+- Hàm mất mát là công cụ để đánh giá độ chính xác của mô hình.
+- Sai lệch càng lớn, giá trị hàm mất mát càng cao.
+
+## Heading: Ghi nhớ
+
+b) Một số hàm mất mát phổ biến
+-  Mean Squared Error (MSE): Thường dùng khi AI cần dự đoán một số liên tục. Ví dụ: dự đoán cân nặng, điểm số, giá cả.
++  Ý nghĩa: MSE tính bình phương của sự sai lệch. Nếu sai lệch lớn, nó sẽ bị "phạt" mạnh hơn, giúp AI chú ý đến những lỗi lớn.
++  Ví dụ 1: Nếu AI dự đoán 55 kg nhưng thực tế là 59 kg thì MSE sẽ cho một giá trị lớn, báo hiệu sự sai lệch đáng kể.
++  Ví dụ 2: Giả sử ta cần dự đoán điểm thi (y\_pred và y lần lượt là kí hiệu điểm dự đoán và điểm thực) dựa trên số giờ ôn tập (hay giờ học) X theo công thức y\_pred = w * X + b với w và b là hệ số phương trình đường thẳng. Khi đó hàm mất mát được tính như sau:
+```
+y_pred = w * X + b     # AI đưa ra dự đoán điểm thi
+```
+```
+error  = y_pred - y    # Tính sự sai lệch giữa dự đoán và thực tế loss   = (error ** 2).mean()   # Tính hàm mất mát (MSE)
+```
+-  Zero-one Loss: Thường dùng khi AI cần phân loại. Ví dụ: dự đoán nam hay nữ, đúng hay sai.
++  Ý nghĩa: Chỉ đơn giản là đếm số lần AI dự đoán sai (trả về 0 nếu đúng, 1 nếu sai).
++  Ví dụ: AI dự đoán một bạn là nam nhưng thực tế là nữ, thì giá trị sẽ là 1 (sai).
+c) Mất mát trung bình
+Khi chúng ta có rất nhiều dữ liệu (ví dụ: cân nặng của cả lớp), chúng ta không chỉ tính hàm mất mát cho một lần dự đoán. Thay vào đó, chúng ta tính mất mát trung bình (hay nguy cơ thực nghiệm - Empirical Risk) để đánh giá tổng thể AI của chúng ta hoạt động như thế nào trên tất cả dữ liệu.
+2. Kĩ thuật giảm dần độ dốc
+Sau khi đo được mức độ sai lệch của mô hình bằng hàm mất mát, ta phải tìm cách giảm mức độ sai lệch đó. Việc này được thực hiện bằng cách điều chỉnh các tham số bên trong mô hình, giống như chỉnh các nút điều khiển để mô hình dự đoán chính xác hơn. Trong ví dụ 2 (mục 1.b), các tham số cần điều chỉnh là w và b.
+Công cụ hiệu quả giúp điều chỉnh tham số là sử dụng kĩ thuật giảm dần độ dốc. Đó là cách cho mô hình tự học từ sai lầm. Sau mỗi lần dự đoán sai, nó sẽ tự điều chỉnh một chút để lần sau bớt sai hơn. Kĩ thuật giảm dần độ dốc là thuật toán tự động điều chỉnh các tham số của mô hình theo hướng giảm bớt sai lệch.
+Hãy tưởng tượng một thung lũng (hàm MSE có hình parabol hướng lên trên) mà em đang đứng trên sườn thung lũng đó và muốn đi xuống vị trí thấp nhất (hàm MSE đo sai lệch đạt giá trị nhỏ nhất). Khi đó kĩ thuật giảm dần độ dốc là cách tìm đường đi xuống nhanh nhất.
+a) Ý nghĩa
+- -gradient (độ dốc) chỉ cho chúng ta hướng mà hàm mất mát tăng nhanh nhất (hướng lên dốc nhanh nhất trên sườn thung lũng).
+-  Để giảm hàm mất mát, chúng ta sẽ đi ngược lại hướng mà gradient chỉ bằng cách thực hiện phép trừ.
+-  Quá trình này được lặp đi lặp lại nhiều lần, từng bước nhỏ (biến lr), cho đến khi mô hình đạt được độ chính xác tốt nhất (sai lệch nhỏ nhất).
+Như vậy, khi mô hình dự đoán sai, kĩ thuật giảm dần độ dốc sẽ tính toán, cho biết hướng điều chỉnh các tham số sao cho sai lệch giảm xuống. Gradient cho ta biết nên điều chỉnh theo hướng nào để giảm sai lệch. Tuy nhiên, nó không cho biết cần điều chỉnh bao nhiêu. Lúc này, người dùng phải quyết định độ dài bước điều chỉnh. Đó chính là vai trò của tham số Learning Rate (biến lr trong công thức điều chỉnh tham số).
+b) Vai trò của Learning Rate (tốc độ học)
+- -learning rate giống như kích thước mỗi bước chúng ta đi xuống dốc (độ dài bước nhảy).
+-  Nếu Learning Rate quá lớn: Bước nhảy quá dài, có thể "nhảy qua" điểm thấp nhất và làm cho kết quả bị dao động, không ổn định.
+-  Nếu Learning Rate quá nhỏ: Bước nhảy quá ngắn, mất rất nhiều thời gian mới đi đến được điểm thấp nhất.
+-  Việc chọn Learning rate phù hợp là rất quan trọng để AI học hiệu quả.
+
+## Heading: Ghi nhớ
+
+Huấn luyện mô hình AI là giảm hàm mất mát trung bình trên toàn bộ dữ liệu tới mức thấp nhất có thể.
+3. Thực hành dự đoán điểm thi bằng kĩ thuật giảm dần độ dốc
+
+## Heading: Thực hành
+
+Nhiệm vụ:
+- a) Khám phá dữ liệu: Tải và xem xét tập dữ liệu về số giờ học và điểm thi của học sinh.
+- b) Xây dựng AI dự đoán: Sử dụng thuật toán giảm dần độ dốc để tìm ra "đường thẳng" dự đoán điểm thi tốt nhất.
+- c) Trực quan hoá: Vẽ biểu đồ để xem dữ liệu thực tế và đường dự đoán của AI trông như thế nào.
+- d) Thử nghiệm: Thay đổi tốc độ học để xem nó ảnh hưởng thế nào đến quá trình học của AI.
+Hướng dẫn:
+a) Khám phá dữ liệu
+(hướng dẫn sau đây sử dụng Google Colab.)
+Bước 1. Trong Google Colab, chạy đoạn mã sau để tạo dữ liệu về số giờ học và điểm thi.
+```
+import pandas as pd # Nhap thu' vien pandas de lam viéc voi du liéu dang bang Csv_txt= """hours,score 2,4 3,5 4,6 5,7 6,8 7,9 8，10"! open("study_data.csv","w").write(csv_txt） # Tao va ghi noi dung vao file study_data.csv
+```
+Bước 2. Khám phá dữ liệu và vẽ biểu đồ. Chạy đoạn mã sau để đọc dữ liệu và vẽ biểu đồ.
+```
+import pandas as pd # Nhap thu vien pandas de lam viéc voi du lieu dang bang import matplotlib.pyplot as plt # Nhap thu vien matplotlib dé ve biéu do data =pd.read_csv("study_data.csv"）# Doc du liéu ti file Csvvaodataframe X = data["hours"].values # Lay cot "hours" (so gio hoc) lam du lieu dau vao x (dang mang numpy) y = data["score"].values # Lay cot "score" (diém thi) lam du lieu dau ra y (dang mang numpy) plt.scatter(x,y，s=60) # Ve biéu do phan tan (scatter plot） voi x (truc hoanh） va y (truc tung), s=60 la kich thuoc diém Plt.xlabel("sogiohoc"）#datténchotruchoanh Plt.ylabel("diém thi") # Dat tén cho truc tung plt.title( "phan bo du liéu"） # Hién thi biéu do plt.show()
+```
+Em sẽ thấy một biểu đồ với các điểm tròn (hình 11.1). Mỗi điểm là một học sinh, cho thấy số giờ học và điểm thi của học sinh đó, giúp em khám phá mối quan hệ giữa số giờ học và điểm thi.
+Hình 11.1. Biểu đồ phân tán (scatter plot),
+cho thấy điểm thi tăng theo số giờ học
+b) Xây dựng thuật toán giảm dần độ dốc để tìm đường hồi quy tối ưu
+Bước 1. Chuẩn bị để AI học: Khởi tạo một mô hình đơn giản để dự đoán điểm thi: điểm\_dự\_đoán = w * số\_giờ\_học + b.
+Đây là một đường thẳng, nơi w và b là các tham số mà AI cần "học" để đường thẳng này khớp nhất với dữ liệu.
+Bước 2. Huấn luyện mô hình (chạy thuật toán giảm dần độ dốc).
+Chạy đoạn mã sau. Đây là nơi AI "học" bằng cách điều chỉnh w và b từng chút một để giảm hàm mất mát (ở đây là MSE - Mean Squared Error).
+Python
+```
+import numpy as np def gradient_descent(x,y,lr=0.01, Epochs=1_000,verbose=false): """tra ve (w, b, history_loss). X, y déu la 1-D numpy array.' W,b = 0.0, 0.0 # Khoi tao ban dau cho w va b n = len(x) loss_hist = [] # Luu lai gia tri mat mat sau moi lan hoc for epoch in range(epochs): y_pred = w * X + b # AI dua ra du doan diém thi error o  uop p e yo ts ns yue #  - paud = loss = (error ** 2).mean() # Tinh ham mat mat (MSE) loss_hist.append(loss) # Tinh toan huong can dieu chinh (gradient） de giam mat mat w_grad = (2 / n) * np.dot(x, error) b_grad = (2 / n) * error.sum() # Cap nhat tham so w va b de giam ham mat mat W -= lr * w_grad b -= lr * b_grad if verbose and epoch % 100 == 0: # In ra dé xem tién trinh hoc cua AI print(f"epoch {epoch:>4}:loss = {loss:.4f}") return w,b,loss_hist
+```
+Bước 3. Tìm giá trị tối ưu của w và b:
+Chạy đoạn mã này để bắt đầu quá trình huấn luyện và xem kết quả cuối cùng của w và b mà AI đã học được.
+Python
+```
+W, b， loss_hist = gradient descent(x, y, 1r=0.01, epochs=1_000, Verbose=true) Print(f"duong hoi quy toi u'u: y= {w:.2f}·x + {b:.2f}")
+```
+c) Vẽ biểu đồ dữ liệu và đường dự đoán của AI
+Sau khi AI đã học được w và b tối ưu, em cần vẽ đường dự đoán này lên biểu đồ cùng với các điểm dữ liệu thực tế bằng đoạn mã sau:
+Python
+```
+Plt.scatter(x, y, s=60, label= "dur liéu thuc" Plt.plot(x, w * X + b, color="red", label= "duong hoi quy" ） # Ve duong du doan cua AI plt.xlabel( "so gid hoc" plt.ylabel( "diemthi" plt.title( "du doan diem thi theo so gid hoc" plt.legend() plt.show()
+```
+Các em sẽ thấy một biểu đồ giống như Hình 11.2 (đã được sửa tên cho phù hợp). Đường hồi quy màu đỏ chính là đường dự đoán của AI, nó sẽ đi gần qua các điểm dữ liệu, cho thấy AI đã học được mối quan hệ giữa số giờ học và điểm thi.
+Du doan diem thi theo s6 gio hoc
+Hình 11.2. Đường hồi quy tối ưu đi qua các điểm dữ liệu
+d) Thử nghiệm với các giá trị tốc độ học khác nhau
+-  Quay lại phần b và thử thay đổi giá trị tốc độ học lr trong hàm gradient\_descent.
++  Thử lr = 0.1 (tốc độ học nhanh hơn).
++  Thử lr = 0.001 (tốc độ học chậm hơn).
+-  Quan sát và thảo luận: Các em thấy điều gì xảy ra với quá trình học của AI và đường hồi quy?
++  Nếu lr quá lớn (ví dụ: 0.1): AI có thể học nhanh hơn, nhưng nếu quá lớn có thể "nhảy qua" điểm tốt nhất và không ổn định.
++  Nếu lr quá nhỏ (ví dụ: 0.001): AI sẽ học rất chậm, cần rất nhiều thời gian (số vòng lặp) mới có thể tìm được kết quả tốt.
+-  Việc chọn một lr phù hợp là rất quan trọng để AI học hiệu quả.
+1. Mục đích chính của hàm mất mát trong Học máy là gì?
+- A. Đo lường độ chính xác của mô hình.
+- B. Tối ưu hoá các tham số của mô hình.
+- C. Trực quan hoá dữ liệu.
+- D. Chia dữ liệu thành tập huấn luyện và kiểm tra.
+2. Điều gì có thể xảy ra nếu tốc độ học quá lớn?
+- A. Thuật toán hội tụ quá chậm.
+- B. Thuật toán không hội tụ, dao động quanh điểm tối ưu.
+- C. Thuật toán hội tụ nhanh hơn bình thường.
+- D. Thuật toán cho kết quả chính xác hơn.
+1. Nếu muốn dự đoán giá nhà dựa trên diện tích và số phòng, các em sẽ áp dụng kĩ thuật giảm dần độ dốc thế nào? Mô tả các bước cơ bản.
+2. Trường em tổ chức cuộc thi AI để tối ưu chatbot trả lời lịch học. Làm sao để dùng hàm mất mát và kĩ thuật giảm dần độ dốc cải thiện chatbot?
+
+## Heading: Luyện tập
+
+## Heading: Vận dụng

@@ -1,0 +1,133 @@
+BÀI 11. MÔ HÌNH NGÔN NGỮ LỚN HỖ TRỢ HỌC LẬP TRÌNH
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Viết được promt để yêu cầu LLM sinh mã cho một bài toán cụ thể.
+- Giải thích được các đoạn mã (code) Python đơn giản bằng LLM.
+- Biết cách tìm và sửa lỗi trong các đoạn mã có lỗi cú pháp hoặc lỗi logic đơn giản bằng LLM.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Mô hình ngôn ngữ lớn có thể sinh mã (code) cho một bài toán cụ thể. Viết prompt yêu cầu LLM sinh mã cần nêu rõ ngôn ngữ lập trình và bài toán cần thực hiện.
+- Mô hình ngôn ngữ lớn có thể phân tích và giải thích các câu lệnh trong chương trình. Nhờ đó, học sinh hiểu rõ cách hoạt động và học lập trình dễ hơn.
+- Mô hình ngôn ngữ lớn có thể tự động phát hiện và sửa các lỗi đơn giản trong chương trình, giúp giảm thời gian, công sức kiểm thử và gỡ lỗi.
+
+## Heading: Câu hỏi và bài tập
+
+- 11.1. Vì sao em cần kiểm tra đoạn chương trình do LLM sinh ra?
+- A. Vì LLM có thể chèn mã độc nên cần kiểm tra kĩ.
+- B. Vì đoạn chương trình do LLM sinh ra cũng có thể có lỗi hoặc chưa tối ưu.
+- C. Vì  đoạn  chương  trình  từ  LLM  thường  đặt  tên  biến  bằng  tiếng Anh  gây khó hiểu.
+- D. Vì LLM không thể tự giải thích đoạn chương trình do LLM viết ra.
+11.2. Trong các công cụ sau, công cụ nào có thể sử dụng hỗ trợ học lập trình?
+| Công cụ                  | Có hỗ trợ học lập trình   | Không hỗ trợ học lập trình   |
+|--------------------------|---------------------------|------------------------------|
+| Microsoft Word           |                           |                              |
+| Chatgpt-4                |                           |                              |
+| Google Chrome            |                           |                              |
+| Gemini phiên bản 2.5 Pro |                           |                              |
+| Github Copilot           |                           |                              |
+| Trợ lí ảo Siri           |                           |                              |
+- 11.3. Khi muốn LLM giải thích đoạn chương trình Python, em nên cung cấp thông tin nào sau đây?
+- A. Thuật toán mà đoạn chương trình sử dụng.
+- B. Giá trị các biến đầu vào và kết quả sau khi chạy chương trình.
+- C. Các biến sử dụng trong đoạn chương trình và đoạn mô tả ngắn các biến.
+- D. Toàn bộ mã và yêu cầu giải thích chi tiết từng bước.
+- 11.4. Khi không hiểu thuật toán trong đoạn chương trình, LLM có thể hỗ trợ bằng cách nào sau đây?
+- A. Diễn giải từng bước hoạt động của đoạn chương trình.
+- B. Đổi tên biến trong đoạn mã để làm rõ thuật toán.
+- C. Chuyển đoạn chương trình thành đoạn video hướng dẫn.
+- D. Tạo một bài kiểm tra để đánh giá kiến thức của em.
+- 11.5. Để LLM hỗ trợ sửa lỗi trong đoạn chương trình một cách hiệu quả, em nên làm gì?
+- A. Gửi đoạn chương trình và sử dụng chế độ kiểm thử (debug) của LLM.
+- B. Chia đoạn chương trình thành từng dòng rồi gửi lần lượt.
+- C. Cung cấp đầy đủ đoạn chương trình, nêu rõ kết quả mong muốn và yêu cầu LLM sửa lỗi.
+- D. Chỉ cung cấp đoạn mô tả lỗi mà không cần gửi đoạn chương trình.
+3. 11.6. Khi  sử  dụng LLM để sửa lỗi, em có thể học hỏi cách sửa lỗi và cải tiến chương trình như thế nào?
+- A.  Yêu  cầu  LLM  cung  cấp  đoạn  chương  trình  hoàn  chỉnh  sau  khi  đã chỉnh sửa.
+- B. Tự mình sửa lỗi và cải tiến chương trình, sau đó so sánh với kết quả LLM đưa ra.
+- C. Yêu cầu LLM phân tích lỗi và giải thích rõ ràng cách khắc phục.
+- D. Sử dụng nhiều công cụ LLM cùng lúc để so sánh các kết quả.
+11.7. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                    | Đúng   | Sai   |
+|----------------------------------------------------------------------------------------------|--------|-------|
+| a) LLM chỉ có thể giải thích đoạn chương trình do chính nó tạo ra.                           |        |       |
+| b) Để hiểu đoạn chương trình do LLM tạo ra, em có thể yêu cầu LLM giải thích từng dòng lệnh. |        |       |
+| c) Khi yêu cầu LLM sinh mã cần nêu rõ ngôn ngữ lập trình và bài toán cần thực hiện.          |        |       |
+| d) LLM chỉ có thể lập trình bằng ngôn ngữ lập trình Python.                                  |        |       |
+11.8. Ghép các nguyên tắc sử dụng AI trong học lập trình với các ví dụ hành động tương ứng.
+| Nguyên tắc                       | Hành động                                                                                                     |
+|----------------------------------|---------------------------------------------------------------------------------------------------------------|
+| a) Hiểu, không sao chép          | 1) Sử dụng LLM kết hợp với sách giáo khoa và tài liệu do giáo viên cung cấp.                                  |
+| b) Kiểm tra kĩ kết quả           | 2) Nêu rõ yêu cầu về bài toán, ngôn ngữ và thuật toán sử dụng.                                                |
+| c) Đặt câu hỏi cụ thể            | 3) Đọc, hiểu từng dòng lệnh do LLM cung cấp.                                                                  |
+| d) Kết hợp tài liệu chính thống  | 4) Yêu cầu LLM tìm, sửa và giải thích các lỗi có trong đoạn chương trình.                                     |
+| e) Học qua sửa lỗi và giải thích | 5) Chạy thử đoạn chương trình trên các công cụ chuyên dùng, xây dựng các tình huống để kiểm thử chương trình. |
+
+## Heading: Thực hành
+
+Nhiệm vụ 11.1: Sử dụng LLM tìm một phần tử trong dãy số
+Trong giờ Tin học, bạn Minh cần viết một đoạn chương trình Python để giải bài toán tìm kiếm một phần tử trong một dãy số. Minh sử dụng LLM để yêu cầu hỗ trợ viết đoạn chương trình và giải thích chi tiết từng dòng lệnh. Sau khi nhận được kết quả, Minh phải kiểm tra lại đoạn chương trình dựa trên phần giải thích của LLM kết hợp với kiến thức lập trình Python đã được học. Em hãy giúp Minh bằng cách thực hiện các yêu cầu sau:
+- -sử dụng LLM để tạo đoạn chương trình Python giải bài toán tìm một phần tử trong dãy số.
+-   Yêu cầu LLM giải thích từng câu lệnh trong đoạn chương trình.
+-   Kiểm tra kết quả thu được.
+Hướng dẫn
+(hướng dẫn sau đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…)).
+Bước 1. Khởi động trình duyệt và truy cập ứng dụng Gemini: https://gemini.google.com/.
+Bước 2. Nhập prompt: ' Hãy viết chương trình Python thực hiện bài toán sau: Cho dãy A = [1, 91, 45, 23, 67, 9, 10, 47, 90]. Hãy tìm phần tử 67 bằng thuật toán tìm kiếm tuần tự, không sử dụng hàm con. '. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.
+Hình 11.1. Nhập prompt yêu cầu LLM lập trình
+Bước 3. Nhập prompt: 'hãy giải thích chi tiết từng câu lệnh trong đoạn chương trình '. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.
+chương trình
+Hay viet chuong trinh Python thuc hien bai toan sau: Cho day A = [1,91,45,23,67, 9,10,47,90]. Hay tim phan tur 67 bang thuat toan tim kiem tuan ty, khong sur dung ham con.
++
+- [ ] Video
+- [x] Deepresearch
+- [x] Canvas
+Hinh anh
+- [ ] Video
+- [x] Deepresearch
+- [x] Canvas
+- [x] Hinhanh
+Hình 11.2. Nhập prompt yêu cầu LLM giải thích từng câu lệnh
+Bước 4. Kiểm tra kết quả thu được.
+
+## Heading: Câu hỏi
+
+CÂU HỎI SAU THỰC HÀNH
+1.  LLM đã thực hiện thuật toán tìm kiếm tuần tự như thế nào?
+2.  Điều kiện dừng vòng lặp LLM sử dụng là gì? Sau bao nhiêu vòng lặp thì đoạn chương trình tìm được phần tử 67?
+Nhiệm vụ 11.2: Sử dụng LLM tìm và sửa lỗi chương trình
+Bạn An đang lập trình bài toán sắp xếp theo thứ tự tăng dần bằng thuật toán sắp xếp nổi bọt. Tuy nhiên, chương trình gặp lỗi và không thể chạy. Đoạn chương trình An đã viết như sau:
+```
+arr = [5, 3, 9, 7, 2]  # Mảng ban đầu n = len(arr) for i in range(n - 1) for j in range(n - i): if arr[j] > arr[j + 1]: arr[j], arr[j + 1] = arr[j + 1], arr[j] Print("mảng sau khi sắp xếp:", arr)
+```
+Em hãy giúp An tìm và sửa lỗi bằng cách thực hiện các yêu cầu sau:
+- -yêu cầu LLM tìm lỗi trong chương trình.
+-   Yêu cầu LLM sửa lỗi trong chương trình.
+-   Kiểm tra kết quả thu được.
+Hướng dẫn
+(hướng dẫn sau đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…)).
+Bước 1. Khởi động trình duyệt và truy cập ứng dụng Gemini: https://gemini.google.com/.
+Bước 2. Nhập prompt: ' Sau đây là chương trình sắp xếp mảng [5, 3, 9, 7, 2] theo thứ tự tăng dần bằng thuật toán sắp xếp nổi bọt:
+```
+arr = [5, 3, 9, 7, 2]  # Mảng ban đầu n = len(arr) for i in range(n - 1) for j in range(n - i): if arr[j] > arr[j + 1]: arr[j], arr[j + 1] = arr[j + 1], arr[j] Print("mảng sau khi sắp xếp:", arr) Hãy tìm lỗi sai trong chương trình.'.
+```
+Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.
+Hình 11.3. Prompt yêu cầu LLM tìm lỗi sai
+Bước 3. Nhập prompt: ' Hãy sửa lại chương trình trên cho đúng. '.
+Hay sua lai chuong trinh tren cho dung.
++
+- [ ] Video
+- [x] Deepresearch
+Canvas
+Hinhanh
+Hình 11.4. Prompt yêu cầu LLM sửa lỗi trong đoạn chương trình
+Bước 4 . Kiểm tra kết quả thu được.
+
+## Heading: Câu hỏi
+
+CÂU HỎI SAU THỰC HÀNH
+1.  LLM đã tìm ra những lỗi sai nào? Em có đồng ý với kết quả của LLM không? Tại sao?
+2.  LLM đã sửa những lỗi sai như thế nào? Em có đồng ý với kết quả của LLM không? Tại sao?

@@ -1,0 +1,178 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9c1eb387e2af92b537ed54d886a547a55c874f46",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 740,
+      "length_token": 381,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 3. NHẬN DẠNG HÌNH ẢNH\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được bốn tiêu chí về chất lượng hình ảnh, giúp máy tính nhận dạng hiệu quả, gồm ánh sáng, góc chụp, hình nền, độ nét.\n- Thu thập được dữ liệu dạng hình ảnh đảm bảo chất lượng để máy tính có thể nhận dạng đúng đối tượng.\n- Sử dụng được dữ liệu dạng hình ảnh để huấn luyện máy tính nhận dạng hình ảnh của một số đối tượng khác nhau.\nHình 3.1. Những hình ảnh khác nhau của cùng một cái cốc\n\n## Khởi động:\nHình 3.1 cho thấy một cái cốc có thể được chụp theo những cách khác nhau. Em hãy cho biết hình nào dễ quan sát hơn cả, giúp em dễ nhận ra đối tượng chính (cái cốc) rõ ràng và chính xác nhất? Tại sao?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "05531327ef78692cab177503af1cf8fe488e540c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 967,
+      "length_token": 500,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Chất lượng hình ảnh\nMột đối tượng có thể được chụp trong những điều kiện khác nhau như thiếu ánh sáng (hình 3.1a), chụp từ góc chụp đặc biệt (hình 3.1b), bị lẫn với những đồ vật khác (hình 3.1c) hay bị mờ nhoè (hình 3.1d). Những hình ảnh này đều có thể làm em khó nhận ra đối tượng chính là cái cốc.\nNgười quan sát dễ dàng nhận ra đối tượng chính trong Hình 3.1e là cái cốc, vì hình ảnh được chụp đủ sáng, có góc chụp tự nhiên, không bị lẫn với những đối tượng khác và rõ nét. Chất lượng của hình ảnh chụp một đối tượng, giúp máy tính hoặc con người dễ dàng nhận ra đối tượng qua hình ảnh của chúng phụ thuộc bốn yếu tố sau:\n- 1) Ánh sáng đầy đủ giúp hình ảnh trở nên rõ ràng, dễ quan sát.\n- 2) Góc chụp đúng giúp nhận ra đối tượng theo hình dạng riêng của nó.\n- 3) Hình nền càng đơn giản thì đối tượng càng nổi bật, dễ nhận ra.\n- 4) Độ nét càng cao, không bị nhoè mờ thì càng dễ nhận dạng.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4c37146879ce043a4631bebdba0b31bb3ce096a5",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 960,
+      "length_token": 476,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nBốn yếu tố giúp máy tính hoặc con người dễ dàng nhận ra một đối tượng trong hình ảnh gồm: ánh sáng, góc chụp, hình nền và độ nét.\n2. Dạy máy tính phân loại hình ảnh\nMáy tính nhận dạng hình ảnh bằng cách phân loại hình ảnh theo các lớp (class) có cùng đặc điểm, rồi gán tên cho mỗi lớp để biết hình ảnh đó là gì. Để dạy máy tính phân loại một số đối tượng (ví dụ cốc, bóng và bút), em cần thực hiện những bước sau (hình 3.2):\n- 1) Nhập hình ảnh mẫu của những đối tượng cần nhận dạng bằng tệp hình ảnh hoặc bằng cách chụp ảnh nhờ webcam. Mỗi đối tượng được đặt một tên với nhiều ảnh mẫu.\n- 2) Huấn luyện cho máy tính phân loại các đối tượng theo các bức ảnh đã được nhập. Kiến thức máy tính học được (mô hình) có thể được xuất ra tệp để lưu trữ và dùng lại được.\n- 3) Kiểm tra khả năng nhận dạng của máy tính bằng cách nhập một hình ảnh mới xem máy có trả lại đúng tên đối tượng hay không.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ed33932249df579fa8e1bacc18db6d6929680204",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 190,
+      "length_token": 93,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\n3. Thực hành: Dạy máy tính phân loại\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm dạy máy tính Teachable Machine.)\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3ef132a4eff266227ba49f1d8d7fe926f46ac81c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1085,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Trong phần mềm dạy máy tính học, nhập hình ảnh mẫu của ba đối tượng, ví dụ cốc, bóng và bút.\nHướng dẫn\nBước 1. Truy cập ứng dụng trực tuyến phần mềm dạy máy tính của Google tại trang web https://teachablemachine.withgoogle.com/. Chọn Get Started → Image Project → Embedded image model để hiển thị các bước dạy máy tính nhận dạng (hình 3.3).\nHình 3.3. Ba bước dạy máy tính nhận dạng hình ảnh đối tượng trên phần mềm dạy máy tính học\nBước 2. Đặt tên cho đối tượng và chọn một cách nhập hình ảnh. Ví dụ chọn Webcam để nhập hình ảnh nếu chưa có sẵn các tệp hình ảnh của đối tượng (hình 3.4).\nHình 3.4. Nhập tên và một số hình ảnh của đối tượng\nBước 3. Đặt đối tượng trước camera và nhấn giữ nút trái chuột trên nút Hold to Record để chụp liên tiếp nhiều ảnh (hình 3.5).\nHình 3.5. Nhấn giữ nút trái chuột trên nút Hold to Record để chụp liên tiếp nhiều ảnh\nBước 4. Tiếp tục đặt tên và nhập ảnh cho các đối tượng khác. Nháy chuột vào nút Add a class để đặt tên và nhập ảnh cho đối tượng từ thứ ba trở đi.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "73b2611ff61be6bda61490ce406ff12d642c46fd",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1038,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 2. Dạy (huấn luyện) cho máy tính phân loại các đối tượng qua hình ảnh của các đối tượng đó. Kiểm tra xem máy tính phân loại đối tượng đúng hay không.\nHướng dẫn\nBước 1. Sau khi nhập đủ dữ liệu cho các đối tượng, nháy chuột vào nút Training để máy học và biết cách phân loại đối tượng qua hình ảnh của chúng.\nBước 2. Sau khi máy tính học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy tính bằng cách chọn thiết bị vào (webcam, tệp hay thiết bị khác) và chuyển Input từ OFF thành ON (hình 3.6a).\nBước 3. Đặt một đối tượng trước webcam và quan sát tỉ lệ cho biết khả năng máy nhận ra đối tượng đó (hình 3.6b).\na)\n\n## Luyện tập:\nb)\nHình 3.6. Chọn thiết bị vào để kiểm tra\nEm hãy thực hiện các yêu cầu sau:\n- a) Bổ sung lớp (class) 'đôi giày' vào mô hình.\n- b) Thu thập 10 ảnh đôi giày có chất lượng cao và 5 ảnh có chất lượng thấp.\n- c) Chọn cách nhập hình ảnh từ tệp ( Upload ).\n- d) Huấn luyện lại mô hình, kiểm tra và ghi lại kết quả.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "91129f8025ddde2395d0981053c3c1fcf1e90fdd",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 948,
+      "length_token": 470,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "b148143cd593d7894534766ed10057b3e3a1d18a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Vận dụng:\n1. Tìm hiểu một phần mềm nhận dạng hình ảnh có chức năng tương tự Teachable Machine , ví dụ phần mềm AI Buddy Visual Trainer .\n2. Thực hành: Để kiểm tra năng lực học của máy tính, em hãy nhập những ảnh mẫu được chụp trong điều kiện kém thuận lợi.\n- a) Thiếu sáng\n- Tắt bớt đèn, chỉ dùng ánh sáng từ màn hình hoặc một bóng đèn nhỏ.\n- Hiệu ứng: màu vật bị tối, nhiều điểm ảnh không phân biệt được màu gốc.\n- b) Nền phức tạp\n- Đặt sách, đồ chơi, tranh ảnh phía sau vật thể.\n- Hiệu ứng: các cạnh (viền) của vật thể hoà lẫn vào nền, AI khó nhận ra ranh giới rõ ràng của vật thể.\n- c) Góc chụp nghiêng\n- Xoay vật nghiêng khoảng 45°, hoặc chụp từ trên/dưới so với góc thẳng.\n- Hiệu ứng: hình dạng vật thể thay đổi so với ảnh lí tưởng, làm máy tính khó nhận ra vì không giống ảnh đã học.\n- d) Độ phân giải thấp\n- Di chuyển xa camera, thu nhỏ khung hình hoặc giảm chất lượng ảnh.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cea728e0b7c5a535d14516aba8689493f341f947",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 968,
+      "length_token": 404,
+      "source_file": "ttnt\\Lop6\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson3/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "b148143cd593d7894534766ed10057b3e3a1d18a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Vận dụng:\n...\n- Di chuyển xa camera, thu nhỏ khung hình hoặc giảm chất lượng ảnh.\n- Hiệu ứng: ảnh bị mờ, mất chi tiết, AI 'mơ hồ' về các đặc trưng.\n3. Thực hành: Sau khi huấn luyện, em hãy chạy thử và ghi kết quả vào bảng theo mẫu sau.\n| Thứ tự | Điều kiện chụp | Kết quả | Nhận xét |\n|----------|-----------------------------------------------------------------------------|---------------------------------------------|----------------------------------------------------------------------------|\n| | Ghi rõ: 'thiếu sáng', 'nền phức tạp', 'góc chụp nghiêng' hay 'độ nét thấp'. | Ghi tỉ lệ, ví dụ '7/10 đúng', '3/10 đúng',… | Ghi tóm tắt, ví dụ 'màu tối →AI nhầm bóng', 'nền lộn xộn →không nhận ra',… |\nKhi sử dụng camera điện thoại để quét mã QR, hay nhận dạng đối tượng, em hãy chú ý đảm bảo các điều kiện: Đủ sáng, nền đơn giản, góc thẳng và nhất là không rung tay để ảnh nét, giúp tăng độ chính xác.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 3]"
+  }
+]

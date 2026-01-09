@@ -1,0 +1,92 @@
+0
+68
+BÀI 10. HOẠT ĐỘNG
+CỦA MÁY THÔNG MINH
+国川
+D川
+Ric giy
+Ric nhua
+TL
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Đặt được tên cho loại dữ liệu (dùng hình ảnh, màu sắc) trong mô hình.
+- Trình bày được cách máy hoạt động dựa trên dữ liệu.
+
+## Heading: Khởi động
+
+Các bạn trong lớp tiếp tục mô phỏng hoạt động của mô hình máy  phân  loại  rác  của An  và Bình. Nhờ có nhãn "rác giấy" và "rác nhựa", các bạn đều bỏ rác đúng ngăn.
+Tuy nhiên, có bạn nêu ý kiến: 'nếu  nhãn  bị  mờ  hoặc  người dùng không biết chữ thì vẫn có thể bỏ rác nhầm ngăn'.
+An  đồng  ý:  'đúng  vậy,  bọn mình  đang  nghĩ  cách  cải  tiến thành mô hình máy thông minh có thể nhìn và nhắc người dùng bỏ rác vào đúng ngăn.'
+
+## Heading: Câu hỏi
+
+Hình 1. Mô hình máy phân loại rác biết nhắc người dùng
+-  Làm thế nào để máy nhận ra loại rác mà con người bỏ vào?
+-  Theo em, máy cần có thêm những bộ phận nào để có thể 'nhìn' thấy rác và 'nói' cho con người biết?
+
+## Heading: Khám phá
+
+1. Đặt tên cho loại dữ liệu
+Máy chỉ có thể nhận ra loại rác khi được gắn thêm các bộ phận giúp máy nhìn, phân loại và phát thông báo nhắc người dùng. Ca-mê-ra giúp máy nhìn thấy rác, dữ liệu đã học giúp máy phân loại, còn loa phát ra âm thanh hướng dẫn bỏ rác đúng chỗ.
+Khi máy học cách phân loại, dữ liệu cần được chuẩn bị và chia theo từng nhóm rõ ràng. Mỗi loại dữ liệu phải được đặt tên cụ thể, giúp máy hiểu và học cách phân biệt đúng từng nhóm.
+Em có thể dùng hình ảnh hoặc màu sắc dán lên rác làm mẫu, giúp máy học phân biệt các loại rác dễ dàng hơn.
+-  Sử dụng hình ảnh:
+- Dán hình giấy báo, sách, vở lên các mẫu rác giấy;
+- Dán hình chai nước, túi ni-lông lên các mẫu rác nhựa.
+-  Sử dụng màu sắc:
+- Dùng màu vàng cho các loại rác giấy;
+- Dùng màu xanh lá cây cho các loại rác nhựa.
+Hình 2. Các bạn nhỏ dán hình giấy, báo lên rác giấy.
+Hình 4. Các bạn nhỏ dán màu xanh lên rác nhựa.
+Hình 3. Các bạn nhỏ dán hình chai nhựa, túi ni-lông lên rác nhựa.
+Hình 5. Các bạn nhỏ dán màu vàng lên rác giấy.
+
+## Heading: Câu hỏi
+
+-  Thiết bị nào giúp máy nhìn, nghe và phản hồi được?
+-  Vì sao phải đặt tên cho dữ liệu (sử dụng hình ảnh, màu sắc để đặt tên)?
+-  Nhờ các bộ phận như ca-mê-ra, dữ liệu và loa, máy có thể thực hiện các hoạt động thông minh giống con người, như: nhìn, hiểu và nói.
+-  Việc đặt tên cho dữ liệu giúp máy nhận biết từng loại dữ liệu và phân loại chính xác; từ đó hoạt động đúng theo yêu cầu.
+
+## Heading: Ghi nhớ
+
+2. Máy hoạt động dựa trên dữ liệu
+Máy cần dữ liệu để học và hoạt động. Dữ liệu sử dụng để dạy máy là các dữ liệu đã được đặt tên, giúp máy hiểu và ghi nhớ từng loại. Nhờ đó, khi gặp dữ liệu mới, máy có thể so sánh với những gì đã học và thực hiện việc phân loại.
+Việc dạy máy học từ dữ liệu cần được thực hiện qua các phần mềm học máy. Một trong những phần mềm đó là Teachable Machine, giúp máy học từ dữ liệu một cách nhanh chóng và hiệu quả.
+
+## Heading: Thực hành
+
+Nhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được rác nhựa, rác giấy không.
+Hướng dẫn:
+Bước 1: Chuẩn bị hai bộ dữ liệu về rác giấy và rác nhựa để máy học phân biệt.
+a)
+Hình 6. Bộ dữ liệu rác nhựa
+Hình 7. Bộ dữ liệu rác giấy
+d)
+Bước 2: Chạy thử mô hình bằng cách truy cập vào đường link mô hình đã huấn luyện hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/qjyatebis/
+Bước 3:
+-  Thử nghiệm bằng cách sử dụng hai hình ảnh máy chưa được học (hình 8, Hình 9) để máy phân loại.
+Hình 8. Thử nghiệm hình ảnh rác giấy máy chưa được học và kết quả rác được máy nhận dạng, phân loại là rác giấy.
+Hình 9. Thử nghiệm hình ảnh rác nhựa máy chưa được học và kết quả rác được máy nhận dạng, phân loại là rác nhựa.
+-  Sử dụng tiếp một hình ảnh mới để máy phân loại:
+Hình 10. Thử nghiệm hình ảnh miếng bìa máy chưa được học và kết quả máy phân loại chưa chính xác.
+Trong Hình 10, máy phân loại hình ảnh miếng bìa vào nhóm rác nhựa với tỉ lệ phần trăm cao hơn so với nhóm rác giấy. Việc phân loại chưa chính xác là do trong quá trình học, máy chưa được cung cấp dữ liệu liên quan đến miếng bìa.
+1. Chọn đáp án Đúng hoặc Sai cho các nội dung sau:
+- A. Ca-mê-ra giúp máy nhìn và nhận ra loại rác.
+- B. Máy không cần dữ liệu cũng có thể phân loại rác đúng.
+- C. Màu vàng thường dùng để gắn lên rác giấy.
+- D. Loa giúp máy nhận ra loại rác cần phân loại.
+2. Sắp xếp các bước sau theo thứ tự hoạt động của máy phân loại rác thông minh.
+- A. Loa phát lời nhắc phù hợp.
+- B. Ca-mê-ra nhìn và đọc dữ liệu trên rác.
+- C. Người dùng bỏ rác vào máy.
+- D. Máy phân tích dữ liệu để nhận biết loại rác.
+
+## Heading: Vận dụng
+
+Hoạt động sáng tạo: Thiết kế lại dữ liệu cho máy.
+-  Vẽ một thẻ dữ liệu mới (hình ảnh hoặc màu) cho rác giấy, rác nhựa hoặc các loại rác khác (rác hữu cơ);
+-  Giải thích lí do em chọn hình ảnh hoặc màu đó.

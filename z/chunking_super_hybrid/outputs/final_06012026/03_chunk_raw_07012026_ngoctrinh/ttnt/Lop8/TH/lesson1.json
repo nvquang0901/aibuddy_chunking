@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "64eaa0630c61f161d3b094667be7c7c0c0607b71",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 410,
+      "length_token": 179,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Liệt kê và phân loại được một số cách phổ biến để nhập và nhận thông tin từ máy.\n- Phân biệt được đầu vào (input) và đầu ra (output) trong tương tác người - máy.\n- So sánh được ưu điểm và hạn chế của từng cách giao tiếp.\n- Mô tả được ứng dụng AI quen thuộc và cách tương tác của nó."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6d76b16fc18ba415ebd8240863683248777edf36",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 683,
+      "length_token": 340,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Tương tác giữa con người và máy tính luôn bao gồm đầu vào (input) và đầu ra (output). Một số cách phổ biến để con người tương tác với máy như sau:\n- Cung cấp dữ liệu đầu vào (input): nói, nhập chữ, chạm vào màn hình, đưa ảnh cho máy nhận dạng,...\n- Nhận phản hồi đầu ra (output): hiển thị chữ hoặc hình ảnh lên màn hình, phát ra âm thanh, rung hoặc thực hiện hành động nào đó.\n- Một số ví dụ khi ứng dụng AI trong đời sống: AI hỗ trợ mở khoá bằng khuôn mặt, dịch ngôn ngữ tự động, gợi ý video phù hợp hoặc làm trợ lí ảo giúp người dùng tìm kiếm, đặt lịch, trả lời câu hỏi nhanh."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a6bcf782f38743b361109f34c4fa064079cc18e5",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 897,
+      "length_token": 462,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8219910dea4f9a1e2dd34841fb7750326ba8e6fc",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Câu hỏi và bài tập:\n- 1.1. Khi đang nấu ăn, tay em bị dính bột nhưng em muốn mở bài nhạc yêu thích. Cách làm nào dưới đây là tiện lợi và hợp lí nhất?\n- A. Lau tay rồi mở bằng tay.\n- B. Dùng giọng nói gọi trợ lí ảo.\n- C. Bấm phím tắt trên điện thoại.\n- D. Nhờ người khác mở giúp.\n- 1.2. Khi đi du lịch, em hỏi chatbot 'tôi nên đi đâu ở Huế?', màn hình hiển thị danh sách địa điểm tham quan. Danh sách này là\n- A. đầu vào.\n- B. dữ liệu đầu.\n- C. đầu ra.\n- D. phản hồi ngẫu nhiên.\n- 1.3. Em xem một đoạn clip học tiếng Anh trên Youtube, trong đó có hình ảnh minh hoạ và giọng đọc mẫu. Hình ảnh và âm thanh đó là\n- A. nội dung đầu vào.\n- B. cách điều khiển.\n- C. dữ liệu cần xử lí.\n- D. đầu ra.\n- 1.4. Điện thoại dùng tính năng nhận dạng khuôn mặt để mở khoá. Trong tình huống nào sau đây hệ thống có thể nhận dạng không chính xác?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5b09b0a8ca4536b58468bd29c102ec9abd8a1524",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1056,
+      "length_token": 513,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8219910dea4f9a1e2dd34841fb7750326ba8e6fc",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- 1.4. Điện thoại dùng tính năng nhận dạng khuôn mặt để mở khoá. Trong tình huống nào sau đây hệ thống có thể nhận dạng không chính xác?\n- A. Khuôn mặt rõ, đủ ánh sáng.\n- B. Bạn đeo khẩu trang.\n- C. Điện thoại hơi rung lắc.\n- D. Đứng ở nơi ồn ào.\n- 1.5. Chọn từ/cụm từ thích hợp vào chỗ trống để hoàn thiện câu sau:\nKhi muốn biết dự báo thời tiết, em nhập câu hỏi ' Hôm nay có mưa không? ' vào thanh tìm kiếm. Câu hỏi này được xem là một dạng \\_\\_\\_\\_\\_\\_\\_\n- 1.6. Chọn từ/cụm từ phù hợp vào chỗ trống để hoàn thiện câu sau:\nEm nói 'xin chào' vào micro để kiểm tra thiết bị thu âm. Máy phát lại âm thanh này. Âm thanh em nghe được là một dạng \\_\\_\\_\\_\\_\\_\\_\n- 1.7. Chọn từ/cụm từ thích hợp vào chỗ trống để hoàn thiện câu sau:\nTrong lúc chơi game, em nháy chuột vào nút ' Bắt đầu ' trên màn hình. Hành động nháy chuột này được máy ghi nhận là một dạng \\_\\_\\_\\_\\_\\_\\_\n- 1.8. Khi em chọn phim trên Netflix để xem, hành động này thuộc loại nào sau đây?\n- A. Đầu ra.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a8ad8fe25768edbed7126922a06befb827e5146e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1098,
+      "length_token": 513,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8219910dea4f9a1e2dd34841fb7750326ba8e6fc",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- A. Đầu ra.\n- B. Phản hồi.\n- C. Đầu vào.\n- D. Dữ liệu hiển thị.\n- 1.9. Mỗi phát biểu sau đây là đúng hay sai?\n- 1.10. Chọn từ/cụm từ thích hợp vào chỗ trống để hoàn thiện câu sau:\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------|--------|-------|\n| a) Giọng nói người dùng là một dạng đầu vào. | | |\n| b) Hệ thống xử lí và bật đèn là đầu ra. | | |\n| c) Giọng nói phần mềm phản hồi là đầu ra. | | |\n| d) Đèn bật lên là đầu ra. | | |\nMột bảng thông báo điện tử tự động chỉ hiển thị giờ học và thông tin sự kiện, không cho phép người xem tương tác. Đây được xem là hệ thống không có\\_\\_\\_\\_\\_\\_\\_.\n- 1.11. Trong các tình huống sau, hình thức nào không phù hợp để sử dụng giọng nói với thiết bị?\n- A. Lái xe một mình trên đường.\n- B. Đang học trong thư viện yên tĩnh.\n- C. Nấu ăn tại nhà.\n- D. Đeo tai nghe đi bộ.\n- 1.12. Một người dùng muốn hỏi chatbot về thời tiết trong khi đang ngồi trong khu vực bệnh viện yêu cầu giữ im lặng. Hình thức giao tiếp nào dưới đây là phù hợp nhất?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "4ff09388ba55abe8fc26c12f5432183c77e65e65",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 918,
+      "length_token": 478,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8219910dea4f9a1e2dd34841fb7750326ba8e6fc",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- 1.12. Một người dùng muốn hỏi chatbot về thời tiết trong khi đang ngồi trong khu vực bệnh viện yêu cầu giữ im lặng. Hình thức giao tiếp nào dưới đây là phù hợp nhất?\n- A. Gõ câu hỏi vào điện thoại.\n- B. Hỏi người bên cạnh.\n- C. Nói trực tiếp bằng giọng nói.\n- D. Ra hiệu bằng tay.\n- 1.13. Yếu tố nào quan trọng nhất giúp con người dễ dàng tương tác với máy tính hoặc thiết bị thông minh?\n- A. Thiết kế giao diện đẹp và nhiều màu sắc.\n- B. Máy tính có cấu hình mạnh.\n- C. Giao diện đơn giản, dễ hiểu và dễ sử dụng.\n- D. Có nhiều chức năng nâng cao.\n- 1.14. Em thường sử dụng hình thức nào để tìm kiếm thông tin (google, Chatbot,...)? Hãy nêu một ưu điểm và một hạn chế của cách tìm kiếm thông tin đó.\n- 1.15. Hãy nêu tên một ứng dụng AI mà em từng dùng. Ứng dụng đó nhận đầu vào từ em bằng cách nào và phản hồi lại như thế nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "00c111f0f2a99e5df76e9fb41575c04788152b06",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1154,
+      "length_token": 525,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e4334cb0eccfa7c454de2a56bc0f76ca38b5d3d6",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Thực hành:\nNhiệm vụ 1.1: Xác định đầu vào - đầu ra trong tình huống tương tác với AI\nTrong cuộc sống hằng ngày, con người tương tác với nhiều hệ thống có tích hợp trí tuệ nhân tạo (AI). Mỗi lần tương tác đều có thông tin đầu vào (input) mà con người cung cấp và kết quả đầu ra (output) mà hệ thống phản hồi.\nHướng dẫn:\nBước 1. Đọc kĩ nội dung các tình huống sau:\n- Em dùng giọng nói hỏi trợ lí ảo 'mấy giờ rồi?'.\n- Em gõ từ 'mưa' vào ứng dụng thời tiết.\nEm hãy nêu thêm ba tình huống sử dụng AI trong đời sống hằng ngày. Ghi rõ nội dung tương tác, cách thức tương tác, loại dữ liệu tương tác và thiết bị đầu vào.\nBước 2. Với mỗi tình huống ở Bước 1, em hãy xác định:\n- Đầu vào của tình huống là gì?\n- Đầu ra của tình huống là gì?\nBước 3. Ghi kết quả vào bảng phân tích theo mẫu.\n| Tình huống quan sát | Đầu vào (input) | Đầu ra (output) |\n|------------------------------------------------|---------------------------|----------------------------------|\n| Em dùng giọng nói hỏi trợ lí ảo 'mấy giờ rồi?' | Giọng nói: 'mấy giờ rồi?' | Trợ lí ảo trả lời bằng giọng nói |\nBước 4. Kết luận.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "67263534f673c57a3930b6aa8b2bc9bea1096b28",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1439,
+      "length_token": 675,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e4334cb0eccfa7c454de2a56bc0f76ca38b5d3d6",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Thực hành:\n...\n- Đầu ra của tình huống là gì?\nBước 3. Ghi kết quả vào bảng phân tích theo mẫu.\n| Tình huống quan sát | Đầu vào (input) | Đầu ra (output) |\n|------------------------------------------------|---------------------------|----------------------------------|\n| Em dùng giọng nói hỏi trợ lí ảo 'mấy giờ rồi?' | Giọng nói: 'mấy giờ rồi?' | Trợ lí ảo trả lời bằng giọng nói |\nBước 4. Kết luận.\n- Trong các tình huống trên, đầu vào - đầu ra thể hiện cách con người và máy tương tác với nhau.\n- Em hãy rút ra nhận xét của mình về tầm quan trọng của việc thiết kế đầu vào và đầu ra rõ ràng, dễ hiểu.\nNhiệm vụ 1.2: Khám phá cách tương tác với một ứng dụng AI dịch thuật\nGiả sử em chuẩn bị tham gia một chuyến tham quan có du khách quốc tế. Để có thể trao đổi những câu cơ bản bằng tiếng Anh, em quyết định dùng một ứng dụng AI để hỗ trợ dịch tự động.\nVậy làm thế nào để công cụ AI có thể giúp em vượt qua rào cản ngôn ngữ? Hãy cùng thực hành để trải nghiệm.\nHướng dẫn:\nBước 1. Khởi động công cụ AI.\nMở thiết bị đã kết nối Internet → Vào trình duyệt hoặc ứng dụng → Truy cập trang dịch thuật AI như Google Dịch hoặc Chatgpt.\nBước 2. Nhập đầu vào.\nNhập một câu tiếng Việt vào ô văn bản hoặc nhấn nút micro để nói trực tiếp nếu dùng chức năng giọng nói.\nVí dụ: Tôi cần tìm bến xe buýt gần nhất.\nBước 3. Quan sát phản hồi.\nChờ hệ thống xử lí → Quan sát cách AI phản hồi:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c8c427c34477567cdcea14fc502564adb63ed6ff",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1931,
+      "length_token": 902,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e4334cb0eccfa7c454de2a56bc0f76ca38b5d3d6",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Thực hành:\n...\n- Em hãy rút ra nhận xét của mình về tầm quan trọng của việc thiết kế đầu vào và đầu ra rõ ràng, dễ hiểu.\nNhiệm vụ 1.2: Khám phá cách tương tác với một ứng dụng AI dịch thuật\nGiả sử em chuẩn bị tham gia một chuyến tham quan có du khách quốc tế. Để có thể trao đổi những câu cơ bản bằng tiếng Anh, em quyết định dùng một ứng dụng AI để hỗ trợ dịch tự động.\nVậy làm thế nào để công cụ AI có thể giúp em vượt qua rào cản ngôn ngữ? Hãy cùng thực hành để trải nghiệm.\nHướng dẫn:\nBước 1. Khởi động công cụ AI.\nMở thiết bị đã kết nối Internet → Vào trình duyệt hoặc ứng dụng → Truy cập trang dịch thuật AI như Google Dịch hoặc Chatgpt.\nBước 2. Nhập đầu vào.\nNhập một câu tiếng Việt vào ô văn bản hoặc nhấn nút micro để nói trực tiếp nếu dùng chức năng giọng nói.\nVí dụ: Tôi cần tìm bến xe buýt gần nhất.\nBước 3. Quan sát phản hồi.\nChờ hệ thống xử lí → Quan sát cách AI phản hồi:\n- -ứng dụng có hiển thị bản dịch hay không?\n- -ứng dụng có phải hồi bằng giọng nói không?\n- -ứng dụng có hỗ trợ các ngôn ngữ khác nhau không?\nBước 4. Ghi lại kết quả tương tác.\nEm hãy sử dụng hai ứng dụng AI khác nhau như Google Dịch, Chatgpt và ba cách tương tác khác nhau với mỗi ứng dụng dịch thuật. Kết quả ghi vào bảng theo mẫu.\nBước 5. Phân tích - Kết luận.\n| Câu tiếng Việt đã nhập | Ứng dụng | Hình thức đầu vào | Kết quả đầu ra | Hình thức đầu ra | Nhận xét |\n|--------------------------|-------------|---------------------|------------------|--------------------|-------------------------------------------------------|\n| Xin chào | Google Dịch | Nhập văn bản | Hello | Văn bản | Dịch đúng, nhanh, phù hợp tìnhhuống giao tiếp cơ bản. |\n| ... | ... | ... | ... | ... | ... |\nDựa vào kết quả quan sát, trả lời các câu hỏi sau:\n- Hình thức giao tiếp giữa người và máy là gì? (văn Bản/giọng Nói/hình ảnh)\n- AI phản hồi theo những cách nào? (văn Bản/âm thanh giọng nói)\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "a26094829855b13d2e634f134d788516079cba96",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 376,
+      "length_token": 187,
+      "source_file": "ttnt\\Lop8\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e4334cb0eccfa7c454de2a56bc0f76ca38b5d3d6",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 1\"]\n### Thực hành:\n...\n- AI phản hồi theo những cách nào? (văn Bản/âm thanh giọng nói)\n- Điều gì khiến em thấy ứng dụng này tiện lợi?\n- Có điểm nào em thấy chưa chính xác hoặc còn chưa thuận tiện không?\nBước 6. Trình bày kết quả.\nViết ngắn gọn kết quả và nhận xét vào vở hoặc phiếu học tập theo mẫu giáo viên cung cấp."
+  }
+]

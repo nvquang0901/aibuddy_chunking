@@ -1,0 +1,92 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Sử dụng được mô hình ngôn ngữ lớn (LLM) để tìm hiểu, tóm tắt và đặt câu hỏi trong học tập.
+- Sử dụng được LLM để học từ, sửa lỗi, luyện ngữ pháp và hội thoại ngoại ngữ.
+
+## Heading: Khởi động
+
+Trong quá trình học, Bình gặp khó khăn khi đọc hiểu bài viết về Hội nghị Liên Hợp Quốc về Biến đổi Khí hậu (COP) bằng tiếng Anh. Bình đã yêu cầu Chatgpt giải thích từng đoạn văn và tóm tắt bài viết. Ngoài ra, Bình cũng yêu cầu Chatgpt phân tích các cấu trúc ngữ pháp trong bài và giải nghĩa một số từ vựng khó kèm ví dụ minh hoạ. Nhờ vậy, Bình đã hiểu bài viết rõ ràng và sâu sắc hơn.
+Em hãy cho biết:
+1. Bình đã sử dụng Chatgpt như thế nào để hiểu được nội dung bài viết bằng tiếng Anh?
+2. Bình đã sử dụng Chatgpt như thế nào để học ngữ pháp và từ vựng trong bài viết?
+
+## Heading: Khám phá
+
+1. Sử dụng được mô hình ngôn ngữ lớn để tìm hiểu, tóm tắt và đặt câu hỏi trong học tập
+Trong phần Khởi động, Bình đã sử dụng Chatgpt để hỗ trợ đọc hiểu bài viết bằng tiếng Anh. Cụ thể, Bình yêu cầu tổng hợp nội dung chính, làm rõ ý nghĩa từng đoạn văn, qua đó nắm được thông tin quan trọng. Nhờ khả năng tóm tắt và diễn giải của LLM, Bình tiếp cận bài đọc dễ dàng và hiệu quả hơn.
+Trong quá trình học tập, em có thể sử dụng LLM như một công cụ hỗ trợ để tìm hiểu, tổng hợp thông tin và luyện tập.
+a) Giải thích các khái niệm, thuật ngữ hoặc quá trình
+Cách dùng: Hỏi LLM để được giải thích khái niệm, thuật ngữ hoặc quá trình.
+Ví dụ:
+-  Hãy giải thích Định luật 2 Newton bằng ngôn ngữ đơn giản.
+-  Tóm tắt truyện Chiếc lược ngà.
+b) Luyện tập và kiểm tra kiến thức
+Cách dùng: Nhờ LLM tạo câu hỏi trắc nghiệm, bài tập hoặc đưa ra đáp án để đối chiếu.
+Ví dụ:
+-  Tạo 5 câu hỏi trắc nghiệm liên quan đến Cách mạng tháng Tám năm 1945.
+-  Giải và giải thích bài toán sau: Giải phương trình cos2x - cosx = 0.
+c) Phát triển kĩ năng viết và tư duy phản biện
+Cách dùng: Nhờ LLM góp ý bài viết, gợi ý dàn ý hoặc phản biện ý kiến.
+Ví dụ:
+-  Góp ý cho đoạn văn nghị luận xã hội về ý chí vượt khó.
+-  Viết đoạn văn phản biện cho quan điểm: "học trực tuyến không hiệu quả bằng học trực tiếp".
+Lưu ý khi sử dụng:
+-  Kiểm  chứng  thông  tin:  LLM  đôi khi có thể tạo ra thông tin sai lệch hoặc không chính xác, hiện tượng này được gọi là "bịa đặt".
+-  Không  nên  lạm  dụng:  Cần  tránh lạm dụng LLM vì đây chỉ là công cụ hỗ trợ, không thể thay thế cho tư duy độc lập và sự nỗ lực thực sự trong học tập.
+-  Tôn trọng đạo đức học tập: Không sử  dụng  LLM  để  gian  lận  trong kiểm tra, thi cử.
+
+## Heading: Ghi nhớ
+
+Mô hình ngôn ngữ lớn có thể được sử dụng để tìm hiểu, tóm tắt và đặt câu hỏi trong nhiều môn học khác nhau. Việc sử dụng LLM giúp chủ động thời gian và tăng hiệu quả học tập.
+Hình 9.1. Sử dụng LLM hỗ trợ học tập
+2. Sử dụng mô hình ngôn ngữ lớn hỗ trợ học ngoại ngữ
+Ở phần Khởi động, Bình đã sử dụng Chatgpt để học ngữ pháp và từ vựng bằng cách yêu cầu phân tích các cấu trúc ngữ pháp trong bài, đồng thời giải nghĩa từ vựng khó, đưa ra ví dụ minh hoạ để hiểu cách sử dụng từ trong ngữ cảnh. Nhờ đó, Bình nắm vững quy tắc ngữ pháp và ghi nhớ từ mới hiệu quả hơn.
+Việc sử dụng LLM trong học ngoại ngữ mang lại nhiều tiện ích như: hỗ trợ học từ, sửa lỗi, luyện ngữ pháp và hội thoại. Em có thể yêu cầu LLM giải nghĩa từ vựng mới và đưa thêm các ví dụ để hiểu rõ hơn cách sử dụng. LLM cũng có thể hỗ trợ sửa các lỗi ngữ pháp, lỗi chính tả trong bài viết (ví dụ: IELTS writing),… khi được yêu cầu. Ngoài ra, em cũng có thể giao tiếp với LLM để cải thiện khả năng hội thoại.
+Học sinh có thể sử dụng LLM để hỗ trợ học nhiều ngôn ngữ với nội dung khác nhau vào bất kì thời gian nào và hoàn toàn miễn phí. Khi kết hợp đúng cách với các tài liệu từ giáo viên, LLM giúp nâng cao hiệu quả và trải nghiệm học ngoại ngữ.
+Hình 9.2. Sử dụng LLM hỗ trợ học ngoại ngữ
+
+## Heading: Ghi nhớ
+
+Mô hình ngôn ngữ lớn có thể được sử dụng để học từ vựng, sửa lỗi, luyện ngữ pháp và luyện giao tiếp. Việc sử dụng LLM giúp học sinh linh hoạt nội dung, thời gian học, nâng cao hiệu quả và trải nghiệm học ngoại ngữ.
+3. Thực hành
+(hướng dẫn dưới đây sử dụng phần mềm Chatgpt.)
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Sử dụng LLM tìm hiểu về khởi nghĩa Lam Sơn.
+Hướng dẫn
+Bước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.
+- Bước 2. Nhập prompt 'hãy tóm tắt bối cảnh lịch sử và diễn biến chính của khởi nghĩa Lam Sơn'.
+Bước 3. Sao chép câu trả lời từ Chatgpt sang phần mềm soạn thảo văn bản.
+
+## Heading: Thực hành
+
+Nhiệm vụ 2: Sử dụng LLM để học từ vựng tiếng Anh.
+Hướng dẫn
+Bước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.
+- Bước  2. Nhập  prompt: 'hãy  giải  thích  nghĩa  của  các  từ  'emission',  'balance', 'carbon' và 'methane' và cho ba ví dụ minh hoạ cho mỗi từ kèm theo giải thích chi tiết'.
+Bước 3. Sao chép câu trả lời từ Chatgpt sang phần mềm soạn thảo văn bản.
+
+## Heading: Luyện tập
+
+1. Mô hình ngôn ngữ lớn có thể hỗ trợ những nhiệm vụ nào sau đây trong học tập?
+- A. Vẽ bản đồ tư duy và học thuộc lòng.
+- B. Tăng cường khả năng tập trung và ghi nhớ của người học.
+- C. Vẽ tranh và sáng tác nhạc.
+- D. Tìm hiểu, tóm tắt và đặt câu hỏi.
+2. LLM có thể áp dụng cho học môn ngoại ngữ nào sau đây?
+- A. Chỉ tiếng Anh.
+- B. Các loại ngôn ngữ phổ biến (anh, Pháp, Tây Ban Nha,…).
+- C. Chỉ ngoại ngữ chuyên ngành.
+- D. Không áp dụng được.
+3. LLM hỗ trợ người như thế nào trong việc học từ vựng?
+- A. Nhắc nhở người học ôn tập từ mới hằng ngày.
+- B. Giải nghĩa từ theo ngữ cảnh.
+- C. Chỉnh sửa lại cách phát âm cho người học.
+- D. Phát hiện từ mới trong đoạn văn do người dùng cung cấp.
+
+## Heading: Vận dụng
+
+1. Hãy sử dụng LLM để viết báo cáo môn Lịch sử về phong trào Tây Sơn. Nội dung báo cáo bao gồm bối cảnh lịch sử, diễn biến chính và ý nghĩa lịch sử của phong trào.
+2. Sử dụng LLM, hãy tìm ba từ đồng nghĩa với từ 'balance', phân tích sự giống nhau và khác nhau giữa các từ này.

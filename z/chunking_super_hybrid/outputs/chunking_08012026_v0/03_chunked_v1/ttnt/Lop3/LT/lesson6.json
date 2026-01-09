@@ -1,0 +1,126 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2d1e160888248360fe8c642f984e8181b92c6e94",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 591,
+      "length_token": 310,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Mục tiêu:\n\n## Khởi động:\nKhoa và Bình đang chơi trò chơi 'thám tử tài ba'. Hai bạn lần lượt đưa ra câu đố về đồ vật.\n- Khoa đố: 'tớ có 4 bánh, không có cánh đâu, chạy chơi trong nhà. Tớ là ai?'\n- Bình suy nghĩ rồi đoán: 'đó là ô tô đồ chơi.'\n- Khoa gật đầu xác nhận: 'đúng rồi!'\n- Bình đã nhận ra chiếc ô tô đồ chơi nhờ những đặc điểm nào?\n- Nếu có một chiếc máy thông minh, theo em, làm thế nào để máy cũng nhận ra đó là ô tô đồ chơi giống như Bình?\n\n## Câu hỏi:\n\nHình 1. Bình nhận ra chiếc ô tô đồ chơi nhờ đặc điểm của xe."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "38c7de6e722562cd95a1435a9a7bca9c1243dd50",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 267,
+      "length_token": 138,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Mục tiêu:\nBÀI 6. MÁY QUYẾT ĐỊNH CÓ GIỐNG EM KHÔNG?\n\n\n\nSau bài học này, em sẽ:\n- Quan sát được máy đưa ra quyết định dựa trên đặc điểm của đồ vật.\n- So sánh được kết quả quyết định của máy và của người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e43894f25bf9d4db7b073edbe4d0416c6c113408",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 984,
+      "length_token": 516,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Khám phá:\n1. Máy đưa ra quyết định dựa trên đặc điểm của đồ vật\nMáy đưa ra dự đoán dựa trên đặc điểm của đồ vật. Khi cung cấp hình ảnh cho máy học, máy sẽ nhận biết các đặc điểm của đồ vật và sử dụng chúng để đưa ra quyết định.\nVí dụ: Bạn Bình đoán đúng chiếc ô tô do bạn đã nhận ra đặc điểm của nó. Cũng như vậy, để máy phân biệt các loại đồ chơi như ô tô hay máy bay, chúng ta cần cho máy học từ nhiều hình ảnh của từng loại.\nCác bước dạy máy học như sau:\nBước 1: Khi dạy máy học về ô tô, chúng ta sử dụng các hình ảnh có đặc điểm: có 4 bánh, không có cánh (hình 2).\nHình 2. Hình minh hoạ về dữ liệu dạy máy nhận biết ô tô\nBước 2: Khi dạy máy học về máy bay, chúng ta sử dụng các hình ảnh có đặc điểm: có cánh, có bánh (hình 3).\nHình 3. Hình minh hoạ về dữ liệu dạy máy nhận biết máy bay\nBước 3: Kiểm tra kết quả khi máy học xong.\nMáy dựa vào đặc điểm ảnh đồ chơi có 4 bánh và không có cánh để quyết định đó là ô tô."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5974aea64c72315004d9cabc1379591ee6b6da1a",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 903,
+      "length_token": 447,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Ghi nhớ:\nMáy đưa ra quyết định dựa trên các đặc điểm của đồ vật.\n2. So sánh kết quả quyết định của máy và người\nCon người có thể đưa ra quyết định ngay cả khi gặp dữ liệu mới, vì con người có trí nhớ và kinh nghiệm. Trong khi đó, máy chỉ nhận ra những gì giống với dữ liệu đã được học. Khi gặp những dữ liệu mới, như ô tô bị lật ngược hay thiếu bánh, máy dễ đoán sai hoặc không đưa ra được kết quả.\nHình 4. Sử dụng hình ảnh dùng để kiểm tra và kết quả máy dự đoán\nMáy dựa vào đặc điểm đồ chơi có cánh và có bánh để quyết định đó là máy bay.\nHình 5. Sử dụng hình ảnh dùng để kiểm tra và kết quả máy dự đoán\nVí dụ: Khi ta đưa vào máy hình ảnh máy bay đồ chơi có đặc điểm khác (có 4 bánh, thân ngắn, có cánh quạt), máy sẽ đoán sai. Nhưng con người vẫn dễ dàng nhận ra được đây là một chiếc máy bay đồ chơi.\nHình 6. Kết quả con người dự đoán"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "55395c7600e22f42b3a882b439dca525f155f2c2",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1178,
+      "length_token": 588,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "included_subheadings": [
+        "Luyện tập"
+      ]
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Ghi nhớ:\n- Máy dựa vào dữ liệu được học để đưa ra quyết định. Máy có thể quyết định sai với những dữ liệu chưa được học.\n- Con người có thể quyết định đúng ngay cả với những dữ liệu mới.\n1. Khi máy thông minh đưa ra quyết định \"đây là một bông hoa hồng.\", máy đã dựa vào dữ liệu gì dưới đây?\n- A. Những câu chuyện về hoa hồng.\n- B. Những đặc điểm của hoa hồng (màu sắc, hình dạng cánh hoa, có gai,...).\n- C. Cách con người trồng hoa hồng.\n2. Chiếc máy ở phần Khám phá đã được học cách nhận biết ô tô và máy bay dựa vào dữ liệu hình ảnh.\n- a) Theo em, nếu cho máy xem thêm một hình ảnh ô tô khác (hình 8) thì:\n- Máy có đưa ra quyết định đây là ô tô không?\n- Những đặc điểm gì của đồ vật giúp máy đưa ra quyết định?\n\n## Luyện tập:\nHình 7. Kết quả do máy dự đoán\nHình 8. Hình ảnh ô tô khác để máy đưa ra quyết định\n- b) Khi cho máy xem hình ảnh đồ chơi tàu hoả (hình 9), máy đưa ra quyết định sai.\n- Vì sao máy đưa ra quyết định sai?\n- Nếu là em, em có nhận ra đồ chơi tàu hoả không?\n- Kết quả quyết định của em và máy giống hay khác nhau?\nHình 9. Máy đưa ra quyết định sai vì chưa được học về đặc điểm của tàu hoả."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "423ade641ce4600ccff1679fc9b9012a3d2de150",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 161,
+      "length_token": 77,
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson6/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 6\"]\n### Vận dụng:\nEm hãy lấy thêm một ví dụ để thấy được sự khác nhau giữa quyết định của người và máy."
+  }
+]

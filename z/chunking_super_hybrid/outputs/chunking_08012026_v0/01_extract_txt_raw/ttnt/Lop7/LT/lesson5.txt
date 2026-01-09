@@ -1,0 +1,100 @@
+BÀI 5. HUẤN LUYỆN VÀ KIỂM THỬ MÔ HÌNH PHÂN LOẠI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được lí do cần lấy dữ liệu từ nhiều nguồn khác nhau.
+- Nhận biết được khi nào dữ liệu bị lệch, thiếu công bằng.
+- Làm được ví dụ đơn giản với dữ liệu lệch và rút ra kết quả.
+
+## Heading: Khởi động
+
+Bạn Mai tham gia một cuộc thi khoa học cấp trường với ý tưởng 'dạy máy tính phân biệt các loại quần áo như áo thun, áo sơ mi, váy và quần dài'. Mai sử dụng phần mềm Học máy và chụp ảnh các món đồ từ tủ quần áo của chính mình để huấn luyện mô hình.
+Mô hình hoạt động khá tốt trong giai đoạn thử nghiệm, khi nhận dạng các hình ảnh trong phòng của Mai. Nhưng khi bạn bè gửi hình ảnh quần áo của họ (với màu sắc và phông nền khác), mô hình nhận nhầm váy thành áo thun hoặc thậm chí không nhận dạng được.
+1. Tại sao máy chỉ nhận dạng tốt với hình ảnh do Mai chuẩn bị mà sai khi dùng hình ảnh của người khác?
+2. Em có nhận xét gì về cách Mai đã chuẩn bị dữ liệu để huấn luyện mô hình?
+3. Nếu  em  muốn  cải  thiện  kết  quả  nhận  dạng,  em  sẽ  bổ  sung  thêm  loại  dữ liệu nào?
+
+## Heading: Khám phá
+
+1. Huấn luyện mô hình
+Trong tình huống Khởi động, mô hình chỉ nhận dạng tốt hình ảnh của Mai vì toàn bộ dữ liệu huấn luyện đều là hình ảnh quần áo của bạn ấy, chụp trong cùng điều kiện. Khi gặp hình ảnh từ người khác hoặc bối cảnh khác, mô hình dự đoán sai hoặc không dự đoán được do nó chưa từng học từ dữ liệu trong những trường hợp đó. Điều này cho thấy máy tính không hiểu khái niệm như con người, mà chỉ ghi nhớ từ các ví dụ cụ thể đã được gán nhãn. Vì vậy, cần huấn luyện mô hình với dữ liệu đa dạng và rõ ràng. Đây là hình thức học có giám sát - máy học từ dữ liệu có nhãn do con người cung cấp. Muốn dạy máy tính phân biệt các loại quần áo qua hình ảnh, chúng ta cần:
+-  Chụp ảnh nhiều món đồ khác nhau, như áo thun, váy, quần dài,...
+-  Gán nhãn đúng cho từng hình ảnh, như: 'váy', 'áo thun', 'quần dài';...
+-  Đưa toàn bộ dữ liệu vào phần mềm Học máy để huấn luyện.
+-  Khi có đủ số lượng hình ảnh và nhãn đúng, máy sẽ tìm ra những điểm giống nhau trong từng nhóm ảnh (gọi là mẫu đặc trưng) và sử dụng những điểm này để phân loại ảnh mới.
+Ví dụ: Bạn Mai sử dụng phần mềm Học máy để huấn luyện mô hình phân loại ba loại quần áo: Class 1: Áo thun - 20 hình ảnh; Class 2: Váy - 20 hình ảnh; Class 3: Quần dài - 20 hình ảnh.
+Sau khi nhập hình ảnh và hoàn tất quá trình huấn luyện, Mai thử đưa vào một số hình ảnh mới để kiểm tra mô hình. Nếu hình ảnh mới giống về kiểu dáng và điều kiện chụp, mô hình có thể nhận dạng đúng. Nhưng nếu hình ảnh mới được chụp ở nơi khác, với màu sắc và góc chụp khác, mô hình có thể đoán sai hoặc thậm chí không đoán được.
+Điều này cho thấy, chất lượng và sự đa dạng của dữ liệu ban đầu ảnh hưởng trực tiếp đến hiệu quả của mô hình. Nếu dữ liệu quá ít hoặc chỉ đến từ một nguồn, máy sẽ học lệch và dễ đưa ra kết quả không chính xác khi gặp dữ liệu mới trong thực tế.
+
+## Heading: Ghi nhớ
+
+- Máy tính học bằng cách ghi nhớ đặc điểm từ dữ liệu đã được gán nhãn.
+- Dữ liệu ít hoặc thiếu đa dạng sẽ khiến máy dễ nhận sai.
+- Muốn mô hình hoạt động tốt, cần huấn luyện với dữ liệu đầy đủ và phong phú.
+2. Chuẩn bị và thực hiện kiểm thử
+Qua tình huống Khởi động cho chúng ta thấy một vấn đề quan trọng trong Học máy, đó là khi dữ liệu huấn luyện chỉ đến từ một nhóm người hoặc môi trường cụ thể, mô hình dễ học thiên vị và đưa ra kết quả thiếu chính xác với những trường hợp khác. Ví dụ, nếu chỉ dùng hình ảnh váy sáng màu để huấn luyện, mô hình có thể nhầm váy tối màu là áo thun vì chưa từng học kiểu váy đó. Đây là biểu hiện của thiên vị dữ liệu, khi dữ liệu không đủ đa dạng dẫn đến sự thiên vị trong quá trình học.
+Thiên vị dữ liệu có thể khiến mô hình phản hồi sai lệch và thiếu công bằng trong thực tế. Vì vậy, để đánh giá mô hình một cách chính xác, không thể chỉ dựa vào kết quả trên dữ liệu huấn luyện. Cần kiểm thử mô hình bằng dữ liệu mới, chưa từng thấy trước đó, nhằm kiểm tra khả năng nhận dạng và áp dụng hiệu quả trong nhiều tình huống khác nhau.
+Kiểm thử mô hình là bước dùng dữ liệu mới để đánh giá xem mô hình Học máy có hoạt động chính xác không. Để kiểm thử hiệu quả, cần chuẩn bị hai tập dữ liệu riêng biệt:
+- -tập dữ liệu huấn luyện: Gồm các dữ liệu đã được gán nhãn, dùng để dạy máy học.
+- -tập  dữ  liệu  kiểm  thử: Gồm  những  dữ  liệu  mới,  chưa  từng  được  máy  học trước đó.
+Việc tách biệt rõ ràng hai tập dữ liệu giúp kiểm tra xem máy có thể áp dụng kiến thức đã học vào tình huống mới hay không, tức là đánh giá khả năng tổng quát hoá của mô hình.
+
+## Heading: Ghi nhớ
+
+- Kiểm thử mô hình giúp đánh giá xem máy học có chính xác với dữ liệu mới hay không.
+- Cần tách biệt rõ dữ liệu huấn luyện và dữ liệu kiểm thử để tránh đánh giá sai.
+- Kết quả kiểm thử cho biết mô hình đã học tốt chưa và có cần cải thiện thêm không.
+3. Thực hành chuẩn bị và thực hiện kiểm thử
+
+## Heading: Thực hành
+
+Nhiệm vụ: Em hãy đóng vai là người thực hiện huấn luyện và kiểm thử mô hình Học máy về phân loại đồ vật bằng hình ảnh, thực hiện theo các bước sau:
+Bước 1. Chuẩn bị dữ liệu huấn luyện.
+-  Chọn  ba  loại  đồ  vật  dễ  nhận  dạng  trong  lớp  học  hoặc  ở  nhà  (ví  dụ:  bút, thước, tẩy).
+-  Chụp hoặc sưu tầm 6 - 10 hình ảnh cho mỗi loại, đảm bảo cùng một phông nền và góc chụp.
+-  Gán nhãn cho từng loại (ví dụ: 'cái bút', 'cái thước', 'cái tẩy').
+-  Dùng phần mềm Học máy để huấn luyện mô hình phân loại.
+Bước 2. Chuẩn bị dữ liệu kiểm thử.
+Chụp hoặc sưu tầm một số hình ảnh khác tương tự vào để kiểm tra mô hình.
+Bước 3. Thực hiện kiểm thử.
+-  Nhập các ảnh kiểm thử vào mô hình đã huấn luyện.
+-  Ghi lại kết quả nhận dạng theo mẫu như Bảng 5.1 (hình ảnh nào được mô hình phân loại đúng, hình ảnh nào bị phân loại sai,...).
+Bảng 5.1. Bảng nghiệm thu kết quả huấn luyện mô hình Học máy
+| STT   | Tên hình ảnh kiểm thử   | Loại đồ vật (nhãn)   | Kết quả mô hình đoán   | Kết luận (đúng/sai)   |
+|-------|-------------------------|----------------------|------------------------|-----------------------|
+Hướng dẫn:
+(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)
+Bước 1. Chuẩn bị dữ liệu huấn luyện.
+-  Truy  cập  phần  mềm  Teachable  Machine  của  Google  tại  trang  web https:// teachablemachine.withgoogle.com/ . Chọn Get Started → Image Project → Embedded image model để hiển thị các bước huấn luyện máy nhận dạng hình ảnh (hình 5.1).
+Hình 5.1. Ba bước huấn luyện máy nhận dạng hình ảnh
+-  Đặt tên cho đối tượng và chọn một cách nhập hình ảnh (hình 5.2).
+Hình 5.2. Nhập tên và một số hình ảnh của đối tượng
+Ví dụ, để nhập hình ảnh có sẵn vào mô hình chọn Upload (hình 5.2)  → Choose  Images  from your files, or drag &amp; drop here → Chọn ảnh trong thư mục máy tính (hình 5.3).
+Hình 5.3. Hướng dẫn tải ảnh có sẵn từ máy tính
+-  Sau khi nhập đủ dữ liệu cho các đối tượng, nháy chuột vào nút Training để dạy máy học cách phân loại đối tượng qua hình ảnh của chúng.
+-  Sau khi máy học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy bằng cách chọn thiết bị vào (webcam, tệp hay thiết bị khác) và bật nút Input từ OFF thành ON (hình 5.4). Kết quả kiểm tra như Hình 5.5.
+Hình 5.4. Chọn thiết bị để kiểm tra
+Bước 2. Chuẩn bị dữ liệu kiểm thử.
+Tìm, chụp hoặc hỏi bạn bè từ 3 đến 5 hình ảnh mới cho mỗi loại đồ vật với: phông nền, ánh sáng hoặc màu sắc khác hình ảnh đã được máy học.
+Bước 3. Thực hiện kiểm thử.
+Đưa hình ảnh kiểm thử vào mô hình và điền kết quả vào bảng nghiệm thu (bảng 5.1).
+
+## Heading: Luyện tập
+
+1. Máy học sẽ hoạt động hiệu quả hơn nếu dữ liệu huấn luyện được lấy từ
+- A. một người dùng duy nhất, trong một hoàn cảnh cố định.
+- B. các nguồn khác nhau, với nhiều tình huống và đối tượng khác nhau.
+- C. những dữ liệu máy tự tạo ra, không cần người gán nhãn.
+- D. hình ảnh có màu sắc giống nhau để dễ nhận dạng.
+2. Dữ liệu huấn luyện được xem là thiên vị khi nào?
+- A. Khi được thu thập từ nhiều lớp học khác nhau.
+- B. Khi chỉ tập trung vào một nhóm người hoặc một tình huống nhất định.
+- C. Khi có nhiều ảnh hơn bình thường.
+- D. Khi máy nhận dạng chính xác hầu hết ảnh kiểm thử.
+3. Dựa trên kết quả kiểm thử trong hoạt động thực hành, em hãy nêu một số lỗi phổ biến mà mô hình mắc phải?
+
+## Heading: Vận dụng
+
+Hãy huấn luyện mô hình Học máy phân loại âm thanh và cho biết một số  lỗi  phổ  biến  mà  mô  hình  này mắc phải.
+Hình 5.5. Kết quả kiểm thử

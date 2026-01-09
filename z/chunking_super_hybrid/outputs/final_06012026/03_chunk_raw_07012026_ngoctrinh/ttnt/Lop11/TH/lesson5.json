@@ -1,0 +1,260 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7240c5a5de3acb4943f508037975880fbbce7533",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 1066,
+      "length_token": 506,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hành để hiểu và giải thích được các tiêu chí chính xác, mạch lạc, liên quan, khách quan, nguyên bản, văn phong.\n- Sử dụng được các tiêu chí trên để đánh giá và chỉnh sửa nội dung do mô hình ngôn ngữ lớn tạo ra.\n- Biết cách sử dụng hợp lí nội dung từ mô hình ngôn ngữ lớn, tránh lỗi đạo văn.\n- Trình bày được khái niệm gọi hàm (function calling) và định dạng JSON.\n- Trình bày được cách gọi hàm (function calling) bằng định dạng JSON.\n- Sáu tiêu chí đánh giá chất lượng thông tin của văn bản: chính xác, mạch lạc, liên quan, khách quan, nguyên bản và văn phong.\n- Mô hình ngôn ngữ lớn có thể được sử dụng để đánh giá và chỉnh sửa nội dung do nó tạo ra. Sau đó, em cần kiểm tra lại kết quả đã chỉnh sửa.\n- Đạo văn là sao chép nội dung, ý tưởng mà không ghi nguồn, khiến người đọc hiểu nhầm là do mình sáng tạo.\n- Sử dụng hợp lí nội dung từ LLM là biết kiểm tra, chỉnh sửa và trích dẫn rõ ràng khi tham khảo nội dung do mô hình tạo ra."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3f1d0fab97ee19cc5cdc2e73c4ade10e4bcb4951",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 547,
+      "length_token": 274,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Tóm tắt kiến thức:\n- Gọi hàm là việc sử dụng một hàm đã có sẵn (nằm bên ngoài mô hình ngôn ngữ lớn) để lấy dữ liệu, thực hiện tính toán hoặc làm một công việc cụ thể.\n- Định dạng JSON là định dạng văn bản dùng để lưu trữ và trao đổi dữ liệu, trong đó thông tin được tổ chức theo cặp \"khoá - giá trị\", giúp việc truyền dữ liệu nhanh và dễ dàng giữa các hệ thống.\n- Khi gọi hàm, mô hình truyền các đối số vào hàm và nhận lại kết quả. Các yêu cầu sẽ được thực hiện bởi hàm bên ngoài."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1e3194e416a1ad79bd8fc1b0bc75f7c422b45691",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1119,
+      "length_token": 501,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1fbc6d38bc9a910bb96f08eb4316dc941c2098be",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Câu hỏi và bài tập:\n5.1. Ghép tiêu chí đánh giá nội dung văn bản với mô tả tương ứng.\n| Tiêu chí đánh giá nội dung văn bản | Mô tả |\n|--------------------------------------|-----------------------------------------------------------------------------------------------------|\n| a) Chính xác | 1) Bài viết không chịu ảnh hưởng bởi quan điểm cá nhân gây sai lệch. |\n| b) Mạch lạc | 2) Nội dung phải sát với chủ đề, tránh lan man hoặc thêm thông tin không cần thiết. |\n| c) Liên quan | 3) Toàn bộ nội dung phải do tác giả tự viết, không sao chép hay đạo văn từ nơi khác. |\n| d) Khách quan | 4) Ý tưởng phải được trình bày rõ ràng, theo trình tự hợp lí, dễ hiểu và dễ theo dõi. |\n| e) Nguyên bản | 5) Việc sử dụng từ ngữ, giọng điệu và phong cách cần phù hợp với mục tiêu và người đọc. |\n| f) Văn phong | 6) Dữ liệu, thông tin và con số trong bài viết cần đúng với thực tế hoặc được dẫn từ nguồn tin cậy. |\n- 5.2. Sau khi sử dụng LLM để đánh giá và chỉnh sửa nội dung cho bài văn trong bài tập về nhà, việc nào sau đây là nhiệm vụ em cần làm tiếp theo?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "2be074a368c127fd3c31f8252dfc6ad653f4df1c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1073,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1fbc6d38bc9a910bb96f08eb4316dc941c2098be",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n- 5.2. Sau khi sử dụng LLM để đánh giá và chỉnh sửa nội dung cho bài văn trong bài tập về nhà, việc nào sau đây là nhiệm vụ em cần làm tiếp theo?\n- A. Sử dụng kết quả đã chỉnh sửa cho bài tập về nhà của mình.\n- B. Lưu lại kết quả đã chỉnh sửa bằng định dạng JSON.\n- C. Kiểm tra lại kết quả đã chỉnh sửa.\n- D. Tiếp tục làm bài tiếp theo.\n- 5.3. Phương án nào sau đây là đúng khi nói về đạo văn?\n- A. Không gặp vấn đề gì nếu biết cách diễn đạt lại thay vì chép nguyên văn.\n- B. Tiết kiệm được thời gian viết và chỉnh sửa nội dung.\n- C. Không gặp vấn đề gì nếu chỉ sử dụng để làm bài tập về nhà.\n- D. Gây mất uy tín và có thể bị xử lí kỉ luật.\n- 5.4. Em cần làm việc gì sau đây để sử dụng hợp lí nội dung từ LLM?\n- A. Kiểm tra, chỉnh sửa và trích dẫn rõ ràng khi tham khảo nội dung do LLM tạo ra.\n- B. Tích cực sử dụng các nội dung do LLM mà không cần trích dẫn vì em sử dụng phiên bản miễn phí trên Internet.\n- C. Không được phép chỉnh sửa nội dung do LLM tạo ra để tránh sai sót.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "fa78ebf01382f99e1bbe368603c0667146426f24",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1464,
+      "length_token": 664,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1fbc6d38bc9a910bb96f08eb4316dc941c2098be",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n- C. Không được phép chỉnh sửa nội dung do LLM tạo ra để tránh sai sót.\n- D. Thêm hình ảnh minh hoạ cho các nội dung do LLM tạo ra.\n- 5.5. Lí do nào sau đây khiến việc gọi hàm giúp mô hình trả lời nhanh chóng và chính xác hơn?\n- A. Vì mô hình có thể hỏi lại người dùng nhiều lần.\n- B. Vì mô hình được huấn luyện với nhiều ví dụ hơn.\n- C. Vì mô hình sử dụng các hàm chuyên biệt bên ngoài.\n- D. Vì mô hình tương tác với người dùng qua giọng nói nên có thể xử lí thông tin nhanh chóng và chính xác.\n5.6. Hãy lưu các dữ liệu sau dưới định dạng JSON:\n```\n{ 'function_call': { 'arguments': { 'input_number': '6' } } }\n```\n```\nTên: Hải, Điểm Vật lí: 10, Điểm Toán: 8 5.7. Hãy giải thích ý nghĩa đoạn mã ở định dạng JSON sau: 'name': 'kiem_tra_so_nguyen_to',\n```\n5.8. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Nhờ khả năng suy luận và hiểu ngữ cảnh, kết quả biên tập của LLM có thể sử dụng được luôn. | | |\n| b) Sử dụng LLM để viết lại một bài văn với nội dung không đổi vẫn bị coi là đạo văn. | | |\n| c) Việc gọi hàm làm quá trình xử lí của LLM trở nên phức tạp, tăng thời gian tính toán của LLM. | | |\n| d) Khi gọi hàm, LLM sẽ không trực tiếp thực hiện yêu cầu của người dùng mà chỉ nhận kết quả từ hàm bên ngoài. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f4f139f173b3717054b19c3d0578ef8e2e961a0d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 979,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\nNhiệm vụ 5.1: Viết định dạng JSON để gọi hàm và trả kết quả\nTrong giờ học môn Vật lí, giáo viên yêu cầu em viết đoạn mã ở định dạng JSON để gọi hàm con tinh\\_co\\_nang để tính cơ năng của một vật dao động điều hoà với các giá trị đầu vào:\nkhối lượng: 0.5 (kg), tần số góc: 4.0 (rad/s), biên độ: 0.1 (m). Hàm tinh\\_co\\_nang được viết bằng ngôn ngữ Python và được khai báo trong phạm vi toàn cục để LLM có thể gọi hàm khi nhận được đoạn mã JSON tương ứng. Hàm tinh\\_co\\_nang có dạng:\n```\ndef tinh_co_nang (khoi_luong, tan_so_goc, bien_do): co_nang = 0.5 * khoi_luong * (tan_so_goc ** 2) * (bien_do ** 2) return { 'co_nang': co_nang , 'don_vi': 'J' }\n```\nNgoài ra, em cũng cần viết đoạn mã ở định dạng JSON để lưu kết quả trả về từ hàm tinh\\_co\\_nang .\n- Viết đoạn mã ở định dạng JSON để gọi hàm con tinh\\_co\\_nang .\n- Viết đoạn mã ở định dạng JSON để lưu kết quả.\nHướng dẫn\nBước 1. Hiểu rõ tình huống\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "9b33d17a19d27f0bd07d7b1462a7e8ca12717910",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1198,
+      "length_token": 634,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\n...\n- Viết đoạn mã ở định dạng JSON để lưu kết quả.\nHướng dẫn\nBước 1. Hiểu rõ tình huống\n- Đọc kĩ tình huống.\n- Câu hỏi gợi ý:\n1. Đoạn mã gọi hàm ở định dạng JSON sẽ gồm những thành phần nào?\n2. Đoạn mã lưu kết quả trả về sẽ gồm những thành phần nào?\nBước 2. Viết đoạn mã ở định dạng JSON để gọi hàm tinh\\_co\\_nang\n- Đoạn mã JSON để gọi hàm có dạng:\nBước 3.\n- { 'function\\_call': { 'name': 'tinh\\_co\\_nang' 'arguments': { 'khoi\\_luong': 0.5, 'tan\\_so\\_goc': 4.0, 'bien\\_do': 0.1 } } } - Câu hỏi gợi ý: 1. Tên hàm trong trường hợp này là gì? 2. Các tham số và đối số khi gọi hàm là gì? Viết đoạn mã ở định dạng JSON để lưu kết quả. - Đoạn mã JSON lưu kết quả có dạng: { 'result': { 'co\\_nang': 0.04, ''don\\_vi': 'J' } }\n- Câu hỏi gợi ý: Kết quả trả về sẽ gồm những cặp khoá và giá trị nào?\nNhiệm vụ 5.2: Sử dụng mô hình ngôn ngữ lớn biên tập nội dung\nEm đang chuẩn bị bài thuyết trình về lợi ích của việc hình thành thói quen đọc sách. Em đã viết những nội dung muốn trình bày thành một đoạn văn. Để kiểm tra và cải thiện kết quả, em sử dụng LLM để đánh giá đoạn văn đã chuẩn bị và yêu cầu LLM chỉnh sửa đoạn văn này.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7923775d6b30c3c124c387b01cb1338055e3b22c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 633,
+      "length_token": 326,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\n...\n- Câu hỏi gợi ý: Kết quả trả về sẽ gồm những cặp khoá và giá trị nào?\nNhiệm vụ 5.2: Sử dụng mô hình ngôn ngữ lớn biên tập nội dung\nEm đang chuẩn bị bài thuyết trình về lợi ích của việc hình thành thói quen đọc sách. Em đã viết những nội dung muốn trình bày thành một đoạn văn. Để kiểm tra và cải thiện kết quả, em sử dụng LLM để đánh giá đoạn văn đã chuẩn bị và yêu cầu LLM chỉnh sửa đoạn văn này.\n- Sử dụng LLM đánh giá đoạn văn theo 6 tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản, văn phong.\n- Sử dụng LLM chỉnh sửa nội dung.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "2dce8af5a60293845b1f7dc8f0a854a69971d230",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1301,
+      "length_token": 633,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\n...\n- Sử dụng LLM chỉnh sửa nội dung.\n- Kiểm tra lại kết quả thu được.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/.\nBước 2. Nhập prompt : 'đánh giá đoạn văn sau theo sáu tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản, văn phong:\nXây dựng thói quen đọc sách giúp con người trở nên đạo đức hơn và sống lâu hơn. Mỗi ngày đọc 30 phút sẽ giúp bạn tăng khả năng tập trung và không bị cận thị. Người đọc sách thường có chỉ số IQ cao gấp đôi người không đọc. Ngoài ra, đọc sách còn giúp giảm cân nếu bạn vừa đọc vừa đi bộ. Nhiều bạn trẻ đọc tiểu thuyết để học giỏi Toán và Lí, điều đó chứng tỏ sách có ích ở mọi lĩnh vực. Tuy nhiên, không phải ai cũng cần đọc sách vì có người chỉ thích xem phim. Một số người nghĩ rằng đọc sách giấy mới tốt, sách điện tử thì không hiệu quả. Dù vậy, hình thành thói quen đọc sách từ sớm là điều cần thiết để phát triển bản thân toàn diện và sâu sắc.'.\nBước 3. Sao chép và đánh giá kết quả phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nCâu hỏi gợi ý:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "cd598c0080c6de9b56178c7ea2fcfb77dce361da",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 2115,
+      "length_token": 1024,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\n...\n- Kiểm tra lại kết quả thu được.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/.\nBước 2. Nhập prompt : 'đánh giá đoạn văn sau theo sáu tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản, văn phong:\nXây dựng thói quen đọc sách giúp con người trở nên đạo đức hơn và sống lâu hơn. Mỗi ngày đọc 30 phút sẽ giúp bạn tăng khả năng tập trung và không bị cận thị. Người đọc sách thường có chỉ số IQ cao gấp đôi người không đọc. Ngoài ra, đọc sách còn giúp giảm cân nếu bạn vừa đọc vừa đi bộ. Nhiều bạn trẻ đọc tiểu thuyết để học giỏi Toán và Lí, điều đó chứng tỏ sách có ích ở mọi lĩnh vực. Tuy nhiên, không phải ai cũng cần đọc sách vì có người chỉ thích xem phim. Một số người nghĩ rằng đọc sách giấy mới tốt, sách điện tử thì không hiệu quả. Dù vậy, hình thành thói quen đọc sách từ sớm là điều cần thiết để phát triển bản thân toàn diện và sâu sắc.'.\nBước 3. Sao chép và đánh giá kết quả phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nCâu hỏi gợi ý:\n1. LLM đã đưa ra lỗi nào trong đoạn văn trên?\n2. Em có đồng ý với những lỗi mà LLM đưa ra không?\nBước 4. Nhập prompt: 'chỉnh sửa đoạn văn trên theo sáu tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản, văn phong.'\nChinh sua doan van tren theo sau tieu chi: chinh xac, mach lac, lien quan, khach quan, nguyen ban, van phong\n- [ ] Video\nDeepresearch\nCanvas\nHinh anh\nHình 5.1. Nhập prompt yêu cầu LLM chỉnh sửa nội dung\nBước 5. Sao chép và đánh giá kết quả phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nCâu hỏi gợi ý:\n1. Những lỗi ở Bước 3 đã được LLM chỉnh sửa như thế nào?\n2. Em có cách nào khác để sửa những lỗi này không?\nBước 6. Đánh giá và chỉnh sửa kết quả từ LLM theo các tiêu chí đã học.\n- Đánh giá lại đoạn văn do LLM đã chỉnh sửa theo sáu tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản và văn phong.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "d12ce53460a1e8d1b9c2518b35215f54d31105c7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 276,
+      "length_token": 136,
+      "source_file": "ttnt\\Lop11\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c7ccb886d18a97b260bbed95d6395a9f52e0acd3",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 5\"]\n### Thực hành:\n...\n- Đánh giá lại đoạn văn do LLM đã chỉnh sửa theo sáu tiêu chí: chính xác, mạch lạc, liên quan, khách quan, nguyên bản và văn phong.\n- Chỉnh sửa những lỗi ở đoạn văn do LLM đã chỉnh sửa (nếu có)."
+  }
+]

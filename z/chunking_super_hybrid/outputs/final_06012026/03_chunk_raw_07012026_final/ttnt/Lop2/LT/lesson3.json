@@ -1,0 +1,172 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "516c212747b3ccb431e0e557079a62772b808681",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 518,
+      "length_token": 270,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nBạn Dũng có nhiều thẻ hình quả táo với màu sắc và kích thước khác nhau. Dũng lần lượt đưa từng thẻ cho máy xem và nói: 'quả táo'. Sau khi máy xem các thẻ hình, Dũng cho máy nhìn một thẻ có hình quả táo mà máy chưa từng thấy và máy trả lời được: 'quả táo'.\nHình 1. Dũng dạy máy học với hình ảnh quả táo.\n\n## Câu hỏi:\n\n- Theo em, máy đã học được những gì từ các thẻ hình bạn Dũng đưa?\n- Vì sao máy nhận dạng đúng ở thẻ hình 1 c)?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "782f04921ae70f080edb723a8f97931b0daaaffa",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 259,
+      "length_token": 134,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 3. MÁY CẦN NHIỀU VÍ DỤ\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được máy có thể học từ các ví dụ mà con người cung cấp.\n- Giải thích được việc máy nhận dạng đúng khi có nhiều ví dụ.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4f136ddb0aafcdab8cf89348494beb6cf37b0e46",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 605,
+      "length_token": 317,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Máy học từ ví dụ do con người cung cấp\nMáy không tự biết tên sự vật. Máy đã học được hình ảnh quả táo qua những tấm thẻ của bạn Dũng.\nKhi em đưa ra ví dụ là hình ảnh sự vật, máy sẽ ghi nhớ các đặc điểm về hình dạng, kích thước, màu sắc,… của sự vật đó. Nếu em dạy máy nhiều ví dụ, máy sẽ học tốt hơn. Máy học từ ví dụ mà con người cung cấp.\nHình 2. Máy học qua hình ảnh quả nho.\n\n## Câu hỏi:\n\n- Nếu chỉ học một tấm thẻ hình quả táo, máy có học tốt không? Vì sao?\n- Theo em, khi dạy máy, em cần làm gì để máy không bị nhầm lẫn?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1e88bff53bf97cc83fee37c857f920a73511f451",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 737,
+      "length_token": 379,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nMáy học bằng cách quan sát các ví dụ do con người cung cấp.\n2. Máy nhận dạng đúng khi học từ nhiều ví dụ\nKhi máy được học qua nhiều hình ảnh khác nhau của cùng một sự vật, nó sẽ dễ nhận ra điểm giống nhau và trả lời đúng hơn.\nQuan sát Hình 3 và 4, hai đội đang dạy máy nhận dạng hình quả cam. Đội 1 đã cho máy học hình quả cam với nhiều bức tranh: cam tròn, cam to, cam nhỏ, cam có lá,… Đội 2 chỉ cho máy học 1 - 2 lần hình quả cam.\nHình 3. Đội 1 dạy máy học hình quả cam.\n\n## Câu hỏi:\n\nHình 4. Đội 2 dạy máy học hình quả cam.\n- Theo em, máy của đội nào sẽ nhận dạng đúng hình quả cam? Vì sao?\n- Để máy nhận dạng được hình quả dâu, em sẽ dạy máy học như thế nào?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d3d8aea03d1fbe22d991a5694bbdc56abde91d72",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 303,
+      "length_token": 149,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nKhi được học nhiều hình ảnh khác nhau của cùng một sự vật, máy sẽ nhận ra các đặc điểm giống nhau (như màu sắc, hình dạng, kích thước,...).\n3. Thực hành: Dùng mô hình đã được huấn luyện trên phần mềm học máy để nhận dạng quả cam\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "807cb610b3d92c253915a2ac29e43fdd05fac981",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 834,
+      "length_token": 423,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Trò chơi đóng vai: 'dạy máy học hình con mèo'.\nCách chơi:\nMỗi nhóm có từ 3 đến 5 bạn. Một bạn đóng vai 'máy', các bạn còn lại đóng vai 'người'.\nBước 1: Đặt tên cho bạn 'máy'.\n- Bước 2: Mỗi bạn trong nhóm vẽ hoặc tìm 1 bức tranh (ảnh) con mèo.\n- Bước 3: Các bạn đóng vai 'người' trong nhóm lần lượt dạy 'máy' bằng cách đưa tranh (ảnh) và nói: 'con mèo'. Sau đó, các bạn đưa thêm hình con mèo mới xem bạn 'máy' có nhận dạng đúng không.\nHình 9. Các bạn chơi trò đóng vai: \"dạy máy học hình con mèo\".\nHình 8. Máy nhận dạng 'không phải quả cam'.\n2. Chọn câu trả lời đúng cho câu hỏi: Máy nhận dạng con mèo đúng hơn khi nào?\n- A. Khi chỉ cần xem một tranh con mèo.\n- B. Khi được xem nhiều tranh con mèo.\n- C. Khi không cần xem tranh con mèo nào.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c76e98170d6224e5a7c5cd1088f0fb8bb5538494",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 668,
+      "length_token": 321,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được quả cam không.\nHướng dẫn:\nMáy đã được huấn luyện để nhận ra quả cam.\nTruy cập link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/esclg1nup/\n- Bạn Dũng có ảnh quả cam (hình 5). Bạn đưa ảnh quả cam cho máy đoán. Kết quả máy nhận dạng (hình 6).\nHình 5. Bạn Dũng có ảnh chụp quả cam.\nHình 6. Máy nhận dạng 'quả cam'.\nBạn Nga có ảnh quả chuối và đưa cho máy đoán (hình 7). Máy đưa ra kết quả nhận dạng 'không phải quả cam' (hình 8).\nHình 7. Bạn Nga có ảnh chụp quả chuối.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7db204a066f009e8c210c1610e47a380ed8beacb",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 211,
+      "length_token": 111,
+      "source_file": "ttnt\\Lop2\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson3/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nTưởng tượng em có một chiếc máy học. Em sẽ dạy máy học hình một con vật như thế nào? Hãy vẽ chiếc máy đó và kể lại việc em dạy máy học.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 3\"]"
+  }
+]

@@ -1,0 +1,103 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được máy có thể học từ ví dụ giống như con người.
+- Nhận biết được máy cần được dạy nhiều lần để trở nên giỏi hơn.
+- Vẽ được một chiếc máy tưởng tượng có khả năng học hỏi.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+Muốn giỏi, máy cần học thật nhiều ví dụ, giống như con người phải luyện tập nhiều lần.
+
+## Heading: Câu hỏi và bài tập
+
+1. Để dạy cho máy biết hình dáng và màu sắc của một con mèo, chúng ta nên làm gì?
+- A. Đọc cho máy nghe một câu chuyện về con mèo.
+- B. Cho máy xem nhiều ảnh của những con mèo khác nhau.
+- C. Cho máy nghe bài hát về những con mèo.
+2. Để  dạy  cho  máy  biết  hình  dạng  của  một  chiếc  bút  chì,  cách  làm  nào  là đúng nhất?
+- A. Kể cho máy nghe một câu chuyện về chiếc bút chì.
+- B. Viết chữ 'bút chì' lên một tờ giấy rồi đưa cho máy xem.
+- C. Cho máy xem nhiều hình ảnh của những chiếc bút chì khác nhau.
+3. Vì sao chúng ta cần cho máy xem nhiều hình ảnh con gà (gà trống, gà mái, gà con) khi dạy máy học về con gà?
+- A. Vì khi có nhiều hình ảnh con gà, máy sẽ thích học hơn.
+- B. Vì khi có nhiều hình ảnh con gà, máy sẽ biết về gia đình nhà gà.
+- C. Vì khi có nhiều hình ảnh con gà, máy sẽ học tốt hơn và không bị nhầm lẫn với các con vật khác.
+4. Sau khi được dạy rất nhiều lần về quả táo và quả cam, máy có thể làm được việc gì?
+- A. Cho chúng ta biết quả nào ăn ngon hơn.
+- B. Gọi đúng tên khi em đưa cho máy xem một quả táo hoặc quả cam mới.
+- C. Tự vẽ được một bức tranh về rổ hoa quả.
+5. Một  bạn rô-bốt đang học các chữ cái. Khi em đưa chữ b thì  rô-bốt lại đoán nhầm là chữ d . Theo em, cần làm gì để giúp bạn rô-bốt không bị nhầm lẫn giữa hai chữ cái này nữa?
+- A. Khen rô-bốt dù đã đoán sai.
+- B. Cho rô-bốt xem nhiều chữ b và d khác nhau, rồi dạy máy phân biệt từng chữ.
+- C. Tắt rô-bốt đi và không dạy học chữ nữa.
+6. Chọn từ thích hợp ( nhiều lần, phân biệt, ví dụ ) thay cho chỗ trống trong mỗi câu sau:
+-  Máy có thể học giống như chúng ta bằng cách xem thật nhiều \_\_\_\_\_\_(1)\_\_\_\_\_\_.
+-  Để trở nên thông minh, máy cần được luyện tập \_\_\_\_\_\_\_(2)\_\_\_\_\_\_\_\_.
+-  Khi được học nhiều ví dụ khác nhau, máy có thể \_\_\_\_\_\_\_(3)\_\_\_\_\_\_\_ được quả cam và quả táo.
+7. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+| Phát biểu                                                                                     | Đúng   | Sai   |
+|-----------------------------------------------------------------------------------------------|--------|-------|
+| a) Máy chỉ cần xem một hình ảnh con chó là có thể nhận ra tất cả các loài vật khác.           |        |       |
+| b) Máy có thể nhận ra được hình quả cà chua nếu được học nhiều hình ảnh ví dụ về loại quả đó. |        |       |
+| c) Máy có thể học để nhận ra được các chữ cái khác nhau.                                      |        |       |
+8. Sắp xếp các bước dưới đây theo đúng thứ tự để dạy máy học một hình ảnh về đồ vật mới.
+- A. Kiểm tra xem máy có nhận ra được đúng tên đồ vật hay không.
+- B. Máy được xem thêm nhiều hình ảnh ví dụ về đồ vật đó.
+- C. Chuẩn bị nhiều hình ảnh về đồ vật đó.
+9. Ghép các ý ở cột A với ý phù hợp ở cột B để tạo thành câu đúng.
+| A                                                        |
+|----------------------------------------------------------|
+| 1. Máy có thể đoán sai                                   |
+| 2. Máy học cần học nhiều hình ảnh của con chó và con mèo |
+| 3. Máy học càng nhiều ví dụ                              |
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Làm mô hình rô-bốt phân loại hình dạng
+Em sẽ làm một mô hình rô-bốt đơn giản và dạy cho máy cách phân biệt hai hình dạng cơ bản: hình tròn và hình vuông.
+Hướng dẫn:
+Bước 1: Chuẩn bị:
+-  Một vỏ hộp sữa hoặc hộp giấy để làm thân rô-bốt.
+-  Kéo, hồ dán, bút màu.
+-  Hai chiếc nắp chai (để làm mắt).
+-  Hai tờ giấy A4 hoặc bìa cứng nhỏ (để làm khay phân loại).
+B
+- a)  để  biết  phân  biệt  con  mèo  và con chó.
+- b) thì càng thông minh hơn.
+- c) nếu chỉ được học một hình ảnh ví dụ.
+Bước 2: Làm hình tròn và hình vuông.
+-  Vẽ 10 hình đơn giản lên giấy: 5 hình tròn và 5 hình vuông với các màu sắc khác nhau.
+-  Cắt rời các hình đó ra.
+Bước 3: Làm mô hình rô-bốt.
+-  Dùng vỏ hộp sữa (hoặc hộp giấy) để làm thân rô-bốt.
+-  Dán hai chiếc nắp chai lên thân hộp để làm mắt ca-mê-ra cho rô-bốt.
+-  Vẽ thêm tay, chân và tô màu cho rô-bốt thêm sinh động.
+-  Lấy tờ giấy A4 thứ nhất và ghi chữ 'hình tròn'.
+-  Lấy tờ giấy A4 thứ hai và ghi chữ 'hình vuông'.
+-  Đặt hai hộp phân loại này trước mặt rô-bốt.
+-  Cầm từng hình em đã vẽ, đưa ra trước mặt của rô-bốt và nói to tên hình. Sau đó, đặt hình vào đúng khay phân loại.
+Bước 4: Làm hộp phân loại.
+Bước 5: Dạy cho rô-bốt học.
+Ví dụ: Em cầm một hình tròn, đưa ra trước mặt rô-bốt và nói to: 'đây là hình tròn.', rồi đặt hình vào khay có nhãn 'hình tròn'.
+-  Làm tương tự với các hình còn lại.
+Hình 1. Em dạy cho mô hình rô-bốt phân loại hình.
+Bước 6: Tổng kết.
+Sau khi hoàn thành nhiệm vụ, em hãy cho biết: Vì sao chúng ta phải cho cho rô-bốt học nhiều hình tròn và nhiều hình vuông khác nhau?
+Nhiệm vụ 2: Vẽ một chiếc 'máy phân biệt cây tươi tốt và cây khô héo'' của em Hãy vẽ một chiếc máy có khả năng nhận biết đâu là cây tươi tốt và đâu là cây khô héo.
+Hướng dẫn:
+Bước 1: Lên ý tưởng.
+Một chiếc 'máy phân biệt cây tươi tốt và cây khô héo' sẽ giúp em chăm sóc cây cối tốt hơn.
+-  Máy học cách phân biệt như thế nào? Ví dụ: Máy cần được dạy bằng cách cho xem nhiều hình ảnh của cả cây tươi và cây héo.
+-  Máy thông báo kết quả như thế nào?
+Ví dụ: Máy có thể có hai đèn báo hiệu khác nhau: một đèn màu xanh bật sáng khi phân biệt được cây tươi tốt và một đèn màu đỏ bật sáng khi phân biệt được cây bị khô héo.
+Bước 2: Vẽ chiếc máy.
+Em hãy vẽ chiếc 'máy phân biệt cây tươi tốt và cây khô héo' của riêng mình. Gợi ý: Em có thể vẽ thêm một bông hoa tươi tốt và một bông hoa bị héo để máy của em học.
+Hình 2. Máy phân biệt cây tươi tốt và cây khô héo.
+Bước 3: Giới thiệu về chiếc máy.
+Sau khi vẽ xong, em hãy giới thiệu về chiếc máy của mình với thầy cô và bạn bè.
+Gợi ý:
+-  Tên của chiếc máy này là gì?
+-  Máy làm việc như thế nào?
+-  Máy giúp ích gì cho mọi người?

@@ -1,0 +1,157 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "194b916e024fe2f5da9fc331a7fa9d1ac9efd99b",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 685,
+      "length_token": 319,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 9. DẠY MÁY HỌC\n\n\n\nSau bài học này, em sẽ:\n- Huấn luyện được mô hình AI dựa trên dữ liệu nhập vào.\n- Thực hành phân loại dữ liệu sau khi máy học.\n\n## Khởi động:\nSau khi nhóm dự án của An thu thập và nhập dữ liệu vào phần mềm học máy ( Teachable Machine ), thầy giáo hướng dẫn các bạn dạy máy (huấn luyện máy) để hoàn thành mô hình AI ghi nhớ và phân loại biển báo giao thông.\nCác bạn cho mô hình nhận dạng một số biển báo mới và quan sát kết quả phân loại biển báo của máy.\n\n## Câu hỏi:\n\nHình 1. Nhóm dự án dạy máy học.\nTheo em, máy sẽ học như thế nào để nhận biết được sự khác nhau giữa các nhóm biển báo?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7e8d1316db46c581f79efae7013976eae06ee0e6",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 498,
+      "length_token": 228,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\nSau khi đã nhập các dữ liệu thu thập được vào phần mềm học máy, em tiến hành dạy máy học để máy có thể ghi nhớ và nhận biết các loại dữ liệu đó.\nEm cung cấp cho máy nhiều hình ảnh biển báo thuộc từng nhóm khác nhau. Máy ghi nhớ đặc điểm riêng của mỗi nhóm như màu sắc, hình dạng,... Nhờ đó, máy học được sự khác nhau giữa các nhóm biển báo để có thể phân loại đúng.\n1. Thực hành dạy máy học trên phần mềm Teachable Machine\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "319bb8257a6940ddebd0a057f5dcad52c2913b9d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1082,
+      "length_token": 497,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e57340b7edddd0a46c17aa66f993bf061f4fcdfe",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Dạy máy học.\nHướng dẫn:\nBước 1: Mở mô hình Phân loại biển báo đã lưu trên máy\n- Truy cập trang web Teachable Machine tại địa chỉ: https://teachablemachine.withgoogle.com/\n- Trên màn hình của Teachable Machine , nháy chuột vào nút Get Started (bắt đầu) như Hình 2.\n- Nháy chuột vào nút Open an existing project from a file (mở một dự án hiện có từ tập tin) để mở file mô hình đã lưu trên máy tính (hình 3).\n- Tìm và chọn file Phân loại biển báo.tm đã lưu trong máy tính, nháy chuột vào nút Open để mở mô hình.\nHình 2. Nút lệnh Get Started\nHình 3. Mở dự án đã lưu trên phần mềm học máy\nBước 2: Dạy máy học\n- Nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học (hình 4a), nút lệnh Train Model chuyển thành Training … (đang huấn luyện) thể hiện quá trình học của máy (hình 4b).\nHình 4. Dạy máy học\nBước 3: Thử nghiệm mô hình\n- Khi quá trình học kết thúc, phần mềm sẽ hiển thị phần Preview (xem trước). Em có thể thử nghiệm kết quả mô hình đã được huấn luyện theo các thao tác sau:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3f0f7806139d7242b7adde8307a30f90cd009c2d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 762,
+      "length_token": 379,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e57340b7edddd0a46c17aa66f993bf061f4fcdfe",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\n...\n- Khi quá trình học kết thúc, phần mềm sẽ hiển thị phần Preview (xem trước). Em có thể thử nghiệm kết quả mô hình đã được huấn luyện theo các thao tác sau:\n-  Chuyển Input (nhập vào) từ OFF sang ON.\n-  Nháy chuột vào nút lệnh File (tải ảnh có sẵn).\nHình 5. Chọn ảnh để thử nghiệm mô hình\n- Nháy chuột vào nút lệnh như trong Hình 6 để tải hình ảnh có sẵn từ máy tính.\n- Quan sát kết quả máy nhận dạng ảnh ở Hình 7a, em thấy máy nhận dạng đúng loại biển báo (hình 7b).\nHình 6. Tải hình ảnh có sẵn từ máy tính lên mô hình để thử nghiệm\na) Ảnh thử nghiệm mô hình\nb) Kết quả máy phân loại\nHình 7. Kết quả máy phân loại biển báo nguy hiểm\n2. Thực hành phân loại dữ liệu sau khi máy học\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "43e6445276d40c2f724042a0625538d3e6560cea",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 569,
+      "length_token": 258,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Sắp xếp các bước dạy máy học theo đúng trình tự:\n- A. Kiểm tra mô hình đã được huấn luyện bằng hình ảnh hoặc Webcam.\n- B. Thu thập dữ liệu và phân loại thành từng lớp dữ liệu.\n- C. Dạy máy học ( Train ) với dữ liệu đã nhập.\n- D. Nhập dữ liệu vào phần mềm học máy.\n2. Chọn Train Model hoặc Webcam thay vào hình * trong các câu sau:\n- Sau khi nhập dữ liệu vào phần mềm, cần nháy chuột vào nút * để máy bắt đầu học.\n- Em có thể kiểm tra mô hình bằng cách đưa hình ảnh trước * .\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "0523b38c6ba21ac15052f56ef6f0541c340c9aa9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1319,
+      "length_token": 630,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để kiểm tra xem máy có thể học và nhận dạng được các biển báo không.\nHướng dẫn:\nSau khi thử nghiệm mô hình ở Mục 1 , em thao tác trên phần Preview để kiểm tra kết quả phân loại của máy theo 2 cách: sử dụng hình ảnh có sẵn trong máy tính và hình ảnh chụp qua Webcam.\nBước 1: Phân loại dữ liệu với hình ảnh có sẵn trong máy tính\n- Thực hiện các thao tác như hướng dẫn ở Bước 3, Mục 1 để kiểm tra (hình 8a), mô hình sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 8b).\na) Ảnh dùng để kiểm tra\nb) Kết quả máy phân loại\nHình 8. Kết quả máy phân loại biển báo cấm\n- Em có thể sử dụng thêm một số hình ảnh biển báo khác để kiểm tra kết quả máy phân loại.\nBước 2: Phân loại dữ liệu với hình ảnh qua Webcam\n- Chuyển Input từ OFF thành ON, nháy chuột vào Webcam (hình 9).\n- Đưa hình ảnh ra trước Webcam (hình 10a). Máy sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 10b).\n- Em có thể sử dụng thêm một số hình vẽ biển báo khác để kiểm tra xem máy có nhận dạng được hình đó không.\nHình 9. Nháy chuột vào Webcam\na) Hình vẽ dùng để kiểm tra\nlenh\nb) Kết quả máy phân loại\nHình 10. Kết quả máy phân loại biển báo hiệu lệnh\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dba8ae78b7fd26705b25d9c951bb44e70cf3f6f7",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 296,
+      "length_token": 151,
+      "source_file": "ttnt\\Lop5\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson9/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nSau khi dạy máy học, em hãy ghi lại các nội dung sau:\n1. Em thử nghiệm bằng loại hình ảnh nào (hình vẽ/ ảnh chụp,...), bằng cách nào (tải hình ảnh có sẵn trong máy/ qua Webcam).\n2. Kết quả máy phân loại cho mỗi hình ảnh.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 9\"]"
+  }
+]

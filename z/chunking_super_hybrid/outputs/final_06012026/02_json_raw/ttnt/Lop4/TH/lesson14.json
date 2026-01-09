@@ -1,0 +1,66 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 14,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "9c6c1ed6f32c59617b7be2e7b5a72b6dca61ab01",
+      "heading": "Mục tiêu",
+      "length": 153,
+      "length_token": 68,
+      "source_file": "ttnt\\Lop4\\TH\\lesson14.txt"
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày sản phẩm và giải thích được cách hoạt động.\n- Giải thích được ý nghĩa của mô hình sản phẩm."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 14,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "db588fbe3451f06660cf8ef607999d1c3609cf47",
+      "heading": "Tóm tắt kiến thức",
+      "length": 681,
+      "length_token": 316,
+      "source_file": "ttnt\\Lop4\\TH\\lesson14.txt"
+    },
+    "page_content": "tóm Tắt Kiến Thức\n- Khi trình bày sản phẩm, em cần:\n+ Nêu rõ mục đích, cách hoạt động và công cụ đã sử dụng.\n+ Giải thích ngắn gọn cách sản phẩm phản hồi theo thao tác của người dùng.\n+ Trình bày vai trò của các khối lệnh chính trong việc điều khiển hoạt động của sản phẩm\n- Sản phẩm có ý nghĩa là sản phẩm giúp con người giải quyết vấn đề và mang lại lợi ích cho cộng đồng.\n1. Khi bắt đầu trình bày dự án, em nên giới thiệu điều gì đầu tiên để người nghe có cái nhìn tổng quan?\n- A. Các khối lệnh đã dùng khi lập trình tạo sản phẩm dự án.\n- B. Tên sản phẩm, tên nhóm và lí do chọn đề tài.\n- C. Những khó khăn gặp phải khi lập trình.\n- D. ý tưởng nâng cấp sản phẩm trong tương lai."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 14,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "1c728a3fab027867f444aeb0fab82e8d6a1b9fe0",
+      "heading": "Câu hỏi và bài tập",
+      "length": 3481,
+      "length_token": 1517,
+      "source_file": "ttnt\\Lop4\\TH\\lesson14.txt"
+    },
+    "page_content": "2. Trong phần \"trình bày sản phẩm\", cách hiệu quả nhất để giúp người xem hiểu rõ cách trò chơi hoạt động là gì?\n- A. Chỉ đọc to các khối lệnh đã lập trình.\n- B. Kể một câu chuyện không liên quan đến trò chơi.\n- C. Tắt màn hình và chỉ giải thích bằng lời.\n- D. Mở chương trình và thao tác trực tiếp trên trò chơi.\n3. Sau khi đã trình bày và thao tác xong sản phẩm, em nên nói gì ở phần Kết luận để bài trình bày được hoàn chỉnh?\n- A. Giới thiệu lại tên các thành viên trong nhóm.\n- B. Giải thích lại từng khối lệnh một lần nữa.\n9. C Nêu ý nghĩa của sản phẩm đối với cuộc sống và những ý tưởng để nâng cấp nó.\n- D. Kể lại quá trình làm việc khó khăn của nhóm.\n4. Sắp xếp các nội dung sau theo đúng thứ tự của một bài trình bày dự án hoàn chỉnh.\n- A. Thao tác trực tiếp trên chương trình để minh hoạ cách hoạt động.\n- B. Nêu ý nghĩa, lợi ích của sản phẩm và định hướng phát triển trong tương lai.\n- C. Giới thiệu tên sản phẩm, thành viên nhóm và mục đích của dự án.\n- D. Giải thích về công cụ, dữ liệu đã sử dụng và cách các nhân vật phản hồi.\n5. Chọn từ thích hợp ( ý nghĩa, thao tác, cấu trúc, phân công ) thay cho chỗ trống để hoàn thành đoạn thông tin sau:\nđể chuẩn bị cho buổi báo cáo, đầu tiên, nhóm cần xây dựng nội dung bài trình bày theo một \\_\\_ (1)\\_\\_ rõ ràng. Sau đó, cả nhóm nên \\_\\_ (2)\\_\\_ nhiệm vụ để mỗi thành viên biết vai trò của mình. Trong buổi báo cáo, việc \\_ \\_(3)\\_\\_ trực tiếp trên sản phẩm sẽ giúp người xem hiểu rõ nhất về cách hoạt động của nó. Cuối cùng, cần nêu được \\_\\_(4)\\_\\_ của sản phẩm đối với cộng đồng.\n6. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------------------|--------|-------|\n| a) Khi trình bày, em không cần giải thích cách hoạt động vì mọi người có thể tự hiểu. | | |\n| b) Luyện tập trình bày nhiều lần trước khi báo cáo sẽ giúp em tự tin và nói trôi chảy hơn. | | |\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------|--------|-------|\n| c) Việc lắng nghe góp ý từ thầy cô và bạn bè giúp sản phẩm của nhóm tốt hơn. | | |\n| d) Một bài trình bày tốt chỉ cần giới thiệu tên sản phẩm là đủ. | | |\n7. Ghép mỗi phần của bài trình bày với nội dung chính tương ứng.\n8. Nhóm của em vừa trình bày xong dự án Máy phân loại rác . Một trong những góp ý nhận được là: \"trò chơi sẽ hấp dẫn hơn nếu có thêm hiệu ứng âm thanh khi người chơi phân loại đúng hoặc sai\".\n| Các phần của bài trình bày | Nội dung chính |\n|------------------------------|-----------------------------------------------------------------|\n| 1. Giới thiệu chung | a) Mở chương trình và chơi thử để mọi người cùng xem |\n| 2. Giới thiệu sản phẩm | b) Nêu ý nghĩa và hướng phát triển của dự án |\n| 3. Thao tác trên sản phẩm | c) Giới thiệu tên sản phẩm và lí do thực hiện |\n| 4. Kết luận | d) Giải thích cách hoạt động và các nhân vật trong chương trình |\nEm hãy viết 2 - 3 câu phản hồi về góp ý trên. Câu trả lời cần thể hiện sự tiếp thu và cho biết dự định của nhóm.\n9. Bạn Nam đang trình bày về dự án Đèn học thông minh của nhóm mình. Nam làm như sau:\n- đầu tiên, Nam bật ngay chương trình Scratch và bắt đầu giải thích về các khối lệnh phức tạp.\n- Sau đó, Nam nói rất nhanh, rất nhiều thứ nhưng không giới thiệu tên sản phẩm hay mục đích của nó.\nEm hãy chỉ ra những điểm mà bạn Nam đã làm chưa tốt trong bài trình bày của\n- Cuối cùng, Nam tắt máy và đi về chỗ. mình và đề xuất cách sửa lại cho hay hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 14,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "9aae9cd729fd693c5ebb499709aaa2eb75890049",
+      "heading": "Thực hành",
+      "length": 7103,
+      "length_token": 3175,
+      "source_file": "ttnt\\Lop4\\TH\\lesson14.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Trình bày sản phẩm của dự án và giải thích cách hoạt động\nSau khi hoàn thành chương trình Máy phân loại đồ dùng sống xanh , bạn Bình chuẩn bị tham gia cuộc thi Sống xanh - Bảo vệ môi trường . Trong phần thi, Bình cần trình bày sản phẩm của mình và giải thích rõ cách hoạt động của máy.\nHướng dẫn: Em đã biết, cấu trúc một bài trình bày sản phẩm gồm bốn phần chính: Giới thiệu chung - Giới thiệu sản phẩm - Trình diễn sản phẩm - Kết luận.\nEm hãy thực hiện các bước chuẩn bị nội dung cho từng phần trên, để sẵn sàng trình bày sản phẩm dự án Máy phân loại đồ dùng sống xanh trước lớp.\nBước 1: Chuẩn bị cho phần giới thiệu chung.\nEm trả lời các câu hỏi gợi ý sau để chuẩn bị cho phần giới thiệu chung:\nBước 2: Chuẩn bị cho phần giới thiệu sản phẩm.\n| Nội dung cần chuẩn bị | Câu hỏi gợi ý |\n|----------------------------------------|----------------------------------------------------------|\n| Tên nhóm | Nhóm em tên là gì? |\n| Thành viên trong nhóm | Nhóm gồm những ai? Công việc được phân công như thế nào? |\n| Tên sản phẩm | Sản phẩm của nhóm em tên là gì? |\n| Chức năng chính của sản phẩm | Chức năng chính của sản phẩm là gì? |\n| Lí do chọn đề tài | Vì sao nhóm em chọn đề tài này? |\n| ý nghĩa của sản phẩm đối với cuộc sống | Sản phẩm giúp ích gì cho mọi người? |\nEm trả lời các câu hỏi gợi ý sau để chuẩn bị cho phần giới thiệu sản phẩm:\n| Nội dung cần chuẩn bị | Câu hỏi gợi ý |\n|---------------------------------|-----------------------------------------------------------------------------------|\n| Mục đích sử dụng | Sản phẩm dùng để làm gì? Sản phẩm giúp ích cho ai? |\n| Công cụ sử dụng | Nhóm em đã dùng phần mềm gì để tạo sản phẩm? (ví dụ: Scratch, Teachable Machine ) |\n| Dữ liệu sử dụng | Nhóm em đã sử dụng loại dữ liệu nào? (ví dụ: hình ảnh, âm thanh, giọng nói,...) |\n| Cách hoạt động của chương trình | Người chơi sẽ làm gì đầu tiên? (ví dụ: bấm cờ xanh, chọn đồ vật, kéo thả,…) |\n| Nhân vật trong chương trình | Trên màn hình có những nhân vật nào? Mỗi nhân vật có vai trò gì? |\n| Phản hồi của máy khi chọn đúng | Nếu người chơi chọn đúng, máy sẽ làm gì? (hiện lời khen, cộng điểm,…) |\nBước 3: Chuẩn bị cho phần trình bày.\n| Nội dung cần chuẩn bị | Câu hỏi gợi ý |\n|-------------------------------|----------------------------------------------------------------------------|\n| Phản hồi của máy khi chọn sai | Nếu người chơi chọn sai, máy phản ứng thế nào? (hiện cảnh báo, trừ điểm,…) |\n| Tóm tắt các bước tạo sản phẩm | Nhóm em đã thực hiện sản phẩm này theo những bước nào? |\nEm hãy trả lời các câu hỏi gợi ý để xác định cách trình bày phù hợp:\n- Em chọn trình diễn sản phẩm bằng cách nào?\n-  Mở sản phẩm trên máy tính: Nếu sản phẩm được làm bằng phần mềm (ví dụ: Scratch, Teachable Machine ), em mở chương trình và thao tác trực tiếp để người xem thấy rõ cách hoạt động.\n-  Trình chiếu bản trình bày: Nếu có bản trình chiếu (slide), em dùng để minh hoạ các phần: giới thiệu, mục đích, cách hoạt động,...\n-  Kết hợp cả hai: Vừa trình chiếu, vừa thao tác sản phẩm.\n- Em trình bày trước lớp như thế nào?\n-  Giới thiệu ngắn gọn về sản phẩm.\n-  Thao tác trực tiếp để mô phỏng cách sản phẩm hoạt động.\n-  Cho người nghe thấy các kết quả của chương trình ( ví dụ : điểm, lời khen, phản hồi của máy,…).\nBước 4: Chuẩn bị cho phần kết luận.\nEm trả lời các câu hỏi sau để trình bày ý nghĩa và lợi ích của sản phẩm:\n- Sản phẩm giúp ích gì cho bản thân em?\n- Sản phẩm giúp ích cho người khác hoặc cộng đồng?\nNhiệm vụ 2: Thực hành trình bày dự án\nHướng dẫn : Mỗi nhóm sẽ chuẩn bị bài trình bày sản phẩm của nhóm mình trước lớp.\nBước 1 : Chuẩn bị tài liệu trình bày.\nTrước khi trình bày, nhóm em cần chuẩn bị đầy đủ:\n- Viết nội dung bài trình bày theo 4 phần chính:\n-  Giới thiệu chung\n-  Giới thiệu sản phẩm\n-  Trình diễn sản phẩm\n-  Kết luận\n- Chạy thử sản phẩm trên máy tính để kiểm tra hoạt động đúng.\n- Vẽ sơ đồ hoặc hình minh hoạ để mô tả cách hoạt động của sản phẩm (nếu có thể).\nBước 2 : Phân công nhiệm vụ.\nCó thể sử dụng bảng phân công theo mẫu sau:\nBước 3: Luyện tập trình bày\n| Nhiệm vụ | Người thực hiện |\n|--------------------------------------|-------------------|\n| Chuẩn bị nội dung bài trình bày | ? |\n| Trình bày/trình diễn sản phẩm | ? |\n| Trả lời câu hỏi từ thầy cô và bạn bè | ? |\nNhóm trình bày và ghi lại để đánh giá theo bảng gợi ý sau:\nBước 4: Trình bày trước lớp.\n| Hoạt động | Mục tiêu | Kết luận |\n|-------------------------------------------------------|---------------------------------------------------|-------------------|\n| Nhóm luyện tập trình bày nhiều lần. | Nói trôi chảy, rõ ràng, đúng nội dung. | đạt hay Chưa đạt? |\n| Diễn tập thao tác sản phẩm theo kịch bản đã chuẩn bị. | Thao tác chính xác, trình diễn mạch lạc. | đạt hay Chưa đạt? |\n| Nhờ nhóm khác nghe thử, góp ý và đặt câu hỏi. | hoàn thiện bài trình bày và luyện trả lời tự tin. | đạt hay Chưa đạt? |\n- Trình bày dự án trước lớp với 4 phần nội dung đã chuẩn bị.\n- Lắng nghe góp ý và ghi lại theo bảng mẫu sau:\n- Cùng xem lại để cải thiện sản phẩm và rút kinh nghiệm cho lần sau.\n| Người góp ý | Nội dung góp ý | Dự định điều chỉnh hoặc phản hồi |\n|---------------|------------------------------------------------|-----------------------------------------------------------------|\n| Thầy/cô | Ví dụ: Cần nói to hơn khi giới thiệu sản phẩm. | Ví dụ: Em sẽ luyện tập phát âm rõ ràng hơn trước khi trình bày. |\n| ? | ? | ? |\n| ? | ? | ? |\nNhiệm vụ 3: Nêu ý nghĩa của mô hình sản phẩm\nHướng dẫn :\nBước 1: Trả lời các câu hỏi gợi ý để làm rõ ý nghĩa của mô hình sản phẩm.\n- Sản phẩm giúp ích gì cho người dùng và cộng đồng?\n- Em học được gì khi làm ra sản phẩm này?\n- Sản phẩm có thể ứng dụng như thế nào trong cuộc sống?\nBước 2 : Trình bày ý nghĩa của mô hình sản phẩm.\nSau khi trả lời xong các câu hỏi ở Bước 1, em hãy viết từ 3 - 5 câu để nêu ý nghĩa của mô hình sản phẩm.\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN Thanh\nChịu trách nhiệm nội dung:\nTổng biên tập Phạm Vĩnh Thái\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG Chính Phó Tổng biên tập - hoạ sĩ trưởng Đinh GIA LÊ\nTổng Giám đốc Công ty CP đầu tư và Phát triển Giáo dục Phương Nam LÊ Phương MAI\nBiên tập nội dung: NGUYỄN Thị Thanh LOAN - LÊ Hoài Thu Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: Đặng DUY TIẾN - NGUYỄN Thế Phi Sửa bản in: NGUYỄN Thị Thanh LOAN - LÊ Hoài Thu\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần đầu tư và Phát triển Giáo dục Phương Nam.\nThực hành Trí Tuệ nhân Tạo lớp 4\nMã số: ...\nIn ………… bản, (qđ ………) khổ 19 x 26,5 cm.\nđơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố Đkxb: .../cxbiph/.../gd\nSố Qđxb: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-..."
+  }
+]

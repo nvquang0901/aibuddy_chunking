@@ -1,0 +1,93 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thêm được tính năng tính điểm, lời khen vào chương trình.
+- Ghi lại được các bước đã làm để chuẩn bị trình bày.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+Sau khi lập trình xong, em cần ghi lại các bước đã thực hiện để chuẩn bị tốt cho việc trình bày sản phẩm. Việc này giúp em hiểu rõ quá trình làm và chia sẻ dễ hiểu hơn với người khác
+
+## Heading: Câu hỏi và bài tập
+
+Câu Hỏi VÀ Bài Tập
+1. Trong lập trình Scratch , để lưu trữ và thay đổi một giá trị (ví dụ: điểm số) trong suốt trò chơi, em nên sử dụng lệnh trong nhóm lệnh nào?
+- A. Nhóm lệnh
+.
+- C. Nhóm lệnh
+.
+2. Lệnh được đặt ở đầu chương trình (ngay sau lệnh ) dat diem thanh 10
+2. để làm gì?
+- A. để người chơi bắt đầu với 0 điểm mỗi khi chơi lại.
+- B. để điểm số không bao giờ thay đổi.
+- B. Nhóm lệnh
+- D. Nhóm lệnh
+.
+- C. để cộng thêm 0 điểm khi người chơi làm đúng.
+- D. để ẩn điểm số khỏi màn hình.
+3. để cộng thêm 10 điểm cho người chơi khi họ làm đúng, em dùng lệnh nào?
+.
+4. Vì sao việc ghi lại các bước em đã làm sau khi hoàn thành một dự án lại quan trọng?
+- A. để làm cho chương trình chạy nhanh hơn.
+- B. để giúp em nhớ lại quá trình mình đã làm, hiểu rõ sản phẩm và dễ dàng chia sẻ với người khác.
+- C. để chương trình tự động sửa lỗi.
+- D. để thêm nhiều nhân vật mới vào trò chơi.
+5. Sắp xếp các bước sau theo thứ tự hợp lí để thêm tính năng tính điểm vào trò chơi.
+- A. Sử dụng lệnh thay doi Diem mot lurong 1
+8. làm đúng.
+- B. Vào nhóm lệnh
+và chọn
+- C. đặt tên cho biến là Điểm .
+- D. Sử dụng lệnh ở đầu chương trình. dat Diem thanh
+6. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:
+4. để cộng thêm 1 điểm khi người chơi
+.
+7. Ghép mỗi lệnh với ý nghĩa của nó.
+8. Trong trò chơi Sống xanh của bạn Bình, người chơi sẽ kéo thả các đồ vật vào một chiếc xe đẩy để phân loại. hiện tại, trò chơi đã có chức năng: Khi người chơi chọn đúng Túi vải (đồ dùng thân thiện với môi trường), họ sẽ được cộng 10 điểm. Bây giờ, Bình muốn nâng cấp trò chơi và cộng thêm 5 điểm khi người chơi chọn đúng Vỏ hộp sữa (đồ dùng tái chế).
+Em hãy viết một bản hướng dẫn gồm các bước thật rõ ràng để giúp bạn Bình lập trình thêm tính năng này.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Thêm tính năng tính điểm vào chương trình
+-  Bạn Bình đã tạo một chương trình "phân loại đồ dùng sống xanh" để các bạn cùng lớp tham gia. để chương trình thêm hấp dẫn, Bình đã thêm chức năng cộng điểm khi người chơi chọn đồ dùng thân thiện với môi trường.
+-  Khi người chơi chọn đồ dùng thân thiện với môi trường, chương trình cộng thêm cho họ 10 điểm.
+Hướng dẫn : Em hãy mở chương trình đã tạo ở Bài 12 và thêm chức năng cộng điểm, lời khen vào chương trình.
+Bước 1 : Tạo biến Điểm để lưu trữ điểm cho chương trình.
+Hình 1 . Tạo biến Điểm chung cho chương trình
+Bước 2: hiển thị biến Điểm lên giao diện của trò chơi.
+-  Nháy chuột vào nhóm lệnh , đánh dấu vào ô điểm trên sân khấu (hình 2).
+- Điểm để hiển thị Diem
+Hình 2. Biến Điểm xuất hiện trên giao diện sân khấu của trò chơi.
+Bước 3: Lưu lại điểm khi người chơi chọn đồ dùng thân thiện với môi trường.
+Hình 3 . Đặt giá trị cho biến điểm khi bắt đầu chương trình
+- Chọn nhân vật tui vai (túi vải), nháy chuột vào nhóm lệnh , kéo thả lệnh vào trong lệnh , đặt kế tiếp lệnh nói. Thay đổi giá trị của biến điểm một lượng = 10. neu thi neu thi
+a) Khối lệnh trước khi thêm lệnh tính điểm b) Khối lệnh sau khi thêm lệnh tính điểm Hình 4. Khối lệnh trước và sau khi thêm lệnh tính điểm
+Hình 5. Khối lệnh điều khiển việc tính điểm cho nhân vật túi vải
+Nhiệm vụ 2: Thêm lời khen hoặc lời nhắc vào chương trình
+-  Sau khi thêm được chức năng cộng điểm, Bình sẽ hiển thị thông báo cộng điểm và lời khen hoặc lời nhắc để người chơi được biết.
+-  Nếu người chơi chọn đồ dùng thân thiện với môi trường, máy sẽ cộng điểm cho  họ  và  đưa  thông  báo  điểm:  Bạn  được  cộng  10  điểm.  Cảm  ơn  bạn  đã bảo vệ môi trường!.
+-  Nếu chọn đồ dùng không thân thiện với môi trường hoặc đồ dùng tái chế, máy sẽ nhắc: Bạn không được cộng điểm. hãy chọn đồ dùng thân thiện với môi trường nhé!.
+Hướng dẫn: Em thêm lời khen và thông báo cộng điểm khi người chơi chọn đồ dùng thân thiện với môi trường. Thêm lời nhắc khi người chơi chọn đồ dùng không thân thiện với môi trường hoặc đồ dùng tái chế.
+Bước 1: Thêm lời khen và thông báo cộng điểm cho nhân vật tui vai (túi vải).
+-  Chọn nhân vật tui vai .
+-  Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt vào sau lệnh thay đổi điểm , thay nội dung hiển thị thành: Bạn được cộng 10 điểm. Cảm ơn bạn đã bảo vệ môi trường!. noi Xin chao! trong 2 giay
+Hình 6. Khối lệnh sau khi thêm thông báo cộng điểm và lời khen
+Hình 7. Màn hình sau khi chọn nhân vật túi vải
+Bước 2: Thêm lời nhắc khi người chơi chọn đồ dùng không thân thiện với môi trường hoặc đồ dùng tái chế.
+-  Chọn nhân vật pin.
+-  Nháy chuột vào nhóm lệnh ,  kéo thả lệnh vào lệnh ,  đặt  vào  trước lệnh và  thay  lời  thông  báo thành: Bạn không được cộng điểm. hãy chọn đồ dùng thân thiện với môi trường nhé!. an an an
+-  Thực hiện tương tự để thêm lời nhắc khi người dùng chọn nhân vật vo hop sua (vỏ hộp sữa).
+Hình 8. Khối lệnh cho nhân vật pin sau khi thêm lời nhắc
+Hình 9. Khối lệnh cho nhân vật vỏ hộp sữa sau khi thêm lời nhắc
+Bước 3: Chạy thử chương trình và quan sát kết quả.
+- Nháy chuột vào nút lệnh để chạy chương trình.
+- Kéo thả các đồ vật túi vải, vỏ hộp sữa, pin vào xe đẩy và quan sát kết quả (lời khen và điểm được hiển thị).
+a) Màn hình chương trình khi bắt đầu với biến Điểm = 0
+c) Màn hình lời nhắc khi người chơi chọn đồ dùng không thân thiện với môi trường
+b) Màn hình lời nhắc khi người chơi chọn đồ dùng tái chế
+d) Màn hình lời thông báo điểm và lời khen khi người chơi chọn đồ dùng thân thiện với môi trường
+Hình 10. Các màn hình chương trình
+-  Chạy lại chương trình nhiều lần để thực hiện đủ các mô tả của chương trình.
+Mở rộng:
+Em hãy cải tiến chương trình bằng cách cộng 5 điểm cho người chơi nếu chọn đồ dùng tái chế. hiển thị lời thông báo cộng điểm và lời nhắc khi người chơi chọn đồ dùng tái chế.

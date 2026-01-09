@@ -1,0 +1,188 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cf6ff8422b233d7797ad8d4bc812476aa7271fe7",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 285,
+      "length_token": 138,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Mục tiêu:\nBài 4. Máy Cần Nhiều VÍ Dụ\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được máy có thể học từ các ví dụ mà con người cung cấp.\n- Giải thích được việc máy nhận dạng đúng khi có nhiều ví dụ."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d3bea0b8eb3b84b231a7a5e5ebc255aabf0aea5e",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 306,
+      "length_token": 152,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Máy học bằng cách quan sát các ví dụ do con người cung cấp.\n- Khi được học nhiều hình ảnh khác nhau của cùng một sự vật, máy sẽ nhận ra các đặc điểm giống nhau (như màu sắc, hình dạng, kích thước,...)."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9fd79b73ed2e71b63f7b25d55b879e40a2aaa125",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 855,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "621dc5a5e75a12e8d7a3444742f36f2b6c39b945",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Câu hỏi và bài tập:\nCâu Hỏi VÀ Bài Tập\n1. Máy học nhận dạng hình ảnh bằng cách nào?\n- A. Nhìn một hình rồi tự đoán tên hình.\n- B. Chỉ nghe con người nhắc tên hình.\n- C. Học nhiều ví dụ do con người dạy.\n2. Em dạy như thế nào để giúp máy học về hình tròn tốt hơn?\n- A. Chỉ dạy một hình tròn to màu vàng.\n- B. Dạy nhiều hình tròn với kích thước và màu sắc khác nhau.\n- C. Dạy cả hình tròn và hình chữ nhật.\n3. Mai dạy máy nhận dạng hình tam giác bằng cách cho máy xem 5 hình tam giác màu đỏ, màu vàng, màu xanh với kích thước lớn, nhỏ khác nhau.\nKhi kiểm tra lại với hình tam giác màu tím, máy vẫn nhận ra đó là hình tam giác. Việc này cho thấy điều gì?\n- A. Máy chỉ học được màu tím.\n- B. Máy nhận ra hình tam giác nhờ học nhiều ví dụ.\n- C. Máy có thể nhận dạng được hình vuông màu tím.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "456d194d6ae936dfb4afd33d9d2805c20634a5bc",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1086,
+      "length_token": 528,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "621dc5a5e75a12e8d7a3444742f36f2b6c39b945",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Câu hỏi và bài tập:\n...\n- C. Máy có thể nhận dạng được hình vuông màu tím.\n4. Em có 2 nhóm hình ảnh để dạy máy:\n- Nhóm A gồm: 1 hình tròn, 1 hình vuông.\n- Nhóm B gồm: 5 hình tròn, 5 hình vuông với các kích thước và màu sắc khác nhau.\nMáy sẽ học tốt hơn khi được dạy nhóm hình ảnh nào? Vì sao?\n5. Chọn từ thích hợp ( ví dụ, giống nhau, đúng ) thay cho chỗ trống trong mỗi câu sau.\n- Máy học bằng cách xem các \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ do con người đưa ra.\n- Học nhiều hình ảnh mẫu giúp máy nhận dạng \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ hơn.\n- Nhờ học nhiều ví dụ của cùng một sự vật, máy nhận ra các đặc điểm \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ như hình dạng, màu sắc, kích thước.\n6. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------|--------|-------|\n| a) Máy không cần học nhiều ví dụ mà vẫn có thể nhận dạng đúng hình. | | |\n| b) Máy có thể tự tìm hình ảnh để học. | | |\n| c) Máy học tốt hơn nếu có nhiều ví dụ do con người cung cấp. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ff1b6f9c7464f3e55cd9bc986ac981054c4c4259",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 603,
+      "length_token": 296,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "aa96ea8256233b813d001dae54ba64e7395841bd",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Thực hành:\nNhiệm vụ 1: Dạy máy học qua nhiều ví dụ\nChuẩn bị nhiều hình vẽ hình tam giác khác nhau để dạy AI Buddy nhận dạng và kiểm tra kết quả máy học.\nHướng dẫn:\na) Vẽ các hình tam giác khác nhau trên công cụ Autodraw\nBước 1:\n- Mở trang web Autodraw.com để bắt đầu thao tác vẽ.\n- Chọn Shape , chọn hình tam giác và vẽ các hình tam giác theo cách của em (hình 1).\nHình 1. Em vẽ một số hình tam giác khác nhau để dạy máy.\nBước 2: Tải hình ảnh đã vẽ như các bước ở Hình 2.\nb) Nhấn Download\nHình 2. Các bước tải ảnh đã vẽ trên Autodraw\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c686bbdf6ef9d50854c7d1ca60d1a4f2ff2cb369",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1413,
+      "length_token": 685,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "aa96ea8256233b813d001dae54ba64e7395841bd",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Thực hành:\n...\nb) Nhấn Download\nHình 2. Các bước tải ảnh đã vẽ trên Autodraw\nb) Dạy AI Buddy nhận dạng và kiểm tra kết quả máy học\nBước 1: Truy cập vào link https://aibuddy.vn/.\nBước 2: Nhập nội dung hoặc nhấn nút Ghi âm câu Lớp 2 bài 4 thực hành để mở bài thực hành.\nBước 3: Nhấn nút Chụp ảnh (hình 3). Chọn các ảnh hình vẽ vừa tải xuống và nhấn nút Mở để AI Buddy mở ảnh lưu trong máy (hình 4).\nHình 3. Nhấn nút Chụp ảnh ở góc dưới màn hình\nTuy chon\nHuy\nHình 4. Chọn ảnh vẽ hình tam giác và nhấn Mở\nM\nBước 4: Nhập nội dung hoặc nhấn nút Ghi âm câu Đây là hình tam giác. để dạy máy. Quan sát kết quả AI Buddy trả lời.\nBước 5: Nhập một hình ảnh hình tam giác mới. Nhập nội dung hoặc nhấn nút Ghi âm câu Đây là hình gì?. Quan sát kết quả AI Buddy trả lời (hình 5).\nHình 5. Kết quả AI Buddy trả lời\nNhiệm vụ 2: Dùng Teachable Machine để so sánh kết quả phân loại của máy khi được dạy ít hình ảnh và nhiều hình ảnh\nEm quan sát thầy cô hoặc cha mẹ thực hiện các bước thực hành sau đây để biết được máy có thể có kết quả phân loại khác nhau khi được dạy một hình ảnh và nhiều hình ảnh.\nHướng dẫn: Các bước dưới đây sử dụng điện thoại thông minh có kết nối Internet để thực hành.\nBước 1: Truy cập link https://teachablemachine.withgoogle.com.\nBước 2: Tạo 2 mô hình như sau:\nChọn Get Started → Chọn Image Project → Chọn Standard image model .\nBước 3:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e984d3bbae793461a5764f943eb1f24cb4565c42",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1455,
+      "length_token": 691,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "aa96ea8256233b813d001dae54ba64e7395841bd",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Thực hành:\n...\nHình 5. Kết quả AI Buddy trả lời Nhiệm vụ 2: Dùng Teachable Machine để so sánh kết quả phân loại của máy khi được dạy ít hình ảnh và nhiều hình ảnh Em quan sát thầy cô hoặc cha mẹ thực hiện các bước thực hành sau đây để biết được máy có thể có kết quả phân loại khác nhau khi được dạy một hình ảnh và nhiều hình ảnh. Hướng dẫn: Các bước dưới đây sử dụng điện thoại thông minh có kết nối Internet để thực hành. Bước 1: Truy cập link https://teachablemachine.withgoogle.com. Bước 2: Tạo 2 mô hình như sau: Chọn Get Started → Chọn Image Project → Chọn Standard image model . Bước 3:\n- Đổi tên các lớp hình thành Hình tròn và Hình vuông (hình 6). Nhấn nút Upload (tải lên) để tải các hình tròn, vuông tương ứng với các lớp.\nHình 6. Đổi tên các lớp hình\n- Bấm chọn Choose images from your files, or drag &amp; drop here (tải ảnh từ máy hoặc kéo thả ảnh vào đây) như Hình 7 để đưa hình ảnh cho máy học.\n- a) Máy học với 1 ảnh hình tròn.\n- b) Máy học với 1 ảnh hình vuông.\n- a) Máy học với với 10 ảnh hình tròn.\nHình 7. Nút lệnh để tải ảnh vào mô hình\nBước 4: Đưa hình ảnh cho máy học theo hai mô hình như Hình 8 và 9.\nHình 8. Mô hình 1\nb) Máy học với 10 ảnh hình vuông.\nHình 9. Mô hình 2\nBước 5: Sử dụng 2 mô hình đã được huấn luyện để so sánh kết quả phân loại của máy khi học ít hình ảnh và nhiều hình ảnh (hình 10, 11):\n- a) Kết quả máy phân loại hình vuông trong mô hình 1\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "6f601d4fb2ac21bdbb070ef97e8775c423c249ce",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 529,
+      "length_token": 266,
+      "source_file": "ttnt\\Lop2\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "aa96ea8256233b813d001dae54ba64e7395841bd",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 4\"]\n### Thực hành:\n...\n- a) Kết quả máy phân loại hình vuông trong mô hình 1\n- a) Kết quả máy phân loại hình vuông trong mô hình 2\n- b) Kết quả máy phân loại hình tròn trong mô hình 2\nb) Kết quả máy phân loại hình tròn trong mô hình 1\nHình 10. Mô hình 1: Dạy máy học 1 hình tròn và 1 hình vuông\nHình 11. Mô hình 2: Dạy máy học 10 hình tròn và 10 hình vuông\nBước 6: So sánh kết quả phân loại hình của hai mô hình và trả lời câu hỏi: Mô hình nào phân loại đúng hơn? Vì sao?"
+  }
+]

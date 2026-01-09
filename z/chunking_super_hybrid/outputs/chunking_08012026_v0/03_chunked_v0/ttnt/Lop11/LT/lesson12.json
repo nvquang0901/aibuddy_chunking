@@ -1,0 +1,184 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "967c12d96ddf5dcf8062971930efffdf7463aae2",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 732,
+      "length_token": 360,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Mục tiêu:\n\n## Khởi động:\nHải muốn tạo video mô tả dao động của một con lắc đơn. Hải sử dụng prompt:\n\"tạo một video mô tả hoạt động của con lắc đơn, bên dưới là đồ thị thể hiện li độ của con lắc đơn theo thời gian. Tỉ lệ khung hình 16:9, phong cách hiện thực, ánh sáng vàng. Không nhạc nền. Không tiếng ồn\".\nSau khoảng 3 phút, Hải có được một video dài 8 giây. Tuy nhiên, phần đồ thị li độ không chính xác. Bên cạnh đó, do tính năng bị giới hạn, Hải chỉ có thể tạo tối đa 3 video một ngày.\nEm hãy cho biết:\n1. Khi cần tạo video, Hải đã làm gì?\n2. Sau khoảng bao lâu thì Hải có được kết quả? Ngoài ra, Hải còn gặp khó khăn gì khi tạo video bằng mô hình ngôn ngữ lớn?"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "38569edad717c9f779296f6b56aab96391c36d51",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 254,
+      "length_token": 111,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Hiểu được text-to-video và image-to-video là gì.\n- Giải thích được vì sao tạo video AI chưa phổ biến như tạo ảnh.\n- Sử dụng được công cụ tạo video AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f8c98a1e2f9baf61972eb28f6d2f81280501e68a",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 616,
+      "length_token": 283,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Khám phá:\n1. Sử dụng mô hình ngôn ngữ lớn để tạo video\na) Tạo video bằng prompt mô tả\nTrong phần Khởi động, Hải đã sử dụng mô hình ngôn ngữ lớn tạo video theo nội dung mong muốn. Để tạo video bằng LLM bằng prompt mô tả (text-to-video), ta cần cung cấp các thông tin như nội dung video, các thông số về tỉ lệ khung hình, phong cách, ánh sáng và nêu rõ các yếu tố không muốn có trong video. Sử dụng LLM giúp tiết kiệm thời gian và chi phí, không yêu cầu thiết bị, kĩ năng về ghi hình và chỉnh sửa video.\nHình 12.1. Video con lắc đơn được tạo bằng LLM"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "30cba8dd8310ca4bf00fac90e07d097df3f545c4",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 798,
+      "length_token": 386,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Ghi nhớ:\nLLM có thể tạo video theo yêu cầu của người dùng bằng prompt mô tả. Tạo video bằng LLM giúp tiết kiệm thời gian và chi phí cho người sử dụng.\nb) Tạo video bằng prompt mô tả và ảnh tĩnh\nNgoài việc tạo video bằng prompt mô tả, người dùng còn có thể tạo video từ một hoặc nhiều ảnh tĩnh (image-to-video). Khi đó, LLM sẽ thêm sự chuyển động vào các ảnh được cung cấp để tạo video. Việc sử dụng ảnh tĩnh khi tạo video giúp em dễ kiểm soát nội dung, phong cách và khung cảnh nhờ ảnh gốc. Thời gian tạo video cũng ngắn hơn do yêu cầu tính toán ít hơn so với chỉ dùng prompt mô tả (chỉ thêm chuyển động vào ảnh). Ngoài ra, em cũng có thể cung cấp thêm prompt mô tả để làm rõ hơn yêu cầu.\nHình 12.2. Video được tạo từ ảnh bằng LLM"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "694ed45cd577b666410b9eef0ccf21542f63d704",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1131,
+      "length_token": 534,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Ghi nhớ:\nLLM có thể tạo video từ ảnh tĩnh, có thể sử dụng thêm prompt mô tả để hỗ trợ. Việc tạo video từ ảnh giúp dễ kiểm soát nội dung, phong cách, khung cảnh và tiết kiệm được thời gian tạo video.\n2. Hạn chế và tiềm năng của việc tạo video bằng mô hình ngôn ngữ lớn\nTrong phần Khởi động, video được tạo bằng LLM có thời lượng chỉ là 8 giây, thời gian chờ lâu hơn so với tạo ảnh và số lượng video được tạo bị giới hạn. Đồ thị li độ của con lắc cũng không chính xác. Tạo video bằng LLM bị giới hạn về thời lượng và số video được tạo do yêu cầu tài nguyên tính toán lớn. Ngoài ra, tạo video bằng LLM khó duy trì sự nhất quán về bối cảnh, mỗi lần tạo video thường ra các kết quả khác nhau. Việc tạo các chuyển động phức tạp và kiểm soát chi tiết cũng gặp nhiều khó khăn.\nTuy nhiên, tạo video bằng LLM có tiềm năng rất lớn trong việc làm phim ngắn, video quảng cáo hoặc tạo nội dung học tập nhanh. Nhờ LLM có thể tự động viết kịch bản, tạo khung cảnh và chuyển động, em có thể sản xuất video chất lượng trong vài phút với chi phí thấp hơn nhiều so với tự quay video."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "f3804327879394a96724e3300e9cd48dcb1011b6",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 385,
+      "length_token": 183,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Ghi nhớ:\nTạo video bằng LLM hiện nay còn một số hạn chế về tài nguyên tính toán, duy trì sự nhất quán và tạo các chi tiết phức tạp. Tuy nhiên, phương pháp này có tiềm năng rất lớn trong làm phim ngắn, video quảng cáo hoặc tạo nội dung học tập nhanh.\n3. Thực hành\n(hướng dẫn sau đây sử dụng ứng dụng Google AI Studio.)"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5d36b02409951b813e401dcc4ead67102033af38",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 646,
+      "length_token": 307,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Thực hành:\n\n## Luyện tập:\n1. Text-to-video là gì?\n- A. Tạo video từ ảnh tĩnh.\n- C. Tạo thuyết minh từ cho video.\n- B. Tạo video từ prompt mô tả.\n- D. Quay phim theo kịch bản có sẵn.\n2. Trong image-to-video, mục đích chính khi đưa thêm ảnh vào là gì?\n- A. Giảm thời gian tạo video.\n- B. Giữ nguyên phong cách, tông màu, bối cảnh mong muốn.\n- C. Thay thế prompt văn bản.\n- D. Tăng độ dài video.\n3. Tạo video bằng LLM gặp những khó khăn gì?\n- A. Giới hạn tài nguyên tính toán.\n- B. Khó duy trì tính nhất quán.\n- C. Khó tạo chuyển động phức tạp, chi tiết.\n- D. Cả ba phương án trên."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e1a74fe4e422705bd3aac0433c3ba55a7ca20987",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 785,
+      "length_token": 370,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Thực hành:\nNhiệm vụ: Tạo video từ prompt mô tả.\nHướng dẫn\nBước 1. Mở trình duyệt web và truy cập vào trang web:\nhttps://aistudio.google.com/.\nHình 12.3. Giao diện Google AI Studio\nBước 2. Nháy chuột chọn nút Generate Media , tiếp theo chọn Veo (hình 12.4).\nHình 12.4. Chọn công cụ Veo\nBước 3. Lựa chọn thời lượng video, tỉ lệ khung hình 16 : 9 ở khung bên phải.\nBước 4. Nhập prompt \"tạo một video mô tả hoạt động của con lắc đơn, bên dưới là đồ thị thể hiện li độ của con lắc đơn theo thời gian. Phong cách hiện thực, ánh sáng vàng\". và điền nội dung \"không nhạc nền. Không tiếng ồn\" vào ô Prompt phủ định và nhấn tổ hợp phím Ctrl + Enter .\nHình 12.5. Giao diện công cụ Veo để tạo video\nBước 5. Lưu video về máy tính."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7a435c25e6fe15a4b0dff745795be68a61c2385f",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 160,
+      "length_token": 78,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 12\"]\n### Vận dụng:\nSử dụng LLM, tạo video từ một ảnh tuỳ chọn (ảnh gia đình, động vật, giao thông,…)."
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2862da7f75fc0c7413d1c19c4f931d722a92872e",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 730,
+      "length_token": 320,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Làm được trò chơi đơn giản với AI trong Scratch .\n- Thêm được con vật mới vào chương trình nhận dạng.\n- Phần mở rộng trong Scratch giúp nhân vật nhìn, nghe và phản hồi qua Webcam, mi-crô.\n- Để sử dụng phần mở rộng trong Scratch , nháy chuột vào biểu tượng Phần mở rộn g để chọn phần mở rộng cần dùng.\n1. Trong Scratch , để nhân vật có thể nhìn và phản ứng với chuyển động qua Webcam, em cần thực hiện thao tác nào đầu tiên?\n- A. Nháy chuột vào nhóm lệnh Hiển thị .\n- B. Nháy chuột vào nhóm lệnh Chuyển động .\n- C. Nháy chuột vào nhóm lệnh Cảm biến video .\n- D. Nháy chuột vào Phần mở rộng (extensions)."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "350897915f7021ecafff56a1842bfd4291ff6078",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 979,
+      "length_token": 477,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6e7fa16134d3ee802873a2472be39bad166a517b",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Câu hỏi và bài tập:\n2. Lệnh\ncó ý nghĩa gì?\n- A. Nhân vật sẽ di chuyển 20 bước khi Webcam phát hiện có chuyển động.\n- B. Chương trình sẽ thực hiện một hành động khi Webcam phát hiện có chuyển động đủ lớn (&gt;20).\n- C. Video sẽ chỉ chạy trong 20 giây khi Webcam phát hiện có chuyển động.\n- D. Nhân vật sẽ lớn gấp 20 lần khi Webcam phát hiện có chuyển động.\n3. Lệnh có ý nghĩa gì? dat do trong suot cua video thanh 50\n- A. Làm cho nhân vật trong suốt.\n- B. Làm cho hình ảnh Webcam mờ đi một nửa để nhìn thấy nhân vật.\n- C. Tăng độ sáng của màn hình trò chơi.\n- D. Làm cho video chạy nhanh hơn 50%.\n4. Chương trình dưới đây điều khiển chú mèo nhảy lên khi có chuyển động trước Webcam. Bạn An muốn sửa để chú mèo sẽ kêu 'meo meo' thay vì nhảy lên.\nTheo em, bạn An nên thay lệnh\n.\n5. Sắp xếp các bước sau theo thứ tự hợp lí để bắt đầu tạo chương trình điều khiển nhân vật mèo phản ứng với chuyển động trước Webcam.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7019a4fab91deea0c824560cdcb4895268ff8181",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1118,
+      "length_token": 545,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6e7fa16134d3ee802873a2472be39bad166a517b",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n5. Sắp xếp các bước sau theo thứ tự hợp lí để bắt đầu tạo chương trình điều khiển nhân vật mèo phản ứng với chuyển động trước Webcam.\n- a) Thêm phần mở rộng Cảm biến video .\n- b) Kéo thả lệnh để kiểm tra điều kiện chuyển động.\n- c) Mở phần mềm Scratch và chọn nhân vật mèo.\n- d) Kéo thả lệnh để bắt đầu chương trình. Khibamvao\nbằng lệnh nào sau đây?\n6. Chọn các từ ngữ: cảm biến video, nhân vật, lập trình, lệnh điền vào chỗ trống phù hợp.\nĐể tạo một trò chơi AI đơn giản, đầu tiên em cần thêm phần mở rộng \\_\\_\\_\\_\\_ (1)\\_\\_\\_\\_\\_vào Scratch . Sau đó, em chọn một \\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ mà em yêu thích. Cuối cùng, em \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ cho nhân vật đó bằng cách kéo thả các \\_\\_\\_\\_\\_ (4)\\_\\_\\_\\_\\_ để nó có thể phản ứng với chuyển động trước Webcam.\n7. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n8. Sau khi lập trình cho nhân vật mèo nhảy lên khi nhận ra chuyển động, bạn Bình nhấn nút cờ xanh để chạy thử nhưng không thấy hình ảnh nhân vật trên sân khấu. Theo em, Bình đã quên thêm lệnh quan trọng nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "4407cb916a33c460e7c1a0a07723c05d1fb5b8cd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 968,
+      "length_token": 413,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6e7fa16134d3ee802873a2472be39bad166a517b",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n8. Sau khi lập trình cho nhân vật mèo nhảy lên khi nhận ra chuyển động, bạn Bình nhấn nút cờ xanh để chạy thử nhưng không thấy hình ảnh nhân vật trên sân khấu. Theo em, Bình đã quên thêm lệnh quan trọng nào?\n9. Bạn An muốn tự mình lập trình một nhân vật mới. Em hãy viết các bước hướng dẫn thật đơn giản để giúp An thêm và lập trình cho nhân vật \"chú chó\" (dog2) có thể kêu \"gâu gâu\" khi có chuyển động trước Webcam.\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------------------------------------------------|--------|-------|\n| a) Em chỉ có thể lập trình cho một nhân vật trong một trò chơi. | | |\n| b) Lệnh đặt độ trong suốt thành 50% giúp em vừa nhìn thấy hình ảnh Webcam, vừa nhìn thấy nhân vật. | | |\n| c) Webcam chỉ có thể nhận biết chuyển động ở bên trái màn hình. | | |\n| d) Để thêm một nhân vật mới, em cần chọn Phần mở rộng . | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9c57812b6a3d0bba22dee16da55aeac1e53ad2e9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 595,
+      "length_token": 317,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\nNhiệm vụ 1: Xây dựng kịch bản cho trò chơi đơn giản với AI trong Scratch .\nHướng dẫn:\nEm mô tả kịch bản trò chơi bằng lời để mọi người hiểu rõ cách hoạt động của trò chơi.\nBước 1: Xây dựng kịch bản trò chơi.\nTrả lời các câu hỏi để sau xây dựng kịch bản:\n- Em muốn tạo trò chơi gì? (ví dụ: Trò chơi nhân vật nhảy múa, trò chơi bắn bóng, trò chơi đoán hình,...).\n- Trong trò chơi, nhân vật sẽ làm gì, vào lúc nào? (ví dụ: Nhân vật sẽ xuất hiện, di chuyển, nhảy lên, đổi màu, phát âm,... khi em đưa tay trước Webcam).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cfd54f3d28fcd4746dc33a5fa5ec83aed70e35fe",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1187,
+      "length_token": 578,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\n...\n- Trong trò chơi, nhân vật sẽ làm gì, vào lúc nào? (ví dụ: Nhân vật sẽ xuất hiện, di chuyển, nhảy lên, đổi màu, phát âm,... khi em đưa tay trước Webcam).\n- Em sử dụng phần mở rộng AI nào trong chương trình? (ví dụ: Phần mở rộng Cảm biến video ).\nBước 2: Trình bày kịch bản trò chơi\nMô tả kịch bản trò chơi bằng lời, khoảng 3 - 5 câu.\nVí dụ:\nEm muốn tạo một trò chơi đơn giản sử dụng AI, trong trò chơi nhân vật sẽ phản ứng với chuyển động tay của người chơi.\nKhi em chuyển động tay ở phía bên trái của Webcam, nhân vật sẽ xuất hiện ở bên trái màn hình và nói: 'xin chào!'. Nếu em không chuyển động tay, nhân vật sẽ biến mất khỏi màn hình.\nEm sử dụng phần mở rộng Cảm biến video (video Sensing) trong Scratch để nhận biết chuyển động của tay.\nNhiệm vụ 2: Tạo được trò chơi đơn giản với AI theo kịch bản.\nNhân vật trong trò chơi là một chú mèo. Chú mèo sẽ xuất hiện và nói: 'xin chào!' khi nhận ra có chuyển động ở phía bên trái Webcam máy tính và sẽ biến mất khi không có chuyển động của người dùng trước Webcam.\nHướng dẫn:\nSử dụng Scratch và phần mở rộng Cảm biến video (video Sensing) để tạo trò chơi.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "4561243880c19fac51e9932e03222402572403be",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 2065,
+      "length_token": 1009,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\n...\n- Em sử dụng phần mở rộng AI nào trong chương trình? (ví dụ: Phần mở rộng Cảm biến video ).\nBước 2: Trình bày kịch bản trò chơi\nMô tả kịch bản trò chơi bằng lời, khoảng 3 - 5 câu.\nVí dụ:\nEm muốn tạo một trò chơi đơn giản sử dụng AI, trong trò chơi nhân vật sẽ phản ứng với chuyển động tay của người chơi.\nKhi em chuyển động tay ở phía bên trái của Webcam, nhân vật sẽ xuất hiện ở bên trái màn hình và nói: 'xin chào!'. Nếu em không chuyển động tay, nhân vật sẽ biến mất khỏi màn hình.\nEm sử dụng phần mở rộng Cảm biến video (video Sensing) trong Scratch để nhận biết chuyển động của tay.\nNhiệm vụ 2: Tạo được trò chơi đơn giản với AI theo kịch bản.\nNhân vật trong trò chơi là một chú mèo. Chú mèo sẽ xuất hiện và nói: 'xin chào!' khi nhận ra có chuyển động ở phía bên trái Webcam máy tính và sẽ biến mất khi không có chuyển động của người dùng trước Webcam.\nHướng dẫn:\nSử dụng Scratch và phần mở rộng Cảm biến video (video Sensing) để tạo trò chơi.\na) Tạo khối lệnh ẩn nhân vật và bật Webcam cho trò chơi\nBước 1: Khởi động phần mềm Scratch hoặc truy cập vào link https://scratch.mit.edu\n- Bước 2: Nháy chuột vào biểu tượng (góc dưới bên trái).\n- Bước 3: Nháy chuột vào nhóm lệnh . Bước 4: Nháy chuột vào nhóm lệnh , kéo thả lệnh sang vùng tạo chương trình.\n- Bước 5: Nháy chuột vào nhóm lệnh , kéo thả lệnh để ẩn nhân vật khi chương trình bắt đầu.\n- Bước 6: Nháy vào nhóm lệnh , kéo thả lệnh vào dưới khối lệnh hoàn thành ở bước 5. Đặt chế độ video là 'bật'.\nBước 7: Kéo thả lệnh và đặt độ trong suốt thành 50% để đảm bảo nhìn thấy chuyển động trong video và nhìn thấy cả nhân vật trên màn hình. Kết quả như Hình 1. datdo trongsuotciavideothanh 50\nHình 1. Khối lệnh ẩn nhân vật và bật Webcam cho trò chơi\nb) Tạo khối lệnh điều khiển nhân vật xuất hiện và nói 'xin chào'.\nBước 1: Chọn nhân vật mèo có sẵn và tạo chuyển động cho nhân vật mèo.\nBước 2: Nháy chuột vào nhóm lệnh , kéo thả lệnh vào bên dưới khối lệnh ở Hình 1. lien tuc + Dieukhien\nKéo thả lệnh\nBước 3:\nvào trong lệnh\n.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "7e0780527f901ce9aaa6f278b8a8c65c2cb3e3fc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1242,
+      "length_token": 617,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\n...\nb) Tạo khối lệnh điều khiển nhân vật xuất hiện và nói 'xin chào'.\nBước 1: Chọn nhân vật mèo có sẵn và tạo chuyển động cho nhân vật mèo.\nBước 2: Nháy chuột vào nhóm lệnh , kéo thả lệnh vào bên dưới khối lệnh ở Hình 1. lien tuc + Dieukhien\nKéo thả lệnh\nBước 3:\nvào trong lệnh\n.\n- Bước 4: Nháy chuột vào khối lệnh , kéo thả điều kiện vào trong lệnh . Cac phep toan 50\nBước 5:\nNháy chuột vào nhóm lệnh\n, kéo thả lệnh\nvào trong ô trống trong điều kiện ở bước 4, thay giá trị &gt; 20, được kết quả là\n.\nBước 6: Nháy chuột vào nhóm lệnh , kéo thả lệnh và thay đổi giá trị x = - 150, y = 0 để nhân vật mèo xuất hiện ở vị trí bên trái màn hình. Chuyen dong di toidiem x. 0 0\nBước 7: Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt bên trong lệnh nếu - thì để nhân vật xuất hiện khi có chuyển động trước Webcam. Hienthi hien\nBước 8: Nháy chuột vào nhóm lệnh , kéo thả lệnh để hiển thị lời chào khi nhân vật mèo xuất hiện. Hienthi noi Xin chao! trong 2 giay\nBước 9: Kéo thả lệnh vào dưới khối lệnh nếu - thì để ẩn nhân vật. Em được chương trình như Hình 2. an\nHình 2. Chương trình trò chơi AI đơn giản theo kịch bản\nBước 10: Đặt tên và lưu chương trình vào thư mục của em.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "83aa0d4342ee390d9eb9814a311fe140db8cc5d8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1110,
+      "length_token": 544,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\n...\n- Bước 4: Nháy chuột vào khối lệnh , kéo thả điều kiện vào trong lệnh . Cac phep toan 50\nBước 5:\nNháy chuột vào nhóm lệnh\n, kéo thả lệnh\nvào trong ô trống trong điều kiện ở bước 4, thay giá trị &gt; 20, được kết quả là\n.\nBước 6: Nháy chuột vào nhóm lệnh , kéo thả lệnh và thay đổi giá trị x = - 150, y = 0 để nhân vật mèo xuất hiện ở vị trí bên trái màn hình. Chuyen dong di toidiem x. 0 0\nBước 7: Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt bên trong lệnh nếu - thì để nhân vật xuất hiện khi có chuyển động trước Webcam. Hienthi hien\nBước 8: Nháy chuột vào nhóm lệnh , kéo thả lệnh để hiển thị lời chào khi nhân vật mèo xuất hiện. Hienthi noi Xin chao! trong 2 giay\nBước 9: Kéo thả lệnh vào dưới khối lệnh nếu - thì để ẩn nhân vật. Em được chương trình như Hình 2. an\nHình 2. Chương trình trò chơi AI đơn giản theo kịch bản\nBước 10: Đặt tên và lưu chương trình vào thư mục của em.\nc) Chạy thử chương trình và quan sát kết quả\nBước 1: Nháy chuột vào nút để chạy thử chương trình.\nBước 2: Chuyển động tay để quan sát trò chơi.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "c6414471b710f66508326d7f362c7e3c6040176c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1549,
+      "length_token": 752,
+      "source_file": "ttnt\\Lop5\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c59756ee3493e3b9d135cf401642def39d6d2b97",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 5\"]\n### Thực hành:\n...\nc) Chạy thử chương trình và quan sát kết quả\nBước 1: Nháy chuột vào nút để chạy thử chương trình.\nBước 2: Chuyển động tay để quan sát trò chơi.\n- Chuyển động tay ở phía bên trái Webcam để quan sát màn hình trò chơi.\nHình 3. Màn hình trò chơi khi chưa có chuyển động trước Webcam.\nHình 4. Màn hình trò chơi khi phát hiện chuyển động tay ở phía bên trái trước Webcam.\nHình 5. Màn hình trò chơi khi phát hiện chuyển động tay ở phía bên phải trước Webcam.\nNhiệm vụ 3: Thêm nhân vật mới vào trò chơi\nHướng dẫn:\nEm mở file chương trình đã lưu ở nhiệm vụ 2 và chọn một nhân vật em yêu thích để thêm vào trò chơi. Sử dụng các lệnh như ở nhiệm vụ 2 để tạo chương trình xuất hiện cho nhận vật mới.\nBước 1: Mở file bài tập đã lưu ở nhiệm vụ 2.\nBước 2: Nháy chuột vào nút và chọn nhân vật Dog có sẵn hoặc chọn nhân vật nào em yêu thích.\nBước 3: Thực hiện kéo thả các lệnh (như nhiệm vụ 2b) để nhân vật Dog xuất hiện ở phía bên phải màn hình khi chuyển động tay ở phía bên phải trước Webcam.\nHình 6. Khối lệnh điều khiển sự xuất hiện của nhân vật Dog\nHình 7. Màn hình trò chơi khi chưa có chuyển động trước Webcam.\nHình 9. Màn hình trò chơi khi phát hiện chuyển động tay ở phía bên phải trước Webcam.\nMở rộng:\nEm hãy thêm một nhân vật khác xuất hiện khi có chuyển động tay ở chính giữa Webcam.\nHình 8. Màn hình trò chơi khi phát hiện chuyển động tay ở phía bên trái trước Webcam.\nHình 10. Màn hình trò chơi khi phát hiện chuyển động tay ở cả phía bên trái và bên phải trước Webcam."
+  }
+]

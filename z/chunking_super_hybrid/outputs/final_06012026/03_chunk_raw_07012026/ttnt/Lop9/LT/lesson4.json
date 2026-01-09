@@ -1,0 +1,277 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5a98ac4a72040c617813bd9abeb31a20fb14313e",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 591,
+      "length_token": 309,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nMinh bị sốt và đau họng kéo dài nên mẹ đưa đến bệnh viện khám. Bác sĩ sử dụng ứng dụng AI 'bác sĩ ảo' để nhập các triệu chứng của Minh. Nhờ khả năng phân tích nhanh, chính xác, ứng dụng đã gợi ý bệnh lí có thể mắc phải và các xét nghiệm cần thiết. Dựa vào đó, bác sĩ chẩn đoán đúng bệnh và kê đơn thuốc phù hợp giúp Minh mau khỏi bệnh.\n1. Ứng dụng AI 'bác sĩ ảo' trong tình huống trên đã hỗ trợ bác sĩ như nào?\n2. Theo em, AI mang lại lợi ích gì và có thể gặp những khó khăn nào khi sử dụng trong y tế?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8b0ba7a8e5a4ba99718233eec0ea435a72f05752",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 250,
+      "length_token": 113,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được những lợi ích và thách thức của AI trong y tế và chăm sóc sức khoẻ.\n- Trình bày được những lợi ích và thách thức của AI trong giáo dục.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "018776d91169c8dbbefd8e1e036f5a899ed5761e",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1069,
+      "length_token": 535,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e0700279f9103062369d04753e6d76a5c50a7d13",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n1. Vai trò của AI trong y tế và chăm sóc sức khoẻ\nTrong tình huống trên, ứng dụng AI 'bác sĩ ảo' góp phần quan trọng trong việc hỗ trợ bác sĩ phát hiện bệnh sớm và đưa ra hướng dẫn chăm sóc sức khoẻ phù hợp. Ứng dụng nhanh chóng xử lí các triệu chứng bác sĩ nhập vào, nhận ra dấu hiệu bất thường và đề xuất các xét nghiệm cần thiết.\nHiện nay, AI giữ vai trò ngày càng quan trọng trong lĩnh vực y tế. Trong y tế lâm sàng, AI hỗ trợ bác sĩ chẩn đoán nhanh và chính xác thông qua việc phân tích hình ảnh X-quang, CT, MRI. Các thiết bị thông minh tích hợp AI có thể theo dõi tình trạng sức khoẻ liên tục và đưa ra cảnh báo sớm khi xuất hiện dấu hiệu nguy hiểm. Dựa trên dữ liệu bệnh án, AI còn đề xuất phương án điều trị phù hợp, góp phần nâng cao hiệu quả khám chữa bệnh và giảm áp lực cho đội ngũ y tế. Nhờ khả năng phân tích vượt trội, AI giúp phát hiện bệnh sớm, hỗ trợ quá trình điều trị, đồng thời tạo điều kiện để người dân, kể cả ở vùng sâu vùng xa, tiếp cận dịch vụ y tế thuận tiện hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3dd4833bafd6359539b48648ffb52fa1045ce7e0",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1660,
+      "length_token": 823,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e0700279f9103062369d04753e6d76a5c50a7d13",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n...\nHiện nay, AI giữ vai trò ngày càng quan trọng trong lĩnh vực y tế. Trong y tế lâm sàng, AI hỗ trợ bác sĩ chẩn đoán nhanh và chính xác thông qua việc phân tích hình ảnh X-quang, CT, MRI. Các thiết bị thông minh tích hợp AI có thể theo dõi tình trạng sức khoẻ liên tục và đưa ra cảnh báo sớm khi xuất hiện dấu hiệu nguy hiểm. Dựa trên dữ liệu bệnh án, AI còn đề xuất phương án điều trị phù hợp, góp phần nâng cao hiệu quả khám chữa bệnh và giảm áp lực cho đội ngũ y tế. Nhờ khả năng phân tích vượt trội, AI giúp phát hiện bệnh sớm, hỗ trợ quá trình điều trị, đồng thời tạo điều kiện để người dân, kể cả ở vùng sâu vùng xa, tiếp cận dịch vụ y tế thuận tiện hơn.\nAI hỗ trợ chẩn đoán bệnh\nThiết bị theo dõi sức khoẻ\nAI đề xuất phương án điều trị\nHình 4.1. Vai trò của AI trong y tế và chăm sóc sức khoẻ\nTrong y tế dự phòng , AI đóng vai trò quan trọng trong việc dự báo dịch bệnh dựa trên dữ liệu dịch tễ, môi trường và sự di chuyển của dân cư. AI còn có thể theo dõi xu hướng sức khoẻ cộng đồng, phát hiện nguy cơ bùng phát dịch sớm, từ đó hỗ trợ cơ quan y tế triển khai biện pháp phòng chống kịp thời. Nhờ đó, AI không chỉ giúp điều trị mà còn góp phần quan trọng trong việc bảo vệ và duy trì sức khoẻ cộng đồng.\nAI chẩn đoán sai có thể gây nguy hiểm\nThông tin bệnh nhân có thể bị rò rỉ\nHình 4.2. Hạn chế của AI trong y tế\nTuy nhiên, nếu sử dụng không đúng cách, AI có thể đưa ra kết quả sai do dữ liệu nhập vào chưa chính xác, ảnh hưởng đến việc điều trị. Ngoài ra, việc bảo mật thông tin cá nhân và người dùng không nên quá lệ thuộc vào AI cũng là những vấn đề cần được quan tâm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "026a35134ad0119cc8501693c2ef1203edeaf868",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 541,
+      "length_token": 254,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e0700279f9103062369d04753e6d76a5c50a7d13",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n...\nNgoài ra, việc bảo mật thông tin cá nhân và người dùng không nên quá lệ thuộc vào AI cũng là những vấn đề cần được quan tâm.\nLợi ích của AI trong tình huống Khởi động rất rõ ràng, tuy nhiên vẫn có những hạn chế cần lưu ý. Nếu thông tin nhập vào (triệu chứng) không đầy đủ hoặc không chính xác, AI có thể phân tích sai dẫn đến chẩn đoán chưa đúng. Trong những trường hợp bệnh có diễn biến bất thường, AI có thể không xử lí linh hoạt như bác sĩ trực tiếp thăm khám.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "10fba60280dc9c62c7f008deb53de3b0a2966904",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1129,
+      "length_token": 552,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "ba69ba9e1659784b2636be5f1706c1eba47a41f2",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Ghi nhớ:\nTrong y tế, AI giúp chẩn đoán, điều trị, bảo vệ sức khoẻ cộng đồng và tạo điều kiện tiếp cận dịch vụ y tế, nhưng vẫn còn hạn chế về độ chính xác, xử lí tình huống phức tạp và nguy cơ lộ thông tin cá nhân.\n2. Lợi ích và hạn chế của AI trong lĩnh vực giáo dục\nNếu như AI trong y tế hỗ trợ bác sĩ chẩn đoán, điều trị và chăm sóc sức khoẻ cộng đồng, thì trong giáo dục AI lại như một 'người bạn học tập' đồng hành cùng học sinh. AI giúp cá nhân hoá việc học theo năng lực của từng người học, gợi ý bài học phù hợp và giải thích kiến thức. Các ứng dụng học tập dùng AI để xây dựng lộ trình học riêng cho từng cá nhân, cung cấp các chức năng cho phép chụp ảnh câu hỏi để nhận hướng dẫn và hỗ trợ học sinh trò chuyện để hiểu bài sâu hơn.\nHình 4.3. AI hỗ trợ học sinh học tập hiệu quả\nAI có thể hỗ trợ giáo viên trong việc chấm điểm, soạn giáo án và theo dõi tiến độ học tập của học sinh. Ví dụ, công cụ Gradescope sử dụng AI để chấm bài thi trắc nghiệm và tự luận, đồng thời phân tích một số lỗi sai mà học sinh hay mắc phải để giáo viên điều chỉnh bài giảng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "930d8b8290c396a9efb2023113a059deacc69f5c",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1342,
+      "length_token": 627,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "ba69ba9e1659784b2636be5f1706c1eba47a41f2",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Ghi nhớ:\n...\nAI có thể hỗ trợ giáo viên trong việc chấm điểm, soạn giáo án và theo dõi tiến độ học tập của học sinh. Ví dụ, công cụ Gradescope sử dụng AI để chấm bài thi trắc nghiệm và tự luận, đồng thời phân tích một số lỗi sai mà học sinh hay mắc phải để giáo viên điều chỉnh bài giảng.\nTrên lớp học, AI có thể kết hợp với công nghệ thực tế ảo (VR) và thực tế tăng cường (AR) để mô phỏng các tình huống học tập sinh động. Ví dụ, trong môn Sinh học, học sinh có thể sử dụng kính VR để 'du hành' vào bên trong cơ thể người, quan sát các cơ quan hoạt động như thật.\nTrong tư vấn học đường, AI có thể phân tích hành vi học tập để phát hiện học sinh đang gặp khó khăn và đưa ra cảnh báo sớm. Ví dụ, hệ thống học tập Dreambox Learning theo dõi cách học sinh giải toán, khi phát hiện học sinh lặp lại lỗi, hệ thống sẽ gợi ý bài học bổ trợ hoặc thông báo cho giáo viên.\nHình 4.4. AI có thể kết hợp với công nghệ thực tế ảo để hỗ trợ học tập sinh động\nAI đóng vai trò quan trọng trong việc hỗ trợ học sinh khuyết tật bằng cách tạo ra các công cụ chuyển văn bản thành giọng nói, dịch ngôn ngữ kí hiệu hoặc hỗ trợ đọc hiểu cho người khiếm thị, tự kỉ. Những công nghệ này giúp học sinh có nhu cầu đặc biệt tiếp cận tri thức dễ dàng hơn, nâng cao khả năng hoà nhập và học tập hiệu quả.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5946594b7fe344656ac68a65e394f7862b01af70",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1165,
+      "length_token": 563,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "ba69ba9e1659784b2636be5f1706c1eba47a41f2",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Ghi nhớ:\n...\nNhững công nghệ này giúp học sinh có nhu cầu đặc biệt tiếp cận tri thức dễ dàng hơn, nâng cao khả năng hoà nhập và học tập hiệu quả.\nHình 4.5. Vai trò của AI trong giáo dục\nBên cạnh những lợi ích, việc ứng dụng AI trong giáo dục cũng tồn tại không ít thách thức và hạn chế nhất định.\nNếu sử dụng AI mà không có sự kiểm soát, học sinh dễ bị lệ thuộc, giảm khả năng tư duy độc lập và mắc sai lầm do quá tin tưởng vào công nghệ. Một số hạn chế khi ứng dụng AI trong giáo dục có thể kể đến:\n- Thiếu quy định rõ ràng:\nCông nghệ AI phát triển nhanh, nhưng thiếu hướng dẫn cụ thể về bảo vệ dữ liệu cá nhân dẫn đến rủi ro vi phạm quyền riêng tư.\n- Khoảng cách về công nghệ:\nHọc sinh ở thành phố dễ tiếp cận AI hơn học sinh ở các vùng khác nhờ có thiết bị và mạng Internet tốt hơn, dẫn đến bất bình đẳng trong học tập.\n- Giáo viên thiếu kĩ năng AI:\nTrong khi một số giáo viên còn e ngại, không khai thác, sử dụng AI trong dạy học, thì một số giáo viên lại lạm dụng AI, làm giảm sự sáng tạo và tính chủ động trong dạy học, cả hai cực đoan này đều ảnh hưởng đến hiệu quả giảng dạy của giáo viên.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "fed7b94df74912ffd830874bcec031a76f6d0fa0",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 732,
+      "length_token": 348,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "ba69ba9e1659784b2636be5f1706c1eba47a41f2",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Ghi nhớ:\n...\nTrong khi một số giáo viên còn e ngại, không khai thác, sử dụng AI trong dạy học, thì một số giáo viên lại lạm dụng AI, làm giảm sự sáng tạo và tính chủ động trong dạy học, cả hai cực đoan này đều ảnh hưởng đến hiệu quả giảng dạy của giáo viên.\n- Dữ liệu đầu vào chưa chính xác:\nDữ liệu đầu vào của AI cần đầy đủ, chính xác và cập nhật thường xuyên. Nếu dữ liệu thiếu hoặc sai lệch, AI sẽ đưa ra câu trả lời sai, khiến học sinh học sai kiến thức.\n- Nguy cơ lệ thuộc vào AI:\nHọc sinh dùng AI quá nhiều khi học tập dẫn đến lười suy nghĩ, ảnh hưởng đến khả năng tự học và giải quyết vấn đề, trở nên lệ thuộc vào AI.\nHình 4.6. Thách thức của AI trong giáo dục\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "509fdec9eae227b8be218f26baf00879227e1426",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1365,
+      "length_token": 684,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Vai trò chính của AI trong lĩnh vực y tế là gì?\n- A. Thay thế hoàn toàn bác sĩ trong điều trị.\n- B. Hỗ trợ chẩn đoán bệnh, theo dõi sức khoẻ và đưa ra gợi ý điều trị.\n- C. Chỉ dùng để lưu trữ hồ sơ bệnh án.\n- D. Giúp bệnh nhân tự điều trị mà không cần đến bệnh viện.\n2. Ví dụ nào sau đây là ứng dụng thực tế của AI trong y tế?\n- A. AI hướng dẫn tập thể dục tại nhà.\n- B. AI thiết kế thời trang theo xu hướng cá nhân của người dùng.\n- C. Ứng dụng 'bác sĩ ảo' phân tích triệu chứng và khuyến nghị đi khám.\n- D. Game chăm sóc sức khoẻ.\n3. Điều gì có thể xảy ra nếu sử dụng AI không đúng cách trong lĩnh vực y tế?\n- A. Giúp tiết kiệm chi phí hơn nữa.\n- B. Bệnh được chữa khỏi nhanh hơn.\n- C. Có thể dẫn đến chẩn đoán sai và gây nguy hiểm cho người bệnh.\n- D. Không ảnh hưởng gì vì AI luôn chính xác.\n4. Một trong những vai trò chính của AI trong giáo dục là\n- A. thay thế hoàn toàn giáo viên.\n- B. tự động ghi danh học sinh vào trường.\n- C. hỗ trợ học sinh học tập và giáo viên giảng dạy hiệu quả hơn.\n- D. làm hộ bài tập cho học sinh.\n5. Khi học sinh quá phụ thuộc vào AI thì có thể gặp rủi ro là gì?\n- A. Học sinh học nhanh hơn.\n- B. Học sinh có thể lười suy nghĩ và ít rèn luyện tư duy.\n- C. Học sinh sẽ tự động học thuộc lòng bài học.\n- D. AI không thể dạy các môn tự nhiên.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "a50d89f425cf63d92c5eaab3bb260fab5550e13f",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 256,
+      "length_token": 127,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nTrong giáo dục, AI cá nhân hoá học tập, hỗ trợ quản lí và mang lại nhiều lợi ích, nhưng vẫn gây thách thức về chính sách, hạ tầng, dữ liệu, đạo đức và nguy cơ lệ thuộc khi sử dụng AI.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "11e6b6d6bdf516f3ceef7f083246d6fa9c3832a2",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 579,
+      "length_token": 298,
+      "source_file": "ttnt\\Lop9\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson4/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\n1. Hãy tìm một ví dụ thực tế (trên báo chí, ti vi hoặc trong cuộc sống) về việc sử dụng AI trong lĩnh vực y tế.\n- a) Trình bày ngắn gọn nội dung và nêu cảm nhận của em về lợi ích của công nghệ đó.\n- b) Nếu trở thành một nhà phát triển AI trong tương lai, chuyên về lĩnh vực y tế và chăm sóc sức khoẻ, em hãy chia sẻ ý tưởng về những lợi ích và nhiệm vụ mà ứng dụng AI đó có thể làm được.\n2. Em hãy trình bày cách sử dụng một ứng dụng AI để ôn tập chuẩn bị cho bài kiểm tra học kì môn Toán đạt kết quả tốt.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 4]"
+  }
+]

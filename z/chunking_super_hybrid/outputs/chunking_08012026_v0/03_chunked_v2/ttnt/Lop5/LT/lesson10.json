@@ -1,0 +1,262 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "72de5525825f3b1856a395de36dca76838d41d0d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 749,
+      "length_token": 361,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Mục tiêu:\n\n## Khởi động:\nSau khi đã dạy máy học và thực hành phân loại biển báo, nhóm dự án An, Bình, Hoa và Lan được thầy hướng dẫn thực hành chạy thử mô hình.\nMỗi lần chạy thử, các bạn đều ghi lại kết quả máy phân loại đúng hay sai. Thầy giáo gợi ý các bạn vẽ thêm một số biển báo mới và tìm ảnh chụp biển báo thật để thử nghiệm.\nCác bạn mong muốn máy phân loại ngày càng chính xác hơn và có thể nhận dạng được nhiều loại biển báo trong thực tế.\n\n## Câu hỏi:\n\nHình 1. Các bạn vẽ thêm biển báo và tìm thêm ảnh để giúp máy học tốt hơn.\n- Khi chạy thử mô hình, có trường hợp máy phân loại biển báo sai không? Vì sao?\n- Nếu máy phân loại sai, cần làm gì để giúp máy phân loại đúng hơn?"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7fc228bf81a0b32a48496c30b6fb325054ac9e08",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 260,
+      "length_token": 130,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Mục tiêu:\nBÀI 10. NÂNG CẤP DỮ LIỆU\n\n\n\nSau bài học này, em sẽ:\n- Chạy thử mô hình và ghi lại lỗi nếu có.\n- Thêm được dữ liệu để mô hình phân loại chính xác hơn.\n- Nêu được cách cải thiện dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "466ab63c40af3850ba79bee906e00121a30cc47b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 296,
+      "length_token": 139,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Khám phá"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Khám phá:\nNhóm dự án chạy thử mô hình để kiểm tra kết quả máy phân loại biển báo. Việc kiểm tra sẽ phát hiện những tình huống máy phân loại sai do chưa có đủ dữ liệu, từ đó tìm cách cải thiện mô hình.\n1. Thực hành chạy thử mô hình"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "fb340e5c903ecb4cf931b1ae54747f46d2d49660",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1019,
+      "length_token": 463,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "e95a7fbdcd695886a60ef593083b11127cb92d2b",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\nNhiệm vụ: Chạy thử mô hình.\nHướng dẫn:\nVới mô hình đã được huấn luyện, khi tải hình ảnh lên hoặc đưa hình ảnh ra trước Webcam, máy sẽ dự đoán hình đó thuộc loại nào. Kết quả máy đưa ra là số phần trăm dự đoán cho từng loại.\nBước 1: Mở mô hình Phân loại biển báo đã lưu trên máy\n- Truy cập trang web Teachable Machine tại địa chỉ:\nhttps://teachablemachine.withgoogle.com/\n- Trên màn hình của Teachable Machine , nháy chuột vào nút Get Started .\n- Nháy chuột vào nút Open an existing project from a file để mở file mô hình đã lưu trên máy tính.\n- Tìm và chọn file Phân loại biển báo.tm đã lưu trong máy tính, nháy chuột vào nút Open để mở mô hình.\nBước 2: Chạy thử mô hình và ghi lại lỗi nếu có\n- a) Sử dụng hình vẽ biển báo để chạy thử mô hình\n- Đưa các ảnh vẽ biển báo ra trước Webcam để máy nhận dạng và phân loại.\n- Máy đưa kết quả phân loại các hình vẽ biển báo (hình 3).\nHình 3. Kết quả máy phân loại hình vẽ biển báo\nQuan sát hình 3:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "5bebc2b406484d57c89e223d174bd54102a225a3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 992,
+      "length_token": 483,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "e95a7fbdcd695886a60ef593083b11127cb92d2b",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\n...\nKết quả máy phân loại hình vẽ biển báo Quan sát hình 3:\n- Trường hợp 1: Biển báo thuộc loại biển báo cấm. Máy phân loại sai.\n- Trường hợp 2: Biển báo thuộc loại biển báo hiệu lệnh. Máy phân loại đúng.\n- Trường hợp 3: Biển báo thuộc loại biển báo nguy hiểm. Máy phân loại sai. Em ghi lại các trường hợp máy phân loại sai để bổ sung dữ liệu và tiếp tục huấn luyện máy.\n- b) Sử dụng các hình ảnh chụp biển báo em sưu tầm được\n- Đưa ảnh chụp biển báo trước Webcam để máy nhận dạng và phân loại.\n- Máy đưa ra kết quả phân loại (hình 4).\nHình 4. Kết quả máy phân loại ảnh chụp biển báo\nQuan sát hình 4:\n- Trường hợp 1: Biển báo thuộc loại biển báo hiệu lệnh. Máy phân loại sai.\n- Trường hợp 2: Biển báo thuộc loại biển báo nguy hiểm. Máy phân loại sai.\n- Trường hợp 3: Biển báo thuộc loại biển báo cấm. Máy phân loại đúng.\nEm ghi lại các trường hợp máy phân loại sai để bổ sung dữ liệu và tiếp tục huấn luyện máy.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "0110858664925ce8b41c783ee5005c56c802875f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 729,
+      "length_token": 344,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "e95a7fbdcd695886a60ef593083b11127cb92d2b",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\n...\nMáy phân loại đúng. Em ghi lại các trường hợp máy phân loại sai để bổ sung dữ liệu và tiếp tục huấn luyện máy.\n2. Thực hành thêm dữ liệu vào mô hình\nSau khi chạy thử mô hình, em có thể thấy máy dự đoán đúng một số hình ảnh, nhưng cũng có những hình máy dự đoán sai hoặc không chắc chắn.\nNhững lỗi này cho thấy máy chưa học đủ các tình huống thực tế. Để giúp máy phân loại chính xác hơn, cần bổ sung dữ liệu - đặc biệt là những hình ảnh mà máy đã từng dự đoán sai.\nViệc thêm dữ liệu mới sẽ giúp máy học thêm và cải thiện khả năng nhận dạng. Sau đó, em có thể chạy lại mô hình để kiểm tra xem máy đã dự đoán đúng hơn với các tình huống tương tự chưa."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "25f4aa814aef8befce057f687f05be41edb04313",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 940,
+      "length_token": 448,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "6f3dde46a98729f871375f1909df67f00f9405f2",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\nNhiệm vụ: Thêm dữ liệu vào mô hình.\nHướng dẫn:\nBước 1: Mở mô hình Phân loại biển báo đã lưu trên máy tính\nBước 2: Thêm hình ảnh vào dữ liệu đã có sẵn trên mô hình\nThêm các hình ảnh biển báo tương tự với dữ liệu máy đã dự đoán sai.\n- a) Thêm ảnh mới vào lớp dữ liệu\n- Chọn lớp dữ liệu muốn thêm ảnh.\n- Nháy chuột vào nút Upload (tải lên) để thêm ảnh (hình 5).\n- Chọn ảnh thêm từ máy tính (hình 6).\nHình 5. Nháy chuột vào nút Upload để tải dữ liệu lên mô hình\nHình 6. Chọn ảnh thêm từ máy tính\nb) Chụp ảnh mới qua Webcam\n- Nháy chuột vào nút Webcam\n- Nháy chuột vào nút Hold to Record (giữ để ghi lại) để chụp ảnh (hình 8).\nHình 7. Nháy chuột vào Webcam\nHình 8. Nháy chuột vào nút Hold to Record để chụp ảnh\nBước 3: Dạy máy học thêm dữ liệu mới\n- Sau khi thêm dữ liệu mới vào, nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học thêm dữ liệu mới.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "3a957a3f40d31e32db892f5db437bfa2cc49e537",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1121,
+      "length_token": 527,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "6f3dde46a98729f871375f1909df67f00f9405f2",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\n...\nBước 3: Dạy máy học thêm dữ liệu mới - Sau khi thêm dữ liệu mới vào, nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học thêm dữ liệu mới.\n- Lưu lại mô hình về máy tính sau khi máy đã học xong.\nBước 4: Thử nghiệm lại mô hình\n- a) Kết quả máy phân loại hình vẽ tay sau khi học thêm dữ liệu:\nSau khi được học thêm các dữ liệu tương tự các hình ảnh máy nhận dạng sai, cho máy nhận dạng lại các hình ảnh trường hợp 1 và trường hợp 2 ở Hình 3, máy đã nhận dạng đúng (hình 9).\nHình 9. Kết quả máy phân loại hình vẽ biển báo sau khi được cung cấp thêm dữ liệu\n- b) Kết quả máy phân loại ảnh chụp sau khi học thêm dữ liệu\nCho máy phân loại lại các ảnh biển báo cả 3 trường hợp ở Hình 4 và quan sát kết quả (hình 10).\nHình 9. Kết quả máy phân loại ảnh chụp biển báo sau khi được cung cấp thêm dữ liệu\nSau khi máy được học thêm dữ liệu, máy cho kết quả dự đoán thay đổi như sau:\n- Trường hợp 1: máy cho kết quả phân loại đúng.\n- Trường hợp 2: máy cho kết quả phân loại đúng.\n- Trường hợp 3: tỉ lệ phần trăm tăng lên so với lần đầu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "60b4a02df3a12ee440ffcb9d21f525db2ad03ff1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 880,
+      "length_token": 427,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Thực hành",
+      "parent_chunk_id": "6f3dde46a98729f871375f1909df67f00f9405f2",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Thực hành:\n...\n- Trường hợp 2: máy cho kết quả phân loại đúng. - Trường hợp 3: tỉ lệ phần trăm tăng lên so với lần đầu.\n3. Các cách cải thiện dữ liệu\nQuan sát các hình ảnh máy đã từng phân loại sai và tìm nguyên nhân máy phân loại sai (hình 11).\nHình 11. Các hình ảnh biển báo máy phân loại sai\nHình 11(a): Hình ảnh chụp biển báo bị mất màu sắc.\nHình 11(b): Hình ảnh chụp biển báo bị biến dạng.\nHình 11(c), (d): Hình ảnh biển báo máy chưa được học.\nMáy có thể phân loại đúng khi được học từ dữ liệu đầy đủ và rõ ràng. Nếu dữ liệu máy học còn thiếu hoặc chưa đa dạng, máy có thể phân loại sai.\nĐể máy học tốt hơn, chúng ta cải thiện dữ liệu bằng các cách sau:\n- Chuẩn bị nhiều hình ảnh khác nhau cho mỗi lớp dữ liệu.\n- Đảm bảo hình ảnh rõ nét, đúng loại và đủ tình huống.\n- Kiểm tra và bổ sung dữ liệu thường xuyên."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8ecd812a9c04bc0b2a751fa778a015a243bdec11",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 917,
+      "length_token": 444,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Em cho biết mỗi ý dưới đây Đúng hay Sai :\n- A. Em có thể thêm ảnh vào mô hình bằng cách tải file từ máy tính.\n- B. Webcam chỉ dùng để quay video, không thể chụp ảnh cho mô hình học.\n- C. Nếu máy phân loại sai, em có thể thêm ảnh đó vào lớp dữ liệu đúng để máy học lại.\n- D. Sau khi dạy máy học xong, không thể thêm dữ liệu mới nữa.\n2. Vì sao em cần thêm dữ liệu mới vào mô hình đã có?\n- A. Để máy học thêm và phân loại chính xác hơn.\n- B. Để xoá hết dữ liệu cũ.\n- C. Để làm máy chạy chậm hơn.\n- D. Để máy ngừng hoạt động.\n3. Nếu muốn máy phân loại chính xác hơn, em nên cải thiện dữ liệu bằng cách nào?\n- A. Bổ sung nhiều hình ảnh tương tự nhau cho mỗi lớp dữ liệu.\n- B. Chỉ dùng 1 - 2 ảnh cho mỗi lớp dữ liệu.\n- C. Bổ sung nhiều hình ảnh đa dạng cho mỗi lớp dữ liệu.\n- D. Không cần kiểm tra và bổ sung dữ liệu thường xuyên."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "82b9d696c1d11cfc388a8b1a931a6cd2a8fc45fd",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 152,
+      "length_token": 72,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Ghi nhớ:\nViệc cải thiện dữ liệu sẽ giúp máy thông minh hơn và phân loại chính xác hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ac8501d997e6d0534c1c7ae4dd6fbb8427fad711",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 305,
+      "length_token": 138,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop5/LT/lesson10/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 10\"]\n### Vận dụng:\nNhóm em hãy kiểm tra mô hình AI đã huấn luyện bằng một số hình ảnh biển báo mới và ghi lại những trường hợp máy phân loại đúng, máy phân loại sai.\nChỉ ra được nguyên nhân khiến máy phân loại sai và đề xuất cách cải thiện dữ liệu."
+  }
+]

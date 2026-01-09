@@ -1,0 +1,188 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "82849dc96d14822d94f9dc2292fb7b6653eac180",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 413,
+      "length_token": 198,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 12. ĐẠO ĐỨC AI - QUYỀN RIÊNG TƯ VÀ CÔNG BẰNG\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được rủi ro khi trí tuệ nhân tạo (AI) thu thập thông tin cá nhân (camera, mạng xã hội, ...).\n- Chỉ ra được vì sao AI có thể không công bằng nếu học từ dữ liệu sai lệch.\n- Thảo luận được ai là người chịu trách nhiệm khi AI làm sai.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "280990a5b19dfea6f372ce450501445c99e39960",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 808,
+      "length_token": 383,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- AI có thể thu thập dữ liệu từ: lịch sử tìm kiếm, hoạt động trên mạng xã hội, vị trí GPS, hình ảnh và âm thanh từ camera và micro.\n- Việc thu thập dữ liệu có thể dẫn đến các rủi ro: xâm phạm quyền riêng tư, phân loại sai thông tin, quảng cáo phiền toái và tạo cơ hội cho lừa đảo.\n- AI sẽ học theo dữ liệu mà con người cung cấp. Nếu dữ liệu này không đa dạng hoặc thiên vị, AI có thể đưa ra kết quả không công bằng hoặc gây bất lợi cho một số nhóm người dùng.\n- AI chỉ là công cụ do con người thiết kế, lập trình và giám sát. Khi AI đưa ra kết quả sai, các cá nhân và tổ chức chịu trách nhiệm phát triển, triển khai và quản lí phải chịu trách nhiệm cuối cùng. AI không thể tự mình chịu trách nhiệm pháp lí.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "77fed5291704e43e45b1124ec6f9015e056a39b9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 913,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 12.1. Khi Sơn sử dụng một phần mềm AI và nói 'bật nhạc nhẹ nhàng', thiết bị lập tức phản hồi và mở bài hát phù hợp. AI đã thu thập dữ liệu qua thiết bị nào sau đây?\n- A. Máy in.\n- B. Ti vi.\n- C. Loa thông minh, điện thoại.\n- D. Đồng hồ treo tường.\n- Khi nào AI có thể bị coi là xâm phạm quyền riêng tư?\n- A. Khi người dùng chia sẻ bài viết công khai và AI thu thập thông tin trong bài viết.\n- B. Khi AI thu thập và phân tích dữ liệu cá nhân không được phép.\n- C. Khi người dùng cài mật khẩu quá dài.\n- D. Khi AI bị lỗi kĩ thuật.\n- 12.3. Trong một buổi chụp ảnh nhóm, AI nhận dạng sai khuôn mặt và gắn nhầm\n- tên bạn. Đây là ví dụ về rủi ro gì?\n- A. Quảng cáo sai.\n- B. Dữ liệu lỗi thời.\n- C. Phân loại sai thông tin.\n- D. Kết nối yếu.\n- 12.4. Dữ liệu thiên lệch có thể khiến AI\n- A. tăng tốc độ xử lí.\n- B. dễ bảo trì hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e34d851b16b773b41398e3e68d9fdd989f11d635",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 981,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. dễ bảo trì hơn.\n- C. ra quyết định không công bằng.\n- D. giảm chi phí vận hành.\n- 12.5. AI học từ đâu?\n- A. Dựa trên cảm xúc.\n- B. Từ hành vi con người lặp lại nhiều lần.\n- C. Từ lời nói của lập trình viên.\n- D. Từ các đoạn văn bản có sẵn trong sách.\n- 12.2.\n12.6. Dữ liệu lỗi thời có thể khiến AI\n- A. làm việc hiệu quả hơn.\n- B. ra quyết định sai.\n- C. gợi ý chính xác hơn.\n- D. tránh được sai lệch.\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 12.7 và 12.8 .\n- 12.7. AI có thể đưa ra kết quả thiếu công bằng nếu học từ dữ liệu \\_\\_\\_\\_\\_\\_, chẳng hạn, trong một phần mềm về nhận dạng khuôn mặt học sinh trong lớp, chỉ chứa ảnh của các bạn nam mà không có ảnh một bạn nữ nào.\n- 12.8. Hành vi 'AI liên tục đề xuất một kiểu nội dung, bỏ qua các nhóm khác' được gọi là hiện tượng \\_\\_\\_\\_\\_\\_\\_\\_.\n- 12.9. Ghép mỗi loại rủi ro mà AI có thể gây ra với một mô tả tương ứng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5df86a186fe94ad41421044d9478bb975fa4dcfd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1060,
+      "length_token": 538,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "19554868da107852ea9cf4c19170b49aea2ccc29",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 12.9. Ghép mỗi loại rủi ro mà AI có thể gây ra với một mô tả tương ứng.\nRủi ro do AI gây ra\nMô tả\n- a) Phân loại sai\n- 1) Hiển thị sản phẩm không phù hợp khắp nơi\n- b) Quảng cáo phiền toái\n- 2) Thu thập dữ liệu người dùng không biết\n- c) Xâm phạm quyền riêng tư\n- 3) Gợi sai tên bạn trong ảnh, sai quảng cáo\n12.10. Ghép mỗi đối tượng với một trách nhiệm tương ứng khi AI gây ra sai sót.\nĐối tượng\nTrách nhiệm\n- a) Nhà phát triển ứng dụng\n- 1) Cập nhật thuật toán, kiểm tra dữ liệu đầu vào\n- b) Người dùng\n- 2) Giám sát, ban hành quy định kiểm soát AI\n- c) Cơ quan quản lí\n- 3) Báo lỗi, sử dụng đúng cách, bảo vệ thông tin\n- 12.11. Vì sao AI không thể tự chịu trách nhiệm pháp lí nếu gây ra sai sót? Hãy chọn một lí do chính và giải thích thêm bằng lời của em (2 - 3 câu).\n- 12.12. Bạn An làm bài tập đúng nhưng một ứng dụng chấm điểm bằng AI cho rằng bạn An làm bài sai. Nếu là người thiết kế hệ thống, em sẽ làm gì để tránh tình trạng AI gây thiệt thòi cho người dùng?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f007ee4301bb61c9d25d1f92a3ed4c433cb13db2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 923,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ. Phân tích tình huống đạo đức AI - quyền riêng tư và công bằng\nSơn sử dụng một chiếc đồng hồ thông minh để theo dõi sức khoẻ và giấc ngủ hằng ngày. Một buổi sáng, đồng hồ gửi thông báo:\n'bạn thường xuyên đi ngủ sau 12 giờ đêm, có dấu hiệu mất ngủ kéo dài. Chúng tôi đã gửi báo cáo sức khoẻ của bạn đến phụ huynh để được hỗ trợ.'\nSơn rất bất ngờ và không hài lòng:\n'tại sao đồng hồ lại tự gửi thông tin của mình cho người khác?\nNếu mình chỉ đi ngủ muộn vì còn học bài, có phải bị hiểu sai không?'\nHãy phân tích tình huống trên để xác định vấn đề đạo đức AI - quyền riêng tư và công bằng. Từ đó đưa ra hướng giải quyết hợp lí.\nHướng dẫn\nBước 1. Hiểu rõ tình huống.\nĐọc kĩ tình huống và trả lời các câu hỏi sau:\n- AI đang được sử dụng để làm gì?\n- AI đã thu thập những loại dữ liệu nào?\n- -ai là người bị ảnh hưởng bởi quyết định của AI?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bfcd1aa75bd9cee7df6243624dc595d3832aa3c2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1086,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- -ai là người bị ảnh hưởng bởi quyết định của AI?\n- AI đã đưa ra quyết định gì? Có hậu quả gì?\nBước 2. Phát hiện vấn đề đạo đức.\nXác định các vấn đề đạo đức trong tình huống bằng cách trả lời các câu hỏi sau:\n- AI có xâm phạm quyền riêng tư không?\n- AI có đánh giá sai hoặc thiếu công bằng không?\n- Người dùng có được thông báo hoặc cho phép trước khi dữ liệu bị chia sẻ không?\n- Nếu AI sai, ai phải chịu trách nhiệm?\nBước 3. Phân tích nguyên nhân.\n| Nguyên tắc | Câu hỏi gợi ý |\n|----------------|-----------------------------------------------------------------------------------------------|\n| Quyền riêng tư | AI có tự ý chia sẻ dữ liệu không? Người dùng có quyền từ chối không? |\n| Công bằng | Dữ liệu thu thập có thể hiện đúng sự kiện không? Có thể khiến AI hiểu lầm không? |\n| Trách nhiệm | Khi AI gây ra hậu quả (ví dụ: phụ huynh hiểu sai, lo lắng), nhà phát triển có trách nhiệm gì? |\nBước 4. Đề xuất giải pháp.\nTrả lời các câu hỏi:\n- Cần thông báo gì trước khi thu thập hoặc chia sẻ dữ liệu?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6f938c1d04660a45faed6f1b0904e82d980467de",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 667,
+      "length_token": 304,
+      "source_file": "ttnt\\Lop6\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e832a0fe5266c0b45a8587dd020d7eafa4e412e4",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Cần thông báo gì trước khi thu thập hoặc chia sẻ dữ liệu?\n- Cần cho phép người dùng điều chỉnh, từ chối hay kiểm tra thông tin không?\n- Có nên để AI tự động cảnh báo phụ huynh không?\n- Làm sao để AI đánh giá đúng và công bằng hơn?\nVí dụ: Thêm tính năng hỏi trước khi chia sẻ thông tin. Cho phép người dùng điều chỉnh đánh giá sai.\nBước 5. Chia sẻ và phản biện.\n- Em có đồng ý để AI gửi dữ liệu sức khoẻ cho người khác không?\n- Nếu một bạn khác nói 'AI làm vậy là tốt cho mình thôi', em sẽ phản hồi ra sao?\n- Theo em, có nên để con người kiểm tra lại trước khi AI gửi đi cảnh báo không?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 12]"
+  }
+]

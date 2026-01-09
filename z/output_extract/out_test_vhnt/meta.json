@@ -1,0 +1,10 @@
+{
+  "pdf": "E:\\QuangNV\\Chunking\\data_book_pdf\\vhnt\\LT\\vhnt 2 28-8.pdf",
+  "n_pages_requested": 2,
+  "page_slicing_used_markers": false,
+  "docling_markdown_path": "out_test_vhnt\\_docling\\vhnt 2 28-8.md",
+  "raw_text_path": "out_test_vhnt\\raw_text.txt",
+  "images_json_path": "out_test_vhnt\\images.json",
+  "images_folder": "out_test_vhnt\\images",
+  "test_fast": true
+}

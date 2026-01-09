@@ -1,0 +1,91 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Thêm và dùng được nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan.
+- Lập trình được nhân vật dịch câu đơn giản từ tiếng Việt sang tiếng Anh và ngược lại.
+- Tạo được sản phẩm nhỏ có chức năng dịch.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+Nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan dùng để dịch văn bản giữa các ngôn ngữ khác nhau.
+
+## Heading: Câu hỏi và bài tập
+
+- 8.1. Em đang tạo một chương trình dịch tiếng Việt sang tiếng Anh trên phần mềm lập trình trực quan Scratch với nhóm lệnh Dịch . Lệnh nào sau đây dùng để dịch văn bản?
+- A. dịch [văn bản] sang ngôn ngữ [tên ngôn ngữ].
+- B. nói [văn bản] trong 2 giây .
+- C. hỏi... và đợi .
+- D. đặt biến [văn bản] thành [ngôn ngữ].
+- 8.2. Trong lệnh Dịch 'xin chào' sang ngôn ngữ Anh (phần mềm lập trình trực quan Scratch), nếu em thay 'anh' bằng 'pháp', chương trình sẽ:
+- A. Dịch 'xin chào' sang tiếng Pháp.
+- B. Dịch 'xin chào' sang tiếng Anh.
+- C. Báo lỗi vì không nhận ngôn ngữ.
+- D. Giữ lại nguyên tiếng Việt.
+- 8.3. Em sử dụng lệnh nào sau đây để nhân vật đọc to nội dung 'dịch Xin chào sang ngôn ngữ Pháp'.
+- A. nói ( Dịch 'xin chào' sang ngôn ngữ Pháp) trong 2 giây . (lệnh nói trong nhóm lệnh Hiển thị ).
+- B.
+- nói ( Dịch 'xin chào' sang ngôn ngữ Pháp) trong 2 giây . (lệnh nói trong nhóm lệnh Text to Speech ).
+- C. hỏi … và đợi .
+- D. tạo biến kết quả dịch.
+- 8.4. Trong chương trình dịch theo lệnh người dùng, em dùng lệnh nào sau đây để nhận [nội dung] mà người dùng nhập từ bàn phím?
+- A. hỏi [nội dung] và đợi .
+- B. nói [nội dung].
+- C. dịch [nội dung] sang ngôn ngữ Anh.
+- D. thêm biến Nội dung.
+- 8.5. Để cho phép người dùng chọn ngôn ngữ, em tạo biến Ngôn ngữ và gán bằng lệnh nào?
+- A. đặt Ngôn ngữ thành tiếng Anh.
+- B. dịch 'xin chào' sang ngôn ngữ [tên ngôn ngữ].
+- C. nói 'ngôn ngữ'.
+- D. hỏi 'ngôn ngữ' và đợi .
+- 8.6. Ghép mỗi lệnh trong Scratch với một chức năng tương ứng.
+Lệnh
+- a) dịch 'xin chào' sang ngôn ngữ Anh
+- b) nói kết quả trong 2 giây (lệnh nói trong nhóm lệnh Text to Speech )
+- c) hỏi [từ dịch] và đợi
+- d) đặt Ngôn ngữ thành Pháp
+Chức năng
+- 1) Chọn ngôn ngữ đích cho chức năng dịch.
+- 2) Nhân vật đọc to đoạn văn bản.
+- 3) Cho phép nhập từ cần dịch từ bàn phím.
+- 4) Dịch từ tiếng Việt sang tiếng Anh.
+- 8.7. Ghép mỗi yêu cầu sau với một lệnh tương ứng trong Scratch.
+Yêu cầu
+- a) Khởi đầu chương trình với lời chào
+- b) Dịch câu được nhập
+- c) Gợi ý người dùng nhập từ hoặc câu cần dịch
+- d) Cho phép chọn ngôn ngữ
+Lệnh
+- 1) đặt Ngôn ngữ thành tiếng Anh
+- 2) nói 'hello!' tr o ng 1 giây
+- 3) nói ( dịch Trả lời sang ngôn ngữ [tên ngôn ngữ])
+- 4) hỏi 'bạn muốn dịch gì?' và đợi
+5. 8.8. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong đoạn văn bản sau:
+Trong phần mềm Scratch, để dịch từ hoặc câu được người dùng nhập từ biến Trả lời, em sử dụng lệnh \_\_\_\_(1)\_\_\_\_\_. Lệnh \_\_\_\_\_(2)\_\_\_\_ giúp nhân vật đọc kết quả dịch bằng giọng nói.
+- 8.9. Em hãy trình bày ba bước để lập trình một trợ lí ảo dịch thuật trên Scratch, từ bước nhập câu cần dịch đến hiển thị kết quả.
+
+## Heading: Thực hành
+
+Nhiệm vụ. Sử dụng nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan để xây dựng một chương trình dịch thuật đơn giản. Khi người dùng nhập vào một câu bằng tiếng Việt, người dùng sẽ được lựa chọn dịch nội dung câu đó ra một trong ba ngôn ngữ là tiếng Anh, tiếng Pháp hoặc tiếng Tây Ban Nha.
+Hướng dẫn
+( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch. )
+Bước 1. Vào mục Thêm phần mở rộng , chọn nhóm lệnh Dịch .
+Hình 8.1. Hình ảnh minh hoạ các bước thêm nhóm lệnh Dịch
+Bước 2. Lập trình cho hoạt động của nhân vật Mèo khi bắt đầu chương trình.
+Nhân vật Mèo nói:
+'hãy viết một câu đơn giản và tôi sẽ dịch nó giúp bạn'.
+Sau khi em nhập câu đơn giản thì nhân vật Mèo sẽ hỏi:
+'bạn muốn dịch sang ngôn ngữ nào? Bấm số 1 chọn tiếng Anh, số 2 chọn tiếng Pháp, số 3 chọn tiếng Tây Ban Nha.'
+Hình 8.2. Đoạn chương trình: nhập câu đơn giản và chọn ngôn ngữ dịch
+Bước 3. Lập trình để khi em bấm phím số 1 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Anh.
+Hình 8.3. Đoạn chương trình: bấm số 1 để dịch câu đơn giản sang tiếng Anh
+Bước 4. Lập trình để khi em bấm phím số 2 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Pháp.
+Hình 8.4. Đoạn chương trình: bấm số 2 để dịch câu đơn giản sang tiếng Pháp.
+Bước 5. Lập trình để khi em bấm phím số 3 trên bàn phím, nhân vật Mèo sẽ dịch câu đơn giản sang tiếng Tây Ban Nha.
+Hình 8.5. Đoạn chương trình: bấm số 3 sẽ dịch câu đơn giản sang tiếng Tây Ban Nha Bước 6. Chạy chương trình và kiểm tra kết quả.
+Khi bấm phím 1
+Khi bấm phím 2
+Hình 8.6. Kết quả chạy chương trình
+Em có thể tham khảo sản phẩm ở liên kết hoặc mã QR:
+https://scratch.mit.edu/projects/1202424240
+Khi bấm phím 3

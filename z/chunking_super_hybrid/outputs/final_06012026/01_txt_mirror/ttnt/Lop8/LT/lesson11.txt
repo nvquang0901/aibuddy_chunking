@@ -1,0 +1,71 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được các sự cố AI điển hình và hiểu được khái niệm quản trị rủi ro.
+- Hình thành kĩ năng phân tích tình huống và đề xuất biện pháp xử lí khi xảy ra sự cố AI.
+- Ý thức được thái độ thận trọng, không phụ thuộc hoàn toàn vào AI và trách nhiệm đạo đức AI trong cộng đồng.
+
+## Heading: Khởi động
+
+Miên vừa mới đi nhổ răng về. Một bên hàm của bạn bị sưng to. Miên đứng trước cánh cửa mở bằng ứng dụng AI nhận diện khuôn mặt. Cánh cửa mãi không chịu mở ra vì ứng dụng AI không nhận ra khuôn mặt bị sưng một bên của Miên.
+Theo em, liệu có ứng dụng AI nào đảm bảo không xảy ra sự cố không?
+
+## Heading: Khám phá
+
+1. Một số sự cố AI điển hình
+Các ứng dụng AI dù được thiết kế cẩn thận đến đâu cũng không thể đảm bảo an toàn tuyệt đối. Các sự cố do AI gây ra có rất nhiều nguyên nhân, trong đó có thể kể đến như: sai lệch dữ liệu, lỗi kĩ thuật, sự cố do người dùng sử dụng sai mục đích, mất kiểm soát,... Ví dụ về một số sự cố AI điển hình như sau:
+- -sai lệch dữ liệu: Do dữ liệu thu thập, xử lí hoặc sử dụng cho ứng dụng AI không phản ánh đúng thực tế hoặc không cân bằng. Chẳng hạn, bộ phận tuyển dụng một công ty dùng một ứng dụng AI để sàng lọc hồ sơ ứng tuyển. Dữ liệu huấn luyện bị thiên vị - toàn chứa thông tin tiêu cực về khu vực X. Hậu quả là ứng dụng AI loại bỏ tất cả hồ sơ đến từ khu vực X bao gồm cả các ứng cử viên rất tiềm năng.
+- -rò rỉ thông tin/dữ liệu bí mật: Thông tin/dữ liệu cá nhân hoặc tổ chức bị rò rỉ cho bên cung cấp ứng dụng AI hoặc bên thứ ba không thuộc người dùng và nhà phát triển AI, làm ảnh hưởng đến quyền riêng tư và bảo mật. Sự cố rò rỉ này có thể do vô tình (chẳng hạn do bất cẩn hoặc thiếu hiểu biết của người dùng) hoặc cố ý (ứng dụng AI tự ý thu thập mà người dùng không biết).
+Chẳng hạn, một nhân viên công ty A chia sẻ những thông tin nhạy cảm liên quan đến công ty và kết quả nghiên cứu thị trường của mình với ứng dụng chatbot. Ứng dụng chatbot đó vô tình tiết lộ các thông tin cho công ty đối thủ biết. Nhờ vậy, công ty đối thủ vạch được chiến lược kinh doanh cạnh tranh hiệu quả với công ty A.
+- -sự cố do mục đích sai lệch của người dùng: Do  người  dùng  sử  dụng  ứng dụng AI vào mục đích không tốt. Ví dụ, kẻ xấu sử dụng ứng dụng AI tạo hàng loạt video, bài viết, tài khoản giả mạo để lan truyền tin rằng 'năm nay đề thi tốt nghiệp lớp 9 sẽ chỉ có 2 môn Toán và Văn'. Kết quả khiến một số học sinh lớp 9 chủ quan, bỏ qua các môn khác, cuối cùng bị ảnh hưởng kết quả.
+- -sự cố kĩ thuật: Liên quan đến sự cố kĩ thuật do phần cứng/hạ tầng cơ sở cài đặt ứng dụng AI hoặc phần cứng/hạ tầng cơ sở của nhà phát triển/cung cấp ứng dụng AI. Chẳng hạn, camera của một xe tự lái bị ngấm hơi nước làm mờ. Do kém chất lượng nên cảm biến đo hơi ẩm trục trặc và không phát hiện ra sự cố hơi nước. Kết quả, xe không nhận dạng được một số biển báo dẫn đến vi phạm luật giao thông.
+- -sự cố do phó mặc AI: Do người dùng trông chờ hoàn toàn vào sự hỗ trợ của AI mà thiếu đi sự giám sát/kiểm tra cần thiết. Ví dụ, học sinh tham khảo thông tin do AI cung cấp để hoàn thành bài tập mà không cần xác thực lại tính chính xác của những thông tin đó.
+
+## Heading: Ghi nhớ
+
+Mọi ứng dụng AI đều tiềm ẩn sai sót gây ra các sự cố AI. Một số sự  cố AI  điển  hình  gồm  có:  sai  lệch  dữ  liệu,  rò  rỉ  thông  tin/ dữ liệu  bí  mật,  sự  cố  do  mục  đích  sai  lệch  của  người  dùng, sự cố kĩ thuật, sự cố do phó mặc AI.
+2. Quản trị rủi ro
+Những sự cố do AI là hoàn toàn có thật. Vì vậy nhà phát triển và người dùng cần chú ý đến quản trị rủi ro khi phát triển và sử dụng các ứng dụng AI. Quản trị rủi ro là quá trình xác định, phân tích và đưa ra biện pháp xử lí những nguy cơ có thể gây hại cho người dùng hay hệ thống AI. Quản trị rủi ro hướng tới cân bằng giữa giá trị do AI mang lại và những tổn thất do các sự cố AI gây ra. Trách nhiệm quản trị rủi ro là của tất cả các cá nhân, tổ chức liên quan đến ứng dụng AI bao gồm: cá nhân/tổ chức phát triển, phát hành, người dùng và cơ quan quản lí.
+Hình 11.1. Cân bằng lợi ích và rủi ro
+Trong bối cảnh AI, quản trị rủi ro bao gồm các hoạt động chính như sau:
+- -xác định rủi ro: Phát hiện những tình huống AI có thể gây sai sót, thiên vị hay nguy hiểm.
+- -đánh giá rủi ro: Phân tích mức độ nghiêm trọng và xác suất xảy ra của rủi ro đó.
+- -kiểm soát rủi ro: Áp dụng biện pháp phòng ngừa, giảm thiểu, hoặc khắc phục và cập nhật khi sự cố xảy ra.
+- -giám sát liên tục: Theo dõi để cập nhật và điều chỉnh, vì rủi ro thay đổi theo thời gian.
+Phương châm chính trong quản trị rủi ro là ưu tiên phòng ngừa. Việc quản trị rủi ro tốt hay không phụ thuộc vào thái độ của tất cả công dân và tổ chức trong thời đại AI. Trước tiên, về phía người sử dụng cần nâng cao sự cảnh giác, thái độ thận trọng và không để phụ thuộc hoàn toàn vào AI. Về phía nhà phát triển cần hiểu rõ trách nhiệm đạo đức khi triển khai AI trong cộng đồng. Đối với các cơ quan/ tổ chức khác cần nghiêm khắc và công bằng trong quá trình đánh giá và giám sát các ứng dụng AI. Cuối cùng nhưng quan trọng nhất là cả xã hội cần khuyến khích tinh thần phản biện vì mọi kế hoạch dù tính toán kĩ đến đâu nhưng khi triển khai trong thực tế vẫn có thể xảy ra sự cố.
+Cụ thể, một số kĩ năng cần được rèn luyện và luôn ghi nhớ khi người dùng bắt đầu sử dụng một ứng dụng AI hay nhà phát triển bắt đầu phát triển một sản phẩm AI:
+- -phân tích tình huống: Dựa vào kinh nghiệm và thông tin thực tế đánh giá kĩ và lường trước các nguy cơ có thể xảy ra.
+- -ưu tiên phòng ngừa: Việc cập nhật ứng dụng thường xuyên và sử dụng các công cụ giám sát giúp xây dựng các lớp phòng ngừa rủi ro xung quanh ứng dụng AI.
+- -trách nhiệm phản hồi và phản biện: Khi phát hiện hay dự đoán rủi ro cần thông báo cho nhà sản xuất đồng thời chia sẻ trên cộng đồng cho những người dùng khác không lặp lại các rủi ro đó.
+- -công khai và minh bạch: Những tư tưởng giấu diếm hay dối trá cần phải loại bỏ. Việc công khai rủi ro, thu hồi bản cập nhật hay bồi thường tuy có chi phí, nhưng thiệt hại sẽ ít hơn nhiều so với hậu quả của việc thiếu minh bạch.
+
+## Heading: Ghi nhớ
+
+Quản trị rủi ro trong AI giúp đảm bảo AI được sử dụng an toàn, có trách nhiệm và mang lại lợi ích nhiều hơn cho xã hội.
+
+## Heading: Luyện tập
+
+1. Mỗi tình huống có thể dẫn đến sự cố AI sau đây là đúng hay sai?
+- a) Kiểm thử phần mềm AI sơ sài.
+- b) Người dùng sử dụng phiên bản ứng dụng AI miễn phí.
+- c) Thiết bị cài đặt ứng dụng AI có cấu hình kém hoặc chất lượng không cao khiến ứng dụng AI xử lí chậm hoặc chập chờn.
+- d) Một gia đình giao phó hoàn toàn việc chăm sóc con nhỏ cho robot.
+2. Hoàn thành bảng theo mẫu sau.
+| Tình huống AI                       | Nguy cơ rủi ro   | Biện pháp phòng ngừa/ ứng phó   |
+|-------------------------------------|------------------|---------------------------------|
+| AI gợi ý phim chứa nội dung độc hại | …                | …                               |
+| Xe tự lái gặp sự cố cảm biến        | …                | …                               |
+| Chatbot tiết lộ dữ liệu cá nhân     | …                | …                               |
+3. Chatbot khen ngợi sản phẩm xe điện của một công ty khiến người dùng tin tưởng mua xe điện đó. Thực tế sản phẩm xe điện của công ty đó còn nhiều lỗi nhỏ nhưng tiềm ẩn nguy cơ gây tai nạn cao. Nguyên nhân do chatbot lấy thông tin về xe điện của công ty đó thông qua những bản tin, đánh giá trên mạng xã hội mà không hề biết rằng phần lớn những thông tin đều được công ty trả tiền để quảng bá.
+Trong tình huống trên, nguyên nhân do sự cố gì gây ra?
+- A. Sai lệch dữ liệu.
+- B. Rò rỉ dữ liệu cá nhân.
+- C. Lan truyền tin giả.
+- D. Sự cố kĩ thuật.
+
+## Heading: Vận dụng
+
+Thảo luận nhóm: Hãy chọn một ứng dụng AI mà nhóm em thường dùng (ví dụ: chatbot, dịch thuật, gợi ý video). Phân tích:
+- a) Ứng dụng đó có thể mang lại lợi ích gì?
+- b) Những rủi ro nào có thể xảy ra?
+- c) Đề xuất biện pháp quản trị rủi ro để giảm thiểu.

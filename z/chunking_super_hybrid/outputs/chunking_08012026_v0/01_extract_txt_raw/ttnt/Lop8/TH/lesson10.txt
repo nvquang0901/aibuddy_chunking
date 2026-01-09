@@ -1,0 +1,161 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Sử dụng được phần mềm học máy để huấn luyện mô hình phân loại giọng nói theo ngữ điệu cảm xúc.
+- Trình bày được sự khó khăn và tính chủ quan trong việc nhận dạng cảm xúc qua giọng nói.
+-   Ngữ điệu là một tầng sâu của giao tiếp bằng lời, mang theo cảm xúc, thái độ và cả sự tinh tế trong từng câu nói.
+- Phần mềm học máy không hiểu cảm xúc qua nội dung, mà dựa vào đặc điểm âm thanh như cao thấp, nhanh chậm, nhẹ mạnh để phân loại cảm xúc của người dùng.
+- Phần mềm học máy chỉ đoán cảm xúc dựa vào ngữ điệu của người nói nên dễ bị nhầm lẫn nếu giọng không rõ, có tạp âm hoặc không thể hiện cảm xúc rõ ràng.
+- Trí tuệ nhân tạo nhận dạng cảm xúc qua giọng nói bằng cách phân tích kết hợp cả đặc điểm âm học, kĩ thuật và ngữ cảnh được đề cập, thay vì dựa vào một yếu tố riêng lẻ.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 10.1. Phương án nào sau đây là mục đích của việc huấn luyện một mô hình nhận dạng giọng nói?
+- A. Dự đoán cảm xúc qua cách nói.
+- B. Dịch lời nói sang văn bản.
+- C. Xác định tuổi người nói.
+- D. Phân biệt tiếng động và tiếng người.
+- 10.2. Phương án nào sau đây là yếu tố chính giúp mô hình học cách phân biệt cảm xúc qua giọng nói?
+- A. Từ vựng được sử dụng.
+- B. Âm lượng, tốc độ và ngữ điệu.
+- C. Ngữ pháp câu nói.
+- D. Độ dài của đoạn ghi âm.
+- 10.3. Phần mềm nào sau đây giúp em huấn luyện mô hình phân loại cảm xúc qua giọng nói?
+- A. Scratch.
+- B. Teachable Machine.
+- C. Voicetyping.
+- D. Googlenow.
+- 10.4. Mỗi yếu tố sau đây có thể gây nhầm lẫn khi huấn luyện mô hình âm thanh là đúng hay sai?
+- 10.5. Mỗi lí do sau đây khiến việc phân loại cảm xúc qua giọng nói trở nên khó khăn là đúng hay sai?
+| Yếu tố                              | Đúng   | Sai   |
+|-------------------------------------|--------|-------|
+| a) Môi trường nhiều tiếng ồn.       |        |       |
+| b) Giọng nói không rõ ràng.         |        |       |
+| c) Người nói không biểu lộ cảm xúc. |        |       |
+| d) Văn bản không dấu.               |        |       |
+| Lí do                                                   | Đúng   | Sai   |
+|---------------------------------------------------------|--------|-------|
+| a) Cùng một ngữ điệu có thể mangnhiều cảmxúc khác nhau. |        |       |
+| b) Giọng mỗi người rất khác nhau.                       |        |       |
+| c) Có thể dùng biểu cảm khuôn mặt thay thế.             |        |       |
+| d) Không thể thu âm lại.                                |        |       |
+- 10.6. Em nghe một bạn nói ' Cũng được thôi… '  với  giọng đều đều, không cao không thấp. Em thấy khó đoán bạn ấy đang vui, buồn hay bực. Vì sao?
+- 10.7. Chọn cụm từ thích hợp ( âm lượng, âm thanh, tốc độ, giọng nói, ngữ điệu, cảm xúc ) thay vào chỗ trống trong câu sau:
+- 10.8. Ghép mỗi yếu tố ảnh hưởng với một tác động đến mô hình tương ứng.
+Muốn mô hình phân loại giọng nói chính xác, em cần cung cấp dữ liệu âm thanh có \_\_\_(1)\_\_\_, \_\_\_\_(2)\_\_\_\_ và \_\_\_\_(3)\_\_\_\_ rõ ràng.
+Yếu tố ảnh hưởng
+- a) Người nói dùng giọng vùng miền đậm.
+- b) Nền âm thanh có tiếng xe cộ.
+- c) Người nói cố tình giả giọng vui hay buồn.
+Tác động đến mô hình
+- 1) Mô hình không tập trung vào giọng nói chính.
+- 2) Làm sai lệch cảm xúc thực tế.
+- 3) Mô hình khó phân loại vì khác giọng nói được huấn luyện.
+4. 10.9. Giọng nói có thực sự phản ánh đúng cảm xúc không? Vì sao cả các mô hình trí tuệ nhân tạo và con người lại thường mắc sai lầm trong nhận dạng cảm xúc qua giọng nói?
+5. 10.10. Sau khi huấn luyện mô hình phân loại giọng nói, em cần làm gì để biết mô hình đó hiệu quả hay không?
+
+## Heading: Thực hành
+
+Nhiệm vụ 10.1: Điều khiển nhân vật bằng giọng nói
+Khi chơi game, nhiều bạn muốn rảnh tay để làm việc khác hoặc muốn điều khiển nhân vật bằng giọng nói để tăng phần thú vị. Em hãy xây dựng một hệ thống dùng mô hình huấn luyện giọng nói như 'trái', 'phải' để điều khiển một nhân vật trong phần mềm lập trình trực quan di chuyển tương ứng.
+Hướng dẫn:
+( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine. )
+Bước 1. Huấn luyện mô hình âm thanh.
+Truy cập trang web của phần mềm Teachable Machine: https://teachablemachine. withgoogle.com
+Khởi tạo một dự án âm thanh (audio Project) (hình 10.1).
+Hình 10.1. Khởi tạo dự án âm thanh
+Tạo các lớp âm thanh (hình 10.2): Sử dụng tên lớp là tiếng Anh để phần mềm lập trình dễ nhận dạng đúng.
+-   Lớp left (trái): sử dụng nút Mic để thu âm giọng nói và nói to từ "trái" để làm âm thanh mẫu cho lớp left.
+-   Lớp right (phải): sử dụng nút Mic để thu âm giọng nói và nói to từ "phải" để làm âm thanh mẫu cho lớp right.
+-   Mỗi lớp nên có từ 20 bản mẫu và mỗi mẫu nên có từ khoá giống nhau nhưng thay đổi về âm lượng, tốc độ, ngữ điệu.
+Lưu ý: Tránh sử dụng cụm từ có từ chung như "bên trái" và "bên phải" vì dễ gây nhầm lẫn cho AI.
+Sử dụng nút Train Model để huấn luyện cho mô hình. Sau khi mô hình được huấn luyện, tên nút trở thành Model Trained .
+Hình 10.2. Tạo các lớp và thêm mẫu âm thanh
+Một số chú ý khi thu âm với phần mềm huấn luyện mô hình, giúp mẫu âm thanh tốt hơn và huấn luyện hiệu quả hơn:
+-   Phát âm rõ ràng, đều và đúng:
++ Nói từ rõ ràng, đúng phát âm (đặc biệt với tiếng Anh), tránh nói nuốt âm hoặc sai âm.
++ Duy trì tốc độ nói ổn định, không quá nhanh hoặc quá chậm.
++ Ghi âm trong môi trường yên tĩnh để tránh nhiễu nền.
+-   Thu nhiều mẫu cho mỗi lệnh:
++ Ghi ít nhất 20 mẫu âm thanh cho mỗi từ để mô hình học tốt hơn.
++ Nếu có thể, nên có nhiều người thu âm để tăng khả năng nhận dạng đa dạng giọng nói.
+- Chọn từ dễ phân biệt, tránh âm gần giống:
++ Không nên chọn các từ phát âm gần giống nhau.
++ Ưu tiên từ có âm tiết rõ ràng như "rẽ trái", "bên phải",...
+- Thêm lớp 'background noise':
++ Tạo thêm một lớp không có tiếng nói hoặc có tiếng ồn nhẹ (quạt, lớp học...) để giúp mô hình nhận biết khi không có lệnh.
++ Điều này giúp giảm lỗi nhận dạng khi học sinh không nói gì.
+Câu hỏi: Tại sao cần ghi nhiều bản mẫu cho mỗi lớp âm thanh?
+- Bước 2. Xuất mô hình và sử dụng trong phần mềm lập trình trực quan.
+Sau khi huấn luyện xong, cần kiểm tra lại mô hình đã nhận dạng tốt âm thanh chưa. Sau đó xuất mô hình để sử dụng trong phần mềm lập trình trực quan (hình 10.3).
+Hình 10.3. Xuất mô hình và sao chép link để sử dụng
+Truy cập phần mềm lập trình trực quan RAISE Playground: https://playground. raise.mit.edu
+Tạo dự án và sử dụng nhóm lệnh mở rộng (góc dưới, bên trái). Sau đó chọn khối lệnh Teachable Machine như Hình 10.4 để sử dụng các lệnh tương ứng liên kết sử dụng mô hình đã huấn luyện.
+Hình 10.4. Nhóm lệnh mở rộng Teachable Machine
+Bước 3. Lập trình điều khiển nhân vật bằng âm thanh.
+Tạo một nhân vật (sprite) trong phần mềm lập trình trực Quan.ví dụ, nhân vật Cat (mèo).
+Sử dụng một số lệnh ở phần Hiển thị để thay đổi trang phục theo tên của trang phục hoặc số của trang phục, giúp tạo hoạt ảnh như nhân vật đang di chuyển thực (hình 10.5, Hình 10.6).
+Hình 10.5. Trang phục và tên trang phục ►
+- a) Lệnh chọn trang phục theo số/tên
+b) Lệnh đổi trang phục theo tên
+Hình 10.6. Lệnh liên quan trang phục nhân vật
+Tạo đoạn chương trình điều khiển nhân vật di chuyển để thêm sinh động (hình 10.7).
+Hình 10.7. Đoạn chương trình thay đổi trang phục tạo hành động di chuyển
+Sử dụng các lệnh liên kết với mô hình để sử dụng các lớp đã huấn luyện trong mô hình (hình 10.8).
+Hình 10.8. Các khối lệnh tạo ra từ huấn luyện mô hình
+Sau khi đã gắn mô hình và xử lí các lệnh di chuyển nhân vật, em cần xử lí tiếp đến các lệnh logic khi mô hình trả về kết quả nhận dạng âm thanh:
+-   Khi nghe thấy từ 'trái', mô hình trả về kết quả là lớp left (trái), nhân vật sẽ quay trái. Sau đó di chuyển đến phía trước 50 bước và nói "đi sang trái" (hình 10.9a).
+-   Tương tự, khi nghe thấy từ 'phải', mô hình trả về kết quả là lớp right (phải), nhân vật sẽ quay phải. Sau đó di chuyển đến phía trước 50 bước và nói "đi sang phải"  (hình 10.9b).
+- a)  Điều khiển nhân vật di chuyển sang trái b) Điều khiển nhân vật di chuyển sang phải
+- Khối lệnh di chuyển
+Hình 10.9.
+Thử nghiệm chương trình và trả lời các câu hỏi sau:
+-   Nếu AI nhận nhầm "trái" thành "phải" thì chuyện gì xảy ra?
+-   Theo em, có cách nào để làm AI hiểu chính xác hơn không?
+Bước 4. Thử nghiệm và tinh chỉnh.
+-   Thử chơi game và điều khiển bằng âm thanh thật.
+-   Ghi lại những lúc AI nhận dạng sai.
+-   Thử nói nhanh - chậm - nhỏ - to và quan sát kết quả.
+Bước 5. Trình bày kết quả.
+Em trình diễn sản phẩm trực tiếp trước lớp hoặc nhóm.
+-   Giới thiệu tình huống và mục tiêu.
+-   Mô tả cách huấn luyện mô hình âm thanh và liên kết vào phần mềm lập trình trực quan.
+-   Trình bày cách nhân vật phản ứng với lệnh.
+-   Chia sẻ khó khăn trong quá trình lập trình và cách em khắc phục các khó khăn.
+-   Chia sẻ các dự định phát triển các tính năng khác cho sản phẩm.
+Câu hỏi bổ sung giúp em mô tả rõ hơn sản phẩm của mình:
+-   AI đã giúp điều khiển nhân vật như thế nào?
+-   Theo em, có thể áp dụng mô hình này ở những tình huống nào trong thực tế?
+Nhiệm vụ 10.2: Cảm xúc có đúng như em nghe?
+Trong một buổi sinh hoạt lớp, cô giáo đọc một đoạn văn với giọng điệu buồn. Tuy nhiên, một số bạn lại nghĩ cô đang giận, một số khác thì nghĩ là cô chỉ đang mệt. Điều này khiến cả lớp bối rối và không biết phản ứng sao cho đúng.
+Yêu cầu:
+-   Lắng nghe các cách đọc một câu nói với nhiều cảm xúc khác nhau và dự đoán cảm xúc thể hiện qua giọng nói.
+-   So sánh kết quả, thảo luận về sự khác biệt trong cảm nhận và rút ra nhận xét về tính chủ quan khi nhận dạng cảm xúc bằng âm thanh.
+Hướng dẫn:
+Bước 1. Nghe và đoán cảm xúc.
+Các bạn trong nhóm đọc cùng một câu văn, ví dụ: "tôi không thể tin điều đó đã xảy ra."
+Mỗi bạn tự chọn một cảm xúc sau đây và thể hiện qua giọng đọc bằng câu văn trên: Buồn - Giận - Mệt mỏi - Bình thản - Vui vẻ.
+Sau mỗi lần các bạn đọc, em hãy ghi ra giấy dự đoán của em về cảm xúc được bạn thể hiện. Trả lời câu hỏi:
+-   Em nhận thấy cảm xúc gì qua giọng đọc của bạn?
+-   Vì sao em đoán ra cảm xúc đó từ giọng đọc của bạn?
+Bước 2. So sánh và thảo luận.
+Trong Bước 1, các bạn đã đọc câu văn với các cảm xúc khác nhau. Bây giờ, lần lượt từng bạn hãy nói ra cảm xúc thật sự khi đọc câu văn đó. Em hãy so sánh kết quả với phán đoán của mình trước đó.
+Trả lời câu hỏi:
+-   Em đoán đúng được bao nhiêu bạn?
+-   Vì sao lại có sự khác biệt trong cách hiểu cảm xúc qua giọng nói?
+-   Nếu là AI, thì việc phân biệt cảm xúc này có dễ không?
+Bước 3. Phân tích tính chủ quan khi nhận dạng cảm xúc.
+Dựa trên kết quả Bước 2, em hãy suy nghĩ và thảo luận cùng các bạn trong nhóm:
+-   Người khác nhau có thể cảm nhận cùng một giọng nói theo cách khác nhau.
+-   Đôi khi người nói không muốn bộc lộ cảm xúc thật hoặc cảm xúc bị lẫn lộn.
+-   Điều này khiến việc đoán cảm xúc bằng giọng nói trở nên mang tính chủ quan.
+Trả lời các câu hỏi sau:
+-   Em có lần nào đoán nhầm cảm xúc của bạn mình qua giọng nói chưa?
+-   Vậy theo em, cảm xúc thể hiện qua giọng nói có luôn chính xác không? Nó phụ thuộc vào yếu tố nào?
+Bước 4. Kết luận.
+Em hãy trình bày trước lớp hoặc nhóm để làm rõ các câu hỏi sau:
+-   Việc nhận dạng cảm xúc qua giọng nói có dễ không? Vì sao?
+-   Từ nhận định trên, em nghĩ AI sẽ gặp khó khăn gì khi nhận dạng cảm xúc từ giọng nói?
+-   Nếu em là người thiết kế AI cảm xúc, em sẽ bổ sung yếu tố nào để giúp AI nhận dạng chính xác hơn?

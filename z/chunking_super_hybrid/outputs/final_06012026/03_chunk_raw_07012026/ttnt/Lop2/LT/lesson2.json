@@ -1,0 +1,151 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3c0e51a70c0b82ea508e7994bda8b9a22721ccc7",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 636,
+      "length_token": 332,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 2. DẠY MÁY NHẬN DẠNG HÌNH\nAll\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được máy cần được dạy để nhận ra đúng các hình.\n- Nhận biết được máy nhận ra hình là do được dạy nhiều lần.\n\n## Khởi động:\nBạn Lâm chơi trò nhận dạng hình với máy. Máy nhìn vào hình tròn và nói đó là hình tam giác. Sau nhiều lần nghe Lâm nhắc lại tên hình, máy đã nói đúng: 'hình tròn'.\nHình 1. Máy nói sai tên hình.\nHình 3. Lâm nhắc tên hình lần 2.\nHình 2. Lâm nhắc máy tên hình lần 1.\nHình 4. Máy nói đúng tên hình.\n\n## Câu hỏi:\n\nTheo em, bạn Lâm đã làm gì để giúp máy nói đúng tên hình?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "47a1fdd4766a9214d806b1ac5b5aaa923a4ccce3",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 421,
+      "length_token": 205,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Máy cần được dạy để nhận dạng đúng các hình\nKhi nhìn vào một hình mới, máy chưa nhận dạng đúng. Máy không tự biết hình nào là hình tròn, hình nào là hình vuông. Máy cần được con người dạy để biết được các hình dạng khác nhau.\nChúng ta dạy máy bằng cách đưa ra các ví dụ và nói đúng tên hình cho máy nghe.\na)\nb)\nHình 5. Bạn Hoa đang dạy máy học.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "064869af58aa2dd9bd1b56709dd1934e74ac7d32",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 634,
+      "length_token": 327,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nMáy có thể nhận dạng đúng hình nếu được dạy các hình đó.\n\n## Câu hỏi:\n\n- Nếu không được dạy, máy có tự biết tên các hình không? Vì sao?\n- Em có thể dạy máy nhận dạng các hình bằng cách nào?\n2. Máy học bằng cách được dạy nhiều lần\nMáy học tốt hơn khi được dạy nhiều lần với nhiều ví dụ.\nNếu chỉ được xem hình ảnh một lần, máy có thể bị nhầm lẫn và nhận dạng sai. Nếu máy được xem nhiều hình ảnh và xem nhiều lần, máy sẽ quen và nhận dạng đúng.\na)\nb)\nHình 6. Bảo đang dạy máy học hình vuông.\nVì sao máy cần được xem hình nhiều lần mới nhận dạng đúng?\n\n## Câu hỏi:\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1ad1de430404330217e0fee3e0b7b92ea7ddb9cb",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 212,
+      "length_token": 104,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nMáy cần được học nhiều ví dụ để nhận dạng đúng.\n3. Thực hành: Dùng mô hình đã được huấn luyện trên phần mềm học máy để nhận dạng hình vuông\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ab005e023dc49ad87f9acb63ab29efb6c3af6f17",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 688,
+      "length_token": 341,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Quan sát các ảnh sau và cho biết, hình ảnh nào thể hiện máy nhận ra hình vuông?\na)\nb)\nHình 11. Máy đang nhận dạng hình vuông.\n2. Chọn cách giúp máy học hình chữ nhật.\n- A. Đưa máy xem một hình chữ nhật và nói: 'hình chữ nhật'.\n- B. Đưa máy xem nhiều hình chữ nhật có màu sắc khác nhau và nói: \"hình chữ nhật\".\n- C. Nói to: \"chữ nhật, chữ nhật\" mà không đưa hình cho máy xem.\nc)\nHình 10. Máy nhận dạng 'không phải hình vuông'.\nHình 12. Dạy máy nhận dạng hình chữ nhật\n3. Nếu em đưa cho máy 5 hình tam giác và nói: 'hình tam giác', máy sẽ học được điều gì?\nHình 13. Dạy máy nhận dạng hình tam giác\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e653a4517be9f384e914eb838aca133ca5203cc2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 658,
+      "length_token": 311,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được hình vuông không.\nHướng dẫn:\nMáy đã được huấn luyện để nhận ra hình vuông.\nTruy cập link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/cowbd20nd/\n- Bạn Bảo vẽ hình vuông (hình 7). Bạn đưa hình vuông cho máy đoán. Kết quả máy nhận dạng (hình 8).\nHình 7. Bảo vẽ hình vuông.\nHình 8. Máy nhận dạng 'hình vuông'.\n- Bạn Hoa vẽ hình tam giác và đưa cho máy đoán (hình 9). Máy đưa ra kết quả nhận dạng 'không phải hình vuông' (hình 10).\nHình 9. Hoa vẽ hình tam giác.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "da7fec37db411e708b1c76c5504a7c6ea8cf8379",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 176,
+      "length_token": 94,
+      "source_file": "ttnt\\Lop2\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson2/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nVẽ một loại quả mà em muốn dạy cho máy. Em sẽ dạy máy như thế nào để máy nói đúng tên của loại quả đó?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 2]"
+  }
+]

@@ -1,0 +1,73 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nêu được một số cách phổ biến để nhập và nhận thông tin từ máy.
+- Phân biệt được đầu vào (input) và đầu ra (output) trong tương tác người - máy.
+- So sánh được ưu điểm và hạn chế của từng cách giao tiếp.
+- Nêu được ví dụ ứng dụng AI quen thuộc và cách tương tác của nó.
+
+## Heading: Khởi động
+
+Bạn An được bố mẹ mua cho một chiếc loa thông minh. Mỗi sáng, An chỉ cần nói: 'bật nhạc nhẹ buổi sáng!' thì chiếc loa lập tức phát đúng giai điệu yêu thích. Trưa đến, ông của An lại dùng robot hút bụi, chỉ cần bấm nút là sàn nhà sạch bong. Còn mẹ của An thì tìm công thức nấu ăn bằng cách chụp ảnh và hỏi Google Ống kính (google Lens).
+1. Theo em, con người đã 'ra lệnh' và 'nhận phản hồi' từ các thiết bị thông minh bằng những cách nào?
+2. Liệu các thiết bị thông minh có 'hiểu' con người giống như cách con người hiểu nhau không?
+
+## Heading: Khám phá
+
+1. Con người tương tác với máy như thế nào?
+Trong tình huống ở phần Khởi động, bạn An ra lệnh bằng giọng nói, ông dùng nút bấm, còn mẹ lại dùng hình ảnh. Mỗi người tương tác với máy theo cách riêng để truyền đạt yêu cầu.
+Chúng ta có thể chia các cách giao tiếp giữa con người và máy thành hai loại: đầu vào (input) và đầu ra (output).
+-  Đầu vào là khi con người đưa dữ liệu vào máy, ví dụ: nói, nhập chữ, chạm vào màn hình, đưa ảnh cho máy nhận dạng,...
+-  Đầu ra là máy phản hồi để con người hiểu, ví dụ: hiển thị chữ hoặc hình ảnh lên màn hình, phát ra âm thanh, rung hoặc thực hiện hành động nào đó.
+Việc hiểu được cách ra lệnh cho máy (đầu vào) và cách máy phản hồi (đầu ra) sẽ giúp em sử dụng máy thông minh và hiệu quả hơn.
+Máy không thực sự 'hiểu' con người như cách con người hiểu nhau, máy chỉ nhận đầu vào (văn bản, âm thanh, hình ảnh,...) rồi xử lí theo các quy tắc hoặc mô hình đã được lập trình hoặc huấn luyện. Ví dụ, khi em ra lệnh 'bật nhạc', loa thông minh không thực sự 'nghe hiểu' cảm xúc của em mà chỉ nhận dạng câu lệnh và thực hiện hành động tương ứng.
+Giọng nói
+Nút bấm
+Khuôn mặt
+Hình 1.1. Một số cách tương tác giữa người và máy
+
+## Heading: Ghi nhớ
+
+Một số cách phổ biến để con người tương tác với máy:
+-   Nhập yêu cầu đầu vào (input): nói, nhập chữ, chạm vào màn hình, đưa ảnh cho máy nhận dạng,...
+-   Nhận phản hồi đầu ra (output): hiển thị chữ hoặc hình ảnh lên màn hình, phát ra âm thanh, rung hoặc thực hiện hành động nào đó.
+Tương tác người và máy luôn bao gồm input và output.
+2. Ưu điểm và hạn chế của mỗi cách tương tác
+Không phải luôn sử dụng một cách tương tác với máy trong mọi tình huống. Mỗi cách tương tác đều có ưu điểm và hạn chế, tuỳ theo hoàn cảnh cụ thể.
+Ví dụ, nếu tay đang bận làm bếp, em có thể ra lệnh bằng giọng nói để bật quạt mà không cần chạm vào. Trong tình huống này, tương tác bằng giọng nói rất nhanh và thích hợp. Nhưng nếu ở nơi đông người hoặc lớp học, việc ra lệnh bằng giọng nói sẽ gây ồn ào hoặc thiếu riêng tư, lúc đó, nhập chữ hoặc bấm nút lại là lựa chọn thích hợp hơn.
+Nhận dạng hình ảnh như quét mã QR hay khuôn mặt có ưu điểm là nhanh, không cần nhớ nhiều thao tác, nhưng đôi khi khó thực hiện nếu thiếu ánh sáng hoặc camera kém.
+Chọn cách tương tác phù hợp sẽ giúp em sử dụng máy dễ dàng, hiệu quả và thoải mái hơn trong các tình huống khác nhau.
+Hình 1.2. Ưu điểm và hạn chế của một số cách tương tác người - máy
+Mỗi cách tương tác với máy đều có ưu điểm và hạn chế riêng.
+-  Ra lệnh bằng giọng nói: tiện khi tay bận, nhưng dễ bị nhiễu tiếng.
+-  Nhập chữ hoặc bấm nút: rõ ràng, nhưng chậm nếu thao tác nhiều.
+-  Nhận dạng hình ảnh: nhanh, nhưng cần điều kiện ánh sáng và camera.
+3. AI đang được con người sử dụng như thế nào?
+Ngày nay, AI đã xuất hiện trong nhiều thiết bị và ứng dụng mà con người sử dụng hằng ngày. Ví dụ, khi em nói 'chụp ảnh giúp mình' với trợ lí ảo, AI sẽ nghe và hiểu để thực hiện lệnh; mở khoá điện thoại bằng khuôn mặt, AI sẽ nhận diện khuôn mặt em để mở khoá; dùng Google Dịch (google Translate) để hiểu một đoạn văn bản tiếng Anh, AI sẽ dịch sang tiếng Việt một cách tự động.
+AI có thể thực hiện những việc này vì được lập trình để học và hiểu cách con người giao tiếp, từ đó đưa ra phản hồi phù hợp.
+
+## Heading: Ghi nhớ
+
+Một số ví dụ ứng dụng AI trong đời sống:
+- Trợ  lí  ảo  (siri,  Google Assistant):  giọng  nói/nhập  văn  bản, máy nghe/nhận và trả lời.
+- Mở khoá bằng khuôn mặt: đưa mặt vào camera, máy nhận diện và mở.
+- Dịch tự động: nhập văn bản và AI dịch sang ngôn ngữ khác.
+- Gợi ý phim trên Youtube, Netflix: từ các phim đã xem, ứng dụng đề xuất phù hợp.
+1. Cách nào sau đây là ví dụ của nhập yêu cầu đầu vào (input)?
+- A. Màn hình hiển thị văn bản.
+- B. Loa phát nhạc.
+- C. Gõ chữ bằng bàn phím.
+- D. Đèn sáng lên khi có người đến.
+2. Giả sử khi tay bị ướt, cách tương tác với máy nào sau đây sẽ thích hợp nhất?
+- A. Gõ văn bản.
+- B. Dùng giọng nói.
+- C. Chạm vào màn hình.
+- D. Viết lên giấy và đưa vào camera.
+3. Hãy nêu một ví dụ về ứng dụng AI mà em biết hoặc đã sử dụng. Con người tương tác với ứng dụng đó bằng cách nào?
+
+## Heading: Luyện tập
+
+## Heading: Vận dụng
+
+1. Nếu chọn một thiết bị có AI để hỗ trợ cuộc sống hằng ngày cho ông bà như loa thông minh hoặc robot hút bụi thì em chọn thiết bị nào? Vì sao thiết bị đó thích hợp với người lớn tuổi (xét về cách tương tác)?
+2. Khi giao tiếp với trợ lí ảo như Siri hoặc Google Assistant, em cần nói như thế nào để máy hiểu đúng ý? So sánh điểm giống và khác khi nói chuyện với con người.

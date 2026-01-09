@@ -1,0 +1,92 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "9998238ff9462b2992923956e174cadbaea8eeb2",
+      "heading": "Mục tiêu",
+      "length": 191,
+      "length_token": 101
+    },
+    "page_content": "BÀI 10. HOẠT ĐỘNG CỦA MÁY SUY LUẬN\nMAY SUY LUAN\n\n\n\nSau bài học này, em sẽ:\n- Mô phỏng được cách hoạt động của mô hình máy suy luận.\n- Nhận biết được cách máy bắt chước suy luận như con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d3526e0aa3a0bee728a9392cb1d9feefcd8c7d92",
+      "heading": "Khởi động",
+      "length": 308,
+      "length_token": 164
+    },
+    "page_content": "Ở bài học trước, em đã làm được một chiếc máy suy luận bằng hộp giấy. Em đặt vào bên Nếu một thẻ có hình trời nắng, sau đó tìm thẻ Thì có nội dung phù hợp (ví dụ: đội mũ).\nHình 1. Bạn nhỏ với chiếc máy suy luận\n\n## Câu hỏi:\n\nTheo em, chiếc máy suy luận của mình đã hoạt động như thế nào để đưa ra quyết định?"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "13dafa7a1ecbee1db15ce1c54e4479570b4eab5a",
+      "heading": "Khám phá",
+      "length": 1915,
+      "length_token": 975
+    },
+    "page_content": "1. Mô phỏng cách hoạt động của máy suy luận\nTên trò chơi:\nMáy suy luận Nếu - thì\nChuẩn bị:\nMáy suy luận bằng giấy và bộ thẻ dữ liệu đã làm trong bài học trước\nCách chơi:\n- Chia lớp thành các nhóm đôi. Một bạn đóng vai người cung cấp dữ liệu, một bạn đóng vai máy suy luận.\nBước 1: Người cung cấp dữ liệu rút ngẫu nhiên một thẻ và đặt vào ô Đầu vào .\n- Bước 2: Máy suy luận suy nghĩ theo quy tắc đã học (ví dụ: Nếu trời mưa thì cầm ô) rồi chọn thẻ phù hợp, đặt vào ô Đầu ra .\n- Hai bạn đổi vai để thực hành.\nHình 2. Trò chơi với mô hình máy suy luận\nQua trò chơi trên, em hãy mô phỏng cách mô hình máy suy luận hoạt động.\n\n## Câu hỏi:\n\n2. Cách máy bắt chước suy luận như con người\nCon người cần dựa trên thông tin để ra quyết định. Cũng giống như con người, máy sẽ dùng dữ liệu được cung cấp để đưa ra quyết định dựa trên quy tắc Nếu - thì .\nVí dụ:\n- Nếu trời mưa thì cầm ô\n- Nếu trời nắng thì đội mũ\n- Nếu đói bụng thì ăn cơm\nTương tự với mô hình máy suy luận em đã tạo trong phần mềm Scratch , em sử dụng câu lệnh Nếu - thì để tạo chương trình điều khiển nhân vật Mèo máy phản hồi theo một điều kiện cho trước.\nPhản hồi của Mèo máy sẽ được mô tả như sau:\n- Nếu nhập 'trời mưa' thì Mèo nói 'cầm ô'.\n- Nếu nhập 'trời nắng' thì Mèo nói 'đội mũ'\n- Nếu nhập 'đói bụng' thì Mèo nói 'ăn cơm'\nHình 3. Mèo máy phản hồi theo một điều kiện cho trước\nViệc sử dụng câu lệnh Nếu - thì trong Scratch cho thấy: Máy đưa ra quyết định bằng cách kiểm tra điều kiện và phản hồi phù hợp.\nĐiều này cũng giống như cách em làm khi chơi với mô hình máy suy luận bằng hộp giấy: nhận dữ liệu đầu vào, rồi suy nghĩ và chọn ra thẻ quyết định đúng theo quy tắc.\n\n## Câu hỏi:\n\nDựa trên quy tắc Nếu - thì, em hãy hoàn thành bảng dưới đây:\n| Dữ liệu đầu vào (nếu) | Quyết định (thì) |\n|--------------------------------|--------------------|\n| Nếu trời lạnh | ? |\n| ? | Thì mở cửa |\n| ? | Thì em làm bài tập |\n| Nếu học sinh giơ tay phát biểu | ? |"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a47612a4d0a42fdf279da5f0187344ac2fb73adb",
+      "heading": "Ghi nhớ",
+      "length": 66,
+      "length_token": 29
+    },
+    "page_content": "Dữ liệu và chương trình giúp máy bắt chước suy luận như con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "1f359a47c7b189304923d5b5d583230171de0099",
+      "heading": "Luyện tập",
+      "length": 742,
+      "length_token": 394
+    },
+    "page_content": "1. Em hãy chọn câu trả lời đúng cho các câu hỏi sau:\nBuổi tối, An đi chơi về. Khi vừa đến trước cửa nhà, đèn tự bật sáng. Loại đèn có thể tự bật sáng cũng là một máy suy luận. Trong tình huống này:\n- a) Dữ liệu đầu vào là gì?\n- A. Trời sáng.\n- B. An đến trước cửa nhà.\n- C. An bật công tắc đèn.\n- b) Máy đã suy luận thế nào để đưa ra quyết định?\n- A. Nếu trời mưa thì đèn sáng.\n- B. Nếu có người đến thì đèn sáng.\n- C. Nếu hết pin thì đèn sáng.\n- c) Kết quả đầu ra là gì?\n- A. Cửa mở.\n- B. Đèn sáng.\n- C. Có tiếng chuông.\n2. Tưởng tượng em có một chiếc máy thông minh giúp em chọn quần áo phù hợp với thời tiết. Máy cần dữ liệu nào để đưa ra quyết định?\n- A. Sở thích ăn sáng của em.\n- B. Thời tiết hôm nay.\n- C. Màu sắc yêu thích của bạn em."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "e852f3f20341f38a3b8ddc405aee0f3c87f2d6e7",
+      "heading": "Vận dụng",
+      "length": 381,
+      "length_token": 201
+    },
+    "page_content": "Em muốn dạy máy cách suy luận nhận biết các mùa trong năm dựa trên đặc điểm của cây cối trong từng mùa như sau:\n- -mùa xuân: Cây lá đâm chồi, nảy lộc.\n- -mùa hè: Cây cối xanh tốt, rợp bóng.\n- -mùa thu: Lá cây chuyển màu vàng.\n- -mùa đông: Cành cây trơ trụi, khẳng khiu.\nEm hãy:\n- Cho biết dữ liệu đầu vào mà máy cần thu thập là gì.\n- Viết các câu lệnh suy luận theo mẫu: Nếu - thì."
+  }
+]

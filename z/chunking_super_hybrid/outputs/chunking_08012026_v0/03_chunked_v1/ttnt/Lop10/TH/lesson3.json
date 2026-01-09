@@ -1,0 +1,318 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "58b2c2658e6ff72e2a8cf3234c13ea4afab7c75a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 417,
+      "length_token": 195,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được cách mô hình ngôn ngữ lớn xử lí văn bản bằng cách chia thành các phần nhỏ (token).\n- Thực hiện được thao tác nhập văn bản để tạo hình ảnh bằng công cụ có tích hợp mô hình ngôn ngữ lớn.\n- Quan sát và mô tả được mối liên hệ giữa văn bản đầu vào và nội dung do mô hình tạo ra."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "29dbb7c842475b5f995930f65f375256af40fda7",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 913,
+      "length_token": 441,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Mô hình ngôn ngữ lớn (large Language Model - LLM) là một loại AI được huấn luyện trên lượng lớn dữ liệu văn bản và đôi khi kết hợp với dữ liệu từ các nguồn khác như hình ảnh, âm thanh. LLM có khả năng hiểu và tạo ra ngôn ngữ, hỗ trợ con người trong các hoạt động như viết nội dung, trả lời câu hỏi, dịch thuật hoặc tạo hình ảnh từ mô tả.\n- Một số LLM có thể kết hợp với hệ thống tạo sinh hình ảnh để biến văn bản mô tả thành hình ảnh. Quá trình này dựa trên việc mô hình phân tích nội dung yêu cầu và sử dụng kiến thức đã được học từ dữ liệu huấn luyện để tạo ra hình ảnh phù hợp.\n- Token là các đơn vị nhỏ của văn bản mà mô hình AI cần tách ra để xử lí. LLM học bằng cách dự đoán token tiếp theo trong chuỗi văn bản. Quá trình dự đoán lặp lại giúp hình thành câu hoặc đoạn văn phù hợp với nội dung đầu vào."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3230336483ca83713d68ad4b78f4e48ed0d901b3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1243,
+      "length_token": 606,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50629b22cacbe60c821c5277598b1ea3e9b6327c",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Câu hỏi và bài tập:\n- 3.1. Trong giờ Tin học, bạn Minh dùng LLM để viết đoạn mở đầu cho bài giới thiệu về trường. Sau khi nhập cùng một yêu cầu ba lần, mỗi lần kết quả lại khác nhau. Điều nào sau đây là hợp lí nhất?\n- A. Mô hình chưa lưu được yêu cầu.\n- B. Mô hình chọn mẫu ngẫu nhiên.\n- C. Mô hình dự đoán từ tiếp theo dựa trên xác suất.\n- D. Mô hình bị lỗi hiển thị nội dung.\n- 3.2. Trong buổi sinh hoạt lớp, nhóm bạn Mai sử dụng công cụ AI để đặt tiêu đề cho bài viết 'sử dụng điện thoại hợp lí trong học đường'. Dù nhập cùng một câu, mỗi lần AI lại gợi ý một tiêu đề khác nhau. Điều này phản ánh đặc điểm nào của LLM?\n- A. Tự tạo ngẫu nhiên không theo ngữ cảnh.\n- B. Gợi ý dựa trên nhiều khả năng dự đoán khác nhau.\n- C. Gợi ý từ dữ liệu cố định.\n- D. Không lưu được yêu cầu ban đầu.\n- 3.3. Trong giờ học về LLM, giáo viên yêu cầu học sinh sử dụng tokenizer (công cụ của Openai dùng để chia câu thành các đơn vị nhỏ gọi là token) để phân tích câu: 'vẽ hình mô tả trò chơi điện tử'. Bạn An thực hiện và nhận được kết quả gồm 10 token, trong khi câu chỉ có 7 từ. Bạn An ngạc nhiên khi thấy từ 'điện tử' bị tách thành hai token riêng biệt. Giải thích nào sau đây là đúng?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6b45744081df06dda8cef4393583d9657b50ec64",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1087,
+      "length_token": 507,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50629b22cacbe60c821c5277598b1ea3e9b6327c",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Câu hỏi và bài tập:\n...\nBạn An ngạc nhiên khi thấy từ 'điện tử' bị tách thành hai token riêng biệt. Giải thích nào sau đây là đúng?\n- A. Mô hình chưa học được từ 'điện tử'.\n- B. Tokenizer chia từ thành các phần nhỏ để xử lí tốt hơn.\n- C. Mô hình đang dịch sai tiếng Việt.\n- D. Token luôn bằng số từ.\n- 3.4. Bạn Linh nhập yêu cầu viết một đoạn văn với nội dung: 'giới thiệu bản thân ngắn gọn'. Kết quả trả về chung chung và không đúng mục tiêu lớp học. Điều hợp lí nhất nên làm là:\n- A. Viết lại yêu cầu rõ hơn, có thêm thông tin cụ thể.\n- B. Tăng độ dài câu lệnh bằng cách viết thêm từ không liên quan.\n- C. Lặp lại yêu cầu nhiều lần.\n- D. Đổi sang tiếng Anh để mô hình hiểu.\n- 3.5. Trong giờ Tin học, bạn Bình dùng tokenizer để phân tích câu: 'em yêu trường em.' Bạn phát hiện từ 'trường' và 'em' là hai token khác nhau. Kết luận nào sau đây đúng về cách chia token của LLM?\n- A. Mỗi token luôn là một từ hoàn chỉnh.\n- B. Một câu sẽ luôn có số token bằng số từ.\n- C. Token có thể là từ đơn hoặc một phần nhỏ của từ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "bfc62bddb830e487a82406492310581a48f1c3d5",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 982,
+      "length_token": 481,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50629b22cacbe60c821c5277598b1ea3e9b6327c",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n- C. Token có thể là từ đơn hoặc một phần nhỏ của từ.\n- D. Token là đoạn văn dài được chia sẵn.\n- 3.6. Trong tiết học về LLM, nhóm bạn Minh thảo luận: ' Vì sao cùng một đoạn văn mà có lúc mô hình viết theo hướng nghiêm túc, có lúc lại nhẹ nhàng và vui vẻ? '. Ý kiến nào sau đây hợp lí nhất?\n- A. Mô hình tạo nội dung dựa vào phong cách gợi ý hoặc ngữ cảnh đầu vào.\n- B. Mô hình chỉ có hai phong cách mặc định.\n- C. Mô hình không thể kiểm soát văn phong.\n- D. Phong cách chỉ thay đổi nếu đổi ngôn ngữ.\n- 3.7. Trong một bài kiểm tra, bạn Hương được yêu cầu viết lại đoạn văn theo hướng 'ngắn gọn và thân thiện'. Khi dùng AI, bạn ấy nhập đúng yêu cầu và nhận được kết quả phù hợp. Điều này cho thấy gì về khả năng của LLM?\n- A. LLM chỉ tạo ra văn bản theo mẫu có sẵn.\n- B. LLM có thể hiểu và điều chỉnh nội dung theo hướng dẫn cụ thể.\n- C. LLM không thay đổi nội dung dù có yêu cầu rõ ràng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "8b7a18e6d771fb5bcc3749edae56b0f7ff13ec96",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1095,
+      "length_token": 477,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50629b22cacbe60c821c5277598b1ea3e9b6327c",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n- C. LLM không thay đổi nội dung dù có yêu cầu rõ ràng.\n- D. LLM chỉ hoạt động với nội dung dài.\n- 3.8. Một nhóm học sinh sử dụng mô hình ngôn ngữ để viết nội dung thuyết trình. Khi thay đổi vài từ trong yêu cầu, nội dung tạo ra cũng thay đổi. Điều này cho thấy:\n- A. LLM không ổn định khi viết bài dài.\n- B. LLM phản hồi không chính xác.\n- C. LLM nhạy với thay đổi nhỏ trong đầu vào.\n- D. LLM không sử dụng lại nội dung cũ.\n- 3.9. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------|--------|-------|\n| a) Mỗi từ trong một câu luôn tương ứng với đúng một token khi xử lí bằng LLM. | | |\n| b) LLM có thể viết lại một đoạn văn theo giọng văn khác nếu người dùng yêu cầu rõ. | | |\n| c) Nếu nhập cùng một yêu cầu nhiều lần, kết quả do LLM tạo ra luôn giống nhau hoàn toàn. | | |\n| d) Token là đơn vị giúp mô hình chia nhỏ văn bản để xử lí hiệu quả hơn, không nhất thiết là một từ. | | |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "f97d508b9c53262f117c38233a7abaffbffa6c24",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 642,
+      "length_token": 312,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "50629b22cacbe60c821c5277598b1ea3e9b6327c",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n| d) Token là đơn vị giúp mô hình chia nhỏ văn bản để xử lí hiệu quả hơn, không nhất thiết là một từ. | | |\n- 3.10. Em hãy giải thích vì sao cùng một yêu cầu đầu vào, LLM vẫn có thể tạo ra nhiều kết quả khác nhau.\n- 3.11. Em đã từng sử dụng công cụ Tokenizer để phân tích một câu văn. Em quan sát thấy một số từ bị chia thành nhiều phần nhỏ. Theo em, vì sao mô hình lại xử lí như vậy?\n- 3.12. Khi sử dụng AI để viết nội dung bài thuyết trình, em thấy kết quả chưa đúng với thực tế lớp học của mình. Em sẽ làm gì để điều chỉnh nội dung cho phù hợp hơn?"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d17c2dba842be3afaf418b53c58adcdbfe94a5c4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 977,
+      "length_token": 481,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\nNhiệm vụ 3.1. Tìm hiểu cách LLM chia token\nTrong buổi chuẩn bị cho chuyên mục 'tin tức học đường', lớp em dự kiến sẽ dùng AI để tạo tiêu đề và đoạn mở đầu cho bản tin. Giáo viên gợi ý:\n' Trước khi để AI viết giúp, các em hãy thử tìm hiểu xem AI tạo nội dung như thế nào. Nó có thực sự hiểu ngôn ngữ như con người không, hay chỉ là sao chép? '.\nTrước khi tạo văn bản hoặc hình ảnh, LLM sẽ chia câu văn đầu vào thành những phần nhỏ gọi là token. Đây là bước đầu tiên để mô hình hiểu được ngữ nghĩa. Em sẽ thực hiện một hoạt động nhỏ để khám phá cách LLM chia câu thành token.\nHướng dẫn: ( Hướng dẫn thực hành sau đây sử dụng công cụ Tokenizer của Openai. )\nBước 1. Viết một câu ví dụ.\n- Em hãy tự viết ra một câu ngắn (khoảng 6 - 10 từ) có sử dụng từ ghép.\n- Ví dụ gợi ý: 'trí tuệ nhân tạo giúp học sinh học tập hiệu quả.'\n(em có thể dùng câu khác của riêng mình.)\nBước 2. Dự đoán cách chia token.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d8c8c11f6f7031c72cd24eeae87074597fa40cdf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1320,
+      "length_token": 626,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\nBước 2. Dự đoán cách chia token.\n- Em viết lại câu trên và tự chia thành các token theo suy đoán cá nhân.\n- -em có thể chia theo từ, hoặc tách từng phần trong từ ghép nếu thấy hợp lí.\n- Ghi lại kết quả vào vở hoặc giấy.\nBước 3. Kiểm tra bằng công cụ Tokenizer.\n- Em truy cập trang web: https://platform.openai.com/tokenizer.\n- Nhập lại đúng câu vừa viết.\n- Quan sát kết quả chia token ở phần hiển thị bên dưới giao diện phần mềm.\n(ảnh chụp màn hình của công cụ Tokenizer (openai) tạo ngày 28/7/2025)\nHình 3.1. Kết quả chia token hiển thị ở bên dưới giao diện của phần mềm\nBước 4. So sánh và trả lời câu hỏi.\nEm hãy so sánh phần dự đoán với kết quả thực tế và trả lời các câu hỏi sau:\n1. Có từ nào bị chia nhỏ thành nhiều token khác với bước dự đoán của em không?\n2. Dấu câu như '.' hoặc ',' có được tách riêng thành token không?\n3. Từ ghép trong câu của em được chia như thế nào?\nNhiệm vụ 3.2. Trải nghiệm đoán từ như LLM\nLLM tạo văn bản bằng cách dự đoán từng phần tiếp theo trong câu, dựa vào các từ đã xuất hiện trước đó. Em sẽ thực hiện một hoạt động nhỏ để hiểu rõ hơn cách mô hình này dự đoán nội dung tiếp theo như thế nào.\nHướng dẫn: ( Hướng dẫn thực hành sau đây sử dụng LLM là Chatgpt. )\nBước 1. Viết một phần đầu câu ví dụ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "afad572ade9aabc9285925350be2e24271ed5c82",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1427,
+      "length_token": 619,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\nBước 1. Viết một phần đầu câu ví dụ.\n- -em chép phần đầu câu sau vào vở hoặc ô trò chuyện của Chatgpt, ví dụ:\n- ' Sáng thứ hai, học sinh tập trung đông đủ để chuẩn bị cho ... '\n- -dừng lại ở đó, không viết tiếp phần sau.\nBước 2. Dự đoán phần tiếp theo của câu.\n- -em viết 2 đến 3 cách để hoàn thiện câu theo suy nghĩ của mình.\n- -ví dụ:\n+ '... buổi chào cờ đầu tuần.'\n+ '... lễ phát động phong trào học tập.'\n+ '... giờ sinh hoạt dưới cờ của nhà trường.'\nBước 3. Nhờ LLM viết tiếp câu.\n- -truy cập Chatgpt tại trang web: https://chat.openai.com.\n- -nhập yêu cầu:\n- ' Viết tiếp câu: Sáng thứ Hai, học sinh tập trung đông đủ để chuẩn bị cho .. .'\n- -đọc đoạn văn mà mô hình viết tiếp và ghi lại kết quả.\nViet tiep cau: Sang thu Hai, hoc sinh tap trung dong du de chuan bi cho ...\nSang thu Hai, hoc sinh tap trung dong du de chuan bi cho buoi chao c? dau tuan, noi ca truong cung nhau hat Quoc ca, nghe sinh hoat du?i co va trien khai cac hoat dong trong tuan moi.\nViet tiép cau: Sang thu Hai, hoc sinh tap trung dong du de chuan bi cho ...\nSang thu Hai, hoc sinh tap trung dong du de chuan bi cho le chao co trang nghiem, bat dau mot tuan hoc tap moi voi tinh than hang hai va ky luat.\n(ảnh chụp màn hình của công cụ Chatgpt (openai) tạo ngày 28/7/2025)\nKết quả Chatgpt gợi ý viết tiếp câu\nHình 3.2.\nBước 4. So sánh và trả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "eb801d4408a0193ccad68d1219922b6628e558fa",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1126,
+      "length_token": 551,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\nBước 4. So sánh và trả lời các câu hỏi sau:\n- -AI đã viết gì tiếp theo? Có giống với phần em dự đoán không?\n- -nội dung AI viết có phù hợp với tình huống ở trường học không?\n- -em nhập lại đúng phần đầu câu đó một lần nữa. Kết quả có giống với lần đầu không?\n- -em thay đổi một vài từ trong phần đầu câu (ví dụ: ' tập trung đông đủ ' thành ' có mặt tại sân trường '), sau đó nhờ AI viết lại. Kết quả có thay đổi không?\n- -em nghĩ mô hình đang sao chép lại một mẫu câu có sẵn, hay đang tính toán để chọn phần tiếp theo phù hợp với ngữ cảnh?\nNhiệm vụ 3.3. Tạo hình ảnh từ văn bản\nLớp em đang xây dựng góc truyền thông của lớp với chủ đề 'sân trường giờ ra chơi'. Giáo viên yêu cầu mỗi học sinh tạo một bức tranh minh hoạ cho chủ đề này bằng một công cụ AI có thể tạo hình ảnh từ văn bản.\nĐể tạo ra hình ảnh đúng với ý tưởng, em cần viết mô tả thật cụ thể. Sau đó, em sẽ thử rút gọn câu mô tả thành một phiên bản ngắn hơn và so sánh kết quả hai lần tạo ảnh để hiểu cách mô hình xử lí ngôn ngữ.\nHướng dẫn:\nBước 1. Viết câu mô tả chi tiết trước.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "c05019fa05f55d7b39450583c93d18beb5a7ad9b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 916,
+      "length_token": 448,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\nBước 1. Viết câu mô tả chi tiết trước.\n- -em viết một câu thật rõ ràng, cụ thể, bao gồm các yếu tố như:\n+ Ai? (đối tượng chính trong ảnh)\n+ Đang làm gì?\n+ Ở đâu?\n+ Cảnh vật xung quanh ra sao?\n- -ví dụ gợi ý:\n' Một nhóm học sinh mặc đồng phục đang chơi bóng chuyền trên sân trường vào giờ ra chơi, phía xa là hàng cây xanh mát, trời nắng nhẹ, sân lát gạch đỏ, vài bạn khác đang ngồi đọc sách gần ghế đá. '\nBước 2. Viết lại một câu mô tả ngắn hơn (tổng quát hơn).\n- -từ câu vừa viết, em rút gọn lại thành một câu tổng quát, không nêu rõ chi tiết.\n- -ví dụ gợi ý: 'học sinh chơi thể thao trên sân trường vào giờ ra chơi.'\nBước 3. Sử dụng công cụ tạo hình ảnh bằng AI.\n- -em chọn một trong các công cụ sau:\n+ https://www.bing.com/images/create;\n+ https://gemini.google.com.\n- -thực hiện:\n+ Nhập câu mô tả ngắn → Tạo ảnh → Lưu kết quả.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "b3b70684225d3425d4b586b2831fd9a9647696ae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1064,
+      "length_token": 500,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\n- -thực hiện: + Nhập câu mô tả ngắn → Tạo ảnh → Lưu kết quả.\n+ Nhập câu mô tả chi tiết → Tạo ảnh → Lưu kết quả.\nEm lập bảng để so sánh. Sau đây là ví dụ gợi ý, em có thể tự điền nội dung tương ứng\nBước 4. So sánh hai kết quả hình ảnh. với mô tả của mình.\nBước 5. Viết nhận xét và trả lời các câu hỏi.\n| Yêu cầu có trong câu mô tả chi tiết | Có trong ảnh từ mô tả ngắn? | Có trong ảnh từ mô tả chi tiết? |\n|---------------------------------------|-------------------------------|-----------------------------------|\n| Học sinh chơi bóng chuyền | Có/không | Có/không |\n| Mặc đồng phục | Có/không | Có/không |\n| Hàng cây xanh, sân lát gạch đỏ | Có/không | Có/không |\n| Trời nắng nhẹ | Có/không | Có/không |\n| Học sinh đọc sách gần ghế đá | Có/không | Có/không |\n- -hình ảnh nào đúng với ý tưởng ban đầu của em hơn?\n- -Ở mô tả ngắn, có chi tiết nào bị thiếu hoặc bị hiểu sai không?\n- -khi em thay đổi cách viết mô tả (từ chi tiết sang ngắn), kết quả tạo ảnh có thay đổi như thế nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "fa796ae7df353269d7d30b15205fd510ee1c914c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 462,
+      "length_token": 224,
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a7a15c4ea87a07bbae6163b267a8070b46658e94",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 3\"]\n### Thực hành:\n...\n- -Ở mô tả ngắn, có chi tiết nào bị thiếu hoặc bị hiểu sai không? - -khi em thay đổi cách viết mô tả (từ chi tiết sang ngắn), kết quả tạo ảnh có thay đổi như thế nào?\n- -theo em, mô hình AI đã xử lí câu mô tả như thế nào để tạo ra hình ảnh?\n- -em nghĩ mô hình chỉ chọn vài từ khoá, hay đọc và phân tích toàn bộ câu?\n- -trong hai yêu cầu ở trên, các token được chia ra như thế nào?"
+  }
+]

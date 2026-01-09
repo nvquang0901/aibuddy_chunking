@@ -1,0 +1,10 @@
+{
+  "pdf": "E:\\QuangNV\\Chunking\\data_book_pdf\\ttnt\\LT\\lop 12 sau tham dinh 25-8 in.pdf",
+  "n_pages_requested": 2,
+  "page_slicing_used_markers": false,
+  "docling_markdown_path": "out_test_ttnt_lt\\_docling\\lop 12 sau tham dinh 25-8 in.md",
+  "raw_text_path": "out_test_ttnt_lt\\raw_text.txt",
+  "images_json_path": "out_test_ttnt_lt\\images.json",
+  "images_folder": "out_test_ttnt_lt\\images",
+  "test_fast": true
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19f113c3ca4f8c1f2348951f4c3a61b614f56aa0",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 275,
+      "length_token": 127,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Làm được mô hình cho ý tưởng AI của mình bằng các vật liệu đơn giản.\n- Ghi chú được các bộ phận chính và giải thích được cách hoạt động của mô hình.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3f3343f7a4a6bbfa04f5777d72da21628d50f475",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 264,
+      "length_token": 126,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\nCác bước làm mô hình máy từ vật liệu đơn giản:\n- Chuẩn bị vật liệu;\n- Xác định thành phần của máy và nhiệm vụ của mỗi thành phần;\n- Mô tả cách dùng;\n- Thử nghiệm.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b150dbe583b06d4138295ed189a3cdd89dd0c9ac",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 895,
+      "length_token": 449,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "e2339547d59567e388d1628cba7d154a36c24e10",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCâu Hỏi VÀ Bài Tập\n1. Khi làm một mô hình sản phẩm AI, mục đích chính của việc ghi chú tên các bộ phận (như: ca-mê-ra, loa,...) là gì?\n- A. để mô hình trông đẹp và nhiều chữ hơn.\n- B. để chứng tỏ em biết nhiều từ tiếng Anh.\n- C. để giúp người xem hiểu rõ chức năng của từng bộ phận.\n- D. để mô hình có vẻ phức tạp và thông minh hơn.\n2. Khi làm mô hình một chiếc \"thùng rác thông minh\" có hai ngăn riêng biệt, một ngăn cho rác giấy và một ngăn cho rác nhựa, em nên làm gì để mọi người có thể nhận biết và sử dụng mô hình đúng cách?\n- A. Sơn cả hai ngăn cùng một màu cho đẹp.\n- B. Viết tên mình thật to lên trên mô hình.\n- C. Dùng giấy màu khác nhau và dán nhãn \"rác giấy\", \"rác nhựa\" lên từng ngăn.\n- D. Làm cho mô hình có kích thước thật lớn.\n3. Vì sao việc thử nghiệm hoạt động của mô hình lại quan trọng?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "95c821af3c1a656efb2407c0ec4f3a66571a77ee",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1101,
+      "length_token": 489,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "e2339547d59567e388d1628cba7d154a36c24e10",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n3. Vì sao việc thử nghiệm hoạt động của mô hình lại quan trọng?\n- A. để chọn màu sắc phù hợp trang trí cho mô hình.\n- B. để khoe với các bạn rằng mình đã làm xong mô hình.\n- C. để kiểm tra xem mô hình có hoạt động đúng như mình nghĩ không và tìm cách cải tiến thiết bị.\n- D. để nghĩ ra một cái tên thật hay cho mô hình.\n4. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Chọn từ thích hợp ( vật liệu, ghi chú, thử nghiệm, bộ phận ) thay cho chỗ trống trong mỗi câu sau:\n- Trước khi bắt tay vào làm, em cần chuẩn bị đầy đủ các \\_\\_(1)\\_\\_ cần thiết.\n- để mô hình hoàn chỉnh, em cần làm đủ các \\_\\_(2)\\_\\_ quan trọng của thiết bị.\n- Em nên dùng nhãn dán hoặc bút để \\_\\_(3)\\_\\_ tên và chức năng của các bộ phận.\n- Sau khi làm xong, em cần \\_\\_(4)\\_\\_ hoạt động của mô hình để kiểm tra.\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------|--------|-------|\n| a) Mô hình cần phải được làm bằng những vật liệu đắt tiền thì mới có giá trị. | | |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "12dbe1c0f8a4f04f01d58235d9d99b446fadf438",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1051,
+      "length_token": 541,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "e2339547d59567e388d1628cba7d154a36c24e10",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| a) Mô hình cần phải được làm bằng những vật liệu đắt tiền thì mới có giá trị. | | |\n| b) Vật liệu tái chế như hộp giấy, chai nhựa rất phù hợp để làm mô hình. | | |\n| c) Em không cần giải thích gì, chỉ cần đưa mô hình ra là mọi người sẽ tự hiểu. | | |\n| d) Màu sắc và nhãn dán giúp mô hình trở nên rõ ràng và dễ hiểu hơn. | | |\n6. Em hãy giúp lắp ráp một mô hình \"rô-bốt báo thức thông minh\" bằng cách ghép mỗi vật liệu với nhiệm vụ tương ứng của nó trong mô hình.\nVật liệu\n1. Một hộp sữa giấy\n2. Một chiếc nắp chai\n3. Một hình vẽ cái loa\n4. Một chiếc ống hút\n7. hai nhóm bạn cùng làm mô hình \"máy phân loại rác\" bằng hộp giấy nhưng lại có hai cách thiết kế khác nhau.\n- Mô hình A: Cả hai ngăn rác đều được sơn màu xanh lá cây. Nhãn dán \"giấy\" và \"nhựa\" được viết bằng bút chì, rất nhỏ và khó đọc.\n- Mô hình B: Ngăn đựng rác giấy được dán giấy màu vàng, ngăn đựng rác nhựa được dán giấy màu xanh. Nhãn dán \"GIẤY\" và \"nhựa\" được viết to, rõ ràng bằng bút dạ.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "98f1a6c713e3e7219c44c058070569e541df60b8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1101,
+      "length_token": 555,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "e2339547d59567e388d1628cba7d154a36c24e10",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- Mô hình B: Ngăn đựng rác giấy được dán giấy màu vàng, ngăn đựng rác nhựa được dán giấy màu xanh. Nhãn dán \"GIẤY\" và \"nhựa\" được viết to, rõ ràng bằng bút dạ.\nTheo em, mô hình nào được thiết kế tốt hơn? Vì sao?\n8. Bạn Toàn đang làm mô hình một chiếc \"thùng rác thông minh\". Em hãy giúp bạn ấy sắp xếp các công việc dưới đây theo thứ tự đúng để có thể hoàn thành mô hình.\nCác công việc của bạn Toàn\n- a) Dùng bút dạ viết nhãn \"RÁC TÁI Chế\" thật to và dán lên mô hình.\n- b) Thử bỏ một vỏ chai nhựa vào mô hình để xem nó hoạt động có đúng không.\n- c) Tìm một thùng giấy, hai hộp nhỏ, kéo, hồ dán và giấy màu.\n- d) Dán hai hộp nhỏ vào bên trong thùng giấy lớn để tạo thành các ngăn.\n9. hãy tưởng tượng em vừa làm xong một mô hình sản phẩm AI theo ý tưởng của riêng mình. Em hãy viết một đoạn văn ngắn (từ 4 -5 câu) để giới thiệu về mô hình đó.\nGợi ý một số ý tưởng về mô hình:\n- Một chiếc cặp sách biết nhắc nhở nếu em quên mang đồ dùng học tập.\n- Một bình nước biết phát ra tiếng để nhắc em uống nước đúng giờ.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "59589ea09415ef7c8fd7ab33bdf7914b0312a823",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 475,
+      "length_token": 236,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "e2339547d59567e388d1628cba7d154a36c24e10",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- Một bình nước biết phát ra tiếng để nhắc em uống nước đúng giờ.\n- Một chiếc máy biết đọc truyện cho em nghe trước khi đi ngủ.\nGợi ý để viết đoạn văn: Em hãy trả lời các câu hỏi sau để hoàn thành đoạn văn của mình.\n- Mô hình của em có tên là gì và nó có công dụng đặc biệt gì?\n- Mô hình có những bộ phận chính nào?\n- Mô hình hoạt động như thế nào?\n- Em cảm thấy thế nào về mô hình này?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0c7ed62793f6df155be421869638e78f3c4e9d4b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 893,
+      "length_token": 464,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "92802e650edb7f1c7155d3939c20b9aebae8ab05",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Chuẩn bị và sáng tạo mô hình\nHướng dẫn:\nEm và nhóm hãy sử dụng lại ý tưởng đã hoàn thiện ở Bài 9 để làm mô hình.\nBước 1: Lên kế hoạch và chuẩn bị vật liệu.\nhãy cùng nhóm thảo luận và trả lời các câu hỏi sau:\n- Nhóm mình cần những vật liệu gì? (gợi ý: hộp giấy, bìa cứng, giấy màu, bút, kéo, hồ dán,...)\n- Mô hình sẽ có những bộ phận chính nào? (ví dụ: thân máy, ca-mê-ra, loa, màn hình, các ngăn chứa,...)\n- Mỗi bộ phận sẽ được làm bằng vật liệu gì? (ví dụ: dùng nắp chai làm ca-mê-ra, dùng một mảnh giấy đen làm màn hình,...)\nBước 2: Sáng tạo mô hình.\nBây giờ, cả nhóm hãy cùng nhau thực hiện việc chế tạo mô hình theo kế hoạch đã vạch ra.\nGợi ý các bước:\n- Dùng hộp giấy để làm thân máy.\n- Cắt dán các vật liệu khác để tạo thành các bộ phận như ca-mê-ra, loa, màn hình,... và gắn chúng vào thân máy.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bcdaa03b6d6cb7e77d21be8861ed987ee640c982",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1068,
+      "length_token": 522,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "92802e650edb7f1c7155d3939c20b9aebae8ab05",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Cắt dán các vật liệu khác để tạo thành các bộ phận như ca-mê-ra, loa, màn hình,... và gắn chúng vào thân máy.\n- Dùng giấy màu và bút để trang trí cho mô hình thêm sinh động.\nHình 1. Nhóm cùng nhau chuẩn bị vật liệu và lên kế hoạch.\nNhiệm vụ 2: Ghi chú và trình bày mô hình\nHướng dẫn: Một mô hình chỉ thực sự hoàn chỉnh khi người khác có thể hiểu được nó. Em và nhóm hãy hoàn thiện các bước cuối cùng.\nBước 1: hoàn thiện ghi chú.\nhãy dùng những mảnh giấy nhỏ hoặc bút để ghi chú rõ ràng tên và chức năng của các bộ phận chính ngay trên mô hình.\nVí dụ: Dán một mảnh giấy ghi chữ \"ca-mê-ra - để nhìn và nhận diện đồ dùng\" cạnh nắp chai mô phỏng ca-mê-ra.\nBước 2: Viết hướng dẫn sử dụng.\nhãy viết một bản \"hướng dẫn sử dụng\" thật ngắn gọn (khoảng 3 bước) cho mô hình của em.\nVí dụ:\n- Bước 1: đưa một món đồ (chai nhựa, túi vải,...) ra trước ca-mê-ra.\n- Bước 2: Lắng nghe máy thông báo đó là đồ dùng thân thiện với môi trường, đồ dùng tái chế hay đồ dùng không thân thiện với môi trường.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "2e98c5acc27488a416ee04b868bc42d0ddb5a2d1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 722,
+      "length_token": 362,
+      "source_file": "ttnt\\Lop4\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "92802e650edb7f1c7155d3939c20b9aebae8ab05",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Bước 2: Lắng nghe máy thông báo đó là đồ dùng thân thiện với môi trường, đồ dùng tái chế hay đồ dùng không thân thiện với môi trường.\n- Bước 3: Quyết định sử dụng hoặc không sử dụng đồ dùng.\nBước 3: Trình bày và thử nghiệm.\n- Cử một bạn đại diện nhóm lên trình bày về mô hình trước lớp.\n- hãy giới thiệu tên mô hình, các bộ phận và thực hiện thử nghiệm hoạt động theo bản hướng dẫn sử dụng đã viết.\nVí dụ: Một bạn sẽ cầm một vỏ chai nhựa, đưa ra trước \"ca-mê-ra\" của mô hình, một bạn khác sẽ mô phỏng tiếng loa: 'đây là đồ dùng tái chế. Cảm ơn bạn đã chung tay bảo vệ môi trường'.\nHình 2. Nhóm trình bày và thử nghiệm hoạt động của mô hình.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 10]"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "pdf": "E:\\QuangNV\\Chunking\\data_book_pdf\\ttnt\\TH\\26-8 Thuc hanh AI Lop 5.pdf",
+  "n_pages_requested": 2,
+  "page_slicing_used_markers": false,
+  "docling_markdown_path": "out_test_ttnt_TH\\_docling\\26-8 Thuc hanh AI Lop 5.md",
+  "raw_text_path": "out_test_ttnt_TH\\raw_text.txt",
+  "images_json_path": "out_test_ttnt_TH\\images.json",
+  "images_folder": "out_test_ttnt_TH\\images",
+  "test_fast": true
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c8a2df8fe96bcb3a23430db94d1515570529008a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 241,
+      "length_token": 108,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được mi-crô giống như tai của máy, giúp máy nghe được.\n- Kể về một chiếc máy thông minh có thể nghe được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19337feab1898b1ad7815fbe720340618896874d",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 152,
+      "length_token": 75,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nMi-crô giống như 'tai' của máy, giúp máy nghe được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "002c8fbc110541106d3bb82aed7a53b8a15e3a22",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 855,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "899a7120c3e432a5fe694aa89a94e4979ffeffab",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Bộ phận nào giúp máy nghe được tiếng động? A. Màn hình. B. Mi-crô.\n2. Mi-crô giống với bộ phận nào của con người? A. Mắt. B. Mũi.\n3. Máy nào dưới đây có thể nghe được giọng nói?\n- A. Đồng hồ treo tường.\n- B. Máy hút bụi thông minh.\n- C. Bàn là.\n- C. Bánh xe.\n- C. Tai.\n4. Sắp xếp các bước sau theo đúng thứ tự việc máy làm khi em vỗ tay.\n- A. Máy bật nhạc.\n- B. Máy hiểu là 'bật nhạc'.\n- C. Máy nghe thấy tiếng em vỗ tay.\n5. Thuỷ nói: 'loa ơi, bật nhạc thiếu nhi!', loa tự động bật bài Con cò bé bé . Vì sao loa làm được như vậy?\n- A. Vì loa nghe thấy và hiểu yêu cầu của Thuỷ là 'bật nhạc thiếu nhi'.\n- B. Vì loa thích nhạc thiếu nhi.\n- C. Vì loa tự biết Thuỷ thích nghe nhạc.\n6. Chiếc máy ảnh của Lan không có mi-crô. Khi Lan nói: 'chụp ảnh!', điều gì sẽ xảy ra?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3c215cc44112b0bc418888209b1c9b85a3a9a1c3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 898,
+      "length_token": 453,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "899a7120c3e432a5fe694aa89a94e4979ffeffab",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n6. Chiếc máy ảnh của Lan không có mi-crô. Khi Lan nói: 'chụp ảnh!', điều gì sẽ xảy ra?\n- A. Máy nghe thấy và chụp ảnh.\n- B. Máy không làm gì vì nó không thể nghe thấy Lan nói.\n- C. Máy hiện các ảnh đã chụp.\n7. Điện thoại thông minh đang bật nhạc. Khi em nói: 'tắt nhạc đi nhé!', điều gì xảy ra nếu máy có thể nghe được?\n- A. Máy tiếp tục phát nhạc.\n- B. Máy tắt nhạc theo lời em.\n- C. Máy chuyển sang bài hát khác.\n8. Chọn từ thích hợp ( nghe, tai ) thay cho chỗ trống để hoàn thành câu sau: Mi-crô giống như \\_\\_(1)\\_\\_ của máy, giúp máy \\_\\_(2)\\_\\_ được.\n9. Chỉ ra chiếc máy có thể nghe giọng nói của con người.\nA. Lò vi sóng.\nB. Quạt.\nC. Điện thoại thông minh.\n10. Tưởng tượng ở lớp em có một chiếc máy có thể nghe giọng nói.\n- Máy giúp thầy cô và các em việc gì?\n- Máy có thể nghe được những tiếng động gì?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "98a079252f49dcf5051f849840993caeaa0932ca",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1063,
+      "length_token": 558,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Quan sát phản ứng của máy khi nghe thấy giọng nói to, nhỏ khác nhau\nHướng dẫn:\n- Bước 1 : Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 5 thực hành để mở chế độ thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm , nói thì thầm: Chào bạn! và quan sát xem AI Buddy trả lời thế nào.\n- Bước 4: Nhấn nút Ghi âm , nói to, rõ ràng: Chào bạn! và quan sát xem AI Buddy trả lời thế nào.\nHình 1. Kết quả AI Buddy trả lời\nNhiệm vụ 2: Thử nói các câu khác nhau và quan sát phản ứng của máy Hướng dẫn:\n- Bước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 5 thực hành để mở chế độ thực hành. Nhấn Nhiệm vụ 2.\n- Bước 3: Nhấn nút Ghi âm , nói một câu rõ ràng, bình thường (không nói nhỏ quá, không nói to quá).\nVí dụ: 'bạn có nghe thấy mình không?'\n- Bước 4 : Quan sát xem AI Buddy phản hồi thế nào.\n- Bước 5: Nói câu khác và chia sẻ kết quả AI Buddy trả lời với bạn bên cạnh.\nHình 2. Kết quả AI Buddy trả lời\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  }
+]

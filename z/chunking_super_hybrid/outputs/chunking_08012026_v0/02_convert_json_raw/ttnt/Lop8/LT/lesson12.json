@@ -1,0 +1,92 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "fd29f809988d0bff6c4b23b97eff07a33c1f1ade",
+      "heading": "Mục tiêu",
+      "length": 140,
+      "length_token": 73
+    },
+    "page_content": "Sau bài học này, em sẽ:\n- Xác định được một vấn đề hoặc nhu cầu có thể giải quyết bằng AI.\n- Vẽ được sơ đồ các bước tương tác cơ bản với AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "48d488e902e8cceef1f96856669532b9384f7f8c",
+      "heading": "Khởi động",
+      "length": 362,
+      "length_token": 173
+    },
+    "page_content": "Minh đã lên giường, đắp chăn, chuẩn bị ngủ mà đèn vẫn còn sáng, cửa ra vào chưa khoá. Minh không muốn bước khỏi giường nên thấy cần phải làm một ứng dụng để có thể ra lệnh cho đèn và cửa mà không phải rời khỏi giường.\nTheo em, làm cách nào để hỗ trợ được Minh bật/tắt đèn mà không cần dùng tay nhấn công tắc hoặc khoá cửa? AI có thể giúp gì trong tình huống này?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "4dbac432693286954f140643d65fde018e084cdf",
+      "heading": "Khám phá",
+      "length": 2316,
+      "length_token": 1160
+    },
+    "page_content": "1. Xác định vấn đề hoặc nhu cầu\nTrong hoạt động Khởi động, có nhu cầu thực tế cần phải điều khiển bật/tắt đèn và đóng/mở cửa từ xa. Nếu không có hệ thống hỗ trợ thì sẽ có những tình huống gây bất tiện, thiếu an toàn và lãng phí năng lượng.\nTừ các nhu cầu trên, có thể đặt ra câu hỏi: \"liệu một ngôi nhà có thể tự nhận biết tình huống và hỗ trợ người dùng tác động từ xa các chức năng như bật/tắt đèn, cảnh báo cửa đóng/mở không?\".\nViệc xác định đúng nhu cầu là bước đầu tiên để thiết kế một giải pháp thông minh có sử dụng trí tuệ nhân tạo.\nTích hợp trí tuệ nhân tạo cho phép nhận biết giọng nói để ra lệnh bật/tắt đèn từ xa. Có thể thấy giải pháp này đảm bảo cả sự linh hoạt, tiện dụng và an toàn cũng như sự riêng tư cho ngôi nhà, gia đình và người dùng. Hạn chế hiện tại là việc ứng dụng này chưa phổ biến và khó khăn khi vận hành nhưng giải pháp này chắc chắn là xu hướng của tương lai.\nViệc chọn đúng giải pháp là rất quan trọng vì nó ảnh hưởng trực tiếp đến hiệu quả, độ tin cậy và trải nghiệm của người dùng. Giải pháp phù hợp giúp hệ thống hoạt động thông minh, tiết kiệm năng lượng và tránh gây phiền toái không cần thiết.\n2. Các bước tương tác với AI\nSơ đồ là hình vẽ mô tả các bước giao tiếp giữa người dùng và hệ thống trí tuệ nhân tạo. Trong mỗi bước, cần xác định:\n- Người dùng thực hiện hành động gì?\n- Hệ thống thu nhận dữ liệu gì?\n- Trí tuệ nhân tạo xử lí như thế nào?\n- Hệ thống phản hồi lại người dùng ra sao?\nViệc vẽ sơ đồ giúp hình dung rõ cách hoạt động của sản phẩm, từ lúc nhận yêu cầu đến khi đưa ra kết quả.\nHình 12.1. Sơ đồ tương tác giữa người dùng với AI\nVí dụ, vẽ sơ đồ tương tác với AI mô tả tính năng bật đèn từ xa. Sơ đồ gồm các bước chính cho mỗi chức năng, thể hiện rõ các thành phần: Người dùng - Ứng dụng - AI. Sử dụng mũi tên hoặc số thứ tự để thể hiện luồng xử lí.\nBước 1. Người dùng nhập dữ liệu vào ứng dụng.\nVí dụ, người dùng mở ứng dụng và nói với hệ thống yêu cầu 'bật đèn'.\nBước 2. Hệ thống thu nhận dữ liệu.\nVí dụ, ứng dụng ghi lại âm thanh và gửi dữ liệu giọng nói tới hệ thống.\nBước 3. AI phân tích và nhận dạng dữ liệu.\nVí dụ, AI phân tích âm thanh và dự đoán hành động tương ứng 'bật đèn'.\nBước 4. Ứng dụng thực thi và phản hồi lại người dùng.\nVí dụ, ứng dụng thực hiện bật đèn và thông tin đến người dùng 'đã bật đèn'.\nHình 12.2. Sơ đồ mô tả tính năng bật đèn từ xa"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ce8e6862f272918f9bbf11ce90e55a55a47200a6",
+      "heading": "Ghi nhớ",
+      "length": 204,
+      "length_token": 99
+    },
+    "page_content": "Sơ đồ tương tác giúp mô tả rõ quá trình con người giao tiếp với AI. Qua đó, ta hiểu được hệ thống thu nhận, xử lí và phản hồi thông tin như thế nào.\n3. Thực hành: Vẽ sơ đồ các bước tương tác cơ bản với AI"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a65be2c08b503d31392ec66f24c751d019097280",
+      "heading": "Thực hành",
+      "length": 671,
+      "length_token": 318
+    },
+    "page_content": "Nhiệm vụ: Vẽ sơ đồ tương tác với AI: cảnh báo mở cửa.\nHướng dẫn:\n- Làm việc theo nhóm từ 2 đến 4 bạn.\n- Thảo luận để xác định rõ vai trò của từng thành phần trong sơ đồ minh hoạ ở Hình 12.1.\n- Vẽ sơ đồ bằng giấy hoặc phần mềm cho chức năng cảnh báo mở cửa.\n- Trình bày và giải thích sơ đồ vừa thực hành trước lớp.\n- Kết quả đạt được sau thực hành:\n+ Học sinh hiểu được sơ đồ tương tác cơ bản với AI khi nhận lệnh từ người dùng.\n+ Phân biệt được các thành phần Người dùng - Ứng dụng - AI và vai trò của từng thành phần.\n+ Biết cách trình bày một luồng tương tác có đầu vào - xử lí - đầu ra, giúp hình dung rõ ràng cách AI nhận lệnh và hỗ trợ con người trong các chức năng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "267032d2bcda478a561e868e56896fea92e8051d",
+      "heading": "Luyện tập",
+      "length": 752,
+      "length_token": 372
+    },
+    "page_content": "1. Vì sao cần xác định rõ vấn đề trước khi tạo một sản phẩm sử dụng AI?\n- A. Để trang trí cho đẹp hơn.\n- B. Để biết sản phẩm dùng để làm gì và có hữu ích không.\n- C. Để tiết kiệm bộ nhớ máy tính.\n- D. Để dùng lại mô hình của người khác.\n2. Em hãy vẽ sơ đồ mô tả các bước tương tác giữa người dùng và hệ thống AI trong tình huống người dùng nói 'phát nhạc' và loa thông minh phát nhạc.\n7. Yêu cầu sơ đồ gồm bốn bước chính, thể hiện rõ vai trò của người dùng - ứng dụng - AI, có mũi tên hoặc số thứ tự để thể hiện thứ tự xử lí.\n1. Hãy nêu một tình huống trong cuộc sống hằng ngày mà AI có thể hỗ trợ con người.\n2. Nếu được thiết kế một sản phẩm AI cho nhà trường, em sẽ chọn giải quyết vấn đề nào? Vì sao? Vẽ sơ đồ tương tác với AI cho vấn đề mà em chọn."
+  }
+]

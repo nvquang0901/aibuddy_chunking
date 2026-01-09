@@ -1,0 +1,130 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a79ba85339b23682ec4750127aab121ca90c2d3d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 534,
+      "length_token": 269,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nTrong Bài 8, bạn An đã biết cách lập trình cho chú mèo trong Scratch: Nếu chạm vào con trỏ chuột thì mèo kêu \"meo\" . Đây là một ví dụ đơn giản về cách máy đưa ra quyết định dựa trên điều kiện.\nHôm nay, An muốn tạo một mô hình máy suy luận bằng hộp giấy để thể hiện cách máy suy luận và đưa ra quyết định. Ví dụ:\n- Nếu trời mưa thì mang ô.\n- Nếu trời nắng thì đội mũ.\nEm hãy giúp An thực hiện nhé.\nHình 1. Tạo mô hình máy suy luận làm từ hộp giấy\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0218a8ddef2fa87c0e6f10d311e25c7564612aea",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 242,
+      "length_token": 131,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 9. MÔ HÌNH\nMÁY SUY LUẬN\n好日包\n\n\n\nSau bài học này, em sẽ:\n- Làm được mô hình máy suy luận đơn giản bằng hộp giấy.\n- Tạo được dữ liệu cho mô hình máy đưa ra quyết định.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "96cbac5cbe274454a54301e53d0ada0390e5ad26",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 749,
+      "length_token": 402,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Mô tả ý tưởng máy suy luận\nTrước khi làm mô hình máy suy luận, em cần trình bày được ý tưởng bằng lời nói, chữ viết hoặc bằng cách vẽ đơn giản như sau:\n'chiếc máy suy luận được làm từ một hộp giấy có vách ngăn ở giữa, chia hộp thành hai bên. Một bên để các thẻ Nếu... (thẻ điều kiện), bên còn lại để các thẻ Thì... (thẻ quyết định). Người chơi sẽ bốc một thẻ điều kiện Nếu... trước, sau đó tìm thẻ Thì... phù hợp để ghép thành một câu suy luận hoàn chỉnh. Ví dụ: 'nếu em đi học muộn, thì sẽ bị nhắc nhở.'.\nHình 2. Trình bày ý tưởng bằng hình vẽ đơn giản\n\n## Câu hỏi:\n\nEm hãy trình bày ý tưởng về mô hình máy suy luận bằng hình vẽ.\n2. Làm mô hình máy suy luận bằng hộp giấy\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fbe2fe145b64186b57306505e97d19e45eda82a9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 962,
+      "length_token": 511,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNh iệm vụ: Làm thân máy và nơi nhận dữ liệu - trả kết quả.\nHướng dẫn:\nBước 1: Chuẩn bị vật liệu, gồm:\n- Một hộp giấy nhỏ (hộp đựng giày, hộp ngũ cốc rỗng,...);\n- Giấy màu hoặc bút màu, bút dạ, bút chì;\n- Kéo, thước kẻ, keo dán hoặc băng dính;\n- Giấy bìa cứng (để làm thẻ dữ liệu).\nHình 3. Các vật liệu cần thiết để làm mô hình máy\nBước 2: Tạo thân máy.\nLấy 1 hộp giấy dạng khối hộp chữ nhật có chiều dài khoảng 20 cm, chiều rộng khoảng 15 cm, chiều cao khoảng 10 cm để làm thân máy.\nHình 4. Tạo thân máy từ hộp giấy\nCắt 1 tấm bìa và dán vào giữa thân máy, tạo vách ngăn giữa Nơi nhập dữ liệu\nBước 3: Tạo nơi nhập dữ liệu và trả kết quả cho máy. (đầu vào) và Nơi trả kết quả (đầu ra) .\nHình 5. Tạo nơi nhập dữ liệu và trả kết quả cho máy\nBước 4: Trang trí thân máy.\nVẽ hình hoặc đặt tên cho máy của mình.\nHình 6. Trang trí cho máy\n3. Tạo dữ liệu cho mô hình máy suy luận đưa ra quyết định\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3f161053245f12f8691b3336b8033f79b50c64bc",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1113,
+      "length_token": 627,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\nNh iệm vụ: Tạo thẻ dữ liệu cho mô hình máy suy luận.\nHướng dẫn:\nBước 1: Làm thẻ \"điều kiện\" (là các thẻ Nếu… ).\n- Cắt các tấm bìa cứng nhỏ hình chữ nhật.\n- Trên mỗi thẻ, viết một tình huống và trang trí cho thẻ.\nVí dụ:\n- Thẻ 1: Viết 'nếu trời nắng', vẽ ông mặt trời.\n- Thẻ 2: Viết 'nếu vui', vẽ hình mặt cười.\nHình 7. Các thẻ \"điều kiện\" (là các thẻ 'nếu…')\nBước 2: Làm thẻ \"quyết định\" (là các thẻ Thì… ).\n- Cắt các tấm bìa cứng nhỏ hình chữ nhật.\n- Trên mỗi thẻ, viết một lời khuyên hoặc hành động và trang trí cho thẻ.\nVí dụ:\n- Thẻ A: Viết 'thì đội mũ', vẽ chiếc mũ.\n- Thẻ B: Viết 'thì vỗ tay', vẽ 2 bàn tay đang vỗ.\nHình 8. Các thẻ \"quyết định\" (là các thẻ 'thì…')\n\n## Luyện tập:\n1. Em hãy ghép các thẻ \"nếu...\" với thẻ \"thì...\" dưới đây để tạo thành một suy luận hoàn chỉnh:\n1.\n2.\n3.\na)\nb)\nc)\n2. Nếu máy nhận được điều kiện: 'đồng hồ báo thức kêu' thì hành động nào dưới đây phù hợp?\n- A. Đánh răng.\n- B. Thức dậy.\n- C. Đi ngủ.\n- Viết thêm 3 cặp thẻ 'nếu... thì...' cho chiếc máy nhắc việc của em.\n- Cắt và vẽ các thẻ giấy tương ứng.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b5f1b52bf06560bd6cad0c2a8f8c1fd08e1fe01e",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 121,
+      "length_token": 62,
+      "source_file": "ttnt\\Lop3\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson9/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nHình 9. Các cặp thẻ dữ liệu mới cho mô hình máy\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 9]"
+  }
+]

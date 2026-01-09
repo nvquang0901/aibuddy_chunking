@@ -1,0 +1,332 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7bbb46e7c7381d312af91f103299901dcb4046e8",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 263,
+      "length_token": 118,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Viết được một prompt rõ ràng để yêu cầu AI thực hiện một tác vụ cụ thể.\n- So sánh được hiệu quả giữa prompt chưa rõ và prompt rõ ràng.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b61f4186930ce14437f3fcde9c0a1c582b6330ae",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 483,
+      "length_token": 231,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Prompt là yêu cầu của người dùng nhập vào để công cụ AI tạo ra kết quả theo yêu cầu đó. Prompt càng rõ ràng, kết quả càng phù hợp với mục tiêu sử dụng.\n- Một prompt rõ ràng trong AI tạo sinh thường gồm ba phần chính: chỉ thị (nêu việc cần làm), dữ liệu đầu vào (nội dung cụ thể mà AI cần xử lí) và thông tin bổ sung (các yêu cầu thêm về bối cảnh, cách thể hiện hoặc định dạng).\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "62b517f091b6fbe7ef8aea409b903c126b6509f3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 973,
+      "length_token": 497,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "eaaa99761bd0748bfada13565a031681b507b4fc",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 5.1. Trong buổi học trực tuyến, bạn Hương dùng AI để hỗ trợ viết lời chào đầu giờ. Bạn ấy nhập prompt ' Viết lời chào ' và kết quả nhận được giống một đoạn quảng cáo. Prompt nào sau đây sẽ giúp AI tạo nội dung phù hợp hơn?\n- A. ' Viết một đoạn văn bất kì '.\n- B. ' Viết lời chào đầu giờ học trực tuyến, ngắn gọn, thân thiện, dành cho học sinh lớp 10 '.\n- C. ' Viết lời chào theo kiểu trang trọng, dài khoảng một đoạn '.\n- D. ' Viết lời chào lớp học thật nhanh và vui '.\n3. 5.2. Bạn Quân viết prompt: ' Tạo hình ảnh mạng xã hội ' để đưa vào bài thuyết trình kĩ năng sống nhưng hình ảnh nhận được không phù hợp. Prompt nào sau đây rõ ràng hơn?\n- A. ' Tạo hình ảnh mạng xã hội phong cách 3D '.\n- B. ' Tạo hình ảnh một bạn học sinh đang trả lời bình luận trên mạng xã hội bằng lời lẽ tích cực trên điện thoại, hình ảnh nhẹ nhàng, dùng cho bài thuyết trình lớp 10 '.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "b9d80160d3b8e48457415524b22b8a0e31e83c00",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1127,
+      "length_token": 547,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "eaaa99761bd0748bfada13565a031681b507b4fc",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. ' Tạo hình ảnh một bạn học sinh đang trả lời bình luận trên mạng xã hội bằng lời lẽ tích cực trên điện thoại, hình ảnh nhẹ nhàng, dùng cho bài thuyết trình lớp 10 '.\n- C. ' Tạo hình ảnh mạng xã hội có nền màu tối và có icon '.\n- D. ' Tạo một hình ảnh mạng Internet '.\n8. 5.3. Bạn Minh muốn viết một đoạn giới thiệu bản thân bằng AI. Prompt ' Giới thiệu bản thân ' cho kết quả chung chung. Cách cải thiện nào sau đây là đúng?\n- A. Cho AI tự viết tuỳ ý.\n- B. Viết prompt càng ngắn càng tốt.\n- C. Thêm nội dung như tên, sở thích, lớp học và mục đích giới thiệu vào prompt.\n- D. Thêm từ 'gấp' vào prompt để AI ưu tiên.\n13. 5.4. Bạn Vy muốn tạo hình minh hoạ học sinh quan sát kính hiển vi trong giờ thực hành môn Sinh học. Prompt nào sau đây rõ ràng và đầy đủ nhất?\n- A. ' Tạo hình ảnh học sinh đang quan sát '.\n- B. ' Tạo hình ảnh đẹp về học sinh đang học về môn Sinh học '.\n- C. ' Tạo hình ảnh về học sinh lớp 10 đang quan sát kính hiển vi trong phòng thí nghiệm Sinh học, đèn sáng nhẹ, phong cách hình ảnh theo sách giáo khoa .'\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "73842638a0a8f095bc406a3b8126e937bc65cdda",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1136,
+      "length_token": 523,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "eaaa99761bd0748bfada13565a031681b507b4fc",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. ' Tạo hình ảnh về học sinh lớp 10 đang quan sát kính hiển vi trong phòng thí nghiệm Sinh học, đèn sáng nhẹ, phong cách hình ảnh theo sách giáo khoa .'\n- D. ' Tạo hình ảnh học sinh đang học bài trong lớp '.\n18. 5.5. Bạn Hà muốn tạo ra hình ảnh có một học sinh lớp 10 đang đọc sách trong thư viện và viết prompt:' Tạo hình ảnh học sinh lớp 10 đang đọc sách ' nhưng kết quả không như ý. Prompt mà Hà viết còn thiếu thành phần nào?\n- A. Chỉ thị.\n- B. Dữ liệu đầu vào.\n- C. Thông tin bổ sung.\n- D. Prompt bạn Hà viết đã đầy đủ các thành phần.\n- 5.6. Trong khi viết prompt yêu cầu AI tạo một đoạn văn giới thiệu bản thân, bạn Linh đưa vào các thông tin sau: mục đích của đoạn văn, tên nhân vật, phong cách trình bày, độ dài mong muốn. Thành phần nào sau đây là không cần thiết trong prompt này?\n- A. Tên nhân vật cần giới thiệu.\n- B. Yêu cầu về độ dài đoạn văn.\n- C. Mục đích bạn Linh muốn dùng đoạn văn để luyện đọc.\n- D. Phong cách trình bày (vui nhộn, trang trọng,...).\n- 5.7. Ghép mỗi thành phần của prompt với một ví dụ prompt tương ứng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "8a920c0e31ce90026f09738da51f0217d7abd52e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1014,
+      "length_token": 513,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "eaaa99761bd0748bfada13565a031681b507b4fc",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 5.7. Ghép mỗi thành phần của prompt với một ví dụ prompt tương ứng.\nThành phần\n- a) Chỉ thị\n- b) Dữ liệu đầu vào\n- c) Thông tin bổ sung\nVí dụ prompt\n1. ' Phong cách hoạt hình, màu sắc tươi sáng '.\n2. ' Một học sinh lớp 10 đang đọc sách trong thư viện '.\n3. ' Viết một đoạn văn ngắn '.\n4. 5.8. Prompt ' Tạo hình ảnh lớp học ' chưa rõ vì thiếu\n- A. độ dài mô tả.\n- B. đối tượng người dùng.\n- C. cảnh vật cụ thể và phong cách hình ảnh.\n- D. câu lệnh bằng tiếng Anh.\n9. 5.9. Điều nào sau đây sẽ giúp cải thiện hiệu quả prompt, ngoài việc tăng độ dài?\n- A. Thêm từ 'gấp' vào prompt.\n- B. Mô tả cụ thể chi tiết như đối tượng, hành động, phong cách thể hiện.\n- C. Lặp lại yêu cầu.\n- D. Viết prompt bằng tiếng Anh.\n14. 5.10. Em muốn AI vẽ hình ảnh cho chủ đề 'trường học thân thiện'. Prompt nào sau đây thể hiện rõ ý tưởng?\n- A. ' Vẽ hình ảnh trường học thân thiện '.\n- B. ' Vẽ hình ảnh học sinh đang đứng trước trường học '.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "8783eb3f3930d963df0cb025822291e08ad6dc83",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1105,
+      "length_token": 491,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "eaaa99761bd0748bfada13565a031681b507b4fc",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. ' Vẽ hình ảnh học sinh đang đứng trước trường học '.\n- C. ' Vẽ hình ảnh ba bạn học sinh đang trồng cây ở góc sân trường, mặc đồng phục, phong cách minh hoạ sách giáo khoa lớp 10 '.\n- D. ' Vẽ hình ảnh học sinh đang học bài '.\n5.11. Mỗi phát biểu sau là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------|--------|-------|\n| a) Prompt càng dài thì kết quả do AI tạo càng chính xác. | | |\n| b) Prompt rõ ràng cần có cả phong cách thể hiện nếu dùng để tạo hình ảnh. | | |\n| c) Chỉ cần có dữ liệu đầu vào, không cần thông tin bổ sung. | | |\n| d) Người dùng vẫn cần điều chỉnh kết quả do AI tạo ra. | | |\n- 5.12. Vì sao cần viết prompt rõ ràng khi làm việc với công cụ AI tạo sinh? Hãy nêu ít nhất hai lí do.\n- 5.13. Viết lại prompt sau cho rõ ràng hơn: ' Tạo hình ảnh một lớp học '.\n- 5.14. Em nhập prompt khá đầy đủ nhưng kết quả vẫn chưa đúng mong muốn. Theo em, yếu tố nào có thể ảnh hưởng tới kết quả ngoài nội dung prompt? Nêu ví dụ minh hoạ.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "046106766c9fb045638b22818b19e57be0e04a67",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 920,
+      "length_token": 448,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 5.1. Viết prompt để yêu cầu AI tạo sinh kể chuyện\nTrong chương trình sinh hoạt chủ đề 'tôn trọng sự khác biệt', nhóm em đảm nhận phần kể chuyện để chia sẻ thông điệp với lớp. Nhóm quyết định sử dụng một công cụ AI tạo sinh để hỗ trợ kể một câu chuyện ngắn phù hợp với chủ đề.\nEm hãy viết lại prompt ở dạng rút gọn sau đó viết một prompt cụ thể để yêu cầu AI tạo ra câu chuyện diễn ra trong môi trường học đường, trong đó các nhân vật thể hiện sự tôn trọng những điểm khác biệt như cách ăn mặc, phong cách học tập hoặc hoàn cảnh gia đình.\nSau đó, em hãy so sánh kết quả hai lần tạo nội dung.\nQua hoạt động này, em sẽ rút ra nhận xét về việc viết prompt rõ ràng ảnh hưởng như thế nào đến chất lượng câu chuyện mà AI tạo ra.\nHướng dẫn: ( Hướng dẫn thực hành sau đây sử dụng Chatgpt. )\nBước 1. Nhập Prompt 1 - phiên bản chưa rõ ràng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5d2e6c0d84c7f5076dfc3b93f5e24cba0082e26f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1150,
+      "length_token": 472,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nNhập Prompt 1 - phiên bản chưa rõ ràng.\nPrompt 1: ' Viết một câu chuyện về sự khác biệt '.\n- -mở trình duyệt (chrome, Cốc Cốc hoặc Safari,...), truy cập trang web https:// chat.openai.com.\n- -đăng nhập bằng tài khoản Google hoặc tài khoản đã được cung cấp.\n- -nhập Prompt 1 vào ô trò chuyện, sau đó nhấn phím Enter.\n- -ghi lại nội dung câu chuyện mà Chatgpt tạo ra.\n- -phân tích Prompt 1 theo cấu trúc ba thành phần bằng cách hoàn thiện thông tin theo mẫu ở Bảng 5.1:\nBảng 5.1. Phân tích Prompt 1 - phiên bản chưa rõ ràng\n| Thành phần của prompt | Prompt 1 có không? | Câu hỏi gợi ý |\n|----------------------------------------------------|----------------------|-------------------------------------------------------------|\n| Chỉ thị (nêu việc cần làm) | | Prompt có nói rõ yêu cầu 'kể chuyện' không? |\n| Dữ liệu đầu vào (nội dung cụ thể) | | Prompt có nêu rõ ai là nhân vật, chuyện gì xảy ra không? |\n| Thông tin bổ sung (cách kể, độ dài, giọng văn,...) | | Prompt có yêu cầu rõ về độ dài, cách kể, dành cho ai không? |\nBước 2. Nhập Prompt 2 - phiên bản rõ ràng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "f49c6dd31e6f98e0c6edbea51e92d2b42f2a0280",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1154,
+      "length_token": 490,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Nhập Prompt 2 - phiên bản rõ ràng.\n' Viết một câu chuyện ngắn (5 đến 7 câu) về một học sinh mới chuyển đến lớp, có điểm khác biệt về ngoại hình hoặc tính cách. Ban đầu, bạn ấy bị hiểu lầm nhưng sau đó được các bạn chấp nhận và kết bạn. Câu chuyện có mở đầu, cao trào và kết thúc rõ ràng. Ngôn ngữ đơn giản, phù hợp với học sinh lớp 10. '\n- -thực hiện tương tự Bước 1 để nhập Prompt 2 và ghi lại kết quả.\n- -phân tích Prompt 2 theo cấu trúc ba thành phần bằng cách hoàn thiện thông tin theo mẫu ở Bảng 5.2:\nBảng 5.2. Phân tích Prompt 2 - phiên bản rõ ràng\n| Thành phần của prompt | Prompt 2 có không? | Câu hỏi gợi ý |\n|----------------------------------------------------|----------------------|------------------------------------------------------------------|\n| Chỉ thị (nêu việc cần làm) | | Prompt có yêu cầu rõ 'kể chuyện' không? |\n| Dữ liệu đầu vào (nội dung cụ thể) | | Prompt có nói rõ ai là nhân vật, chuyện gì xảy ra không? |\n| Thông tin bổ sung (cách kể, độ dài, giọng văn,...) | | Prompt có yêu cầu về cách kể, độ dài, đối tượng người đọc không? |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "652557d32c766d2b1aa8ba66e989b9c4b91279ed",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1112,
+      "length_token": 506,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n| Thông tin bổ sung (cách kể, độ dài, giọng văn,...) | | Prompt có yêu cầu về cách kể, độ dài, đối tượng người đọc không? |\nBước 3. So sánh kết quả nhận được từ Prompt 1 và Prompt 2.\n- -em hãy hoàn thành bảng theo mẫu sau:\n- -em hãy trả lời những câu hỏi sau:\n+ Prompt 1 còn thiếu những thành phần nào?\n+ Prompt 2 rõ ràng hơn Prompt 1 ở điểm nào?\n+ Theo em, việc hiểu và sử dụng đúng ba thành phần của prompt giúp ích gì khi làm việc với AI?\nBảng 5.3. So sánh kết quả từ hai prompt\n| Tiêu chí đánh giá | Prompt 1 | Prompt 2 |\n|-------------------------------------------|------------|------------|\n| Câu chuyện có đúng chủ đề không? | | |\n| Có đủ mở đầu - cao trào - kết thúc không? | | |\n| Có nhân vật, tình huống cụ thể không? | | |\n| Giọng văn, độ dài có phù hợp không? | | |\nNhiệm vụ 5.2. Viết prompt để yêu cầu vẽ hình minh hoạ\nEm cần chuẩn bị cho bài thuyết trình nhóm với chủ đề 'trường học thân thiện'. Để bài thuyết trình sinh động và dễ hiểu hơn, em sẽ sử dụng một công cụ AI tạo ảnh để tạo ra hình minh hoạ phù hợp.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "020278db8abd5023e922bb9d96e9e1b6df6d285f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1209,
+      "length_token": 533,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nEm cần chuẩn bị cho bài thuyết trình nhóm với chủ đề 'trường học thân thiện'. Để bài thuyết trình sinh động và dễ hiểu hơn, em sẽ sử dụng một công cụ AI tạo ảnh để tạo ra hình minh hoạ phù hợp.\nQua hoạt động này, em sẽ rút ra bài học về vai trò của việc đặt prompt rõ ràng khi làm việc với công cụ AI.\nHướng dẫn:\nBước 1. Viết Prompt 1 - phiên bản chưa rõ ràng.\nViết một prompt ngắn gọn, ví dụ: 'vẽ một hình ảnh trường học thân thiện'.\nBước 2. Nhập Prompt 1 vào công cụ AI tạo sinh.\n- -chọn một công cụ AI tạo hình ảnh (bing Image Creator, DALL·E, Adobe Firefly, Canva AI, Chatgpt,...).\n- -nhập Prompt 1 và nhấn phím Enter để tạo hình minh hoạ.\n- -quan sát hình ảnh được tạo ra.\n- -em hoàn thành bảng nhận xét theo mẫu sau:\nBảng 5.4. Nhận xét kết quả từ Prompt 1\n| Câu hỏi quan sát | Ghi chú của em |\n|-------------------------------------------------------|------------------|\n| Hình ảnh có đúng ý tưởng mong muốn không? | |\n| Có chi tiết nào bị thiếu hoặc gây hiểu nhầm? | |\n| Prompt em viết đã đủ rõ để công cụ AI hiểu đúng chưa? | |\nBước 3. Viết Prompt 2 - phiên bản rõ ràng.\n- -viết lại prompt với đầy đủ ba thành phần:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "f25c1a9eaba1170541371b0eff4bccc8c92dbec9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1026,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- -viết lại prompt với đầy đủ ba thành phần:\n+ Chỉ thị: việc cần làm (vẽ hình ảnh,...).\n+ Dữ liệu đầu vào: nội dung chính cần thể hiện (ai, làm gì, ở đâu,...).\n+ Thông tin bổ sung: phong cách hình ảnh, màu sắc, mục đích sử dụng.\n- -ví dụ Prompt 2:\n' Vẽ hình ảnh minh hoạ cho chủ đề ' Trường học thân thiện ' . Trong tranh có ba bạn học sinh đang cùng nhau trồng cây ở góc sân trường. Các bạn mặc đồng phục, đang cười nói vui vẻ. Có cây xanh, bồn hoa, tường trường phía sau. Phong cách minh hoạ sách giáo khoa lớp 10, màu sắc tươi sáng. '\nBước 4. Sử dụng Prompt 2 và so sánh kết quả.\nNhập Prompt 2 vào công cụ AI tạo sinh ở Bước 2 và theo dõi kết quả.\nSo sánh kết quả tạo ra từ hai prompt và hoàn thành bảng theo mẫu sau:\nBảng 5.5. So sánh hai kết quả nhận được từ Prompt 1 và Prompt 2\n| Tiêu chí đánh giá | Prompt 1 | Prompt 2 |\n|--------------------------------------|------------|------------|\n| Bạn hiểu đúng ý tưởng ban đầu không? | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "ee855f55ad96be64e912efb2f7e9874a92277af8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 501,
+      "length_token": 247,
+      "source_file": "ttnt\\Lop10\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "241a1d010edaa9ae24b55a6cfe2048f3d91916f0",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n| Bạn hiểu đúng ý tưởng ban đầu không? | | |\n| Có đủ chi tiết mong muốn không? | | |\n| Cách thể hiện có phù hợp không? | | |\nBước 5. Điều chỉnh và kết luận.\nEm hãy trả lời các câu hỏi sau:\n- -hình ảnh theo prompt nào thể hiện đúng ý tưởng 'trường học thân thiện' nhất?\n- -hình ảnh đó có những chi tiết nào thể hiện rõ ý tưởng?\n- -nếu cần điều chỉnh thêm một chi tiết để sát ý tưởng hơn, em sẽ điều chỉnh prompt thế nào?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 5\"]"
+  }
+]

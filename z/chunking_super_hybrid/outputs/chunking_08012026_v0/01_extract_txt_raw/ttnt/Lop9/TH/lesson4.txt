@@ -1,0 +1,170 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nêu được vai trò của AI trong lĩnh vực y tế và chăm sóc sức khoẻ.
+- Trình bày được lợi ích và hạn chế khi dùng AI trong chăm sóc sức khoẻ.
+- Nêu được các ứng dụng AI trong y tế.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+-   AI giúp chẩn đoán bệnh sớm và hỗ trợ chăm sóc sức khoẻ hiệu quả.
+-   AI chỉ nên được xem là công cụ hỗ trợ, còn việc chẩn đoán và điều trị chính xác phải do bác sĩ quyết định.
+-   AI ngày càng được phát triển mạnh mẽ, đa dạng để hỗ trợ trong y tế và chăm sóc sức khoẻ tốt nhất.
+- 4.1. Tại một phòng khám, bệnh nhân nghi bị viêm phổi nên bác sĩ yêu cầu chụp CT phổi. Bác sĩ dùng phần mềm AI để xử lí ảnh. Kết quả hiển thị trong vài phút, cho thấy những vùng tổn thương nhỏ mà mắt thường khó nhận ra. Vai trò của AI trong trường hợp này là gì?
+- A. Gợi ý cách sử dụng thuốc.
+- B. Dự đoán kết quả xét nghiệm máu.
+
+## Heading: Câu hỏi và bài tập
+
+- C. Hỗ trợ chẩn đoán bệnh qua hình ảnh.
+- D. Tư vấn tâm lí cho bệnh nhân.
+3. 4.2. Một học sinh đang chuẩn bị bài thuyết trình về chủ đề 'AI trong cuộc sống'. Sau khi tìm kiếm, bạn ghi lại một số ứng dụng sử dụng AI trong các lĩnh vực khác nhau để lựa chọn ví dụ phù hợp. Ứng dụng nào sau đây là ví dụ về ứng dụng AI trong y tế?
+- A. Ứng dụng nhắc lịch học.
+- B. Trợ lí ảo đặt báo thức.
+- C. Ada Health - hỗ trợ chẩn đoán triệu chứng bệnh.
+- D. Phần mềm chỉnh ảnh chân dung.
+8. 4.3. Một bệnh viện áp dụng phần mềm AI để phân tích hồ sơ bệnh án và đề xuất phác đồ điều trị. Tuy nhiên, bác sĩ đã nhầm lẫn và nhập sai thông tin của bệnh nhân, khiến AI đưa ra phương án điều trị không phù hợp. Rủi ro nào có thể xảy ra nếu sử dụng AI không đúng cách trong y tế?
+- A. Giúp tiết kiệm chi phí khám chữa bệnh.
+- B.   Do dữ liệu đầu vào sai nên phương án điều trị AI đưa ra không phù hợp với bệnh nhân.
+- C. Bệnh được chữa khỏi nhanh hơn.
+- D. Không ảnh hưởng gì vì AI luôn chính xác.
+13. 4.4. Tại một bệnh viện, các bác sĩ sử dụng phần mềm AI để hỗ trợ phân tích hình ảnh y tế như X-quang và CT. Nhờ công nghệ này, việc phát hiện những bất thường trong xương và phổi được thực hiện nhanh chóng và chính xác hơn, giúp rút ngắn thời gian chẩn đoán. Phần mềm AI trong tình huống trên có vai trò gì?
+- A. Gợi ý thực đơn dinh dưỡng hằng ngày.
+- B. Phân tích hình ảnh y tế để hỗ trợ chẩn đoán bệnh.
+- C. Đặt lịch khám tự động cho bệnh nhân.
+- D. Theo dõi nhịp tim qua đồng hồ thông minh.
+18. 4.5. Trong ca phẫu thuật nội soi, bác sĩ sử dụng robot phẫu thuật Da Vinci để hỗ trợ. Nhờ robot này, các thao tác phẫu thuật được thực hiện chính xác hơn, vết mổ nhỏ hơn và bệnh nhân hồi phục nhanh hơn. Ưu điểm chính của robot Da Vinci trong y tế là gì?
+- A. Có thể thay bác sĩ đưa ra quyết định.
+- B. Giảm độ chính xác khi thao tác phẫu thuật.
+- C. Tự động điều trị không cần giám sát.
+- D. Hỗ trợ thao tác phẫu thuật chính xác, giảm biến chứng.
+3. 4.6. Bác sĩ sử dụng một công cụ AI để phân tích ảnh chụp X-quang phổi của bệnh nhân nhằm phát hiện các dấu hiệu bất thường như tổn thương phổi, viêm hoặc nghi ngờ mắc lao. Hệ thống AI trả kết quả chỉ trong vài giây, giúp bác sĩ tiết kiệm nhiều thời gian. Công cụ AI trong tình huống trên thuộc nhóm chức năng nào?
+- A. Phân tích cảm xúc người bệnh để hỗ trợ tâm lí.
+- B. Hướng dẫn bệnh nhân sử dụng thuốc đúng cách.
+- C. Hỗ trợ chẩn đoán bệnh qua hình ảnh y học.
+- D. Tự động lưu trữ hồ sơ bệnh án điện tử.
+8. 4.7. Một bệnh viện triển khai hệ thống AI có khả năng phân tích dữ liệu từ hàng triệu bệnh án, kết hợp với thông tin gene, lối sống và tiền sử bệnh của từng bệnh nhân. Từ đó, hệ thống gợi ý các phác đồ điều trị ung thư phù hợp với từng người, giúp bác sĩ đưa ra quyết định cá nhân hoá cho mỗi ca bệnh. Hệ thống AI trong tình huống trên thể hiện đặc điểm nào nổi bật nhất của ứng dụng AI trong y tế hiện đại?
+- A. Tự động chẩn đoán và kê đơn thay bác sĩ.
+- B. Thực hiện phẫu thuật cùng robot với độ chính xác cao.
+- C. Phân tích dữ liệu lớn để đưa ra điều trị cá nhân hoá.
+- D. Đào tạo sinh viên y khoa bằng mô phỏng 3D.
+13. 4.8. Trong một bệnh viện, y tá nhập thông tin triệu chứng bệnh nhân vào phần mềm AI nhưng vô tình ghi sai, dẫn đến phần mềm đưa ra kết luận không chính xác và bác sĩ phải kiểm tra lại kĩ lưỡng. Điều gì có thể xảy ra nếu nhập dữ liệu sai vào hệ thống AI trong y tế?
+- A. AI tự sửa lỗi và cho kết quả đúng.
+- B. Không ảnh hưởng đến kết quả chẩn đoán.
+- C. Kết quả phân tích có thể sai, ảnh hưởng điều trị.
+- D. AI sẽ báo lỗi và tắt máy.
+18. 4.9. Một bác sĩ sử dụng phần mềm AI để đọc ảnh chụp cộng hưởng từ (MRI) của bệnh nhân nghi có u não. Phần mềm xác định đúng vị trí khối u và bác sĩ đã xác nhận kết quả. AI có thể hỗ trợ bác sĩ chẩn đoán chính xác hơn nhờ phân tích hình ảnh y học.
+19. Mỗi phát biểu sau đây về tình huống trên là đúng hay sai?
+| Phát biểu                                                                      | Đúng   | Sai   |
+|--------------------------------------------------------------------------------|--------|-------|
+| a) AI trong tình huống trên hoàn toàn thay thế vai trò của bác sĩ.             |        |       |
+| b) Bác sĩ vẫn cần kiểm tra và xác nhận kết quả do AI đưa ra.                   |        |       |
+| c) AI có thể giúp nâng cao độ chính xác trong chẩn đoán hình ảnh y học.        |        |       |
+| d) Kết quả phân tích của AI luôn chính xác tuyệt đối và không cần xem xét lại. |        |       |
+4.10. Hãy ghép mỗi ứng dụng AI ở cột A với một chức năng tương ứng ở cột B.
+| A                          | B                                                   |
+|----------------------------|-----------------------------------------------------|
+| a) Buoy Health             | 1. Gợi ý phác đồ điều trị ung thư từ hồ sơ bệnh án. |
+| b) Deepmind Health         | 2. Phát hiện bệnh võng mạc, dự đoán suy thận.       |
+| c) Da Vinci Robot          | 3. Hỗ trợ phẫu thuật chính xác, ít xâm lấn.         |
+| d) IBM Watson for Oncology | 4. Trả lời triệu chứng bệnh và gợi ý xử lí.         |
+
+## Heading: Thực hành
+
+Nhiệm vụ 4.1. AI phân tích X-quang phổi của bệnh nhân
+- Tình huống:
+Tại một bệnh viện, hệ thống AI được sử dụng để phân tích hình ảnh X-quang phổi của bệnh nhân nghi mắc lao. Sau khi quét ảnh, AI đánh dấu vùng nghi ngờ và đưa ra cảnh báo 'nguy cơ cao' cho một bệnh nhân. Nhờ phát hiện sớm, bác sĩ yêu cầu làm thêm xét nghiệm chuyên sâu và xác định được bệnh nhân mắc bệnh lao giai đoạn đầu. Sau đó, bệnh nhân được điều trị kịp thời và hồi phục nhanh.
+- Yêu cầu:
+Liên hệ đến vai trò, lợi ích và hạn chế của AI trong lĩnh vực y tế và chăm sóc sức khoẻ.
+Hướng dẫn:
+Bước 1. Đọc tình huống và xác định AI đã hỗ trợ bác sĩ như nào
+- Đọc kĩ tình huống được giao.
+- Trả lời các câu hỏi:
++ AI đang được sử dụng để làm gì?
++ Kết quả mà AI đưa ra có vai trò gì trong việc hỗ trợ bác sĩ chữa bệnh? Ai là người đưa ra quyết định cuối cùng?
+- Tóm tắt lại tình huống trong 2 đến 3 câu.
+Bước 2. Vai trò của AI trong y tế
+- Đọc kĩ tình huống được giao.
+- Trả lời các câu hỏi:
++ AI đã làm gì thay con người trong tình huống này?
++ Việc đó giúp ích như thế nào cho bác sĩ và bệnh nhân?
+Tham khảo:
++ AI có đang thay bác sĩ đọc và phân tích hình ảnh không? Việc đánh dấu vùng nghi ngờ giúp ích gì cho bác sĩ?
++ Nếu không có AI thì bác sĩ có thể gặp khó khăn gì khi phải phân tích nhiều hình ảnh?
++ AI có giúp bác sĩ phát hiện bệnh sớm hơn không? Vì sao?
++ Việc AI đưa ra cảnh báo 'nguy cơ cao' có ích gì cho bệnh nhân?
++ Bệnh nhân có được xét nghiệm sớm hơn không? Nếu không phát hiện sớm thì điều gì có thể xảy ra?
+- Viết lại vai trò của AI mà em rút ra từ tình huống này trong 1 đến 2 câu.
+Ví dụ: Hỗ trợ bác sĩ phân tích hình ảnh X-quang để phát hiện bệnh sớm và giảm nguy cơ chẩn đoán sai.
+Bước 3. Thiết kế poster trình bày vai trò của AI
+Kết quả là một poster khổ A3 hoặc từ 3 đến 5 slide trình chiếu.
+Nội dung cần có:
+- Vai trò chính của AI trong y tế: viết thành tiêu đề lớn, rõ ràng. Ví dụ: 'AI chẩn đoán bệnh', 'AI tư vấn cho bệnh nhân', 'AI hỗ trợ theo dõi sức khoẻ'.
+Viết 2 đến 3 câu ngắn gọn mô tả cách AI được sử dụng theo các câu hỏi gợi ý:
++ AI hoạt động như thế nào?
++ Thu thập dữ liệu gì?
++ Dựa vào đâu để đưa ra cảnh báo, hỗ trợ?
+Ví dụ: AI sử dụng dữ liệu từ ảnh chụp X-quang để đưa ra các chẩn đoán về bệnh mà bệnh nhân có thể mắc phải.
+- Mô tả cách AI được ứng dụng.
+-  Ít  nhất  có  một  hình  ảnh  minh  hoạ.  Hình  minh  hoạ  có  thể  vẽ  tay  hoặc  tìm hình trên Internet và chèn vào slide (ảnh robot, AI chẩn đoán dựa trên ảnh chụp X-quang,...). Hình ảnh nên liên quan đến nội dung đã mô tả.
+- Một tình huống thực tế (nếu có): viết 2 đến 3 câu về nơi AI đã được áp dụng.
+Ví dụ: Tại bệnh viện, một số robot tư vấn, hướng dẫn bệnh nhân di chuyển, tư vấn khám bệnh đã được sử dụng.
+Bước 4. Phân tích lợi ích và hạn chế
+Em  hãy  tìm  hiểu  các  lợi  ích  và  hạn  chế  của  AI  trong  y  tế  và  chăm  sóc sức khoẻ theo bảng mẫu sau.
+Bảng 4.1. Lợi ích và hạn chế của AI trong y tế
+| Lợi ích của AI trong y tế                                                                                                                              | Hạn chế khi dùng AI trong y tế                                                                                                                    |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| - AI có thể phân tích nhiều dữ liệu một lúc không? Ví dụ: AI có thể nhận dạng và phân tích nhiều dữ liệu tại một thời điểm để đưa ra kết quả tốt nhất. | - Điều gì xảy ra nếu nhập nhầm triệu chứng vào AI? Ví dụ: Nếu nhập nhầm triệu chứng vào AI sẽ khiến AI có những chẩn đoán sai lầm, rất nguy hiểm. |
+| - Có phải nhờ AI mà bác sĩ đỡ áp lực và tiết kiệm thời gian không?                                                                                     | - Bác sĩ quá lệ thuộc vào AI thì có thể dẫn đến chuyện gì?                                                                                        |
+| - Người dân ở vùng xa có thể dùng ứng dụng 'bác sĩ ảo' để chẩn đoán được không?                                                                        | - Nếu AI được huấn luyện bằng dữ liệu không đầy đủ thì kết quả ra sao? - AI có hiểu được cảm xúc hoặc tình huống đặc biệt như bác sĩ không?       |
+| - Có thể phân tích dữ liệu để đưa ra chẩn đoán cá nhân hoá một cách nhanh chóng hay không?                                                             | - Thông tin sức khoẻ có thể bị rò rỉ nếu AI không được bảo mật đúng không?                                                                        |
+Bước 5. Chia sẻ và thảo luận
+- Trình bày ý kiến trước tập thể.
+- Trả lời các câu hỏi thảo luận theo các gợi ý sau:
++ Em có lo lắng gì khi AI được sử dụng trong khám chữa bệnh?
+Ví dụ: sợ sai sót, rò rỉ thông tin,...
++ Theo em, điều gì bác sĩ làm tốt hơn AI?
+Ví dụ: Cảm thông với người bệnh, xử lí linh hoạt,...
+Nhiệm vụ 4.2. Các ứng dụng AI trong y tế
+- Tình huống:
+Trong bệnh viện hiện đại, AI được ứng dụng để chẩn đoán hình ảnh, đề xuất điều trị, hướng dẫn phẫu thuật và thậm chí tư vấn sức khoẻ từ xa qua chatbot. Ví dụ, AI có thể phân tích hình ảnh X-quang để phát hiện bệnh phổi (như Qure.ai), gợi ý phác đồ điều trị ung thư (như IBM Watson),  hỗ trợ bác sĩ phẫu thuật chính xác hơn bằng robot (như Robot Da Vinci), hoặc tư vấn sức khoẻ từ xa qua chatbot (như Buoy Health). Mỗi ứng dụng phục vụ một mục đích riêng, giúp bác sĩ làm việc hiệu quả hơn và chăm sóc người bệnh tốt hơn.
+- Yêu cầu: Em hãy thực hiện nhiệm vụ phân loại các ứng dụng AI này cho đúng nhóm chức năng.
+Hướng dẫn:
+Bước 1. Đọc tình huống và tìm hiểu các ứng dụng AI trong y tế
+- Đọc kĩ tình huống được giao.
+- Trả lời các câu hỏi:
++ Em đã nghe đến ứng dụng AI nào trong y tế chưa? Ứng dụng đó làm được việc gì?
++ Ứng dụng nào có thể 'hỏi triệu chứng và chẩn đoán sơ bộ'?
++ Có robot nào dùng trong phẫu thuật không? Robot đó tên là gì?
++ Em có từng thấy AI phân tích hình ảnh y học (x-quang, CT, MRI) trên ti vi, video không?
+- Viết tóm tắt lại tình huống trong 2 đến 3 câu ngắn gọn.
+Bước 2. Tìm hiểu các nhóm chức năng chính
+Em hãy tìm hiểu vai trò chính của một số nhóm chức năng chính của AI trong y tế theo bảng mẫu sau.
+Bảng 4.2. Một số chức năng chính của AI trong y tế
+| Nhóm chức năng             | Vai trò chính                                                                                           |
+|----------------------------|---------------------------------------------------------------------------------------------------------|
+| Chẩn đoán bệnh             | AI có giúp bác sĩ phát hiện bệnh từ ảnh chụp, triệu chứng hoặc dữ liệu xét nghiệm không?                |
+| Tư vấn sức khoẻ từ xa      | AI có thể đóng vai trò như 'bác sĩ ảo' để hỏi - đáp với bệnh nhân và gợi ý bước chăm sóc ban đầu không? |
+| Đề xuất phương án điều trị | AI có đọc hồ sơ bệnh án và gợi ý cách chữa bệnh phù hợp với từng trường hợp không?                      |
+| Robot hỗ trợ phẫu thuật    | AI có được dùng để điều khiển robot phẫu thuật, giúp bác sĩ thao tác chính xác và an toàn hơn không?    |
+Bước 3. Các ứng dụng AI trong y tế theo các chức năng chính
+Em hãy đọc thông tin mô tả chức năng chính của từng ứng dụng AI cụ thể trong y tế và đối chiếu với thông tin nhóm chức năng ở Bước 2, hãy cho biết ứng dụng đó thuộc nhóm chức năng tương ứng nào.
+Bảng 4.3. Các ứng dụng AI và chức năng
+| Tên ứng dụng AI         | Cách thức hoạt động                                   | Nhóm chức năng                                                                                |
+|-------------------------|-------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Ada Health              | Gợi ý bệnh dựa vào triệu chứng mà người dùng nhập     | AI có đang giúp người dùng tự nhập triệu chứng và được tư vấn ban đầu không?                  |
+| IBM Watson for Oncology | Đề xuất phác đồ điều trị ung thư                      | AI có phân tích bệnh án và đưa ra phương pháp điều trị không?                                 |
+| Qure.ai                 | Phát hiện Covid-19 và lao phổi qua ảnh X-quang        | AI có sử dụng ảnh y học để hỗ trợ bác sĩ chẩn đoán bệnh không?                                |
+| Buoy Health             | Chatbot hỏi - đáp sức khoẻ                            | AI có đang đóng vai trò như bác sĩ ảo, tư vấn sức khoẻ từ xa không?                           |
+| Robot Da Vinci          | Hỗ trợ bác sĩ trong phẫu thuật nội soi                | AI có điều khiển robot giúp bác sĩ thao tác chính xác trong phòng mổ không?                   |
+| Deepmind Health         | Dự đoán suy thận cấp tính trước khi có triệu chứng rõ | AI có phát hiện sớm nguy cơ mắc bệnh dựa trên dữ liệu sức khoẻ chưa biểu hiện ra ngoài không? |
+Ví dụ:
+- Ada Health: Nhập triệu chứng để gợi ý bệnh nên thuộc nhóm chẩn đoán bệnh.
+- Robot Da Vinci: Hỗ trợ thao tác mổ nội soi chính xác nên thuộc nhóm Robot hỗ trợ phẫu thuật.
+Lưu ý: Một số ứng dụng có thể nằm ở hai nhóm, em hãy chọn nhóm phù hợp nhất với chức năng chính.
+Bước 4. Chia sẻ và thảo luận
+- Trình bày ý kiến trước tập thể.
+- Trả lời các câu hỏi thảo luận theo các câu hỏi gợi ý sau:
++ Theo em, người ở vùng sâu vùng xa nên dùng ứng dụng AI nào? Vì sao?
++ Nếu em được thiết kế một ứng dụng AI y tế, em muốn nó có chức năng gì?

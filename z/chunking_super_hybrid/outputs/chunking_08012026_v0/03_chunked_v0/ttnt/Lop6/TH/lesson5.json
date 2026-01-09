@@ -1,0 +1,180 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "391b67caeb93fbf5ff909f3ab6e65bd7d5152e50",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 372,
+      "length_token": 193,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Mục tiêu:\nBÀI 5. NHẬN DẠNG TƯ THẾ VÀ CHUYỂN ĐỘNG\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được yếu tố ảnh hưởng như ánh sáng, khoảng cách, trang phục.\n- Tạo được mô hình nhận dạng tư thế và chuyển động cơ bản trên phần mềm học máy.\n- Cải thiện được mô hình bằng cách thêm dữ liệu đa dạng."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "66bca168977b972d7ecce5cca2927da27a7e41fa",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 625,
+      "length_token": 332,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Để AI nhận dạng đúng tư thế và chuyển động cần đảm bảo: ánh sáng rõ; khoảng cách phù hợp; trang phục đơn giản khi thu thập dữ liệu.\n- Ba bước dạy máy tính nhận dạng tư thế và chuyển động:\n- Bước 1. Nhập hình ảnh mẫu;\n- Bước 2. Huấn luyện máy tính phân loại các đối tượng qua hình ảnh;\n- Bước 3. Thử nghiệm kiến thức máy tính đã học được.\n- 5.1. Yếu tố nào sau đây quan trọng nhất để AI nhận dạng chính xác tư thế?\n- A. Ánh sáng đầy đủ.\n- B. Số lượng màu của trang phục.\n- C. Màu nền sặc sỡ.\n- D. Tốc độ kết nối Internet."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cafb16059b73cade7023b5386d613704cea32721",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 955,
+      "length_token": 482,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Câu hỏi và bài tập:\n- 5.2. Nếu hình ảnh tư thế bị mờ do thiếu ánh sáng, kết quả thử nghiệm mô hình thường là:\n- A. Nhận dạng chính xác hơn.\n- B. Nhận dạng sai hoặc không nhận dạng được.\n- C. Mô hình tự động điều chỉnh.\n- D. Không ảnh hưởng.\n- 5.3. Khi người mẫu đứng quá gần hoặc quá xa camera, AI dễ gặp vấn đề gì?\n- A. Nhận dạng sai tư thế.\n- B. Tăng tốc độ xử lí.\n- C. Tự động phóng to ảnh.\n- D. Hiển thị cảnh báo 'thành công'.\n- 5.4. Bạn Minh thấy AI nhầm tư thế 'giơ tay' khi mặc trang phục hoạ tiết phức tạp. Để khắc phục, em nên:\n- A. Thêm ảnh mẫu với trang phục đơn giản.\n- B. Giảm độ nhạy của camera.\n- C. Đổi tên lớp tư thế.\n- D. Tắt camera.\n- 5.5. Để tạo lớp mới Ngồi tập trung trong Teachable Machine, em chọn:\n- A. Add a class .\n- B. Train Model .\n- C. Preview .\n- D. Export Model .\n- 5.6. Sau khi đã thu thập đủ ảnh mẫu cho các lớp, em chọn nút nào để bắt đầu huấn luyện?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cc5fc65b47a531bcb31a858d63c9885858414efa",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1023,
+      "length_token": 506,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n- 5.6. Sau khi đã thu thập đủ ảnh mẫu cho các lớp, em chọn nút nào để bắt đầu huấn luyện?\n- A. Preview .\n- B. Train Model\n- .\n- C. Add a class .\n- D. Clear Data .\n- 5.7. Muốn thử xem AI phân loại tư thế đúng hay không, em sử dụng tính năng:\n- A. Export Model .\n- B. Preview .\n- C. Add a class .\n- D. Clear Data .\n5.8. Em hãy ghép mỗi thao tác với bước tương ứng trong quy trình học máy:\nThao tác\n- a) Chụp và tải 50 ảnh mẫu tư thế giơ tay trái.\n- b) Nháy nút Train Model .\n- c) Vào mục Preview và thử giơ tay.\n- d) Nháy nút Export Model để lấy link mô hình.\nBước học máy\n1. Thu thập dữ liệu.\n2. Xuất mô hình.\n3. Thử nghiệm mô hình.\n4. Huấn luyện mô hình.\n5.9. Em hãy ghép mỗi yếu tố với tác dụng tương ứng khi quay video nhận dạng tư thế:\nYếu tố\n- a) Ánh sáng đầy đủ.\n- b) Khoảng cách phù hợp.\n- c) Trang phục đơn giản.\n- d) Trang phục họa tiết rối.\nTác dụng\n1. Tránh lẫn nền với người mẫu.\n2. AI thu đủ toàn bộ hình dáng cơ thể.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7bdfd15c4732748ae566dd1644839d8f5f23721d",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 703,
+      "length_token": 366,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "cc127ad36e629bbf6419ca48a8dd266e969c6689",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Câu hỏi và bài tập:\n...\n2. AI thu đủ toàn bộ hình dáng cơ thể.\n3. Giúp AI dễ dàng nhận biết vị trí tay, chân và các bộ phận cơ thể.\n4. Gây nhầm lẫn khi phân tích hình dáng.\nChọn từ/ cụm từ thích hợp thay vào chỗ trống trong các câu 5.10 và 5.11.\n- 5.10. Bước \\_\\_\\_\\_\\_\\_\\_\\_ giúp máy học cách phân biệt các tư thế dựa trên ảnh mẫu.\n- 5.11. Khi muốn đánh giá ngay khả năng phân loại tư thế của mô hình, em sử dụng chức năng \\_\\_\\_\\_\\_\\_\\_\\_.\n- 5.12. Em hãy liệt kê ba yếu tố quan trọng cần lưu ý khi thu thập ảnh mẫu cho mô hình nhận dạng tư thế (ánh sáng, khoảng cách, trang phục) và giải thích ngắn vì sao mỗi yếu tố đó lại quan trọng."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a321ced17698ecb129744c1ee96178cda272ed4f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1183,
+      "length_token": 554,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Thực hành:\nNhiệm vụ. Lớp học của em đang thử nghiệm một hệ thống hỗ trợ giáo viên quan sát học sinh bằng camera để nhận biết khi nào học sinh đang ngồi học tập trung và khi nào các bạn giơ tay xin phát biểu. Tuy nhiên, hệ thống gặp khó khăn khi ánh sáng trong lớp bị yếu, ví dụ như vào cuối buổi chiều hoặc khi có sự cố mất điện.\nXây dựng mô hình nhận dạng hành động Ngồi tập trung và Giơ tay phát biểu trong điều kiện thiếu sáng .\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.)\nBước 1. Truy cập phần mềm học máy Teachable Machine tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Pose Project để hiển thị các bước dạy máy nhận dạng (hình 5.1).\nHình 5.1. Ba bước dạy máy tính nhận dạng tư thế trên Teachable Machine\nBước 2. Đặt tên cho lớp dữ liệu Class 1 thành Ngồi tập trung (thiếu sáng) và Class 2 thành Giơ tay phát biểu (thiếu sáng) (hình 5.2).\nHình 5.2. Tạo các lớp nhận dạng tư thế\nTrong bài học này, chúng ta sẽ thực hành với việc nhập hình ảnh đã chụp sẵn từ ở nhà, do trên lớp học có thể không có sẵn các điều kiện thiếu sáng phù hợp (hình 5.3).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c3186853e5d90b13ddb9f7f08f59ba8bc9a2e9cc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1503,
+      "length_token": 761,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Thực hành:\n...\nHình 5.2. Tạo các lớp nhận dạng tư thế\nTrong bài học này, chúng ta sẽ thực hành với việc nhập hình ảnh đã chụp sẵn từ ở nhà, do trên lớp học có thể không có sẵn các điều kiện thiếu sáng phù hợp (hình 5.3).\na) Ngồi tập trung trong điều kiện thiếu sáng\nb) Giơ tay phát biểu trong điều kiện thiếu sáng\nHình 5.3. Ảnh chuẩn bị sẵn cho các lớp dữ liệu\nBước 3. Nháy nút Upload để tải lên ảnh đã chụp sẵn ở nhà với tư thế ngồi tập trung trong điều kiện thiếu sáng. Cần chuẩn bị từ 15 - 20 ảnh chụp ở nhà (hình 5.4).\nHình 5.4. Tải hình ảnh lên\nBước 4. Sau khi tải lên số lượng ảnh vừa đủ (15-20 mẫu ảnh), ta có lớp (class) đầu tiên Ngồi tập trung (thiếu sáng) (hình 5.5).\nHình 5.5. Lớp đầu tiên Ngồi tập trung (thiếu sáng)\nBước 5. Tương tự với lớp Giơ tay phát biểu (thiếu sáng) (hình 5.6).\nHình 5.6. Tạo lớp thứ hai Giơ tay phát biểu (thiếu sáng)\nBước 6. Nháy chuột vào nút Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh của chúng (hình 5.7).\nHình 5.7. Máy tính học để phân loại đối tượng\nBước 7. Sau khi máy học xong, em thực hiện các tư thế trong các điều kiện ánh sáng bình thường để kiểm tra khả năng phân loại tư thế của máy, bằng cách bật Input từ OFF thành ON (hình 5.8).\nNgoài việc tạo mô hình nhận dạng tư thế và chuyển động trong điều kiện thiếu sáng, em có thể thực hành tại nhà với các điều kiện khác như:\nHình 5.8. Bật thiết bị nhập để kiểm thử khả năng nhận dạng tư thế của máy tính\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "683804887cfc04f3f2caf892609aba0650fd424d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 431,
+      "length_token": 211,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9ac6cfc337658b97d1051df1e9b45d3f05f9928e",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 5\"]\n### Thực hành:\n...\nNgoài việc tạo mô hình nhận dạng tư thế và chuyển động trong điều kiện thiếu sáng, em có thể thực hành tại nhà với các điều kiện khác như:\nHình 5.8. Bật thiết bị nhập để kiểm thử khả năng nhận dạng tư thế của máy tính\n- 1) Trang phục phức tạp (trang phục nhiều màu sắc sặc sỡ).\n- 2) Khoảng cách không phù hợp (người ở rất gần hoặc rất xa góc camera)."
+  }
+]

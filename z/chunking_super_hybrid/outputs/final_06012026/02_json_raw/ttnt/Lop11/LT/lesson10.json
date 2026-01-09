@@ -1,0 +1,130 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2fd48a2c3eace111e23edf8487e0373f9f863e1e",
+      "heading": "Mục tiêu",
+      "length": 266,
+      "length_token": 119,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Sau bài học này, em sẽ:\n- Sử dụng được LLM để giải thích các đoạn mã (code) đơn giản (chẳng hạn Python).\n- Viết được prompt để yêu cầu LLM sinh mã cho một bài toán cụ thể.\n- Sử dụng được LLM để tìm và sửa lỗi trong các đoạn mã có lỗi cú pháp hoặc lỗi logic đơn giản."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c04a0b78abee47ce067dd95c84c4422107f258d7",
+      "heading": "Khởi động",
+      "length": 553,
+      "length_token": 249,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Minh yêu cầu Chatgpt: \"viết chương trình Python nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình bậc hai: ax 2 + bx + c = 0, xét đầy đủ các trường hợp, giải thích rõ từng câu lệnh.\"\nKhi chạy thử, chương trình gặp lỗi, Minh lại yêu cầu Chatgpt tìm và sửa lỗi trong chương trình. Kết quả là Minh đã sao chép thiếu dấu ':' cho một câu lệnh điều kiện. Chatgpt đã phát hiện và sửa được lỗi này.\nEm hãy cho biết:\n1. Để viết chương trình giải phương trình bậc hai một ẩn Minh đã làm gì?\n2. Khi chương trình gặp lỗi, Minh đã xử lí như thế nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "77e2fb8196e057865d53e404b43d209237ee9835",
+      "heading": "Khám phá",
+      "length": 1879,
+      "length_token": 869,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "1. Yêu cầu mô hình ngôn ngữ lớn lập trình\nĐể viết chương trình giải phương trình bậc hai, Minh đã nhập yêu cầu cụ thể cho Chatgpt, nêu rõ ngôn ngữ lập trình và nội dung cần làm. Qua đó, ta thấy khi viết prompt rõ ràng, đầy đủ và có mục tiêu cụ thể, LLM có thể tự động sinh mã theo yêu cầu. Chẳng hạn, prompt như sau:\n\"viết chương trình Python xác định một số có phải là số nguyên tố hay không và in kết quả ra màn hình.\"\nHiện nay, có nhiều LLM hỗ trợ lập trình như Chatgpt, Gemini hay Github Copilot,... (hình 10.1). Khi sử dụng LLM trong lập trình, em cần xác định rõ ngôn ngữ lập trình, bài toán cần thực hiện với các bước cụ thể. Viết prompt chi tiết giúp LLM hiểu đúng yêu cầu, tiết kiệm thời gian và nâng cao hiệu quả mã.\nHình 10.1. Một số mô hình ngôn ngữ lớn hỗ trợ lập trình\nTuy nhiên, mã do LLM sinh ra cũng có thể có lỗi hoặc chưa tối ưu. Vì vậy, em không chỉ sao chép mà cần hiểu được mã. Qua đó, em có thể chạy thử, kiểm lỗi và cải tiến nếu cần thiết.\nMô hình ngôn ngữ lớn có thể sinh mã (code) cho một bài toán cụ thể. Viết prompt yêu cầu LLM sinh mã cần nêu rõ ngôn ngữ lập trình và bài toán cần thực hiện.\n2. Sử dụng mô hình ngôn ngữ lớn để giải thích chương trình\nNgoài yêu cầu lập trình, Minh còn yêu cầu Chatgpt giải thích rõ từng câu lệnh. Việc này giúp Minh có thể hiểu đoạn mã được sinh ra dễ dàng hơn.\nCác mô hình ngôn ngữ lớn có thể phân tích và giải thích các đoạn mã do chính nó tạo ra hoặc do người dùng cung cấp. Việc sử dụng LLM giải thích mã giúp em hiểu rõ cách hoạt động và học lập trình hiệu quả hơn, chẳng hạn sử dụng prompt \"giải thích từng dòng lệnh của chương trình ...\" để có thể giải thích các dòng lệnh tương tự như Hình 10.2.\nHình 10.2. Sử dụng LLM để giải thích chương trình\nTuy nhiên, LLM chỉ là một công cụ hỗ trợ, không thể thay thế tài liệu học. Em cần kết hợp thêm với các nguồn tài liệu chính thống như W3schools, MDN, Python Docs,…"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ca122e0ba2851eaf7525d1d90dfad3d8a04d7e1b",
+      "heading": "Ghi nhớ",
+      "length": 771,
+      "length_token": 371,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Mô hình ngôn ngữ lớn có thể phân tích và giải thích các câu lệnh trong chương trình. Nhờ đó, giúp ta hiểu rõ cách hoạt động và học lập trình dễ hơn.\n3. Sử dụng mô hình ngôn ngữ lớn tìm và sửa lỗi chương trình\nTrong tình huống Khởi động, khi chương trình gặp lỗi, Minh tiếp tục sử dụng Chatgpt để tìm và sửa lỗi. Sử dụng LLM để tìm và sửa các lỗi cú pháp hoặc lỗi logic đơn giản giúp việc kiểm thử và gỡ lỗi chương trình được thực hiện tự động, nhanh chóng và dễ dàng.\nTrong quá trình sửa lỗi bằng LLM, em cũng có thể học cách sửa lỗi và cải tiến chương trình bằng cách yêu cầu LLM giải thích chi tiết lỗi và cách sửa hay đề xuất phương án cải tiến.\nVí dụ như Tại sao chương trình bị lỗi? hay Có cách nào viết mã tốt hơn không?.\nHình 10.3. Kiểm thử và gỡ lỗi khi lập trình"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "c7b0fbce484841164174ead43cbbea94763144ef",
+      "heading": "Ghi nhớ",
+      "length": 1246,
+      "length_token": 528,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Mô hình ngôn ngữ lớn có thể tự động phát hiện và sửa các lỗi đơn giản trong chương trình, giúp giảm thời gian, công sức kiểm thử và gỡ lỗi.\nMột số nguyên tắc khi sử dụng AI tạo sinh trong học lập trình được tổng hợp trong bảng sau:\nBảng 10.1. Nguyên tắc sử dụng AI tạo sinh trong học lập trình\n| Nguyên tắc | Vấn đề | Hành động |\n|-------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------------|\n| Hiểu, không sao chép | Người học cần hiểu từng dòng lệnh, không chỉ sao chép mã của AI. | Yêu cầu LLM giải thích từng dòng lệnh. |\n| Kiểm tra kĩ kết quả | Mã tạo bởi LLM có thể sai hoặc chưa tối ưu. | Chạy thử, kiểm lỗi, thêm điều kiện kiểm tra. |\n| Đặt câu hỏi cụ thể | Câu hỏi càng rõ ràng, mã trả về càng đúng ý. | Nêu rõ yêu cầu: ngôn ngữ, đầu vào, đầu ra, giới hạn,… |\n| Kết hợp tài liệu chính thống | LLM chỉ là công cụ, không thể thay thế tài liệu học. | Tra cứu thêm trên W3schools, MDN, Python Docs,... |\n| Học qua sửa lỗi và giải thích | LLM có thể hỗ trợ hiểu lỗi và hướng dẫn cách sửa. | Hỏi: 'tại sao chương trình bị lỗi?', 'có cách nào viết mã tốt hơn không?'. |\n4. Thực hành\n(hướng dẫn dưới đây sử dụng phần mềm Chatgpt.)"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "5cbc18931f94819045fd1fbb4356e1fba9a76824",
+      "heading": "Thực hành",
+      "length": 546,
+      "length_token": 237,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Viết prompt yêu cầu LLM sinh mã Python giải phương trình bậc hai một ẩn và giải thích chi tiết.\nHướng dẫn\nBước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.\nBước 2. Nhập prompt 'viết chương trình Python nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình bậc hai: ax 2 + bx + c = 0, xét đầy đủ các trường hợp, giải thích rõ từng câu lệnh.'.\nBước 3. Đọc, hiểu chương trình thu được. Chạy thử chương trình trong một phần mềm lập trình (visual Studio Code, Pycharm, Jupyter Notebook,…)."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "b7fe2587405a9743bbe727a299dcf1d2a7427b1d",
+      "heading": "Thực hành",
+      "length": 515,
+      "length_token": 225,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "Nhiệm vụ 2: Sử dụng LLM để tìm và sửa lỗi cú pháp trong chương trình.\nHướng dẫn\nBước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.\nBước 2. Xoá hai dấu ':' bất kì trong chương trình thu được ở Nhiệm vụ 1.\nBước 3. Nhập prompt 'tìm và sửa lỗi chương trình sau: &lt;đoạn chương trình ở Bước 2&gt;'.\nBước 4. Kiểm tra hai dấu ':' có được thêm lại vào chương trình hay không. Chạy thử chương trình thu được trong một phần mềm lập trình (visual Studio Code, Pycharm, Jupyter Notebook,…)."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0656026565ff6c2ac7aae175dac7558f3882e453",
+      "heading": "Luyện tập",
+      "length": 829,
+      "length_token": 396,
+      "source_file": "ttnt\\Lop11\\LT\\lesson10.txt"
+    },
+    "page_content": "1. Khi yêu cầu LLM lập trình, cần cung cấp những thông tin nào dưới đây?\n- A. Ngôn ngữ lập trình và bài toán cần thực hiện.\n- B. Lưu đồ thuật toán và bài toán cần thực hiện.\n- C. Tên các biến, các câu lệnh cần sử dụng và bài toán cần thực hiện.\n- D. Bài toán cần thực hiện.\n2. Lợi ích của việc sử dụng LLM để giải thích chương trình là:\n- A. Giảm dung lượng bộ nhớ chứa chương trình.\n- B. Học sinh hiểu sâu hơn về cấu trúc chương trình.\n- C. Làm chương trình chạy nhanh hơn.\n- D. Làm bài kiểm tra thay người dùng.\n3. Sử dụng LLM để sửa lỗi giúp tiết kiệm:\n- A. Dung lượng ổ cứng.\n- B. Thời gian và công sức kiểm thử.\n- C. Tiền điện.\n- D. Dung lượng mạng.\n1. Sử dụng LLM để viết chương trình giải hệ phương trình bậc nhất hai ẩn. Các hệ số được nhập từ người dùng.\n2. Sử dụng LLM giải thích chương trình thu được trong Vận dụng 1."
+  }
+]

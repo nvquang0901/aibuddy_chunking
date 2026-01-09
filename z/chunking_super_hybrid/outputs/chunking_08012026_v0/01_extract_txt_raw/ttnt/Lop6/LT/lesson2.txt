@@ -1,0 +1,104 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Hiểu và sử dụng được biến (variables) để lưu trữ.
+- Nhận biết được khái niệm thuật toán là một dãy các bước để giải quyết vấn đề.
+- Sử dụng được các cấu trúc điều khiển (tuần tự,  lặp,  rẽ  nhánh)  để xây dựng thuật toán đơn giản.
+
+## Heading: Khởi động
+
+Hình 2.1 mô tả trò chơi 'hứng hoa quả', trong đó người chơi dùng phím mũi tên sang trái, sang phải để điều khiển một chiếc bát di chuyển hứng những loại quả đang rơi từ trên xuống. Mỗi lần hứng được một quả, người chơi sẽ được cộng thêm một điểm.
+Hình 2.1. Trò chơi 'hứng hoa quả'
+Theo em, làm sao để máy tính có thể nhớ điểm và cộng thêm điểm mỗi khi bát hứng được quả?
+
+## Heading: Khám phá
+
+1. Biến trong chương trình
+Trong trò chơi "hứng hoa quả", để máy tính ghi nhớ số điểm đã có và cộng thêm điểm mỗi lần bát hứng được quả, chúng ta cần dùng đến biến.
+Ví dụ, ta tạo một biến có tên là điểm. Khi nhân vật Bowl (cái bát) bắt được một quả, biến điểm sẽ tự động tăng lên, giúp máy tính nhớ và tính chính xác số điểm của người chơi. Nhờ có biến, chương trình có thể ghi nhớ thông tin (như điểm số) trong suốt quá trình chơi.
+Biến giống như một chiếc hộp đặc biệt trong máy tính - nó có thể lưu thông tin và thay đổi giá trị khi cần. Do đó, biến có vai trò rất quan trọng trong phần mềm lập trình trực quan.
+
+## Heading: Ghi nhớ
+
+Biến được  dùng  để  lưu  trữ  các  giá  trị  có  thể thay đổi, giúp chương trình ghi nhớ và sử dụng những giá trị này khi cần thiết.
+2. Thuật toán
+Mỗi công việc chúng ta làm hằng ngày đều gồm nhiều bước nhỏ diễn ra theo một trật tự nhất định. Ví dụ, việc đơn giản như luộc trứng cũng được thực hiện theo các bước như minh hoạ ở Hình 2.2. Nếu làm sai hoặc đảo lộn thứ tự, kết quả sẽ không như mong muốn.
+Bước 1. Rửa sạch vỏ trứng
+Bước 2. Cho trứng vào nồi nước lạnh
+Bước 3. Đun sôi 8 phút
+Bước 4. Tắt bếp
+Hình 2.2. Các bước luộc trứng
+Cũng như vậy, trong máy tính, để giải quyết một vấn đề, ta cần mô tả rõ ràng từng bước phải làm và sắp xếp chúng theo trình tự hợp lí. Cách mô tả tuần tự các bước giải quyết vấn đề như vậy chính là thuật toán .
+Thuật toán được mô tả bằng cách sử dụng ba cấu trúc cơ bản: tuần tự, rẽ nhánh và lặp. Ví dụ, trong trò chơi 'hứng hoa quả', nhân vật Bowl liên tục kiểm tra phím mũi tên trái/phải để di chuyển và quá trình này lặp lại cho đến khi trò chơi kết thúc (hình 2.3).
+Bước 5. Vớt trứng ra
+Hình 2.3. Lệnh lặp điều khiển nhân vật Bowl
+Từ ví dụ trên có thể thấy, thuật toán chỉ ra cách giải quyết vấn đề bằng những bước rõ ràng và có trình tự. Tuy nhiên, để máy tính có thể thực hiện, các bước đó cần được viết bằng ngôn ngữ mà máy hiểu. Bản mô tả như vậy chính là chương trình máy tính , tức là sự thể hiện của thuật toán dưới dạng mà máy có thể chạy được.
+
+## Heading: Ghi nhớ
+
+- Thuật  toán là  một  dãy  chỉ  dẫn  rõ  ràng,  có trình tự giúp người hoặc máy tính giải quyết vấn đề hoặc nhiệm vụ.
+- Chương trình máy tính là  bản mô tả thuật toán bằng một ngôn ngữ để máy tính có thể hiểu và thực hiện được.
+3. Thực hành: Tạo chương trình trò chơi 'hứng hoa quả'
+(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.)
+Mô tả trò chơi 'hứng hoa quả': Nhân vật Bowl di chuyển sang trái hoặc sang phải để hứng các loại quả (sử dụng cấu trúc lặp và rẽ nhánh). Nhân vật Quả được lập trình để tạo ra các bản sao, các bản sao sẽ rơi từ trên xuống, nếu chạm cạnh dưới sân khấu hoặc chạm Bowl thì biến mất (sử dụng cấu trúc tuần tự, lặp và rẽ nhánh).
+
+## Heading: Thực hành
+
+Nhiệm vụ 1. Sử dụng cấu trúc lặp và rẽ nhánh để điều khiển nhân vật Bowl di chuyển sang trái hoặc sang phải.
+Hướng dẫn
+Bước 1 . Tạo nhân vật Bowl như Hình 2.4.
+100
+Chonmotnhanvat
+90
+Hình 2.4. Chọn nhân vật Bowl
+Bước 2 . Chọn phông nền sân khấu.
+Chọn phông nền Bluesky 2 (hình 2.5).
+Hình 2.5. Chọn phông nền Blue Sky 2
+Bước 3 . Lập trình cho nhân vật Bowl như Hình 2.6.
+-  Bowl được đặt ở cạnh dưới sân khấu.
+-  Bowl di chuyển được bằng cách nhấn các phím mũi tên sang trái (←) hoặc sang phải (→) .
+Hình 2.6. Đoạn chương trình của nhân vật Bowl
+
+## Heading: Thực hành
+
+Nhiệm vụ 2. Tạo nhân vật Quả và tạo các bản sao rơi từ trên xuống, nếu chạm cạnh sân khấu thì bản sao sẽ biến mất. B
+Hướng dẫn
+Bước 1 . Tạo nhân vật Quả và các trang phục khác nhau cho nhân vật (hình 2.7). - Dùng 1 sprite (táo) và thêm nhiều trang phục (costumes) cho các loại quả khác.
+Hình 2.7. Tạo nhân vật Quả và chọn thêm các trang phục cho nhân vật
+Bước 2 . Lập trình cho nhân vật Quả.
+Trong trò chơi 'hứng hoa quả', ta dùng lệnh tạo bản sao của bản thân tôi để tạo ra nhiều quả rơi xuống liên tiếp. Mỗi khi một bản sao được sinh ra, khối lệnh khi tôi bắt đầu là một bản sao sẽ điều khiển nó: xuất hiện ở vị trí ngẫu nhiên trên cao, rơi xuống phía dưới và biến mất khi chạm đất hoặc được hứng bởi nhân vật Bowl.
+- Liên tục tạo bản sao của nhân vật Quả sau mỗi giây (hình 2.8).
+Hình 2.8. Tạo bản sao của nhân vật Quả sau mỗi giây
+-  Mỗi bản sao quả được chọn trang phục ngẫu nhiên (táo, chuối, dưa hấu), xuất hiện ở vị trí trên cao, rơi xuống dần, rồi biến mất khi chạm đất (hình 2.9).
+Chú ý. Biến điểm được tạo ra, khởi đầu bằng giá trị 0 và tăng lên mỗi lần quả chạm vào bát (bát hứng được quả).
+Hình 2.9. Đoạn chương trình của bản sao của nhân vật Quả
+Chú ý. Các em không nên để giá trị x của nhân vật Quả nhỏ hơn -230 hoặc lớn hơn 230, hoặc để giá trị y của nhân vật Quả lớn hơn 170, vì như vậy quả có thể chạm vào cạnh và làm chương trình bị lỗi.
+
+## Heading: Luyện tập
+
+1. Phương án nào sau đây mô tả đúng biến trong phần mềm lập trình trực quan?
+- A. Lưu trữ nhiều giá trị khác nhau và không thể thay đổi trong quá trình chạy chương trình.
+- B. Lưu trữ giá trị và có thể thay đổi trong quá trình chạy chương trình.
+- C. Lưu trữ hình ảnh trong trò chơi.
+- D. Lưu trữ câu hỏi và câu trả lời trong trò chơi.
+- 2 . Phương án nào sau đây về mô tả đúng giá trị của một biến?
+- A. Một giá trị duy nhất.
+- B. Nhiều giá trị cùng một lúc.
+- C. Các câu lệnh chương trình.
+- D. Các khối lệnh trong phần mềm lập trình trực quan.
+- 3 . Phương án nào sau đây mô tả đúng thuật toán?
+- A. Một câu lệnh được thực hiện trong lập trình.
+- B. Một dãy các bước để giải quyết một vấn đề.
+- C. Một kiểu dữ liệu trong lập trình.
+- D. Một cách để kiểm tra lỗi trong chương trình.
+
+## Heading: Vận dụng
+
+Hãy viết chương trình giúp luyện tập phép trừ và phép nhân với các yêu cầu sau:
+- a) Tạo ngẫu nhiên các phép tính (phép trừ, phép nhân) với hai số bất kì trong khoảng phù hợp (ví dụ từ 1 đến 10).
+- b) Đối với phép trừ: cần kiểm tra xem số nào được tạo ra mà lớn hơn thì cho số đó làm số bị trừ, số còn lại làm số trừ.
+- c) Hiển thị phép tính cho người chơi và cho phép họ nhập câu trả lời.
+- d) Kiểm tra kết quả mà người chơi nhập vào:
+- Nếu đúng, hiển thị thông báo ' Chính xác !'.
+- Nếu sai, hiển thị thông báo ' Sai rồi, đáp án đúng là... ' và hiện kết quả đúng.
+- e) Gợi ý mở rộng: Em có thể cho người chơi chọn loại phép tính trước khi bắt đầu (chọn phép trừ hoặc phép nhân).

@@ -1,0 +1,308 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8ed7024eee98f6f3d88b4eb59efdf62b68ed2632",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 573,
+      "length_token": 295,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Mục tiêu:\n\n## Khởi động:\nMinh và An đang dùng một phần mềm nhận dạng cảm xúc qua giọng nói.\nMinh:\nChào bạn!\nPhần mềm:\nXin chào. Hôm nay bạn thấy thế nào?\nMinh:\nHôm nay mình khoẻ.\n(minh nói bằng giọng đều đều, không quá vui, cũng không buồn.)\nPhần mềm:\nCó vẻ bạn đang buồn. Mọi chuyện ổn chứ?\nThấy vậy, An tỏ ra ngạc nhiên. Minh giải thích: Có thể là do mình nói hơi nhỏ.\n1. Vì sao phần mềm lại cho rằng Minh đang buồn?\n2. Theo em, phần mềm có thể thực sự hiểu được cảm xúc của con người qua giọng nói không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a0db1ed7cc60b3c21243ba1a69766c1ee3ad6c56",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 412,
+      "length_token": 217,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Mục tiêu:\nBÀI 9. AI NGHE CẢM XÚC QUA GIỌNG NÓI\n\n\n\nSau bài học này, em sẽ:\n- Sử dụng được phần mềm học máy để huấn luyện mô hình phân loại giọng nói theo ngữ điệu cảm xúc cơ bản (ví dụ: vui vẻ, buồn bã, tức giận - dựa theo cách nói chứ không phải nội dung).\n- Nhận biết được sự khó khăn và tính chủ quan trong việc nhận dạng cảm xúc qua giọng nói."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7646a74c7e1c7ad70da1bd0253198b13647befcd",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 983,
+      "length_token": 497,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n1. Phân loại ngữ điệu cảm xúc\nPhần mềm có thể nhận dạng cảm xúc dựa vào ngữ điệu như cao độ, tốc độ và âm lượng của giọng nói. Trong hoạt động Khởi động, khi Minh nói bằng giọng đều đều và nhỏ, phần mềm đã phân tích ngữ điệu của Minh nên có thể hiểu nhầm đó là dấu hiệu của cảm xúc buồn.\nEm có thể thấy phần mềm đã dựa trên ngữ điệu và tông giọng của người dùng để có thể đưa ra phán đoán về cảm xúc của người dùng. Những phán đoán này dựa trên các dữ liệu mà phần mềm đã thu thập và được hướng dẫn trước đó.\nVí dụ, với câu hỏi 'bạn đang làm gì đấy?', nếu giọng nói nhẹ nhàng có thể là lời hỏi thăm nhưng nếu nói với giọng cao, dồn dập, có thể biểu thị sự bực tức.\nNgữ điệu là sự thay đổi trong cao độ, tốc độ, âm lượng, độ rung và độ ngắt quãng khi con người nói chuyện. Đây là yếu tố quan trọng giúp người nghe cảm nhận được cảm xúc và thái độ ẩn sau câu nói, kể cả khi không thay đổi nội dung từ ngữ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "dc2bb5265a207920ac0d89001248300ee5b4efa4",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1154,
+      "length_token": 601,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n...\nNgữ điệu là sự thay đổi trong cao độ, tốc độ, âm lượng, độ rung và độ ngắt quãng khi con người nói chuyện. Đây là yếu tố quan trọng giúp người nghe cảm nhận được cảm xúc và thái độ ẩn sau câu nói, kể cả khi không thay đổi nội dung từ ngữ.\na) Cao độ (pitch)\nCao độ là mức độ cao hay thấp của giọng nói. Giọng nói cao đột ngột là dấu hiệu cho cảm xúc mạnh như giận dữ hoặc thất vọng.\nVí dụ, với câu 'không ai quan tâm tới tôi!':\nnếu giọng cao vút ở chữ 'tôi' thì người nói có thể đang tức giận;\nnếu giọng nói thấp thì người nói đang buồn bã, thất vọng.\na) Đang tức giận\nb) Cường độ (intensity)\nCường độ là mức độ to hay nhỏ của giọng nói. Giọng to thường gắn với cảm xúc mạnh như tức giận, vui vẻ, nhiệt tình,…; giọng nhỏ cho thấy sự buồn bã, lo lắng hay thiếu tự tin… Cường độ giúp phần mềm phân biệt được mức độ cảm xúc của người nói.\nb) Đang buồn bã\nHình 9.1\nVí dụ, với câu 'tôi rất vui khi gặp bạn!':\nnếu nói to, rõ ràng thì người nói đang cảm thấy tự tin, hào hứng, vui vẻ;\nnếu nói nhỏ, lặng lẽ thì người nói có thể đang cảm thấy thiếu tự tin, hoặc không thật sự vui.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "3d3ab4eef2767bf235402492b915ffad6316cd83",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1032,
+      "length_token": 558,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n...\nHình 9.1 Ví dụ, với câu 'tôi rất vui khi gặp bạn!': nếu nói to, rõ ràng thì người nói đang cảm thấy tự tin, hào hứng, vui vẻ; nếu nói nhỏ, lặng lẽ thì người nói có thể đang cảm thấy thiếu tự tin, hoặc không thật sự vui.\nc) Tốc độ nói (speech rate)\nTốc độ nói là số lượng từ phát ra trong một phút. Tốc độ nói là yếu tố quan trọng để phần mềm hiểu trạng thái cảm xúc.\nVí dụ, với câu 'nhanh lên, nhanh lên, muộn rồi!':\nnếu nói nhanh thì người nói có thể đang lo lắng, hoảng sợ.\nVới câu '...ừm… tớ nghĩ… có thể…':\nnếu nói chậm thì người nói có thể đang buồn hoặc thiếu chắc chắn.\nd) Độ ngắt quãng (pauses)\nĐộ ngắt quãng là khoảng dừng giữa các từ hoặc câu khi nói. Phần mềm có thể phân tích độ ngắt quãng để phát hiện cảm xúc không ổn định.\nVí dụ, với câu \"mình… ừm… mình không chắc nữa…\":\nnếu ngắt lâu thì người nói đang bối rối, buồn hoặc đang suy nghĩ;\nVới câu 'tôi đã nói là đừng làm thế nữa!':\nnếu không ngắt thì người nói đang tức giận, hấp tấp.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "d937bd185e6304a7588006da258d6a6b0d6af3f7",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1139,
+      "length_token": 598,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n...\nừm… mình không chắc nữa…\":\nnếu ngắt lâu thì người nói đang bối rối, buồn hoặc đang suy nghĩ;\nVới câu 'tôi đã nói là đừng làm thế nữa!':\nnếu không ngắt thì người nói đang tức giận, hấp tấp.\ne) Độ rung (jitter/shimmer)\nĐộ rung là độ dao động trong cao độ và cường độ của giọng nói. Giọng nói rung nhẹ có thể giúp phần mềm nhận dạng cảm xúc như sợ hãi, căng thẳng.\nVí dụ, với câu '...mình không sao đâu...':\nnếu giọng run rẩy thì người nói có thể đang lo sợ hoặc căng thẳng;\nnếu giọng đều, chắc thì người nói có thể đang bình tĩnh.\nPhần mềm học máy không hiểu rõ cảm xúc như con người nhưng có thể phân tích đặc điểm âm thanh để suy đoán cảm xúc. Khi được huấn luyện với nhiều dữ liệu giọng nói mang cảm xúc khác nhau, mô hình sẽ học được các đặc điểm ngữ điệu điển hình của từng cảm xúc.\nVí dụ, em ghi âm câu 'tớ ổn mà!' ba lần như sau:\n- Lần 1: nếu em sử dụng giọng nói nhỏ, chậm, hơi nghẹn thì phần mềm có thể nhận dạng là em đang buồn.\n- Lần 2: nếu em sử dụng giọng nói to, nhanh, cao độ nhấn mạnh ở cuối thì phần mềm có thể nhận dạng là em đang giận dữ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "8e5d24ca994b803ac27a19fef02b6738946b9041",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1075,
+      "length_token": 564,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n...\n1: nếu em sử dụng giọng nói nhỏ, chậm, hơi nghẹn thì phần mềm có thể nhận dạng là em đang buồn. - Lần 2: nếu em sử dụng giọng nói to, nhanh, cao độ nhấn mạnh ở cuối thì phần mềm có thể nhận dạng là em đang giận dữ.\n- Lần 3: nếu em sử dụng giọng cao nhẹ, đều đều thì phần mềm có thể nhận dạng là em đang vui hoặc lạc quan.\nMặc dù cùng một nội dung, phần mềm có thể dựa vào ngữ điệu để phân loại.\nDo đó, khi huấn luyện mô hình học máy phân loại cảm xúc qua giọng nói, người dạy nên:\n- Đa dạng mẫu dữ liệu ghi âm với nhiều kiểu ngữ điệu khác nhau.\n- Dán nhãn cảm xúc chính xác cho mỗi đoạn ghi âm.\n- Cân bằng giữa các loại cảm xúc để tránh mô hình thiên lệch.\n- Mô hình càng có nhiều dữ liệu ngữ điệu rõ ràng và được gán nhãn đúng thì kết quả phân loại càng chính xác.\nViệc phân tích kĩ ngữ điệu giúp phần mềm học máy:\n- Không bị đánh lừa bởi từ ngữ, phân tích dựa trên ngữ điệu.\n- Tăng độ chính xác khi phân loại cảm xúc ngắn.\n- Phản hồi tự nhiên khi có thể phán đoán cảm xúc dựa vào ngữ điệu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "6d0874771818280651a52b03a3035355b8b716e4",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 462,
+      "length_token": 238,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "248dac18867f291c1180c5bbebaabbb15fd0fe8a",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Khám phá:\n...\n- Tăng độ chính xác khi phân loại cảm xúc ngắn. - Phản hồi tự nhiên khi có thể phán đoán cảm xúc dựa vào ngữ điệu.\n- Ngữ điệu là một tầng sâu của giao tiếp bằng lời, mang theo cảm xúc, thái độ và cả sự tinh tế trong từng câu nói.\n- Phần mềm học máy không hiểu cảm xúc qua nội dung, mà dựa vào đặc điểm âm thanh như cao thấp, nhanh chậm, nhẹ mạnh để phân loại cảm xúc của người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "37aa8c51bbb7b09be0182c3bb46070f67b6e2553",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 3563,
+      "length_token": 1846,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Ghi nhớ:\n2. Sự khó khăn và tính chủ quan trong nhận dạng cảm xúc qua giọng nói\nViệc nhận dạng cảm xúc qua giọng nói rất khó vì cùng một câu nói có thể mang ý nghĩa khác nhau tuỳ ngữ cảnh và người nói. Phần mềm chỉ dựa vào đặc điểm âm thanh như độ cao, âm lượng hay tốc độ nên dễ hiểu nhầm nếu người nói giọng nhỏ tự nhiên. Cảm xúc của con người là điều chủ quan và phức tạp, nên phần mềm khó có thể hiểu chính xác như con người.\nViệc nhận dạng cảm xúc qua giọng nói phụ thuộc vào ba nhóm yếu tố chính: các đặc trưng âm học, đặc trưng kĩ thuật trích xuất từ tín hiệu âm thanh và yếu tố ngữ cảnh - văn hoá.\na) Đặc trưng âm học\nPhần mềm thường nhận dạng cảm xúc dựa vào các yếu tố âm học như độ cao, âm lượng (cường độ), tốc độ nói và ngắt nghỉ. Những đặc điểm này thay đổi khi con người biểu lộ cảm xúc khác nhau. Do vậy, việc nhận dạng cảm xúc chỉ dựa vào tín hiệu âm học có thể gây nhầm lẫn và thiếu chính xác với từng người cụ thể.\n- -giọng nói không rõ ràng: Phần mềm khó nhận dạng nếu người nói không thể hiện rõ cảm xúc qua ngữ điệu.\n- -giọng nói đặc biệt: Giọng quá nhanh, quá nhỏ hoặc có âm sắc lạ có thể làm mô hình hiểu sai cảm xúc.\nVí dụ, nếu một người nói với giọng thấp, nhỏ và chậm rãi thì phần mềm có thể đoán rằng người đó đang buồn hoặc mệt mỏi.\nTuy nhiên, có người có thói quen nói nhỏ và chậm ngay cả khi họ đang vui vẻ thì phần mềm không thể phân biệt được đâu là đặc điểm cá nhân, đâu là cảm xúc thật.\nb) Đặc trưng kĩ thuật\nPhần mềm cần tín hiệu âm thanh rõ để phân tích. Các yếu tố kĩ thuật như chất lượng micro, tiếng ồn môi trường hay kết nối mạng có thể ảnh hưởng đến kết quả nhận dạng cảm xúc. Việc nhận dạng cảm xúc phụ thuộc nhiều vào điều kiện kĩ thuật, khiến phần mềm dễ nhầm lẫn nếu âm thanh không đạt chất lượng chuẩn.\n- -nhiễu âm xung quanh: Tiếng ồn làm giảm chất lượng âm thanh, khiến mô hình không nhận biết đúng âm thanh cần phân loại.\n- -câu nói không phù hợp: Có những câu nói không thể hiện rõ cảm xúc, hoặc giọng điệu không khớp với nội dung.\nVí dụ, người nói sử dụng giọng bình thường nhưng âm lượng thu được hơi nhỏ do micro trên điện thoại đặt xa. Khi đó, phần mềm có thể phân tích sai và cho rằng người nói đang buồn.\nTuy nhiên, âm lượng nhỏ không phải do cảm xúc, mà do điều kiện kĩ thuật thì phần mềm không hiểu được điều này và đưa ra nhận định sai.\nc) Ngữ cảnh và văn hoá\nCách biểu hiện cảm xúc qua giọng nói phụ thuộc vào văn hoá, độ tuổi hoặc ngữ cảnh. Phần mềm chưa thể hiểu ngữ cảnh, văn hoá hay lối nói riêng của từng nhóm người nên có thể đánh giá cảm xúc dựa trên mẫu dữ liệu phổ biến, ít tính linh hoạt.\nNgữ cảnh và văn hoá rất đa dạng, việc gán cảm xúc qua giọng nói vẫn mang tính chủ quan và chưa thể hoàn toàn chính xác. Một giọng nói bình thản không có nghĩa là không có cảm xúc.\n- Phụ thuộc vào ngữ cảnh: Cùng một câu nói có thể mang cảm xúc khác nhau nếu đặt trong bối cảnh khác.\n- -ảnh hưởng bởi văn hoá và tính cách: Cách biểu lộ cảm xúc qua giọng nói khác nhau giữa người này với người khác, giữa vùng miền và quốc gia.\nVí dụ, một người lớn tuổi nói 'cảm ơn con nhiều' bằng giọng chậm và nhỏ vì quen cách nói điềm tĩnh thì phần mềm có thể hiểu nhầm là buồn hoặc mệt.\nNhư vậy, trí tuệ nhân tạo cảm xúc cần đến rất nhiều đặc trưng và phụ thuộc vào nhiều yếu tố khác nhau, cũng như cần được cung cấp đa dạng dữ liệu để cải thiện độ chính xác. Vì vậy, kết quả của trí tuệ nhân tạo đôi khi chưa chính xác hoặc không phản ánh đúng cảm xúc thực sự của người nói, nhất là khi họ không thể hiện cảm xúc rõ ràng, hoặc cố tình che giấu cảm xúc."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "178dda9ad4186b2cd74fe515e5292300f78d54d5",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 447,
+      "length_token": 238,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Ghi nhớ:\n- Phần mềm học máy chỉ đoán cảm xúc dựa vào ngữ điệu của người nói nên dễ bị nhầm lẫn nếu giọng nói không rõ, có tạp âm hoặc không thể hiện cảm xúc rõ ràng.\n- Trí tuệ nhân tạo nhận dạng cảm xúc qua giọng nói bằng cách phân tích kết hợp cả đặc điểm âm học, kĩ thuật và ngữ cảnh được đề cập, thay vì dựa vào một yếu tố riêng lẻ.\n3. Thực hành: Phân loại cảm xúc qua giọng nói"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d6b43428810b4e12851929156e30d68a62057e10",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 854,
+      "length_token": 445,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "3977278b7c8022f33398c0b13dbfa041f2d41b50",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Thực hành:\nNhiệm vụ: Sử dụng phần mềm học máy để huấn luyện một mô hình phân loại cảm xúc buồn bã hoặc vui vẻ của người dùng.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine.) Truy cập phần mềm học máy Teachable Machine và khởi tạo dự án âm\nBước 1.\nthanh (audio project).\nHình 9.2.\nTạo dự án âm thanh trên phần mềm học máy\nBước 2.\nTạo các lớp ngữ điệu tương ứng với cảm xúc cơ bản: Buồn bã, Vui vẻ.\nGhi âm ít nhất ba lần cho mỗi lớp.\nMỗi lần, hãy nói một câu giống nhau (như 'hôm nay trời đẹp quá') nhưng với cách thể hiện cảm xúc khác nhau.\nLưu ý: Tương tự với sử dụng camera, em cũng cần cấp quyền truy cập đến micro để cho phép phần mềm có thể sử dụng micro (hình 9.3).\nHình 9.3.\nCấp quyền truy cập micro\nBước 3.\nHuấn luyện mô hình và chạy thử.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "406e5169925d607e6497b42a7aa050cc5852b737",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1022,
+      "length_token": 493,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "3977278b7c8022f33398c0b13dbfa041f2d41b50",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Thực hành:\n...\nCấp quyền truy cập micro\nBước 3. Huấn luyện mô hình và chạy thử.\nHuấn luyện mô hình bằng cách nháy chuột chọn nút lệnh Train model .\nThử nói một câu mới với cảm xúc rõ ràng và xem phần mềm phản hồi thế nào.\nBước 4.\nKết luận.\nNếu mô hình dễ dàng nhận biết được ngữ điệu, tiếp tục huấn luyện thêm các ngữ điệu mới.\nViệc phần mềm nhận biết tốt có thể do ngữ điệu đang chọn có sự khác biệt lớn, dữ liệu cung cấp rõ ràng về ngữ điệu của người dùng.\nNếu mô hình chưa nhận biết đúng, cung cấp thêm các dữ liệu mới để huấn luyện lại cho mô hình.\nKiểm tra xem ngữ điệu cần nhận biết có đang phù hợp.\nVí dụ, yêu cầu phân biệt ngữ điệu buồn bã và mệt mỏi sẽ khó khăn do hai trạng thái cảm xúc này của người dùng có ngữ điệu tương đối giống nhau.\nMột nguyên nhân khác có thể là do thiết bị, môi trường làm cho âm thanh dữ liệu không chính xác.\nEm có thể tuỳ chỉnh lại cài đặt âm thanh hoặc thay đổi môi trường để thực hiện huấn luyện lại và xem kết quả."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "08b4a88eeac874f374d2ffd7e8df343dd61b4f60",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 599,
+      "length_token": 311,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Thực hành:\n\n## Luyện tập:\n1. Phần mềm học máy phân loại cảm xúc qua giọng nói chủ yếu dựa vào\n- A. từ ngữ trong câu nói.\n- B. hình ảnh khuôn mặt người nói.\n- C. ngữ điệu và đặc điểm âm thanh của giọng nói.\n- D. ngữ pháp của câu.\n2. Vì sao phần mềm có thể nhầm lẫn khi nhận dạng cảm xúc qua giọng nói?\n- A. Phần mềm chỉ hiểu nội dung văn bản.\n- B. Cảm xúc thể hiện giống nhau ở mọi nền văn hoá.\n- C. Phần mềm không phân biệt được tiếng người và tiếng động vật.\n- D. Giọng nói của mỗi người và hoàn cảnh thể hiện cảm xúc rất khác nhau."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9faa880866a3693c8564d0508e7a4af2954f27a4",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 259,
+      "length_token": 130,
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson9/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 9\"]\n### Vận dụng:\n1. Em hãy nêu một tình huống mà phần mềm có thể nhận sai cảm xúc của người dùng và giải thích vì sao.\n2. Theo em, làm thế nào để cải thiện độ chính xác của phần mềm nhận dạng cảm xúc?"
+  }
+]

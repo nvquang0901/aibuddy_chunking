@@ -1,0 +1,115 @@
+BÀI 9. MÔ HÌNH SẢN PHẨM
+Nhua
+Nhua
+Giay
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Làm được mô hình máy bằng vật liệu đơn giản.
+- Ghi chú được các phần và cách hoạt động của máy.
+
+## Heading: Khởi động
+
+An và Bình đã trình bày ý tưởng thành công trước lớp. Cả lớp cùng tham gia làm mô hình mô phỏng máy phân loại rác theo nhóm. An và Bình hào hứng bắt tay vào làm mô hình đầu tiên cho chiếc máy của mình.
+Hình 1. Mô hình máy phân loại rác
+-  Em sẽ chọn những vật liệu nào để làm mô hình máy phân loại rác?
+-  Mỗi bộ phận của máy trong mô hình em làm có nhiệm vụ gì?
+
+## Heading: Câu hỏi
+
+## Heading: Khám phá
+
+1. Làm mô hình máy phân loại rác từ những vật liệu đơn giản
+Để chuẩn bị làm mô hình cho mỗi ý tưởng, em cần xác định rõ những việc mình sẽ làm và cách làm thông qua những câu hỏi và gợi ý sau:
+| Câu hỏi                                                                | Gợi ý                                                  |
+|------------------------------------------------------------------------|--------------------------------------------------------|
+| Em cần chuẩn bị những vật liệu gì?                                     | Hộp giấy hoặc vật liệu khác, giấy màu, kéo, hồ dán,... |
+| Em sẽ chia mô hình của mình thành mấy phần? Mỗi phần có nhiệm vụ gì?   | Hộp đựng, phần phân loại, phần trang trí,…             |
+| Làm thế nào để mô hình của em dễ sử dụng và dễ hiểu với mọi người?     | Dán nhãn rõ ràng, chia ngăn hợp lí,…                   |
+| Em sẽ mô phỏng như thế nào để kiểm tra khả năng hoạt động của mô hình? | Thử phân loại rác, mời bạn bè sử dụng,…                |
+Đối với mô hình máy phân loại rác, An và Bình đã chuẩn bị các vật liệu sau:
+-  2 hộp giấy giống nhau (có thể dùng hộp bánh, hộp khăn giấy, hộp quà,...);
+-  1 tấm bìa cứng (làm bảng tên máy);
+-  Giấy màu hoặc giấy trắng để viết nhãn và trang trí;
+-  Bút màu, băng dính giấy, hồ dán;
+-  Một số mẫu rác để mô phỏng: giấy vụn, vỏ chai nhựa, hộp sữa, nắp chai,...
+Một  mô  hình  máy  đơn  giản có  thể  làm  từ  vật  liệu  quen thuộc.  Mỗi  phần  trong  mô hình đều có nhiệm vụ riêng giúp máy hoạt động đúng.
+Để  mọi  người  hiểu  rõ  mô hình  máy  phân  loại  rác, An và Bình đã thiết kế mô hình với  ba  phần  chính  rõ  ràng: hộp đựng, nhãn phân loại và rác mẫu để mô phỏng.
+Hình 2. Thành phần của mô hình máy phân loại rác
+Hình 3. Mô hình máy phân loại rác bằng hộp giấy
+
+## Heading: Câu hỏi
+
+-  Bộ phận nào giúp em biết phải bỏ rác vào đúng hộp?
+-  Màu sắc của nhãn phân loại có tác dụng gì?
+
+## Heading: Ghi nhớ
+
+Các bước làm mô hình máy từ vật liệu đơn giản:
+-  Chuẩn bị vật liệu;
+-  Xác định thành phần của máy và nhiệm vụ của mỗi thành phần;
+-  Mô tả cách dùng;
+-  Thử nghiệm.
+2. Thực hành làm mô hình máy phân loại rác
+Để làm mô hình máy phân loại rác bằng vật liệu đơn giản và quen thuộc, có thể thực hiện các nhiệm vụ sau:
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Làm thân máy.
+Hướng dẫn:
+- Bước 1: Đặt hai hộp giấy cạnh nhau, phần nắp hướng lên trên.
+Bước 2: Dùng băng dính giấy dán cạnh bên của hai hộp lại với nhau, tạo thành một 'máy hai ngăn'. Mỗi hộp sẽ là một ngăn đựng rác: một ngăn cho rác giấy, một ngăn cho rác nhựa.
+Hình 4. Các bước làm thân máy
+Nhiệm vụ 2: Dán nhãn phân loại và trang trí cho máy.
+
+## Heading: Thực hành
+
+Hướng dẫn:
+Bước 1: Dùng giấy màu hoặc bút màu để viết hai nhãn: Rác giấy (màu vàng) và Rác nhựa (màu xanh lá cây).
+Bước 2: Dán hai nhãn lên hai hộp tương ứng .
+Bước 3: Bổ sung bảng tên máy bằng cách viết dòng chữ 'máy phân loại rác' trên tấm bìa cứng, rồi dán lên phía trước hoặc mặt trên.
+Hình 5. Các bước dán nhãn phân loại và trang trí cho máy
+
+## Heading: Thực hành
+
+Nhiệm vụ 3: Mô phỏng hoạt động của mô hình.
+Hướng dẫn:
+Sử dụng các mẫu rác đã chuẩn bị để mô phỏng hoạt động của máy phân loại rác trên mô hình.
+Hình 6. Thử nghiệm hoạt động của máy
+
+## Heading: Câu hỏi
+
+-  Tại sao nên dùng màu khác nhau và dán nhãn lên hai hộp?
+-  Làm thế nào để người khác dễ hiểu cách sử dụng mô hình của em?
+Bước 1
+Bước 2
+
+## Heading: Luyện tập
+
+1. Ghép thành phần với nhiệm vụ phù hợp trong mô hình máy phân loại rác.
+| Thành phần        | Nhiệm vụ                                                                     |
+|-------------------|------------------------------------------------------------------------------|
+| 1. Hộp giấy       | A. Giúp người dùng nhận biết loại rác cần bỏ                                 |
+| 2. Nhãn phân loại | B. Là nơi chứa rác giấy và rác nhựa                                          |
+| 3. Băng dính      | C. Dùng để dán hai hộp lại với nhau, tạo thành máy phân loại rác có hai ngăn |
+2. Trang trí cho mô hình.
+Tưởng tượng em là người thiết kế phần trang trí cho mô hình máy phân loại rác. Hãy thực hiện các nhiệm vụ sau:
+-  Vẽ thêm hoặc dán hình ảnh minh hoạ để mô hình thêm sinh động:
+-  Vẽ hình giấy báo, bìa các-tông cho hộp 'rác giấy'.
+-  Vẽ chai nước, ống hút, túi ni-lông cho hộp 'rác nhựa'.
+-  Viết một câu khẩu hiệu ngắn để cổ vũ việc phân loại rác. Em có thể dán câu này lên mô hình.
+Ví dụ:
+--------------------------------------------------------------
+Phân loại rác hôm nay - Trái đất sạch mai sau!
+--------------------------------------------------------------
+--------------------------------------------------------------
+Giấy vào giấy - Nhựa vào nhựa!
+--------------------------------------------------------------
+
+## Heading: Vận dụng
+
+1. Thảo luận cùng nhóm để cải tiến mô hình máy phân loại rác theo các câu hỏi sau:
+-  Em có thể thêm bộ phận gì để mô hình máy phân loại rác thông minh hơn?
+-  Em có thể thay đổi vật liệu nào để mô hình  chắc  chắn  hoặc  thân  thiện  với môi trường hơn?
+2. Vẽ lại mô hình máy phân loại rác đã cải tiến của nhóm em.

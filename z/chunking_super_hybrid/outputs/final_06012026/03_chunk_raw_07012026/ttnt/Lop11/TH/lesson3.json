@@ -1,0 +1,284 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9e27624817b6b59be88d71017bf920d0d312107d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 347,
+      "length_token": 168,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 3. KĨ THUẬT VIẾT PROMPT NÂNG CAO\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Viết được prompt cơ bản và prompt nâng cao trong các trường hợp khác nhau.\n- Đánh giá được hiệu quả của các prompt khác nhau khi áp dụng đối với cùng một yêu cầu.\nTÓM TẮT KIẾN THỨC\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e75f334ec29b938aebed50ab6013a157ffce0932",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 616,
+      "length_token": 294,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\n- Một prompt nâng cao thường gồm các phần: Chỉ thị; Ngữ cảnh; Dữ liệu đầu vào; Chuỗi tư duy (chain-of-thought); Một số ví dụ (few-shot) và Định dạng đầu ra. Các kĩ thuật này giúp AI hiểu sâu và xử lí chính xác, đồng thời đảm bảo câu trả lời bám sát yêu cầu và có cấu trúc rõ ràng hơn.\n- Prompt cơ bản dùng cho tình huống khái quát, đơn giản. Prompt nâng cao có thêm các mô tả kĩ hơn yêu cầu, dùng cho tình huống phức tạp, cần độ chính xác cao và chi tiết.\n- 3.1. Phương án nào sau đây liệt kê các thành phần của một prompt nâng cao?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ce09acb07f7742e9b86b3b826c371be95b67c777",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 928,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b8f37947ae454cb3c6fe3b7eaa44e6ef14db322e",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- A. Chỉ thị, Ngữ cảnh, Dữ liệu đầu vào, Chuỗi tư duy, Ví dụ, Định dạng đầu ra.\n- B. Chỉ thị và Dữ liệu đầu vào.\n- C. Ngữ cảnh, Chuỗi tư duy, Ví dụ, Định dạng đầu ra, Hình ảnh cần chỉnh sửa.\n- D. Mã Python, Ví dụ, Định dạng đầu ra và Dữ liệu đầu vào.\n5. 3.2. Phương án nào sau đây là đúng khi cần lựa chọn sử dụng prompt cơ bản hay sử dụng prompt nâng cao?\n- A. Luôn ưu tiên sử dụng prompt cơ bản vì tính đơn giản, dễ sử dụng của dạng prompt này.\n- B. Luôn ưu tiên sử dụng prompt nâng cao vì prompt nâng cao luôn cho kết quả tốt hơn prompt cơ bản.\n- C. Sử dụng prompt nâng cao cho tình huống khái quát, đơn giản; sử dụng prompt cơ bản cho tình huống phức tạp, cần độ chính xác cao và chi tiết.\n- D. Sử dụng prompt cơ bản cho tình huống khái quát, đơn giản; sử dụng prompt nâng cao cho tình huống phức tạp, cần độ chính xác cao và chi tiết.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c4aeea04a0e55ae6b1dff2d2da22f2bc0db08e29",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1039,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b8f37947ae454cb3c6fe3b7eaa44e6ef14db322e",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- D. Sử dụng prompt cơ bản cho tình huống khái quát, đơn giản; sử dụng prompt nâng cao cho tình huống phức tạp, cần độ chính xác cao và chi tiết.\n10. 3.3. Phương án nào sau đây là lí do cần sử dụng kĩ thuật chuỗi tư duy trong prompt nâng cao?\n- A. Để AI tạo ra câu trả lời cảm tính và linh hoạt hơn.\n- B. Để AI thực hiện suy luận theo từng bước, nâng cao độ chính xác.\n- C. Để giảm số lượng đầu vào mà AI cần xử lí.\n- D. Để rút gọn cấu trúc câu trả lời của AI thành một câu duy nhất.\n15. 3.4. Phương án nào sau đây là lợi ích của việc sử dụng ngữ cảnh và các ví dụ trong prompt nâng cao?\n- A. Giúp giảm dung lượng bộ nhớ cần thiết khi chạy mô hình.\n- B. Làm cho mô hình hoạt động chậm lại để có thời gian xử lí kĩ hơn.\n- C. Giúp LLM hiểu sâu, xử lí chính xác và đưa ra câu trả lời bám sát yêu cầu.\n- D. Làm cho prompt trở nên phức tạp để tránh bị sao chép.\n20. 3.5. Phương án nào sau đây là lợi ích của việc sử dụng định dạng đầu ra trong prompt?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e1c2401c58c94339eaf7ec69d935701bd552257f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1028,
+      "length_token": 502,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b8f37947ae454cb3c6fe3b7eaa44e6ef14db322e",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n20. 3.5. Phương án nào sau đây là lợi ích của việc sử dụng định dạng đầu ra trong prompt?\n- A. LLM luôn đưa ra câu trả lời ngắn nhất, giúp tăng tốc độ tính toán.\n- B. Giúp mô hình tạo ra nhiều kiểu định dạng khác nhau cho người sử dụng lựa chọn.\n- C. Đảm bảo câu trả lời luôn ở dạng đoạn văn.\n- D. Đảm bảo câu trả lời có cấu trúc rõ ràng, đúng yêu cầu.\n- 3.6. Phương án nào sau đây mô tả sự khác nhau giữa hai thành phần Ngữ cảnh và Dữ liệu đầu vào ?\n- A. Ngữ cảnh cung cấp thông tin thêm, còn dữ liệu đầu vào là thông tin để LLM xử lí.\n- B. Ngữ cảnh và dữ liệu đầu vào là hai tên gọi khác nhau của cùng một phần.\n- C. Ngữ cảnh dùng cho LLM, còn dữ liệu đầu vào chỉ dành cho người dùng tham khảo.\n- D. Ngữ cảnh và dữ liệu đầu vào đều là các thành phần bắt buộc trong prompt cơ bản.\n- 3.7. Hãy ghép mỗi đoạn prompt với một loại thành phần thích hợp.\n- 3.8. Hãy viết prompt cơ bản và prompt nâng cao để yêu cầu LLM giải phương trình sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "9713cec97356df39a53f9913f5dba468f99d8ba2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1402,
+      "length_token": 533,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b8f37947ae454cb3c6fe3b7eaa44e6ef14db322e",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 3.8. Hãy viết prompt cơ bản và prompt nâng cao để yêu cầu LLM giải phương trình sau:\n| Đoạn prompt | Thành phần |\n|----------------------------------------------------------------------------------|----------------------|\n| a) Bạn là giáo viên môn Toán lớp 11. | 1) Chuỗi tư duy. |\n| b) Hãy giải phương trình lượng giác. | 2) Định dạng đầu ra. |\n| c) sin(x) + cos(x) = 1. | 3) Ví dụ. |\n| d) Sử dụng suy luận từng bước. | 4) Ngữ cảnh. |\n| e) Sử dụng các công thức lượng giác, ví dụ sin 2 (x) + cos 2 (x) = 1. | 5) Dữ liệu đầu vào. |\n| f) Trình bày bài giải theo ba bước và kết luận nghiệm tổng quát ở cuối bài giải. | 6) Chỉ thị. |\n<!-- formula-not-decoded -->\n- 3.9. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Trong một prompt, có thể có hoặc không có phần Chỉ thị . | | |\n| b) Để LLM hiểu sâu và xử lí chính xác, đồng thời đảm bảo câu trả lời bám sát yêu cầu và có cấu trúc rõ ràng hơn cần sử dụng prompt nâng cao. | | |\n| c) Prompt cơ bản phù hợp với học sinh có học lực trung bình, prompt nâng cao phù hợp với học sinh khá, giỏi. | | |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "467ed62284bc04770d166fe4574d77fbf27a1a3f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 433,
+      "length_token": 201,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b8f37947ae454cb3c6fe3b7eaa44e6ef14db322e",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| c) Prompt cơ bản phù hợp với học sinh có học lực trung bình, prompt nâng cao phù hợp với học sinh khá, giỏi. | | |\n| d) Prompt sau là một prompt nâng cao: ' Hãy chứng minh định lí Pythagore, ví dụ sử dụng phương pháp hình học hoặc phương pháp đại số, cho học sinh trung học cơ sở. Suy luận theo từng bước, lời giải trình bày ngắn gọn '. | | |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "68e8e58fd225436649e4936ff7a9f42284f3cdeb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 876,
+      "length_token": 442,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e8a7aaa5c4b5715c7e732e010e696d31ef0ce02",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 3.1: Sử dụng prompt nâng cao xây dựng ý tưởng kinh doanh\nTrong giờ Giáo dục Kinh tế và Pháp luật, cô giáo yêu cầu mỗi bạn học sinh xây dựng ba ý tưởng kinh doanh để gây quỹ cho buổi đi du lịch của lớp. Vì vậy, em đã yêu cầu LLM đề xuất ba ý tưởng kinh doanh và so sánh, đánh giá ba ý tưởng này.\n- Sử dụng LLM đề xuất ý tưởng kinh doanh gây quỹ cho buổi đi du lịch của lớp.\n- So sánh, đánh giá các ý tưởng theo các tiêu chí.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/.\nBước 2. Xây dựng prompt nâng cao để yêu cầu LLM đề xuất ý tưởng kinh doanh với các thành phần sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "939ea8185d952e28c33c4ed78ae9daee594a040b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 503,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e8a7aaa5c4b5715c7e732e010e696d31ef0ce02",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Xây dựng prompt nâng cao để yêu cầu LLM đề xuất ý tưởng kinh doanh với các thành phần sau:\n- Chỉ thị: Lên ba ý tưởng kinh doanh.\n- Ngữ cảnh: Cho học sinh lớp 11.\n- Dữ liệu đầu vào: Ý tưởng kinh doanh nhằm gây quỹ cho hoạt động tham quan của lớp.\n- Chuỗi tư duy: Hãy sử dụng suy luận theo từng bước để lên các ý tưởng.\n- Ví dụ minh hoạ: Bán đồ ăn vặt hoặc dịch vụ chỉnh sửa ảnh.\n- Định dạng đầu ra: Trình bày kết quả dưới dạng gạch đầu dòng, có bảng so sánh, đánh giá ba ý tưởng ở cuối.\nKết quả gợi ý: 'bạn là học sinh lớp 11. Bạn cần lên ba ý tưởng kinh doanh để gây quỹ cho hoạt động tham quan của lớp, ví dụ bán đồ ăn vặt hoặc dịch vụ chỉnh sửa ảnh. Hãy sử dụng suy luận theo từng bước để lên các ý tưởng. Trình bày kết quả dưới dạng gạch đầu dòng, có bảng so sánh, đánh giá ba ý tưởng ở cuối'.\nSao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "93b51087cc4b488ac4f5382c47ea390c77588e3c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1083,
+      "length_token": 510,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e8a7aaa5c4b5715c7e732e010e696d31ef0ce02",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nSao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nBan la hoc sinh lop 11. Ban can len ba y tuong kinh doanh de gay quy cho hoat dong tham quan cua lop, vi dy ban d6 an vat ho?c dich vy chinh sua anh. Hay su dung suy luan theo tung buoc de lén cac y tuong. Trinh bay ket qua duoi dang gach däu dong, co bang so sanh, danh gia ba y tuong ? cuoi\n+\n- [ ] 巴 Video\n- Deepresearch\nCanvas\nHinh anh\nHình 3.1. Prompt đề xuất ý tưởng kinh doanh\nBước 3. So sánh, đánh giá ý tưởng theo các tiêu chí.\n## Câu hỏi:\nCÂU HỎI SAU THỰC HÀNH\n1. Ý tưởng nào có vốn đầu tư lớn nhất, ý tưởng nào có lợi nhuận tiềm năng nhất?\n2. Các khó khăn, rủi ro khi thực hiện các ý tưởng này là gì?\nNhiệm vụ 3.2: Sử dụng LLM giải bài toán phân biệt các dung dịch hoá học\nTrong giờ Hoá học, em gặp khó khăn khi tìm cách phân biệt các chất HNO 3 , Nano 3 và Hcl. Em yêu cầu LLM đưa ra phương pháp nhận biết ba dung dịch này, kèm theo một số ví dụ về thuốc thử. Cuối cùng, em đọc và kiểm tra lại kết quả do LLM cung cấp.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "3133bde80aad058ef2a350e06091e7cee8ec723f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1362,
+      "length_token": 659,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e8a7aaa5c4b5715c7e732e010e696d31ef0ce02",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nTrong giờ Hoá học, em gặp khó khăn khi tìm cách phân biệt các chất HNO 3 , Nano 3 và Hcl. Em yêu cầu LLM đưa ra phương pháp nhận biết ba dung dịch này, kèm theo một số ví dụ về thuốc thử. Cuối cùng, em đọc và kiểm tra lại kết quả do LLM cung cấp.\n- Sử dụng LLM để phân biệt ba chất HNO 3 , Nano 3 và Hcl.\n- Kiểm tra kết quả thu được.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/.\nBước 2. Xây dựng prompt nâng cao để yêu cầu LLM phân biệt ba chất hoá học với các thành phần sau:\n- Chỉ thị: Hãy giải bài sau.\n- Ngữ cảnh: Cho học sinh lớp 11.\n- Dữ liệu đầu vào: Phân biệt ba chất HNO 3 , Nano 3 và Hcl.\n- Chuỗi tư duy: Sử dụng suy luận theo từng bước.\n- Ví dụ minh hoạ: Sử dụng các loại thuốc thử, ví dụ quỳ tím, Agno 3 .\n- Định dạng đầu ra: Giải thích chi tiết các bước làm. Độ dài bài giải không quá 200 chữ.\nKết quả gợi ý:\n'hãy giải bài sau cho học sinh lớp 11: 'phân biệt ba chất HNO 3 , Nano 3 và Hcl'. Sử dụng các loại thuốc thử, ví dụ quỳ tím, Agno 3 . Sử dụng suy luận theo từng bước. Giải thích chi tiết các bước làm. Độ dài bài giải không quá 200 chữ'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "7455dcdf1e635313a7a1098705c25fae42cbd2eb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 664,
+      "length_token": 325,
+      "source_file": "ttnt\\Lop11\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e8a7aaa5c4b5715c7e732e010e696d31ef0ce02",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n'hãy giải bài sau cho học sinh lớp 11: 'phân biệt ba chất HNO 3 , Nano 3 và Hcl'. Sử dụng các loại thuốc thử, ví dụ quỳ tím, Agno 3 . Sử dụng suy luận theo từng bước. Giải thích chi tiết các bước làm. Độ dài bài giải không quá 200 chữ'.\nSao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nHình 3.2. Prompt nâng cao giải bài toán hoá học\nBước 3. Kiểm tra lại từng bước kết quả thu được.\n## Câu hỏi:\nCÂU HỎI SAU THỰC HÀNH\n1. Phương pháp nhận biết ba dung dịch gồm mấy bước, là những bước nào?\n2. LLM có sử dụng các thuốc thử nêu trong ví dụ để nhận biết các chất không?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 3]"
+  }
+]

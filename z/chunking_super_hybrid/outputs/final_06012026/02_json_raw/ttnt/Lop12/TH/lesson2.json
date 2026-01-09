@@ -1,0 +1,66 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "af94aa2d2de3dcb9bbf9b318939e5bdaa1b6baa3",
+      "heading": "Mục tiêu",
+      "length": 256,
+      "length_token": 108,
+      "source_file": "ttnt\\Lop12\\TH\\lesson2.txt"
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được vai trò và lợi ích của công cụ no-code trong việc xây dựng AI Agent.\n- Thiết kế và kết nối được các khối chức năng cơ bản (LLM, công cụ, logic) để tạo luồng xử lí cho một AI Agent đơn giản."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "779be2eac85a420b24a4f946a02c76d478ebd2ac",
+      "heading": "Tóm tắt kiến thức",
+      "length": 431,
+      "length_token": 195,
+      "source_file": "ttnt\\Lop12\\TH\\lesson2.txt"
+    },
+    "page_content": "TÓM TẮT KIẾN THỨC\nCông cụ no-code/low-code AI cho phép xây dựng AI Agent bằng giao diện lập trình trực quan, giúp người không biết lập trình cũng có thể tạo ứng dụng AI.\nGiao diện thiết kế dạng bảng (canvas) gồm các khối chức năng như:\n- Generative AI Block (tương tác LLM).\n- Tool Block (kết nối công cụ).\n- Logic Block (ra quyết định).\n- Input/output (giao tiếp).\nCác khối được kết nối bằng mũi tên để tạo luồng xử lí hoàn chỉnh."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "19dee1d70899f975cc87235e2c000667dc20256a",
+      "heading": "Câu hỏi và bài tập",
+      "length": 2754,
+      "length_token": 1144,
+      "source_file": "ttnt\\Lop12\\TH\\lesson2.txt"
+    },
+    "page_content": "- 2.1. Mục đích chính của việc sử dụng công cụ no-code để xây dựng AI Agent là gì?\n- A. Để tạo ra các LLM mới từ đầu.\n- B. Để giúp những người không chuyên lập trình cũng có thể xây dựng Agent.\n- C. Để thay thế hoàn toàn các lập trình viên AI.\n- D. Để chỉ xây dựng các ứng dụng AI rất đơn giản.\n- 2.2. Trong một nền tảng no-code để xây dựng AI Agent, khối (block) nào sẽ chịu trách nhiệm cho việc truy cập và sử dụng một công cụ bên ngoài như Google Search API?\n- A. LLM Block.\n- B. Logic Block.\n- C. Tool Block.\n- D. Input Block.\n- 2.3. Phát biểu nào sau đây không phải là lợi ích chính của công cụ no-code/lowcode trong phát triển AI Agent?\n- A. Đơn giản hoá quá trình phát triển.\n- B. Tiết kiệm thời gian và chi phí.\n- C. Yêu cầu kiến thức chuyên sâu về mã hoá.\n- D. Mở rộng khả năng tiếp cận AI cho nhiều đối tượng.\n- 2.4. Khối chức năng nào trong một nền tảng no-code cho phép AI Agent đưa ra các quyết định khác nhau dựa trên các điều kiện (ví dụ: nếu trời mưa thì mang ô)?\n- A. Generative AI Block.\n- B. Tool Block.\n- C. Logic Block.\n- D. Output Block.\n- 2.5. Khi một AI Agent cần tự động tóm tắt một bài báo dài mà người dùng cung cấp, khối chức năng nào là quan trọng nhất để thực hiện việc này?\n- A. Tool Block.\n- B. Logic Block.\n- C. Generative AI Block.\n- D. Input Block.\n2.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Công cụ no-code/low-code yêu cầu người dùng phải có kiến thức lập trình Python sâu sắc để xây dựng AI Agent. | | |\n| b) Tool Block chỉ được sử dụng để tìm kiếm thông tin trên Internet; nó không thể được dùng để gửi thư điện tử hay thực hiện phép tính. | | |\n| c) Trong một luồng xử lí của AI Agent trên nền tảng no-code, các khối chức năng có thể được kết nối ngẫu nhiên mà không cần tuân theo một logic xử lí nào. | | |\n| d) Khối Input và Output trong AI Agent chủ yếu dùng để giao tiếp với con người hoặc các hệ thống khác. | | |\n- 2.7. Hãy giải thích ngắn gọn tại sao các công cụ no-code/low-code lại được xem là dân chủ hoá AI.\n- 2.8. Nêu một ví dụ về một công cụ bên ngoài mà AI Agent có thể tích hợp thông qua Tool Block và giải thích công dụng của nó trong một Agent cụ thể.\n- -mục tiêu: Phần thực hành này sẽ giúp em có cái nhìn trực quan về cách thiết kế và phân tích một AI Agent đơn giản bằng cách kết nối các khối chức năng có sẵn trên một nền tảng no-code.\n- -chuẩn bị: Máy tính cá nhân có kết nối Internet. Truy cập vào một nền tảng phát triển AI Agent no-code/low-code (ví dụ: Mindstudio hoặc một công cụ vẽ sơ đồ/ phác thảo luồng xử lí như draw.io nếu không có tài khoản trực tiếp trên nền tảng Agent)."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "dc07f3ac89256e034ea2142adc2389390d1f637c",
+      "heading": "Thực hành",
+      "length": 5409,
+      "length_token": 2477,
+      "source_file": "ttnt\\Lop12\\TH\\lesson2.txt"
+    },
+    "page_content": "Nhiệm vụ 2.1. Thiết kế AI Agent gửi thư cảm ơn tự động (phác thảo luồng xử lí)\n- -tình huống: An có một cửa hàng online nhỏ. Sau mỗi lần khách hàng mua hàng thành công, An muốn tự động gửi một thư điện tử cảm ơn cá nhân hoá đến khách hàng. Thư điện tử này cần:\n+ Có tiêu đề và nội dung cá nhân hoá (ví dụ: Cảm ơn [tên khách hàng], chúc bạn ngon miệng với [sản phẩm đã mua]!).\n+ Tự động gửi ngay sau khi đơn hàng được xác nhận.\n- -yêu cầu: Em hãy phác thảo một luồng xử lí cho AI Agent này trên một nền tảng no-code. Em cần xác định và sắp xếp các khối chức năng cần thiết, sau đó mô tả cách chúng kết nối với nhau để hoàn thành nhiệm vụ.\nHướng dẫn:\nBước 1. Xác định các thông tin đầu vào và kích hoạt Agent.\n- Để gửi thư điện tử cá nhân hoá, AI Agent cần những thông tin gì từ đơn hàng của khách? (ví dụ: Tên khách hàng, Địa chỉ thư điện tử của khách hàng, Tên sản phẩm đã mua).\n- Xác định sự kiện nào sẽ kích hoạt AI Agent bắt đầu hoạt động (ví dụ: Khi có đơn hàng mới được xác nhận). Đây sẽ là Trigger của luồng xử lí.\nBước 2. Lựa chọn và mô tả các khối chức năng cần thiết.\nDựa trên vai trò của các khối Generative AI Block (LLM), Tool Block, Logic Block đã học, em hãy suy nghĩ và ghi lại các khối chức năng và vai trò của chúng.\n- Khối nào sẽ xử lí thông tin đơn hàng đầu vào?\n- Khối nào sẽ tạo ra nội dung thư điện tử cá nhân hoá (tiêu đề và nội dung) một cách sáng tạo và tự nhiên?\n- Khối nào sẽ thực hiện hành động gửi thư điện tử đi (gợi ý: cần một công cụ gửi thư điện tử)?\n- Có cần khối logic nào không (ví dụ: chỉ gửi thư điện tử nếu tổng giá trị đơn hàng vượt quá một mức nhất định)?\nBước 3. Phác thảo luồng xử lí và kết nối các khối.\n- Sắp xếp các khối chức năng em đã chọn theo một trình tự hợp lí để tạo thành luồng xử lí từ khi có đơn hàng mới đến khi thư điện tử được gửi.\n- Mô tả các kết nối giữa các khối, thể hiện dữ liệu và luồng điều khiển được truyền từ khối này sang khối khác.\nVí dụ về cách mô tả:\n- 1) [khối Kích Hoạt/input]: Đơn hàng mới được xác nhận (ví dụ: từ Shopify, Woocommerce,...).\n- 2) [khối Trích xuất dữ liệu]: Trích xuất Tên khách hàng, địa chỉ thư điện tử của khách hàng, Tên sản phẩm đã mua.\n- 3) [khối Generative AI (LLM)]: Nhận Tên khách hàng và Tên sản phẩm làm đầu vào, tạo ra Tiêu đề thư điện tử và Nội dung thư điện tử cá nhân hoá.\n- 4) (nếu có) [khối Logic]: Kiểm tra nếu giá trị đơn hàng &gt; 500.000 VNĐ.\n- 5) [khối Tool (gửi thư điện tử)]: Nhận Thư điện tử của khách hàng, Tiêu đề thư điện tử, Nội dung thư điện tử làm đầu vào, sử dụng công cụ gửi thư điện tử để gửi thư.\nKết luận:\n- Em đã tự mình thiết kế một AI Agent đơn giản bằng cách hình dung và kết nối các khối chức năng cơ bản trên một nền tảng no-code.\n- Điều này giúp em hiểu được cách các công cụ no-code/low-code giúp đơn giản hoá việc phát triển AI Agent, biến các ý tưởng phức tạp thành các luồng làm việc trực quan.\nHình 2.1. Sơ đồ khối Agent gửi thư cảm ơn tự động sử dụng Mindstudio (tham khảo cho Nhiệm vụ 2.1)\nNhiệm vụ 2.2. Phân tích kịch bản AI Agent chăm sóc khách hàng tự động\n- Mục tiêu: Phân tích một luồng xử lí của AI Agent trong một tình huống cụ thể, xác định các khối chức năng và cách chúng tương tác để hoàn thành nhiệm vụ.\n- Tình huống: Một cửa hàng sách online muốn triển khai một AI Agent để hỗ trợ khách hàng tự động.\n- -luồng xử lí mong muốn:\n+ Nhận câu hỏi: Khách hàng nhập câu hỏi vào khung chat.\n+ Phân loại câu hỏi: Xác định xem câu hỏi là về sản phẩm hay chính sách của cửa hàng hay câu hỏi chung.\n+ Xử lí theo loại:\n- 1) Nếu là sản phẩm: Tìm kiếm thông tin sản phẩm trong cơ sở dữ liệu (ví dụ: giá, tình trạng hàng). Nếu không có, gợi ý tìm kiếm trên web.\n- 2) Nếu là chính sách: Tra cứu trong tài liệu FAQ của cửa hàng (ví dụ: chính sách đổi trả, thời gian giao hàng).\n- 3) Nếu là câu hỏi chung hoặc không tìm thấy: Chuyển câu hỏi tới LLM để tạo câu trả lời tự nhiên.\n+ Phản hồi: Gửi câu trả lời cho khách hàng.\n+ Thu thập phản hồi: Hỏi khách hàng xem câu trả lời có hữu ích không.\n- Yêu cầu: Dựa trên kịch bản trên, em hãy phân tích và mô tả cách các khối chức năng (input/output, Generative AI Block, Tool Block, Logic Block) có thể được kết nối để xây dựng AI Agent này.\nHướng dẫn:\nBước 1. Liệt kê các khối chức năng cần thiết cho mỗi giai đoạn của luồng xử lí.\n- Đọc kĩ từng bước trong luồng xử lí mong muốn.\n- Đối với mỗi bước, xác định xem cần sử dụng loại khối nào (input, Output, Generative AI, Tool, Logic).\nBước 2. Mô tả luồng làm việc bằng cách kết nối các khối.\n- Em hãy phác thảo luồng xử lí của AI Agent bằng cách mô tả trình tự các khối và cách dữ liệu/luồng điều khiển di chuyển giữa chúng sử dụng công cụ trực quan tương tự ở Nhiệm vụ 2.1 (ví dụ: Mindstudio, Draw.io,…).\n- Tập trung vào cách các quyết định (sử dụng Logic Block) và việc truy cập công cụ (tool Block) ảnh hưởng đến luồng.\nBước 3. Phân tích vai trò của từng loại khối trong kịch bản này.\n- Nêu rõ vai trò của Generative AI Block, Tool Block và Logic Block trong việc giúp Agent giải quyết nhiệm vụ chăm sóc khách hàng.\n- Thảo luận về lợi ích của việc sử dụng một nền tảng no-code để xây dựng một Agent như vậy so với lập trình thủ công.\nKết luận:\n- Qua việc phân tích một kịch bản phức tạp hơn, em đã hiểu sâu hơn về cách các khối chức năng cơ bản được kết hợp linh hoạt để xây dựng AI Agent giải quyết nhiều loại vấn đề.\n- Việc này cũng giúp em nhận ra tiềm năng của các công cụ no-code/low-code trong việc phát triển các ứng dụng AI mà không đòi hỏi kĩ năng lập trình chuyên sâu."
+  }
+]

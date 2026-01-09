@@ -1,0 +1,192 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fd1a47fcf78dd0fb4f2bd2d8c3c7bcc242b2814e",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 714,
+      "length_token": 353,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "included_subheadings": [
+        "Khởi động"
+      ]
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Hiểu và sử dụng được biến (variables) để lưu trữ.\n- Nhận biết được khái niệm thuật toán là một dãy các bước để giải quyết vấn đề.\n- Sử dụng được các cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) để xây dựng thuật toán đơn giản.\n\n## Khởi động:\nHình 2.1 mô tả trò chơi 'hứng hoa quả', trong đó người chơi dùng phím mũi tên sang trái, sang phải để điều khiển một chiếc bát di chuyển hứng những loại quả đang rơi từ trên xuống. Mỗi lần hứng được một quả, người chơi sẽ được cộng thêm một điểm.\nHình 2.1. Trò chơi 'hứng hoa quả'\nTheo em, làm sao để máy tính có thể nhớ điểm và cộng thêm điểm mỗi khi bát hứng được quả?"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "93ee319d6f34fc697397d9d86480754975ff8253",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 690,
+      "length_token": 316,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Khám phá:\n1. Biến trong chương trình\nTrong trò chơi \"hứng hoa quả\", để máy tính ghi nhớ số điểm đã có và cộng thêm điểm mỗi lần bát hứng được quả, chúng ta cần dùng đến biến.\nVí dụ, ta tạo một biến có tên là điểm. Khi nhân vật Bowl (cái bát) bắt được một quả, biến điểm sẽ tự động tăng lên, giúp máy tính nhớ và tính chính xác số điểm của người chơi. Nhờ có biến, chương trình có thể ghi nhớ thông tin (như điểm số) trong suốt quá trình chơi.\nBiến giống như một chiếc hộp đặc biệt trong máy tính - nó có thể lưu thông tin và thay đổi giá trị khi cần. Do đó, biến có vai trò rất quan trọng trong phần mềm lập trình trực quan."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "732523fee92a9bcffd55474eebd0b4991d7e65d3",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1457,
+      "length_token": 756,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Ghi nhớ:\nBiến được dùng để lưu trữ các giá trị có thể thay đổi, giúp chương trình ghi nhớ và sử dụng những giá trị này khi cần thiết.\n2. Thuật toán\nMỗi công việc chúng ta làm hằng ngày đều gồm nhiều bước nhỏ diễn ra theo một trật tự nhất định. Ví dụ, việc đơn giản như luộc trứng cũng được thực hiện theo các bước như minh hoạ ở Hình 2.2. Nếu làm sai hoặc đảo lộn thứ tự, kết quả sẽ không như mong muốn.\nBước 1. Rửa sạch vỏ trứng\nBước 2. Cho trứng vào nồi nước lạnh\nBước 3. Đun sôi 8 phút\nBước 4. Tắt bếp\nHình 2.2. Các bước luộc trứng\nCũng như vậy, trong máy tính, để giải quyết một vấn đề, ta cần mô tả rõ ràng từng bước phải làm và sắp xếp chúng theo trình tự hợp lí. Cách mô tả tuần tự các bước giải quyết vấn đề như vậy chính là thuật toán .\nThuật toán được mô tả bằng cách sử dụng ba cấu trúc cơ bản: tuần tự, rẽ nhánh và lặp. Ví dụ, trong trò chơi 'hứng hoa quả', nhân vật Bowl liên tục kiểm tra phím mũi tên trái/phải để di chuyển và quá trình này lặp lại cho đến khi trò chơi kết thúc (hình 2.3).\nBước 5. Vớt trứng ra\nHình 2.3. Lệnh lặp điều khiển nhân vật Bowl\nTừ ví dụ trên có thể thấy, thuật toán chỉ ra cách giải quyết vấn đề bằng những bước rõ ràng và có trình tự. Tuy nhiên, để máy tính có thể thực hiện, các bước đó cần được viết bằng ngôn ngữ mà máy hiểu. Bản mô tả như vậy chính là chương trình máy tính , tức là sự thể hiện của thuật toán dưới dạng mà máy có thể chạy được."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7e039d1a42873229ecd89d17fd2af9679a20f884",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 750,
+      "length_token": 371,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Ghi nhớ:\n- Thuật toán là một dãy chỉ dẫn rõ ràng, có trình tự giúp người hoặc máy tính giải quyết vấn đề hoặc nhiệm vụ.\n- Chương trình máy tính là bản mô tả thuật toán bằng một ngôn ngữ để máy tính có thể hiểu và thực hiện được.\n3. Thực hành: Tạo chương trình trò chơi 'hứng hoa quả'\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.)\nMô tả trò chơi 'hứng hoa quả': Nhân vật Bowl di chuyển sang trái hoặc sang phải để hứng các loại quả (sử dụng cấu trúc lặp và rẽ nhánh). Nhân vật Quả được lập trình để tạo ra các bản sao, các bản sao sẽ rơi từ trên xuống, nếu chạm cạnh dưới sân khấu hoặc chạm Bowl thì biến mất (sử dụng cấu trúc tuần tự, lặp và rẽ nhánh)."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "648f4c6080701b535d4e59e0a40e0a662d9f5187",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 618,
+      "length_token": 310,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Thực hành:\nNhiệm vụ 1. Sử dụng cấu trúc lặp và rẽ nhánh để điều khiển nhân vật Bowl di chuyển sang trái hoặc sang phải.\nHướng dẫn\nBước 1 . Tạo nhân vật Bowl như Hình 2.4.\n100\nChonmotnhanvat\n90\nHình 2.4. Chọn nhân vật Bowl\nBước 2 . Chọn phông nền sân khấu.\nChọn phông nền Bluesky 2 (hình 2.5).\nHình 2.5. Chọn phông nền Blue Sky 2\nBước 3 . Lập trình cho nhân vật Bowl như Hình 2.6.\n- Bowl được đặt ở cạnh dưới sân khấu.\n- Bowl di chuyển được bằng cách nhấn các phím mũi tên sang trái (←) hoặc sang phải (→) .\nHình 2.6. Đoạn chương trình của nhân vật Bowl"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bb9000d4b279d396e0597fcffb066e35e3762834",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 915,
+      "length_token": 450,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7908ce6b32139b99b311816c1a5b15ddb2e0efac",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Thực hành:\nNhiệm vụ 2. Tạo nhân vật Quả và tạo các bản sao rơi từ trên xuống, nếu chạm cạnh sân khấu thì bản sao sẽ biến mất. B\nHướng dẫn\nBước 1 . Tạo nhân vật Quả và các trang phục khác nhau cho nhân vật (hình 2.7). - Dùng 1 sprite (táo) và thêm nhiều trang phục (costumes) cho các loại quả khác.\nHình 2.7. Tạo nhân vật Quả và chọn thêm các trang phục cho nhân vật\nBước 2 . Lập trình cho nhân vật Quả.\nTrong trò chơi 'hứng hoa quả', ta dùng lệnh tạo bản sao của bản thân tôi để tạo ra nhiều quả rơi xuống liên tiếp. Mỗi khi một bản sao được sinh ra, khối lệnh khi tôi bắt đầu là một bản sao sẽ điều khiển nó: xuất hiện ở vị trí ngẫu nhiên trên cao, rơi xuống phía dưới và biến mất khi chạm đất hoặc được hứng bởi nhân vật Bowl.\n- Liên tục tạo bản sao của nhân vật Quả sau mỗi giây (hình 2.8).\nHình 2.8. Tạo bản sao của nhân vật Quả sau mỗi giây\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "173557bee8db89cc1885cf5fe969e4ce1b955c5b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 653,
+      "length_token": 324,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7908ce6b32139b99b311816c1a5b15ddb2e0efac",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Thực hành:\n...\nHình 2.8. Tạo bản sao của nhân vật Quả sau mỗi giây\n- Mỗi bản sao quả được chọn trang phục ngẫu nhiên (táo, chuối, dưa hấu), xuất hiện ở vị trí trên cao, rơi xuống dần, rồi biến mất khi chạm đất (hình 2.9).\nChú ý. Biến điểm được tạo ra, khởi đầu bằng giá trị 0 và tăng lên mỗi lần quả chạm vào bát (bát hứng được quả).\nHình 2.9. Đoạn chương trình của bản sao của nhân vật Quả\nChú ý. Các em không nên để giá trị x của nhân vật Quả nhỏ hơn -230 hoặc lớn hơn 230, hoặc để giá trị y của nhân vật Quả lớn hơn 170, vì như vậy quả có thể chạm vào cạnh và làm chương trình bị lỗi."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b0491c4bca000f9525f3142f2d8fc6b8c8f22927",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 876,
+      "length_token": 420,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Thực hành:\n\n## Luyện tập:\n1. Phương án nào sau đây mô tả đúng biến trong phần mềm lập trình trực quan?\n- A. Lưu trữ nhiều giá trị khác nhau và không thể thay đổi trong quá trình chạy chương trình.\n- B. Lưu trữ giá trị và có thể thay đổi trong quá trình chạy chương trình.\n- C. Lưu trữ hình ảnh trong trò chơi.\n- D. Lưu trữ câu hỏi và câu trả lời trong trò chơi.\n- 2 . Phương án nào sau đây về mô tả đúng giá trị của một biến?\n- A. Một giá trị duy nhất.\n- B. Nhiều giá trị cùng một lúc.\n- C. Các câu lệnh chương trình.\n- D. Các khối lệnh trong phần mềm lập trình trực quan.\n- 3 . Phương án nào sau đây mô tả đúng thuật toán?\n- A. Một câu lệnh được thực hiện trong lập trình.\n- B. Một dãy các bước để giải quyết một vấn đề.\n- C. Một kiểu dữ liệu trong lập trình.\n- D. Một cách để kiểm tra lỗi trong chương trình."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "203142d407065b0aa8cb33262e3cd39451e61d4d",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 756,
+      "length_token": 378,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson2/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 2\"]\n### Vận dụng:\nHãy viết chương trình giúp luyện tập phép trừ và phép nhân với các yêu cầu sau:\n- a) Tạo ngẫu nhiên các phép tính (phép trừ, phép nhân) với hai số bất kì trong khoảng phù hợp (ví dụ từ 1 đến 10).\n- b) Đối với phép trừ: cần kiểm tra xem số nào được tạo ra mà lớn hơn thì cho số đó làm số bị trừ, số còn lại làm số trừ.\n- c) Hiển thị phép tính cho người chơi và cho phép họ nhập câu trả lời.\n- d) Kiểm tra kết quả mà người chơi nhập vào:\n- Nếu đúng, hiển thị thông báo ' Chính xác !'.\n- Nếu sai, hiển thị thông báo ' Sai rồi, đáp án đúng là... ' và hiện kết quả đúng.\n- e) Gợi ý mở rộng: Em có thể cho người chơi chọn loại phép tính trước khi bắt đầu (chọn phép trừ hoặc phép nhân)."
+  }
+]

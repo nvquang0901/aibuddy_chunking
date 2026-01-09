@@ -1,0 +1,151 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "01d1f4c8c4b4232db9225dc777f53423e9b11b6c",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 534,
+      "length_token": 275,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nTrong giờ học thể dục, thầy giáo mang đến ba quả bóng: bóng đá, bóng chuyền và bóng rổ. Thầy giáo hỏi cả lớp: 'các em có biết đây là những loại bóng gì không?'\nBình nhanh nhẹn trả lời đúng cả ba loại bóng. Thầy giáo mỉm cười hỏi: 'vì sao em nhận ra?'\n\n## Câu hỏi:\n\nHình 1. Bình nhanh chóng dự đoán đúng cả ba loại bóng.\n- Theo em, vì sao Bình đoán đúng tên các loại bóng?\n- Nếu được tặng một quả bóng, em có thể nhận ra đó là loại bóng gì không?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "083df9556564db5aadae141745f5a0e7b2154476",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 259,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 5. QUYẾT ĐỊNH D𞼊 TRÊN DỮ LIỆU\n\n\n\nSau bài học này, em sẽ:\n- Thực hiện được việc ra quyết định chọn đồ vật dựa trên đặc điểm.\n- Ghi lại được cách sử dụng dữ liệu để đưa ra quyết định.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "281d29e8e8bb9bf462edb0bb13fef04d11bdeb56",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1282,
+      "length_token": 610,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Ra quyết định chọn đồ vật dựa trên đặc điểm\nỞ phần tình huống Khởi động, Bình đã ra quyết định chọn đoán ba loại bóng là bóng rổ, bóng chuyền và bóng đá.\nBình đã dựa trên các đặc điểm về màu sắc, kích thước và bề mặt của bóng rổ, bóng chuyền và bóng đá để gọi được đúng tên chúng. Tương tự, khi cần nhận biết và lựa chọn các đồ vật, chúng ta sẽ quan sát kĩ những đặc điểm như màu sắc, hình dáng, kích thước, hoa văn,… Bằng cách so sánh các đặc điểm, con người có thể nhận biết đúng đồ vật và đưa ra quyết định lựa chọn chính xác.\nHình 2. Ba loại bóng khác nhau về màu sắc, hoạ tiết, kích thước\nVí dụ, để nhận biết các loại bóng thể thao (hình 2), em tham khảo bảng so sánh dưới đây:\n| Đặc điểm Bóng | Bóng chuyền | rổ Bóng đá |\n|--------------------------------|-------------------------------------------------------------|-----------------------------|\n| Tròn | Tròn Tròn | Hình dạng |\n| Thường có màu cam, có rãnh đen | Thường có nhiều màu (trắng, xanh,...) Thường trắng - có hoa | Màu sắc có màu đen hoặc văn |\n| To nhất trong ba loại bóng | Nhỏ hơn bóng rổ To gần chuyền | Kích thước bằng bóng |\n| Nhám, có vân sâu | Mịn, trơn, có các đường uốn cong Nhẵn, có ngũ giác | Bề mặt các hình |\n\n## Câu hỏi:\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a86940dfc0038c0562277661bc1da5a275270197",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 596,
+      "length_token": 287,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể chọn lựa đúng đồ vật, chúng ta cần dựa trên các đặc điểm của chúng.\nEm hãy chỉ ra điểm giống và khác nhau giữa ba loại bóng.\n2. Ghi lại cách dựa vào dữ liệu đưa ra quyết định\nSau khi dự đoán đúng ba loại bóng, Bình ghi lại các thông tin mình đã dùng để đưa ra quyết định. Nhờ đó, Bình có thể dùng lại sau này hoặc chia sẻ với bạn bè.\n'quả bóng đá có màu trắng đen và các hình ngũ giác. Quả bóng chuyền có nhiều màu và có các đường kẻ uốn cong. Quả bóng rổ to hơn, màu cam và có các đường kẻ đen xung quanh.'\n\n## Câu hỏi:\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7e734ea28480c331e11906546504e4c3a8dadf2a",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1273,
+      "length_token": 623,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Em hãy chọn một câu trả lời đúng trong các câu dưới đây:\n- a) Con người ra quyết định chọn đồ vật bằng cách nào?\n- A. Nhìn màu sắc, hình dáng và đặc điểm của đồ vật.\n- B. Đoán ngay mà không cần dựa trên đặc điểm của đồ vật.\n- C. Đoán theo sở thích của mình.\nHình 3. Có nhiều cách để ghi lại cách đưa ra quyết định\nEm hãy chọn một đồ vật trong lớp học và ghi lại các đặc điểm của đồ vật đó (về hình dáng, màu sắc, kích thước, hoa văn,...). Sau đó, em đọc cho bạn nghe để bạn đoán đó là đồ vật gì.\n- b) An đã chọn được một chậu cây để đặt trên bàn học. An muốn ghi lại lí do vì sao mình chọn cây đó. An nên làm gì?\n- A. Vẽ một bức tranh về loại cây đã chọn.\n- B. Viết ra những đặc điểm của loại cây mà An đã dựa vào để quyết định.\n- C. Chụp ảnh loại cây đã chọn.\n2. Ba chiếc cặp sách dưới đây có các đặc điểm khác nhau. Dựa vào bảng đặc điểm, em hãy trả lời các câu hỏi:\n- a) Bạn Minh thích màu xanh dương và hoạ tiết khủng long. Minh nên chọn cặp nào?\n- b) Bạn Lan rất thích nhân vật Doraemon. Lan nên chọn cặp nào?\n| Cặp | Màu sắc | Hoạ tiết |\n|-------|------------|-------------------|\n| A | Xanh dương | Hình khủng long |\n| B | Đỏ | Không có hoạ tiết |\n| C | Vàng | Hình mèo máy |\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fa87e495d3c7672dcfed5cab0571196680d2c45e",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 203,
+      "length_token": 96,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể hiểu rõ quyết định của mình và dễ dàng giải thích cho người khác, em nên ghi lại những dữ liệu em đã dùng để đưa ra quyết định.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "50b23219e5d99f8c5099b4fb092c207cd48bf7ec",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 502,
+      "length_token": 237,
+      "source_file": "ttnt\\Lop3\\LT\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson5/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nQuan sát bảng dưới đây:\nĐặc điểm của một số loại bút\n| Cây bút | Đặc điểm |\n|-----------|---------------------------------------------|\n| Bút A | Có ngòi, phải bơm mực để viết |\n| Bút B | Có đầu tròn, viết trơn, không cần bơm mực |\n| Bút C | Có ruột chì bên trong, viết xong có thể tẩy |\nEm hãy:\n- Đoán các loại bút A, B và C là bút gì?\n- Ghi lại tên từng loại bút và những đặc điểm giúp em nhận ra và lựa chọn đúng loại bút đó.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 5]"
+  }
+]

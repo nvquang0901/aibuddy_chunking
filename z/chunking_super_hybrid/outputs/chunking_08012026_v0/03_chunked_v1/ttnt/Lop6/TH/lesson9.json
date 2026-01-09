@@ -1,0 +1,154 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a2db658b49f2c53eece2807cbe996917f4139f21",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 309,
+      "length_token": 142,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Thêm và sử dụng được nhóm lệnh mở rộng Text to Speech trong phần mềm lập trình trực quan.\n- Lập trình được nhân vật phát âm một đoạn văn bản.\n- Thử được nhiều giọng và ngôn ngữ khác nhau."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "90d16975b40b2dc7dea3347fa1c6d36526bf2caf",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 880,
+      "length_token": 408,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Tóm tắt kiến thức:\nNgày nay, công nghệ cho phép máy tính có thể phát âm giống như con người thông qua kĩ thuật chuyển văn bản thành giọng nói (text to Speech - TTS). Đây là công nghệ giúp máy 'đọc' nội dung văn bản mà không cần con người trực tiếp ghi âm. Phần mềm lập trình trực quan cung cấp nhóm lệnh Text to Speech , hỗ trợ học sinh lập trình để nhân vật có thể nói chuyện như thật. Các khối lệnh chính gồm:\n- speak : để phát âm nội dung văn bản;\n- set voice to : chọn giọng nói (nam/nữ, cao/thấp);\n- set language to : chọn ngôn ngữ phát âm.\nHọc sinh có thể ứng dụng nhóm lệnh này để tạo các chương trình nhân vật tự động nói chuyện, kể chuyện, hay chào hỏi bằng nhiều thứ tiếng khác nhau. Em có thể lựa chọn các ngôn ngữ như tiếng Anh, tiếng Pháp, tiếng Đức,... tuy nhiên phần mềm hiện chưa hỗ trợ tiếng Việt."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a182abfe922afa95f269a6a520faebb2a1c1054f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1320,
+      "length_token": 663,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Câu hỏi và bài tập:\n- 9.1. Công nghệ Text to Speech giúp máy tính làm việc gì sau đây?\n- A. Viết văn bản thay con người.\n- B. Chuyển văn bản thành giọng nói.\n- C. Dịch ngôn ngữ tự động.\n- D. Nhận dạng khuôn mặt.\n- 9.2. Lệnh set language to [ngôn ngữ] có chức năng nào sau đây?\n- A. Đổi màu nền cho nhân vật.\n- B. Chọn nội dung để nói.\n- C. Chọn ngôn ngữ phát âm.\n- D. Tạo hiệu ứng âm thanh.\n- 9.3. Điều nào sau đây là đúng về nhóm lệnh Text to Speech ?\n- A. Chỉ phát âm bằng tiếng Việt.\n- B. Giúp nhân vật di chuyển.\n- C. Phát âm văn bản bằng giọng máy.\n- D. Chuyển đổi hình ảnh thành âm thanh.\n- 9.4. Học sinh có thể làm điều gì sau đây với nhóm lệnh Text to Speech ?\n- A. Tạo trò chơi hành động.\n- B. Lập trình nhân vật phát âm lời chào.\n- C. Gửi tin nhắn văn bản.\n- D. Thiết kế giao diện web.\n- 9.5. Mô tả nào sau đây là đúng về giọng nói được tạo ra trong phần mềm?\n- A. Do người thật thu âm toàn đoạn văn.\n- B. Do máy ghép các âm nhỏ thành câu.\n- C. Do camera nhận dạng giọng.\n- D. Do cảm biến ánh sáng.\n- 9.6. Trong nhóm lệnh Text to Speech , lệnh nào sau đây giúp người dùng chọn giọng nói?\n- A. set voice to [giọng].\n- B. speak [văn bản].\n- C. say [văn bản].\n- D. translate [văn bản].\n9.7. Ghép mỗi lệnh trong Scratch với một chức năng tương ứng."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b3e74297f816542d0b31d4302437a6d5daed123c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 882,
+      "length_token": 447,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Thực hành:\nLệnh\nChức năng\n- a) set voice to [giọng]\n- 1) Hiển thị văn bản trong bong bóng lời thoại.\n- b) nói [văn bản] (trong nhóm lệnh Text to Speech )\n- 2) Nhân vật phát âm văn bản ra loa.\n- c) nói [văn bản] trong 2 giây\n- 3) Chọn giọng nói cho chức năng đọc văn bản.\n- d) set language to [ngôn ngữ] (trong nhóm lệnh Text to Speech )\n- 4) Chọn ngôn ngữ đầu ra cho chức năng đọc văn bản.\n- 9.8. Ghép mỗi tình huống với một cách xử lí phù hợp.\nTình huống\nCách xử lí\n- a) Đoạn văn bản quá dài để lệnh speak đọc hết một lần.\n- 1) Dùng lệnh nói [văn bản] trong 2 giây để hiển thị cùng lúc với âm thanh.\n- b) Muốn nhân vật vừa nói ra văn bản vừa hiển thị trên màn hình.\n- 2) Sử dụng lệnh set language to [ngôn ngữ].\n- c) Muốn thay đổi ngôn ngữ phát âm cho nhân vật.\n- 3) Chia đoạn văn thành nhiều lệnh nói ngắn hơn.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "77e88329349994b28ecc94b488e28fa622fcbd55",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 355,
+      "length_token": 174,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Thực hành:\n...\n- c) Muốn thay đổi ngôn ngữ phát âm cho nhân vật. - 3) Chia đoạn văn thành nhiều lệnh nói ngắn hơn.\n- 9.9. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong câu sau:\nTrong phần mềm Scratch, để nhân vật bắt đầu phát âm nội dung [văn bản], em sử dụng lệnh \\_\\_\\_\\_\\_\\_\\_ .\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "8dec6d0bbdf52c142406b1902f4dacbe2a180d36",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1489,
+      "length_token": 749,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Thực hành:\n...\nChọn từ/cụm từ thích hợp thay vào chỗ trống trong câu sau: Trong phần mềm Scratch, để nhân vật bắt đầu phát âm nội dung [văn bản], em sử dụng lệnh \\_\\_\\_\\_\\_\\_\\_ .\n- 9.10.\nEm hãy trình bày ba bước chính để lập trình một trợ lí ảo phát lời chào bằng nhiều ngôn ngữ trên Scratch, từ khởi tạo ngôn ngữ đến phát âm nội dung.\nNhiệm vụ.\nEm hãy xây dựng một chương trình để mỗi khi em nhập một câu bằng tiếng Việt, chương trình sẽ tự động dịch câu đó sang tiếng Anh và nói câu đó.\nKhi em bấm một phím cụ thể (ví dụ, phím 1) thì chương trình sẽ dừng lại.\nHướng dẫn\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.\n)\nBước 1.\nMở nhóm lệnh mở rộng bằng cách nháy chuột chọn rồi chọn Text to Speech (hình 9.1).\nThực HÀNH\nHình 9.1.\nCách mở nhóm lệnh Text to Speech .\nBước 2.\nLập trình để dừng chương trình khi bấm phím số 1 (hình 9.2).\nHình 9.2.\nChương trình dừng lại khi phím số 1 được bấm\nBước 3.\nLập trình để nhân vật Mèo nói:\n'hãy kể một câu chuyện bằng cách viết từng câu, mình sẽ kể lại chuyện đó bằng tiếng Anh'.\nĐoạn chương trình có thể như Hình 9.3.\nHình 9.3.\nLập trình giới thiệu về cách hoạt động của chương trình\nBước 4.\nLập trình nhân vật Mèo nói:\n'hãy viết câu chuyện của bạn.\nBấm phím số 1 để dừng chương trình'.\nMỗi khi em nhập vào một câu và bấm vào nút thì nhân vật Mèo sẽ kể lại câu chuyện bằng tiếng Anh và hiển thị câu tiếng Anh đó trên màn hình (hình 9.4).\nHình 9.4.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "84fd22bd708157b8a795d9da0e4c26cb46e4d491",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 898,
+      "length_token": 417,
+      "title": "",
+      "heading_path": "ttnt/Lop6/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "6a22aec2db05fee772d540b35bc42bee2db28f54",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 6 Bài 9\"]\n### Thực hành:\n...\nMỗi khi em nhập vào một câu và bấm vào nút thì nhân vật Mèo sẽ kể lại câu chuyện bằng tiếng Anh và hiển thị câu tiếng Anh đó trên màn hình (hình 9.4). Hình 9.4.\nChương trình phản hồi của nhân vật mỗi khi người dùng nhập vào một câu tiếng Việt.\nBước 5.\nChạy chương trình và kiểm tra chương trình với một câu chuyện đơn giản (hình 9.5).\n'xin chào, mình là học sinh lớp 6.\nHôm nay mình được học về bài máy biết nói.\nMáy biết nói giúp mình dịch các câu tiếng Việt sang tiếng Anh'.\nEm hãy nhập từng câu để tạo thành câu chuyện, rồi nghe nhân vật kể lại câu chuyện đó bằng tiếng Anh.\nNếu muốn kết thúc chương trình, em nháy chuột ra phía bên ngoài khung điền nội dung, sau đó bấm phím 1.\nHình 9.5.\nMinh hoạ kết quả chương trình\nEm có thể tham khảo sản phẩm ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1202450028"
+  }
+]

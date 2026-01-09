@@ -1,0 +1,179 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "41245e28af904f5de6a842b02f5dace3067349a6",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 590,
+      "length_token": 280,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nCác bạn trong lớp Sơn đang dạy máy học phân biệt hình dạng. Sơn muốn dạy máy nhận ra đúng hình tam giác từ thật nhiều ví dụ nên đã tự ý lấy thêm các hình tam giác của các bạn mà không xin phép.\nHình 1. Sơn lấy các hình tam giác của các bạn mà không xin phép.\n\n## Câu hỏi:\n\n## Câu hỏi:\n\nChọn câu trả lời đúng: Theo em, điều nào dưới đây là đúng?\n- A. Sơn có thể lấy các hình tam giác của bạn bè mà không cần xin phép.\n- B. Chúng ta cần sự đồng ý của bạn bè trước khi dùng những hình tam giác của họ.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "468ecc53a69c1f654f0792369af1db4472ac059b",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 259,
+      "length_token": 130,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 10. QUYỀN SỞ HỮU\n00\n\n\n\nSau bài học này, em sẽ:\n- Biết cần xin phép người khác khi sử dụng đồ của họ.\n- Biết em có quyền quyết định để người khác được sử dụng đồ của em hay không.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b58d8e44d4ba6d9e0122b6cf9e24409f26f4dd7d",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 821,
+      "length_token": 418,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Của em và không phải của em\nBình đang muốn dạy máy học nhận dạng chiếc bút. Ban đầu, Bình dùng những chiếc bút mực, bút chì trong hộp bút của mình để dạy máy học. Sau đó, Bình mượn thêm những chiếc bút bi của Linh. Để máy thông minh hơn, Bình dùng thêm một số chiếc bút dạ ở góc học tập của lớp. Kết quả, máy thông minh của Bình đã nhận dạng được nhiều loại bút.\nHình 2. Những chiếc bút để dạy máy học.\nChọn câu trả lời đúng:\n1. Những chiếc bút mực mà Bình dùng để dạy máy học là của ai?\n- A. Của Bình.\n- B. Của Linh.\n- C. Của lớp.\n2. Những chiếc bút bi mà Bình dùng để dạy máy học là của ai?\n- A. Của Bình.\n- B. Của Linh.\n- C. Của lớp.\n3. Những chiếc bút dạ mà Bình dùng để dạy máy học là của ai?\n- A. Của Bình.\n- B. Của Linh.\n- C. Của lớp.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "74d8c26adfec2809f8cf2b70d5c74980b071479e",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 672,
+      "length_token": 336,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nMỗi đồ vật đều có người sở hữu. Chúng ta cần biết phân biệt cái gì là của mình và cái gì không phải của mình.\n2. Cần xin phép trước khi sử dụng đồ của người khác\nBạn Văn muốn máy học nhận dạng được hình ảnh của các chú chó. Bạn đã chụp nhiều hình ảnh của các chú chó với những tư thế, kích thước, màu sắc khác nhau.\nHình 3. Bạn Văn xin phép chụp ảnh chú chó của Mai.\nChọn câu trả lời đúng:\nTheo em, cách làm nào dưới đây của Văn là hợp lí?\n- A. Tự chụp các hình chú chó của mình.\n- B. Dùng những tấm hình chụp các chú chó ở trên mạng.\n- C. Tự chụp hình chú chó của các bạn khác mà không xin phép.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "da0eea30b6ea06aa00899ffb6cf1f1a4a4ee7744",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 949,
+      "length_token": 486,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "parent_chunk_id": "8c68be69a3b186e69f7beb1e82bfaac0e9205eb0",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\n\n## Luyện tập:\n1. Trò chơi \"sử dụng khi được sự đồng ý\"\nCách chơi:\n- Bước 1: Một nhóm vẽ hình con vật. Mỗi bạn trong nhóm vẽ 1 - 2 con vật quen thuộc như con mèo, con gà, con lợn, con chó,...\n- Bước 2: Một nhóm khác vẽ hình rô-bốt. Mỗi bạn trong nhóm vẽ một hình rô-bốt và đặt tên cho rô-bốt đó. Ví dụ: Rô-bốt nhận dạng con mèo.\nBước 3:\n- Các bạn ở nhóm có hình vẽ rô-bốt di chuyển trong lớp và tìm những bạn có hình vẽ con vật tương ứng với rô-bốt của mình.\n- Bạn nào tìm được con vật tương ứng với rô-bốt của mình thì xin phép các bạn có hình con vật đó để sử dụng hình vẽ. Nếu được đồng ý, ghi dưới hình vẽ rô-bốt. Ví dụ: Mai đồng ý.\nBước 4:\nSau khi tìm đủ các hình cần dạy cho rô-bốt của mình, các bạn trở về chỗ ngồi và cùng kiểm tra kết quả xem rô-bốt của mỗi bạn đã học được bao nhiêu hình. Các hình vẽ mà rô-bốt học có được sự đồng ý của người sở hữu hay không.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e0b2f86c28e4e5947156713eee9ca7e496f99023",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1180,
+      "length_token": 578,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "parent_chunk_id": "8c68be69a3b186e69f7beb1e82bfaac0e9205eb0",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\n\n## Luyện tập:\nSau khi tìm đủ các hình cần dạy cho rô-bốt của mình, các bạn trở về chỗ ngồi và cùng kiểm tra kết quả xem rô-bốt của mỗi bạn đã học được bao nhiêu hình. Các hình vẽ mà rô-bốt học có được sự đồng ý của người sở hữu hay không.\n2. Chọn câu trả lời đúng: Mai đang chuẩn bị hình ảnh để dạy máy nhận dạng con mèo. Bạn ấy nên làm gì để có nhiều hình ảnh con mèo?\n- A. Tự mình vẽ thêm các hình con mèo.\n- B. Lấy hình vẽ con mèo của bạn My mà không xin phép.\n3. Chọn phương án Đúng hoặc Sai cho mỗi câu sau:\n- A. Em được phép sử dụng đồ vật của em để dạy máy học mà không cần xin phép ai.\n- B. Em chỉ cần xin phép trước khi sử dụng đồ vật của người khác, không cần họ đồng ý.\n- C. Người khác có thể dùng đồ vật của em để dạy máy học mà không cần em đồng ý.\n- D. Người khác có thể dùng đồ vật của em để dạy máy học nếu có sự đồng ý của em.\n4. Bình muốn dạy máy nhận dạng những bông hoa hồng. Bình thấy bác Lê đăng rất nhiều ảnh chụp hoa hồng trên mạng nên muốn dạy máy bằng các ảnh chụp đó. Nhưng Bình không quen bác Lê. Theo em, Bình nên làm gì để có được các hình ảnh của hoa hồng dạy cho máy?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "02215faeb2e82f6e1587f4a202902f67762004b3",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 234,
+      "length_token": 112,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nEm chỉ được dùng đồ dùng, hình ảnh của người khác khi đã được họ đồng ý. Người khác cũng phải xin phép em nếu muốn dùng đồ dùng, hình ảnh của em.\n\n## Câu hỏi:\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "90bdffd242856d82655556b1428f85f9a25f6df4",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 299,
+      "length_token": 140,
+      "source_file": "ttnt\\Lop2\\LT\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson10/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nCùng bạn chuẩn bị một bộ hình con vật để dạy máy học và cho biết em và bạn đã lấy các hình đó từ đâu: của em và bạn vẽ hay xin phép sử dụng hình vẽ của người khác.\nHình 4. Em và các bạn chuẩn bị bộ hình con vật để dạy máy.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 10\"]"
+  }
+]

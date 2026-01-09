@@ -1,0 +1,80 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+-   Trình bày được Học không giám sát là gì.
+- Nhận biết được ví dụ đơn giản về máy tự tìm nhóm dữ liệu (như gom khách hàng hoặc tin tức).
+- Nêu được ví dụ cho thấy Học không giám sát là máy tự khám phá các nhóm hoặc quy luật ẩn trong dữ liệu mà không cần nhãn cho trước.
+
+## Heading: Khởi động
+
+Khi tham gia các hoạt động ở trường, em thường gặp nhiều bạn học khác nhau: có bạn hoạt ngôn, có bạn thích chơi thể thao, có bạn thích vẽ,... Nếu không ai giới thiệu, chỉ cần quan sát cách các bạn hành động, em vẫn có thể 'tự chia nhóm' như: nhóm bạn năng động, nhóm bạn yêu nghệ thuật,... Đây chính là một dạng phân nhóm không cần nhãn trước , vì em tự quan sát và rút ra điểm chung.
+Máy tính cũng có thể làm điều tương tự. Dù không hiểu 'tên gọi' hay 'chức năng' của từng dữ liệu, máy vẫn có thể quan sát hình dạng, màu sắc hoặc các đặc điểm bên trong để tự chia các dữ liệu thành nhóm có điểm giống nhau. Phương pháp đó được gọi là Học không giám sát - việc máy tính tự nhận ra quy luật mà không cần con người gán nhãn.
+Hình 11.1. Cách chia nhóm của con người và máy
+1. Nếu không ai giới thiệu, em có thể tự phân nhóm các bạn trong lớp theo sở thích hay không? Em sẽ dựa vào đặc điểm gì?
+2. Theo em, máy tính có thể 'quan sát' để chia nhóm giống như con người không? Máy sẽ dùng thông tin gì để làm việc đó?
+3. Em nghĩ  việc  chia  nhóm  mà  không  có  nhãn  sẵn  sẽ  khó  hơn  hay  dễ  hơn? Vì sao?
+
+## Heading: Khám phá
+
+1. Học không giám sát
+Trong phần Khởi động, chúng ta đã thấy rằng con người có thể tự phân nhóm bạn bè mà không cần ai giới thiệu trước, sở thích hoặc điểm chung. Ví dụ, em có thể dễ dàng nhận ra nhóm bạn thích thể thao hay nhóm bạn yêu nghệ thuật - mặc dù không ai dán nhãn lên từng bạn.
+Máy tính cũng có thể làm điều tương tự: Thay vì cần ai đó nói 'đây là ảnh con mèo', 'đây là ảnh con chó', máy sẽ tự phân tích các đặc điểm bên trong dữ liệu (như hình dạng, màu sắc, vị trí) để chia các dữ liệu thành nhóm có đặc điểm giống nhau.
+Ví dụ, khi được đưa 100 hình ảnh (có các dạng hình tròn, hình vuông, hình tam giác) về không gán nhãn, một chương trình máy tính có thể tự động phát hiện:
+-  Một nhóm có dạng hình tròn màu vàng;
+-  Một nhóm có dạng hình vuông màu xanh;
+-  Một nhóm có dạng hình tam giác màu đỏ.
+Mặc dù máy không biết tên gọi của từng nhóm, nhưng nó vẫn tìm được cách chia hợp lí, giống như em tự chia nhóm bạn bè trong lớp. Quá trình này trong Học máy được gọi là Học không giám sát (unsupervised Learning).  Khác  với  Học  có  giám sát - việc máy tính cần được dạy trước  bằng  dữ  liệu  đã  gán  nhãn, Học không giám sát cho phép máy tính khám phá ra nhóm hoặc mẫu ẩn trong dữ liệu một cách tự động.
+Hình 11.2. Máy tự nhóm dữ liệu mà không cần nhãn
+
+## Heading: Ghi nhớ
+
+Học không giám sát là  cách máy quan sát dữ liệu chưa gán nhãn, tự tìm điểm giống nhau và nhóm lại. Đây là phương pháp hữu ích khi dữ liệu nhiều, chưa phân loại, hoặc không có người gán nhãn.
+2. Học không giám sát trong thực tế
+Có rất nhiều ứng dụng về Học không giám sát trong thực tế, sau đây là một số ví dụ:
+-  Chia  nhóm  khách  hàng: Máy  quan  sát  thói  quen  mua  hàng  trực  tuyến  của nhiều người như thời gian mua, loại sản phẩm, số tiền chi tiêu,... rồi tự chia khách hàng thành nhóm như 'hay mua ban đêm', 'thích giảm giá', 'mua đồ thể thao',... mà không biết trước họ là ai.
+-  Chia nhóm bài báo hoặc tin tức: Hệ thống đọc nội dung các bài viết và tự phát hiện nhóm có chủ đề tương tự nhau - ví dụ nhóm về 'giáo dục', 'thể thao', 'công nghệ',... dù không có nhãn trước.
+-  Chia nhóm ảnh trong điện thoại: Ảnh được máy sắp xếp thành các nhóm 'ảnh trong nhà', 'ảnh ngoài trời', 'ảnh có người',... dựa vào điểm giống nhau về ánh sáng, khung cảnh - chứ không phải dựa vào tên ảnh.
+-  Gợi ý video hoặc bài hát theo sở thích: Máy nhóm những người nghe nội dung giống nhau và từ đó gợi ý các nội dung tương tự, dù không ai nói họ cùng sở thích.
+-  Phát hiện dữ liệu bất thường: Trong hệ thống ngân hàng, nếu một giao dịch khác hẳn với các giao dịch thông thường, máy có thể tự gắn nhãn 'nghi ngờ' dù không ai đánh dấu trước.
+- Học không giám sát là cách máy tính tự tìm ra những điểm giống nhau trong dữ liệu chưa được gán nhãn, để chia chúng thành các nhóm phù hợp.
+- Phân  loại  khách  hàng,  gợi  ý  sản  phẩm  hay  phát  hiện  bất thường trong dữ liệu,... là những ứng dụng của Học không giám sát.
+
+## Heading: Ghi nhớ
+
+3. Học không giám sát giúp máy tự phát hiện quy luật ẩn trong dữ liệu
+Trong thực tế, có những lúc con người không biết rõ nên chia dữ liệu thành bao nhiêu nhóm, hoặc không có nhãn để phân loại từ đầu. Lúc này, máy có thể tự quan sát các điểm tương đồng và khám phá ra các quy luật ẩn mà con người chưa từng định nghĩa rõ, như hình dạng giống nhau, xu hướng thói quen,...
+Hình 11.3. Máy phát hiện quy luật ẩn
+Ví dụ: Trong một tập hợp các bài viết trên mạng, máy không được gán nhãn như 'thể thao' hay 'giải trí', nhưng máy có thể nhận ra rằng:
+-  Những bài có từ khoá 'bóng đá', 'trận đấu', 'tỉ số' thường xuất hiện cùng nhau do đó máy có thể tự tạo thành nhóm Thể thao.
+-  Một nhóm khác lại thường có từ 'phim', 'diễn viên', 'giải thưởng', do đó máy phát hiện ra nhóm Giải trí.
+Từ đó, ta thấy rằng: Học không giám sát không chỉ chia nhóm theo bề ngoài, mà còn có thể phát hiện ra mối liên hệ phức tạp và quy luật ẩn trong dữ liệu mà con người không nhận thấy ngay.
+
+## Heading: Ghi nhớ
+
+Học không giám sát không chỉ giúp máy chia nhóm, mà còn cho phép phát hiện các mẫu ẩn và quy luật trong dữ liệu, đặc biệt hữu ích khi không có sẵn nhãn hoặc hướng dẫn cụ thể từ con người.
+
+## Heading: Luyện tập
+
+1. Học không giám sát cần dữ liệu như thế nào?
+- A. Dữ liệu đã được gán nhãn rõ ràng.
+- B. Dữ liệu có hình ảnh và âm thanh cụ thể.
+- C. Dữ liệu chưa có nhãn, không phân loại sẵn.
+- D. Dữ liệu phải là số hoặc chữ.
+2. Máy có thể làm gì khi không biết tên nhóm của dữ liệu?
+- A. Từ chối xử lí vì thiếu thông tin.
+- B. Tự nhóm các dữ liệu giống nhau dựa vào đặc điểm.
+- C. Đoán tên nhóm và gán ngẫu nhiên.
+- D. Gửi dữ liệu về cho con người xử lí.
+3. Khi nào nên dùng Học không giám sát?
+- A. Khi đã có nhiều ví dụ được gán nhãn.
+- B. Khi muốn máy học theo trình tự thời gian.
+- C. Khi dữ liệu rất lớn và chưa được phân loại.
+- D. Khi dữ liệu chỉ là văn bản.
+4. Theo em, khi máy tự chia nhóm, liệu kết quả có luôn đúng không? Vì sao?
+
+## Heading: Vận dụng
+
+Trong một thư viện lớn có hàng trăm quyển sách mới chuyển đến nhưng chưa được dán nhãn thể loại (ví dụ: văn học, khoa học, truyện tranh,...). Thủ thư chưa kịp phân loại nhưng cần tìm cách sắp xếp tạm thời để người đọc dễ tra cứu.
+1. Nếu được giao nhiệm vụ này, em sẽ làm gì để chia các sách thành nhóm mà không cần biết tên thể loại? Em sẽ dựa vào đặc điểm nào?
+2. Theo em, nếu giao việc này cho máy tính, máy có thể sử dụng thông tin nào (tên sách, bìa sách, từ khoá,...) để nhóm sách lại?
+3. Em hãy thử vẽ sơ đồ thể hiện cách chia nhóm của con người và của máy tính. Nhóm nào dễ gây nhầm lẫn? Vì sao?

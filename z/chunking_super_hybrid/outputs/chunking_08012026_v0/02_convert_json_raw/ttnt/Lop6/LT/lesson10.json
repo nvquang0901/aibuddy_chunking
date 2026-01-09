@@ -1,0 +1,122 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "fb14421a609455073fa980e45c8e552d2a7c70f2",
+      "heading": "Mục tiêu",
+      "length": 258,
+      "length_token": 116
+    },
+    "page_content": "Sau bài học này, em sẽ:\n- Trình bày được các chức năng cơ bản của trợ lí ảo.\n- Dùng được lệnh hỏi - chờ và điều kiện để kiểm tra từ khoá.\n- Lập trình được nhân vật trả lời câu hỏi bằng giọng nói (text to Speech).\n- Trình bày được sản phẩm trợ lí ảo của nhóm."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8da556a42c801caf89bb494dd55279ec71a2b86e",
+      "heading": "Khởi động",
+      "length": 692,
+      "length_token": 351
+    },
+    "page_content": "Hãy tưởng tượng vào một buổi sáng, em vừa thức dậy thì có một giọng nói nhẹ nhàng vang lên từ chiếc điện thoại: 'chào buổi sáng! Hôm nay trời có thể mưa, em nhớ mang theo áo mưa nhé? Hôm nay là thứ năm, em có cần nhắc về thời khóa biểu không?'\nĐó không phải là mẹ hay anh chị, mà chính là trợ lí ảo đang giúp em chuẩn bị cho một ngày mới. Trợ lí ảo còn có thể đọc thời tiết, nhắc lịch học, tra từ điển, kể chuyện cười hay giúp em giải đáp những thắc mắc khi làm bài tập.\nHình 10.1. Người dùng sử dụng trợ lí ảo\nNếu em có một trợ lí ảo như vậy thì em muốn bạn ấy sẽ giúp gì mỗi ngày? Làm thế nào để trợ lí ảo có thể hiểu và trả lời đúng những câu hỏi của em giống như một người bạn thông minh?"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ca5950f802015d6d32c11e6589160ee9eaf94910",
+      "heading": "Khám phá",
+      "length": 853,
+      "length_token": 428
+    },
+    "page_content": "1. Các chức năng cơ bản của trợ lí ảo\nNgày nay, em có thể thấy trợ lí ảo ở trên nhiều thiết bị như điện thoại, máy tính bảng, loa thông minh hoặc thậm chí trong một số thiết bị gia dụng khác. Chỉ cần yêu cầu hoặc nhập lệnh, trợ lí ảo giúp đỡ và thực hiện nhiều công việc khác nhau. Nhờ có trí tuệ nhân tạo, trợ lí ảo ngày càng trở nên thông minh, thân thiện và hữu ích với con người. Trợ lí ảo có thể giúp em thực hiện các công việc như:\n- Hiểu và trả lời các câu hỏi bằng tiếng Việt hoặc tiếng Anh.\n- Tìm kiếm thông tin, tra cứu kiến thức, dự báo thời tiết, đọc tin tức.\n- Quản lí lịch học, nhắc nhở, gửi tin nhắn, thư điện tử, ghi chú.\n- Điều khiển các thiết bị thông minh (như bật/tắt đèn, phát nhạc, mở ứng dụng).\n- Giao tiếp với em qua giọng nói, văn bản hoặc hình ảnh.\n- Ghi nhớ thói quen, sở thích và ngày càng thông minh hơn khi sử dụng lâu dài."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "b3a2d9f7e1a2a332706b9c408c79fb46db302b2e",
+      "heading": "Ghi nhớ",
+      "length": 1054,
+      "length_token": 536
+    },
+    "page_content": "Trợ lí ảo có các chức năng cơ bản như:\n- Trả lời câu hỏi;\n- Kể chuyện hoặc cung cấp thông tin giải trí;\n- Điều khiển các thiết bị thông minh;\n- Phản hồi khi không hiểu yêu cầu.\n2. Thực hành: Lập trình trợ lí ảo\nMô tả trợ lí ảo: Để tạo ra một trợ lí ảo hoạt động hiệu quả, em cần thiết kế ý tưởng cho trợ lí ảo. Thiết kế này bắt đầu từ việc xác định các chức năng mà trợ lí ảo sẽ thực hiện và cách thức giao tiếp với người dùng. Ví dụ, em có thể tạo một trợ lí ảo đơn giản để trả lời câu hỏi 'bây giờ là mấy giờ?'.\nĐể thiết kế được trợ lí ảo như trên, em cần sử dụng các lệnh trong phần mềm lập trình trực quan, đặc biệt là lệnh hỏi ... chờ và cấu trúc điều kiện. Ví dụ, khi người dùng hỏi một câu như \"bây giờ là mấy giờ?\", trợ lí ảo cần kiểm tra câu hỏi này có chứa từ khoá 'mấy giờ' hoặc 'giờ' hay không. Nếu có, trợ lí ảo sẽ trả lời bằng cách sử dụng giọng nói hoặc hiển thị thời gian giờ hiện tại; nếu không, trợ lí ảo sẽ trả lời 'xin lỗi, tôi không hiểu câu hỏi của bạn'.\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.)"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "3ec0c23019fd5edae733510391837d8dd74f6176",
+      "heading": "Thực hành",
+      "length": 1727,
+      "length_token": 892
+    },
+    "page_content": "Nhiệm vụ 1. Lập trình nhân vật trả lời câu hỏi về thông tin giờ và ngày hiện tại bằng cách kiểm tra các từ 'giờ', 'mấy giờ', 'ngày', 'ngày mấy' trong yêu cầu của người dùng. Nếu không có các từ này thì nhân vật sẽ trả lời không hiểu câu hỏi.\nHướng dẫn\nBước 1. Mở nhóm lệnh Text to Speech giúp trợ lí ảo có thể phản hồi câu hỏi của em bằng giọng nói (hình 10.2).\nHình 10.2. Nhóm lệnh Text to Speech\nBước 2. Thiết lập giọng nói, ngôn ngữ và lời chào khi bấm vào (hình 10.3).\n- Thiết lập giọng nói alto.\n- Thiết lập ngôn ngữ Anh.\n- Nói Xin chào trong 1 giây.\nHình 10.3. Thiết lập giọng nói, ngôn ngữ và lời chào\nBước 3. Lập trình Trợ lí ảo đưa ra câu hỏi (hình 10.4).\nTrợ lí ảo đưa ra câu hỏi: Bạn cần hỗ trợ gì? (mình có thể thông báo thời gian và ngày hiện tại)\nHình 10.4. Thiết lập câu hỏi\nBước 4. Lập trình Trợ lí ảo thiết lập câu trả lời về giờ hiện tại và phút hiện tại (hình 10.5).\nTrợ lí ảo sẽ trả lời về giờ và phút hiện tại nếu câu trả lời có chứa kí tự \"mấy giờ\" hoặc \"giờ\".\nHình 10.5. Thiết lập câu trả lời về giờ hiện tại\nBước 5. Lập trình Trợ lí ảo thiết lập câu trả lời về ngày hiện tại (hình 10.6).\nTrợ lí ảo sẽ trả lời về ngày, tháng, năm hiện tại nếu câu trả lời có chứa kí tự \"ngày mấy\" hoặc \"ngày\".\nHình 10.6. Thiết lập câu trả lời về ngày hiện tại\nBước 6. Lập trình nhân vật đưa ra câu trả lời nếu câu hỏi không có các cụm từ \"ngày\", \"ngày mấy\" hoặc \"giờ\", \"mấy giờ\". Ta được chương trình hoàn chỉnh như Hình 10.7.\nChú ý\n- Do phần mềm lập trình trực quan hiện tại chưa có phát âm tiếng Việt nên tiếng Anh được sử dụng để thay thế.\n- Trợ lí ảo sẽ nói xin lỗi nếu không hiểu được câu hỏi.\nHình 10.7. Chương trình hoàn thiện\nBước 7. Chạy chương trình và kiểm tra (hình 10.8).\nHình 10.8. Kết quả chạy chương trình"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "cb00157b61baa37c55d006c85b40139d96ec996b",
+      "heading": "Thực hành",
+      "length": 1582,
+      "length_token": 765
+    },
+    "page_content": "Nhiệm vụ 2. Lập trình Trợ lí ảo phát nhạc khi được yêu cầu.\nHướng dẫn\nBước 1. Thêm các âm thanh, bài hát yêu thích vào phần âm thanh. Ví dụ, chọn Bossa Nova và Chill (hình 10.9).\nHình 10.9. Thêm âm thanh\nBước 2. Thiết lập giọng nói, ngôn ngữ và lời chào khi nháy chuột chọn (hình 10.10).\nHình 10.10. Thiết lập giọng nói, ngôn ngữ và lời chào\nBước 3. Lập trình Trợ lí ảo đưa ra câu hỏi (hình 10.11).\nTrợ lí ảo đưa ra câu hỏi: Bạn muốn nghe bài hát nào? (chọn Bossa Nova hoặc Chill).\nHình 10.11. Thiết lập câu hỏi chọn bài hát\nBước 4. Lập trình Trợ lí ảo phát âm thanh Bossa Nova nếu yêu cầu có các từ Nova hoặc nova (hình 10.12).\nTrợ lí ảo sẽ phát âm thanh Bossa Nova nếu câu trả lời có chứa từ Nova hoặc nova .\nHình 10.12. Thiết lập nhân vật phát nhạc bài Bossa Nova\nBước 5. Lập trình Trợ lí ảo phát âm thanh Chill nếu yêu cầu có các từ Chill hoặc chill (hình 10.13).\nTrợ lí ảo sẽ phát âm thanh Chill nếu câu trả lời có chứa từ Chill hoặc chill .\nHình 10.13. Thiết lập nhân vật phát nhạc bài Chill\nBước 6. Lập trình nhân vật đưa ra câu trả lời nếu câu hỏi không có các từ Nov, nova hoặc Chill, chill (hình 10.14).\nChú ý\n- Do phần mềm lập trình trực quan chưa hỗ trợ tiếng Việt nên tiếng Anh được sử dụng để thay thế.\n- Trợ lí ảo sẽ nói xin lỗi nếu không hiểu được câu hỏi.\nHình 10.14. Thiết lập câu trả lời cuối cùng\nBước 7. Chạy chương trình và kiểm tra (hình 10.15).\nHình 10.15. Chạy chương trình\nSau khi chạy chương trình, nếu nhập câu trả lời có từ Chill hoặc chill thì máy phát âm thanh bài Chill. Nếu nhập câu trả lời có từ Nova hoặc nova thì máy phát âm thanh bài Bossa Nova."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c4e96639f1f7e277b287d817504a9bbcc7596c96",
+      "heading": "Luyện tập",
+      "length": 945,
+      "length_token": 479
+    },
+    "page_content": "1. Chức năng nào sau đây không phải là nhiệm vụ của một trợ lí ảo?\n- A. Trả lời câu hỏi.\n- B. Điều khiển các thiết bị thông minh.\n- C. Chạy bộ thay cho bạn.\n- D. Kể chuyện cho người dùng.\n2. Em lập trình một trợ lí ảo để giúp tra cứu từ tiếng Anh. Để trợ lí ảo hiểu được người dùng muốn tra cứu từ nào, em sử dụng lệnh nào dưới đây?\n- A. khi bấm vào\n- B. hỏi ... và đợi\n- C. lặp lại cho đến khi ...\n- D. kết thúc tất cả\n3. Khi lập trình trợ lí ảo, em nhập 'em muốn dịch từ school sang tiếng Việt'. Trợ lí ảo trả về trường học . Tính năng nào đã được sử dụng trong trường hợp này?\n- A. Trợ lí ảo phát nhạc theo yêu cầu.\n- B. Trợ lí ảo kiểm tra thời tiết.\n- C. Trợ lí ảo dịch từ vựng dựa vào từ khoá nhập vào.\n- D. Trợ lí ảo nhắc giờ học.\n4. Thảo luận nhóm: Hãy nêu một ví dụ thực tế về cách ứng dụng trợ lí ảo vào việc học tập hằng ngày. Mô tả rõ quy trình hoạt động của trợ lí ảo trong ví dụ em đưa ra và phân tích lợi ích mà trợ lí ảo mang lại."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2bfa14dc96e43e0068f22d737a5a817e698b8c37",
+      "heading": "Vận dụng",
+      "length": 241,
+      "length_token": 129
+    },
+    "page_content": "Em hãy lập trình một trợ lí ảo trong phần mềm lập trình trực quan để giúp tra cứu từ vựng. Trợ lí ảo sẽ hỏi hai câu hỏi:\n1. Em muốn dịch sang ngôn ngữ nào?\n2. Em muốn dịch từ nào?\nSau đó, trợ lí ảo sẽ hiển thị bản dịch bằng ngôn ngữ em chọn."
+  }
+]

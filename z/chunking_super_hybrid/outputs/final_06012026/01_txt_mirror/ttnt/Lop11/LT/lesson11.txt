@@ -1,0 +1,114 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Sử dụng được từ khoá và prompt phủ định (negative prompt) để tạo ảnh.
+- Điều chỉnh được tỉ lệ khung hình và tham số để kiểm soát ảnh tạo ra.
+- Giải thích được cách tạo ảnh từ ảnh gốc và các kĩ thuật inpainting, outpainting.
+- Thực hiện được việc tạo và chỉnh sửa ảnh bằng các kĩ thuật đã học.
+
+## Heading: Khởi động
+
+Thảo muốn tạo một hình ảnh có tỉ lệ khung hình 1:1 mô tả hệ Mặt Trời theo phong cách hiện thực với ánh sáng dịu nhẹ và góc nhìn rộng, không có chữ. Tuy nhiên, hình ảnh được tạo ra có nhiều hành tinh hơn thực tế. Thảo tải ảnh về và tiếp tục yêu cầu mô hình bỏ bớt một số hành tinh trong ảnh.
+Em hãy cho biết:
+1. Thảo đã đưa ra những yêu cầu nào khi tạo hình ảnh?
+2. Khi ảnh chưa được như mong muốn, Thảo đã làm gì?
+
+## Heading: Khám phá
+
+1. Sử dụng mô hình ngôn ngữ lớn để tạo ảnh
+a) Các tham số và từ khoá khi tạo ảnh
+Khi tạo ảnh Thảo đã đưa ra các yêu cầu về tỉ lệ khung hình, phong cách, ánh sáng, góc nhìn. Các yếu tố này ảnh hưởng trực tiếp đến ảnh được tạo ra bởi LLM.
+Tỉ lệ khung hình: là tỉ lệ giữa chiều rộng và chiều cao của khung hình. Tỉ lệ khung hình quyết định hình dạng khung ảnh, ngang, vuông, dọc. Lựa chọn tỉ lệ khung hình phụ thuộc vào mục đích, khung ngang giúp chứa nhiều chi tiết, tái tạo cảnh quan; khung vuông/dọc giúp tập trung vào chủ thể.
+Phong cách: là cách thức thể hiện bức ảnh. Một số phong cách hình ảnh phổ biến như tranh sơn dầu (oil painting), màu nước (watercolor), phác thảo chì (pencil sketch), hoạt hình (anime style), hiện thực (photorealistic), Van Gogh (van Gogh style),...
+Ánh sáng: cách bố trí và điều chỉnh ánh sáng trong ảnh gồm nguồn sáng, cường độ, màu sắc, hướng chiếu sáng. Ánh sáng ảnh hưởng tới không khí và cảm xúc của bức ảnh (ấm áp, bí ẩn, vui vẻ,…).
+Góc nhìn: là hướng và vị trí của máy ảnh hoặc người vẽ so với chủ thể trong ảnh, gồm góc cao hoặc thấp, góc nghiêng hoặc thẳng, góc rộng hoặc hẹp.
+Ngoài ra, còn có các tham số khác ảnh hưởng tới ảnh được tạo ra như mức độ nghệ thuật hoá (stylize), mức độ đa dạng/lạ (chaos),…
+Ví dụ 1. Hình ảnh với các tỉ lệ khung hình khác nhau.
+Hình 11.1a. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 1:1
+Hình 11.1c. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 4:3
+Hình 11.1b. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 9:16
+Ví dụ 2. Hình ảnh với các phong cách khác nhau.
+a) Phong cách hoạt hình
+b) Phong cách phác thảo chì
+Hình 11.2. Ảnh lớp học theo phong cách khác nhau
+
+## Heading: Ghi nhớ
+
+Khi sử dụng LLM để tạo ảnh, ngoài nội dung ảnh, em cần ghi rõ các yếu tố tỉ lệ khung hình, phong cách, ánh sáng, góc nhìn để có được ảnh như mong muốn.
+b) Prompt phủ định
+Ngoài các tham số và từ khoá cung cấp cho mô hình, em cũng có thể yêu cầu mô hình không được đưa một số yếu tố như mờ nền, tay chân thừa, logo vào ảnh. Các yêu cầu này ngăn mô hình ngôn ngữ lớn tạo ra các yếu tố không mong muốn trong ảnh.
+Prompt phủ định (negative prompt) là một chuỗi từ khoá thể hiện những gì em muốn tránh xuất hiện trong ảnh theo cú pháp ' không + &lt;yếu tố&gt; '. Ví dụ: không nhoè, không người, không chữ,… Prompt phủ định giúp giảm khuyết điểm, tăng độ chính xác theo yêu cầu, kiểm soát tốt hơn yếu tố thẩm mĩ (thừa tay, kí tự bất thường, nhoè,…).
+Ví dụ, yêu cầu ảnh phong cảnh không có người.
+a) Ảnh phong cảnh không sử dụng prompt phủ định "không người"
+b) Ảnh phong cảnh có sử dụng prompt phủ định "không người"
+Hình 11.3
+Mô hình ngôn ngữ lớn như Chatgpt, Gemini, Google AI Studio,… có khả năng tạo ra ảnh chi tiết theo yêu cầu của người dùng thông qua prompt mô tả. Việc tạo ảnh này được gọi là tạo ảnh từ prompt (text-to-image). Tuy nhiên, để có thể thu được bức ảnh đúng như mong muốn, em cần cung cấp đầy đủ các thông tin về nội dung bức ảnh, tham số và từ khoá cùng với prompt phủ định.
+Khi sử dụng LLM để tạo ảnh, cấu trúc prompt thường có dạng:
+Prompt = Tạo hình ảnh + &lt;nội dung bức ảnh&gt; + &lt;các tham số, từ khoá&gt; + &lt;prompt phủ định&gt;
+Hình 11.4. Cấu trúc một prompt tạo ảnh bằng LLM
+
+## Heading: Ghi nhớ
+
+Prompt phủ định (negative prompt) là chuỗi các từ khoá liệt kê các yếu tố không muốn có trong ảnh. Prompt phủ định có dạng: không + &lt;yếu tố&gt; .
+Prompt để tạo ảnh bằng LLM có cấu trúc:
+Tạo hình ảnh + &lt;nội dung bức ảnh&gt;
++ &lt;các tham số, từ khoá&gt; + &lt;prompt phủ định&gt; .
+2. Sử dụng mô hình ngôn ngữ lớn để chỉnh sửa ảnh
+Khi sử dụng LLM để tạo ảnh, bức ảnh Thảo thu được có những điểm chưa như mong muốn, hình ảnh có nhiều hành tinh hơn thực tế. Thảo đã sử dụng LLM để chỉnh sửa bức ảnh ban đầu. Việc chỉnh sửa này không yêu cầu dùng phần mềm chuyên dụng mà được thực hiện bằng chính LLM với prompt đơn giản.
+Việc tạo một ảnh mới từ một ảnh gốc (chỉnh sửa) theo prompt mô tả được gọi là tạo ảnh từ ảnh (image-to-image). Để LLM có thể chỉnh sửa ảnh, em cần cung cấp ảnh gốc và các yêu cầu chỉnh sửa trong prompt. LLM sẽ tạo ra ảnh mới dựa trên hai thông tin này.
+Khi cần chỉnh sửa nội dung bên trong bức ảnh (inpainting), LLM sẽ phân tích nội dung ảnh, xác định vùng cần thay đổi và thực hiện các thay đổi theo yêu cầu. Cuối cùng, LLM kết hợp vùng đã chỉnh sửa trở lại ảnh gốc. Ví dụ, Hình 11.5b sử dụng kĩ thuật inpainting để xoá bớt bốn hành tinh trong ảnh gốc ở Hình 11.5a.
+Khi cần mở rộng ảnh gốc và vẽ thêm các nội dung mong muốn (outpainting), LLM sẽ đặt ảnh gốc vào một khung vẽ lớn hơn, phân tích chi tiết ảnh gốc. Sau đó, LLM vẽ vào vùng mới với nội dung theo yêu cầu và phù hợp với ảnh gốc về kết cấu, phong cách, ánh sáng. Ví dụ, Hình 11.5c sử dụng kĩ thuật outpainting mở rộng ảnh, thêm không gian xung quanh, thêm các ngôi sao và sao chổi vào phần rìa ảnh gốc ở Hình 11.5a.
+a) Hình ảnh gốc
+b) Hình ảnh được chỉnh sửa nội dung bên trong ảnh (inpainting)
+c) Hình ảnh được mở rộng và vẽ thêm các nội dung mong muốn (outpainting)
+Hình 11.5
+
+## Heading: Ghi nhớ
+
+Mô hình ngôn ngữ lớn có thể được sử dụng để chỉnh sửa ảnh thông qua prompt mô tả (image-to-image). Em có thể chỉnh sửa các nội dung bên trong ảnh (inpainting) hay mở rộng ảnh với nội dung mong muốn (outpainting) bằng cách cung cấp ảnh gốc và yêu cầu.
+3. Thực hành: Sử dụng LLM để tạo và chỉnh sửa ảnh
+(hướng dẫn dưới đây sử dụng ứng dụng Google AI Studio.)
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Sử dụng LLM để tạo ảnh có các tỉ lệ và phong cách khác nhau. Bước 1. Mở trình duyệt web và truy cập vào trang web: https://aistudio.google.com/.
+Hình 11.6. Giao diện Google AI Studio
+Bước 2. Nháy chuột chọn nút lệnh Generate Media , tiếp theo chọn Imagen .
+Hình 11.7. Chọn công cụ Imagen
+Bước 3. Lựa chọn tỉ lệ khung hình 1:1 ở khu vực phía bên phải.
+Bước 4. Nhập prompt "tạo hình ảnh về Hệ Mặt Trời, Mặt Trời ở trung tâm bức ảnh, xung quanh là các hành tinh cùng với đường biểu diễn quỹ đạo, phong cách hiện thực, ánh sáng dịu nhẹ, góc nhìn rộng. Không chữ" và nhấn tổ hợp phím Ctrl + Enter.
+Hình 11.8. Giao diện công cụ Imagen
+Bước 5. Lưu ảnh đã tạo được về máy tính.
+
+## Heading: Thực hành
+
+Nhiệm vụ 2: Sử dụng LLM để chỉnh sửa ảnh.
+- Bước 1. Mở trình duyệt web và truy cập vào trang web: https://aistudio.google.com/.
+- Bước 2. Nháy chuột chọn nút lệnh Generate Media , tiếp theo chọn Gemini image generation .
+Hình 11.9. Chọn công cụ Gemini image generation
+Bước 3. Tải ảnh thu được ở Nhiệm vụ 1 lên mô hình.
+- Bước 4. Nhập prompt "hãy xoá bớt bốn hành tinh trong ảnh" và nhấn tổ hợp phím Ctrl + Enter .
+Hình 11.10. Tải ảnh và nhập prompt
+Bước 5. Lưu ảnh đã tạo được về máy tính.
+
+## Heading: Luyện tập
+
+1. Tỉ lệ khung hình là:
+- A. Độ sáng và tối của ảnh.
+- B. Tỉ lệ giữa điểm sáng nhất và điểm tối nhất trong ảnh.
+- C. Tỉ lệ giữa chiều rộng và chiều cao của ảnh.
+- D. Tỉ lệ giữa khả năng sáng tạo và khả năng mô tả đúng prompt của mô hình.
+2. Prompt phủ định dùng để làm gì?
+- A. Xác định đối tượng cần có trong ảnh.
+- B. Xác định đối tượng không muốn có trong ảnh.
+- C. Tăng độ phân giải ảnh.
+- D. Tăng tốc độ xử lí ảnh của LLM.
+3. Khẳng định nào sau đây là đúng về sự phân biệt giữa hai khái niệm text-to-image và image-to-image?
+- A. Text-to-image và image-to-image đều tạo ảnh chỉ sử dụng prompt.
+- B. Text-to-image và image-to-image đều tạo ảnh chỉ sử dụng ảnh gốc.
+- C. Text-to-image tạo ảnh chỉ sử dụng prompt, image-to-image tạo ảnh sử dụng prompt và ảnh gốc.
+- D. Text-to-image và image-to-image đều tạo ảnh sử dụng cả prompt và ảnh gốc.
+1. Sử dụng công cụ Imagen trong Google AI Studio tạo một bức ảnh gia đình bốn người giữa khung cảnh thiên nhiên.
+2. Hãy thêm hai người vào ảnh thu được từ Vận dụng 1 bằng công cụ Gemini image generation .
+
+## Heading: Vận dụng

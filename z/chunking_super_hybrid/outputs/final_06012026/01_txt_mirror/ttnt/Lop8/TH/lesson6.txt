@@ -1,0 +1,136 @@
+BÀI 6.   XÂY DỰNG HỘI THOẠI LINH HOẠT VỚI TRẠNG THÁI VÀ GỢI Ý
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Lập trình điều khiển được chatbot phản hồi theo trạng thái và ý định của người dùng.
+- Trình bày được vai trò của việc thiết kế trước luồng hội thoại và lời thoại cho chatbot.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Luồng hội thoại là cách sắp xếp các bước trò chuyện hợp lí và có kết nối. Thiết kế tốt giúp chatbot trả lời đúng nội dung, không bị lặp hoặc chuyển chủ đề sai hướng.
+- Thiết kế luồng hội thoại giúp chatbot hiểu được bước tiếp theo trong cuộc trò chuyện là gì. Nhờ đó, chatbot có thể đưa ra câu hỏi/câu trả lời phù hợp, tránh trả lời lan man hay sai chủ đề.
+- Khi thiết kế luồng, người lập trình thường dùng biến để ghi nhớ lựa chọn của người dùng và các khối điều kiện để phản hồi theo từng trường hợp.
+
+## Heading: Câu hỏi và bài tập
+
+CÂU HỎI VÀ BÀI TẬP
+Chatbot hỏi: 'bạn muốn tìm món gì hôm nay?'
+6.1.
+Người dùng trả lời: 'tôi muốn đặt bánh sinh nhật.'
+Trạng thái hội thoại sau câu trả lời này là:
+- A. Chào hỏi ban đầu.
+- B. Lựa chọn loại bánh.
+- C. Hoàn tất đơn hàng.
+- D. Hỏi thông tin người dùng
+3. 6.2. Trong thiết kế hội thoại, chatbot gợi ý là gì?
+- A. Chatbot chỉ trả lời đúng yêu cầu khi người dùng hỏi rõ ràng.
+- B. Chatbot dùng biểu tượng cảm xúc để tăng sự thân thiện.
+- C. Chatbot chủ động đưa ra gợi ý hoặc câu hỏi tiếp theo sau mỗi phản hồi.
+- D. Chatbot sử dụng giọng nói thay vì văn bản để giao tiếp.
+8. 6.3. Vì sao cần thiết kế trước luồng hội thoại khi lập trình chatbot?
+- A. Giúp chatbot trò chuyện mạch lạc và tự nhiên hơn.
+- B. Giảm tốc độ phản hồi.
+- C. Làm chatbot đẹp hơn về giao diện.
+- D. Giúp chatbot hiểu cảm xúc người dùng.
+13. 6.4. Một chatbot đặt đồ ăn ghi nhớ món người dùng chọn là 'pizza' và hỏi tiếp: 'bạn muốn thêm phô mai không?'. Câu này xuất hiện do
+- A. người dùng vừa gửi tin nhắn có lỗi.
+- B. chatbot tự chọn ngẫu nhiên.
+- C. chatbot lưu trạng thái và phản hồi theo ngữ cảnh.
+- D. chatbot kiểm tra kết nối mạng.
+18. 6.5. Chọn phát biểu chưa chính xác khi nói về thiết kế luồng hội thoại cho chatbot.
+- A. Giúp người dùng dễ hiểu, dễ chọn lựa.
+- B. Tạo phản hồi ngắn gọn, đúng mục tiêu.
+- C. Làm chatbot tự động nói chuyện ngẫu nhiên.
+- D. Tránh chatbot lặp lại nội dung cũ.
+23. 6.6. Mỗi phát biểu sau đây về cách chatbot xử lí ý định là đúng hay sai?
+| Phát biểu                                          | Đúng   | Sai   |
+|----------------------------------------------------|--------|-------|
+| a) Ý định là mục tiêu người dùng muốn đạt được.    |        |       |
+| b) Chatbot chỉ cần kiểm tra từng từ một.           |        |       |
+| c) Nên kết hợp từ khoá và ngữ cảnh để hiểu ý định. |        |       |
+| d) Ý định không liên quan đến trạng thái.          |        |       |
+6.7. Mỗi phát biểu sau đây về trạng thái là đúng hay sai?
+| Phát biểu                                                                | Đúng   | Sai   |
+|--------------------------------------------------------------------------|--------|-------|
+| a) Trạng thái giúp chatbot nhớ cuộc trò chuyện đang diễn ra tới đâu.     |        |       |
+| b) Trạng thái giống như trí nhớ tạm thời của chatbot.                    |        |       |
+| c) Không có trạng thái thì chatbot vẫn phản hồi chính xác theo ngữ cảnh. |        |       |
+| d) Trạng thái có thể thay đổi khi người dùng gửi tin nhắn mới.           |        |       |
+6.8. Mỗi phát biểu sau đây về biến là đúng hay sai?
+| Phát biểu                                                               | Đúng   | Sai   |
+|-------------------------------------------------------------------------|--------|-------|
+| a) Biến lưu thông tin như tên người dùng để sử dụng lại.                |        |       |
+| b) Chatbot không cần biến, vì nó có trí thông minh riêng.               |        |       |
+| c) Biến chỉ dùng trong trò chơi, không dùng trong chatbot.              |        |       |
+| d) Nhờ biến, chatbot có thể điều chỉnh phản hồi phù hợp với từng người. |        |       |
+6.9. Một học sinh lập trình chatbot như sau:
+- Bước 1. Thiết kế sơ đồ luồng hội thoại (chào hỏi → chọn món → xác nhận).
+- Bước 2. Tạo biến chon\_mon để lưu món người dùng chọn
+- Bước 3. Viết nếu chon\_mon = 'bánh kem' thì phản  hồi:  'bánh  kem  bạn muốn chọn vị gì?'.
+Hỏi chatbot đã xử lí đúng trạng thái và ý định chưa? Giải thích vì sao?
+- 6.10. Nếu em được thiết kế một chatbot tư vấn sách, em sẽ tạo những trạng thái nào trong hội thoại? Hãy mô tả luồng hội thoại cơ bản mà em dự kiến thực hiện.
+
+## Heading: Thực hành
+
+Nhiệm vụ 6.1: So sánh chatbot từ khoá đơn giản và chatbot có luồng hội thoại có biến trạng thái.
+Em hãy xây dựng và đánh giá hai mẫu chatbot được lập trình để hỗ trợ hỏi - đáp về học tập.
+Chatbot 1: Chatbot phản hồi dựa trên từ khoá, không quan tâm đến trạng thái hội thoại (chatbot không có luồng hội thoại).
+Chatbot 2: Chatbot phản hồi có sử dụng trạng thái (ví dụ: đang hỏi - chờ trả lời chuyển câu hỏi tiếp), thể hiện luồng hội thoại.
+Em hãy tương tác với cả hai phiên bản và rút ra nhận xét xem chatbot nào thân thiện hơn, dễ dùng và phù hợp với học sinh hơn.
+Hướng dẫn:
+( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch. ) Bước 1. Xây dựng chatbot không có luồng hội thoại.
+-   Tạo một nhân vật đóng vai chatbot.
+-   Sử dụng lệnh hỏi...và đợi , nếu...thì... để phản hồi người dùng dựa vào từ khoá. Ví dụ:
+nếu người dùng nhập có chứa chữ "chào" thì chatbot trả lời "xin chào bạn".
+nếu người dùng nhập có chứa "giúp" thì chatbot nói "bạn cần giúp gì?".
+nếu người dùng nhập có chứa "toán" thì ....
+Chương trình hoàn chỉnh có thể như Hình 6.1.
+Hình 6.1. Chương trình của chatbot không có luồng hội thoại
+Mục tiêu: Chatbot chỉ phản hồi theo từng câu hỏi riêng biệt, không ghi nhớ hay dẫn dắt hội thoại.
+Em có thể trải nghiệm chatbot tương tự ở liên kết hoặc mã QR: https://scratch.mit.edu/projects/1200088916/fullscreen
+Bước 2. Thiết  kế  chatbot  có  luồng  hội  thoại  (phản  hồi  theo trạng thái).
+-   Dùng biến trang\_thai để theo dõi hội thoại.
+- -khi bắt đầu: chatbot hỏi 'bạn tên gì?', đặt trang\_thai = "cho\_ten".
+-   Khi  người  dùng  nhập  tên: nếu trang\_thai  =  "cho\_ten" thì chatbot  trả  lời  'rất  vui được gặp bạn [ten]' (ten là biến chứa tên người dùng  nhập  vào)  và  chuyển trang\_thai = "cho\_mon".
+-   Tương tự, mở rộng luồng hội thoại với nhiều câu hỏi khác nhau (hình 6.2, 6.3).
+Hình 6.2. Đoạn chương trình của chatbot tương tác hỏi tên theo trạng thái
+Hình 6.3. Đoạn chương trình tương tác hỏi môn học theo trạng thái
+Mục tiêu: Chatbot phản hồi khác nhau tùy trạng thái hiện tại của cuộc hội thoại.
+Em có thể trải nghiệm chatbot tương tự ở liên kết hoặc mã QR:
+https://scratch.mit.edu/projects/1200091132/fullscreen
+Bước 3. Ghi nhận trải nghiệm người dùng.
+Trả lời các câu hỏi sau:
+-   Chatbot nào giúp em cảm thấy được 'trò chuyện' thật sự hơn?
+-   Chatbot nào phản hồi linh hoạt hơn khi em không nói đúng từ khoá?
+-   Chatbot nào khó dùng hơn? Vì sao?
+Bước 4. Phân tích kĩ thuật.
+Dựa trên phần em đã học, cho biết:
+-   Chatbot nào có dùng biến lưu trữ? Dấu hiệu nào cho thấy điều đó?
+-   Theo em, việc dùng biến giúp ích gì cho chatbot?
+Bước 5. Kết luận và đánh giá.
+Dựa trên các câu hỏi của Bước 3 và Bước 4, em hãy đưa ra ba nhận định về đặc điểm của mỗi chatbot và đánh giá về năng lực tương tác của mỗi chatbot với người dùng.
+Bước 6. Trình bày.
+-   Ghi lại các kết quả vào phiếu theo mẫu.
+-   Trình bày trước lớp hoặc nhóm thảo luận.
+Nhiệm vụ 6.2: Thiết kế luồng hội thoại cho chatbot hỏi - đáp về học tập
+Em đang phát triển một chatbot đơn giản giúp học sinh tra cứu kinh nghiệm học tập. Trước khi viết lời thoại, em cần vẽ luồng hội thoại để xác định trình tự các bước chatbot sẽ tương tác với người dùng, tuỳ theo mục đích và trạng thái của cuộc trò chuyện.
+Hướng dẫn:
+Bước 1. Xác định mục tiêu chính của chatbot.
+Ví dụ: chatbot cung cấp kinh nghiệm học tập theo môn học (toán, Ngữ văn, Tiếng Anh…).
+Bước 2. Xác định các bước chính trong luồng hội thoại.
+Ví dụ:
+- -chào hỏi.
+- -yêu cầu người dùng chọn môn học.
+- -đưa ra kinh nghiệm học tập tương ứng.
+- -hỏi người dùng có muốn xem thêm không.
+- -kết thúc hoặc quay lại bước chọn môn.
+Bước 3. Vẽ sơ đồ luồng bằng các khối.
+Dùng hình tròn/ô vuông để biểu diễn từng bước (như 'chào hỏi', 'chọn môn học', 'phản hồi kinh nghiệm học tập') và mũi tên để thể hiện đường đi từ bước này sang bước khác, kể cả khi người dùng nhập sai hoặc không phản hồi.
+Bước 4. Kiểm tra tính đầy đủ và rõ ràng của luồng.
+- -có xử lí khi người dùng không nhập đúng không?
+-   Có nhánh lặp lại nếu người dùng muốn hỏi thêm không?
+-   Có kết thúc rõ ràng không?
+Bước 5. Trình bày.
+Trình bày về sơ đồ trong nhóm hoặc trước lớp để các bạn nhận xét và cải thiện.

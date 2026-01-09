@@ -1,0 +1,199 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+-   Chuẩn bị được tập dữ liệu đơn giản gồm các hình ảnh đã phân loại.
+-   Thực  hiện  được  việc  huấn  luyện  mô  hình  phân  loại  hình  ảnh  với phần mềm Học máy.
+-   Nhận biết được khi nào máy đoán sai.
+-   Trình bày được cách cải thiện dữ liệu.
+- Trước khi huấn luyện mô hình phân loại hình ảnh, cần lập kế hoạch rõ ràng:
+- Xác định các lớp (class) cần phân loại hình ảnh.
+- Ước lượng số lượng hình ảnh cho mỗi lớp và đảm bảo tính đa dạng.
+- Tổ chức lưu trữ và gán nhãn hình ảnh chính xác, khoa học.
+-   Khi mô hình phân loại hình ảnh hoạt động chưa chính xác, cần tập trung cải thiện dữ liệu bằng cách bổ sung hình ảnh, tăng tính đa dạng, loại bỏ hình ảnh lỗi và cân bằng giữa các nhóm. Chất lượng dữ liệu chính là yếu tố quyết định độ chính xác của mô hình Học máy.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 5.1. Khi huấn luyện mô hình Học máy, việc xác định rõ các lớp phân loại ảnh có tác dụng gì?
+- A. Giúp ảnh chụp sắc nét hơn.
+- B. Hạn chế lỗi lưu trữ dữ liệu.
+- C. Hướng dẫn việc thu thập và gán nhãn ảnh rõ ràng hơn.
+- D. Giúp giảm dung lượng tệp ảnh.
+- 5.2. Yếu tố nào sau đây giúp mô hình Học máy phân loại ảnh chính xác hơn?
+- A. Ảnh được chụp từ nhiều góc nhìn khác nhau.
+- B. Tất cả ảnh đều được chụp vào ban đêm.
+- C. Ảnh trong một số lớp phân loại rất ít, một số lớp lại quá nhiều.
+- D. Tất cả ảnh có cùng kích thước.
+- 5.3. Chọn cụm từ thích hợp (thiên vị, đầy đủ, ngẫu nhiên, cân bằng) thay vào chỗ trống để hoàn thành câu sau:
+- Khi một lớp ảnh có quá ít dữ liệu so với lớp khác, mô hình có thể xảy ra hiện tượng \_\_\_\_\_\_\_\_\_\_ dữ liệu.
+- 5.4. Vì  sao  cần  chụp  ảnh  đồ  vật  trong  nhiều  điều  kiện  khác  nhau  (sáng/tối, trong nhà/ngoài trời,...)?
+- A. Để làm cho ảnh đẹp hơn.
+- B. Để mô hình Học máy nhận biết và phân loại chính xác trong nhiều tình huống khác nhau.
+- C. Để việc lưu ảnh trong phần mềm trở nên dễ dàng.
+- D. Để tăng độ phân giải cho ảnh.
+- 5.5. Chọn cụm từ thích hợp ( preview, training, upload )  thay  vào  chỗ  trống  để hoàn thành câu sau:
+- Trong phần mềm huấn luyện mô hình, sau khi thêm ảnh mẫu và huấn luyện, người dùng chọn nút \_\_\_\_\_\_ để kiểm tra mô hình hoạt động.
+- 5.6. Bạn Mai chụp ảnh 'hộp sữa' trong nhà với nền trắng, còn bạn Long chụp cùng một loại 'hộp sữa' ngoài trời có bóng cây. Mô hình chỉ nhận dạng được ảnh của Mai. Nguyên nhân hợp lí nhất là:
+- A.  Mô  hình  chưa  được  huấn  luyện  với  ảnh  chụp  trong  nhiều  điều  kiện khác nhau.
+- B. Ảnh của Long bị lỗi do máy ảnh hỏng.
+- C. Mô hình chỉ hoạt động trong điều kiện ban đêm.
+- D. Máy tính không thể xử lí ảnh có màu.
+- 5.7. Trong một buổi huấn luyện mô hình Học máy, nhóm A sử dụng các ảnh nhưng gán nhãn sai. Sau khi huấn luyện xong, mô hình hoạt động rất kém. Nguyên nhân nào sau đây là hợp lí nhất?
+- A. Máy tính bị quá tải trong quá trình huấn luyện.
+- B. Máy tính chưa được kết nối Internet.
+- C. Việc gán nhãn sai khiến mô hình học sai bản chất của từng lớp ảnh.
+- D. Phần mềm bị lỗi hiển thị kết quả.
+- 5.8. Dấu hiệu nào sau đây cho thấy mô hình Học máy hoạt động chưa hiệu quả?
+- A. Mô hình nhận dạng tốt khi ảnh có ánh sáng trắng.
+- B. Mô hình dự đoán sai khi gặp ảnh có nền khác so với ảnh huấn luyện.
+- C. Mô hình phân loại đúng tất cả các lớp ảnh.
+- D. Mô hình nhận dạng chính xác ảnh từ nhiều góc chụp khác nhau.
+- 5.9. Một nhóm học sinh đã xoá hết các ảnh mờ, thêm ảnh rõ nét, bổ sung ảnh chụp ngoài trời và đảm bảo cân bằng số lượng ảnh giữa các lớp. Hành động này giúp gì cho mô hình?
+- A. Giảm kích thước tệp dự án.
+- B. Tăng tốc độ xử lí của mô hình.
+- C. Cải thiện độ chính xác của mô hình.
+- D. Không làm ảnh hưởng đến kết quả mô hình.
+- 5.10. Điều gì sẽ xảy ra nếu tên tệp ảnh bị đặt sai lớp phân loại?
+- A. Máy sẽ tự động sửa lại tên đúng.
+- B. Phần mềm sẽ không cho phép huấn luyện.
+- C. Mô hình sẽ bị học sai dẫn đến dự đoán không chính xác.
+- D. Không ảnh hưởng đến quá trình huấn luyện.
+- 5.11. Chọn cụm từ thích hợp ( quản lí, lưu trữ, chỉnh sửa, xoá bỏ ) thay vào chỗ trống để hoàn thành câu sau:
+Việc đặt tên tệp ảnh theo quy tắc thống nhất giúp việc \_\_\_\_\_\_ dữ liệu trở nên dễ dàng và hiệu quả hơn.
+- 5.12. Khi mô hình hoạt động chưa hiệu quả, hành động nào sau đây có thể giúp cải thiện chất lượng dữ liệu?
+- A. Xoá các ảnh có kích thước không giống nhau.
+- B. Giảm số lượng lớp cần phân loại.
+- C. Thêm ảnh mới với các điều kiện chụp khác nhau.
+- D. Gộp tất cả ảnh vào cùng một lớp.
+- 5.13. Chức năng của bước Training trong công cụ Teachable Machine là:
+- A. Tạo ra các hình ảnh mới.
+- B. Huấn luyện mô hình dựa trên các ảnh mẫu đã cung cấp.
+- C. Gán nhãn tự động.
+- D. Chụp lại ảnh.
+- 5.14. Hành động nào sau đây giúp cải thiện chất lượng dữ liệu dùng để huấn luyện mô hình?
+- A. Chọn các ảnh có nền đồng nhất.
+- B. Bổ sung ảnh từ nhiều nguồn khác nhau.
+- C. Giữ lại cả ảnh mờ và ảnh rõ để đa dạng dữ liệu.
+- D. Gộp các lớp ảnh thành một nhóm duy nhất.
+5.15. Mỗi phát biểu sau đây về dữ liệu dùng để huấn luyện mô hình phân loại hình ảnh là đúng hay sai?
+| Phát biểu                                                                                           | Đúng   | Sai   |
+|-----------------------------------------------------------------------------------------------------|--------|-------|
+| a) Gán nhãn đúng cho từng hình ảnh là một trong những yếu tố quan trọng để mô hình học tốt.         |        |       |
+| b) Chỉ cần một hoặc hai ảnh cho mỗi nhóm là đủ để mô hình phân loại chính xác.                      |        |       |
+| c) Những hình ảnh thuộc cùng một nhóm (lớp) nên được xếp chung vào một thư mục riêng để dễ quản lí. |        |       |
+| d) Nếu dữ liệu huấn luyện quá đa dạng, mô hình sẽ khó hoạt động chính xác.                          |        |       |
+5.16. Trong công cụ Teachable Machine, việc phân chia ảnh thành các lớp có mục đích gì?
+- A. Tăng độ sáng của ảnh.
+- B. Dễ sao lưu ảnh vào USB.
+- C. Huấn luyện phân biệt các lớp dữ liệu.
+- D. Giảm thời gian tải phần mềm.
+5.17. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                      | Đúng   | Sai   |
+|--------------------------------------------------------------------------------|--------|-------|
+| a) Dữ liệu tốt cần phải đa dạng và đủ số lượng.                                |        |       |
+| b) Mỗi ảnh huấn luyện chỉ nên chụp từ một góc để tránh nhiễu.                  |        |       |
+| c) Việc phân công người chụp ảnh giúp quản lí dữ liệu khoa học và đồng bộ hơn. |        |       |
+| d) Ảnh càng mờ thì máy càng học được chi tiết.                                 |        |       |
+- 5.18. Khẳng định nào sau đây là đúng khi nói về số lượng dữ liệu dùng để huấn luyện mô hình Học máy?
+- A. Mỗi lớp chỉ cần một vài ảnh đại diện là đủ để mô hình học tốt.
+- B. Mô hình cần càng ít dữ liệu càng tốt để huấn luyện nhanh.
+- C. Số lượng ảnh mỗi lớp cần đủ lớn và đa dạng để mô hình học chính xác.
+- D. Có thể dùng ảnh đã qua chỉnh sửa để huấn luyện.
+- 5.19. Trong quá trình kiểm tra mô hình, nhóm của bạn Linh nhận thấy máy liên tục đoán ảnh 'cá hộp' thành 'thịt hộp'. Theo em, nhóm nên thực hiện hành động nào sau đây?
+- A. Huấn luyện lại mô hình với những ảnh rõ nét hơn.
+- B. Xoá bớt ảnh thuộc lớp 'thịt hộp'.
+- C. Bổ sung thêm ảnh 'cá hộp' với đặc điểm rõ ràng, khác biệt hơn so với ảnh 'thịt hộp'.
+- D. Ngừng sử dụng phần mềm.
+- 5.20. Chọn cụm từ thích hợp ( rõ nét, đa dạng, đơn giản, ngẫu nhiên ) thay vào chỗ trống để hoàn thành câu sau:
+Khi mô hình thường xuyên dự đoán sai, nguyên nhân có thể là do dữ liệu huấn luyện chưa đủ \_\_\_\_\_\_\_\_\_\_ hoặc chưa phản ánh đúng các đặc điểm của từng lớp.
+
+## Heading: Thực hành
+
+Nhiệm vụ 5.1. Lên kế hoạch và thu thập dữ liệu về lá cây
+Nhóm bạn Huy dự định  xây  một  mô  hình  Học  máy  phân  loại  ba  loại  lá  cây: phượng vĩ, bàng, xoài để khách tham quan quét hình ảnh chiếc lá và cho biết đó là cây gì. Dù rất quyết tâm nhưng nhóm vẫn còn gặp khó khăn trong việc chuẩn bị dữ liệu, huấn luyện mô hình và sửa lỗi.
+Em hãy thực hành theo nhóm (2 - 3 bạn) giúp nhóm bạn Huy lên kế hoạch và thu thập dữ liệu hình ảnh của ba loại lá cây trên.
+Hướng dẫn:
+Bước 1. Xác định các lớp phân loại hình ảnh.
+- Liệt kê rõ ba lớp cần nhận dạng (ví dụ: Laphuong, Labang, Laxoai).
+- Mô tả nhanh tiêu chí nhận biết mỗi lớp (hình dạng, gân, màu, mép lá,…).
+- Thống nhất quy tắc: nếu hình ảnh có nhiều lá khác nhau thì chọn lá chiếm diện tích lớn nhất; nếu ảnh mờ hoặc khó nhận dạng thì loại bỏ hoặc tạm để lại.
+Bước 2. Ước lượng số lượng và tính đa dạng của hình ảnh.
+- Số lượng ảnh tối thiểu cho mỗi lớp: 15 - 20 ảnh.
+- Các hình ảnh cần đa dạng dựa theo các tiêu chí:
++ Bối cảnh (trong lớp, sân trường, hành lang,…).
++ Ánh sáng (nắng gắt, bóng râm, trong nhà).
++ Góc chụp (trên xuống, chính diện, nghiêng).
++ Tình trạng vật thể (lá non/già, sạch/bị sâu cắn,…).
+Bước 3. Phân công và tổ chức lưu trữ hình ảnh.
+- Phân công từng thành viên trong nhóm, mỗi thành viên phụ trách một nội dung: chụp ảnh, gán nhãn, tổng hợp dữ liệu.
+- Tạo ba thư mục lưu trữ ảnh của ba loại lá cây.
+Nhiệm vụ 5.2. Huấn luyện mô hình phân loại lá cây
+Trở lại Nhiệm vụ 5.1, em hãy giúp nhóm bạn Huy huấn luyện mô hình phân loại ba loại lá cây bằng phần mềm dạy máy học Teachable Machine.
+Hướng dẫn:
+(hình  ảnh  và  hướng  dẫn  sau  sử  dụng  phần  mềm  Teachable  Machine  của Google.)
+- Bước 1. Truy cập phần mềm Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/.
+Chọn Get Started → Image Project để hiển thị các bước dạy máy nhận dạng hình ảnh.
+Bước 2. Huấn luyện máy tạo các lớp hình ảnh (hình 5.1).
+- Trước tiên, đổi tên cho Class 1 và Class 2 tương ứng bằng các tên Laphuong, Labang.
+- Thêm một lớp mới và đổi tên thành Laxoai.
+- Tiếp theo, chọn Upload để lấy hình ảnh mẫu.
+- Sau khi chuẩn bị đủ hình ảnh mẫu, chọn Training để dạy máy học.
+- Chọn Preview để kiểm thử kết quả máy học.
+Hình 5.1. Các bước huấn luyện máy nhận dạng hình ảnh
+Nhiệm vụ 5.3. Phát hiện máy đoán sai và cải thiện dữ liệu
+Sau khi đã huấn luyện máy phân biệt ba loại lá, em hãy giúp Huy:
+1. Phát hiện các trường hợp máy đoán sai hoặc không chắc chắn.
+2. Đề xuất và thực hiện điều chỉnh dữ liệu, huấn luyện lại và so sánh kết quả.
+Hướng dẫn:
+1. Phát hiện các trường hợp máy đoán sai hoặc không chắc chắn.
+Bước 1. Chuẩn bị bộ ảnh kiểm thử đa dạng (khoảng 15 ảnh).
+- Chọn nguồn ảnh:
++ Ảnh mới chụp (không dùng trong huấn luyện).
++ Ảnh lấy từ Internet nhưng phải phù hợp chủ đề.
+- Các hình ảnh đa dạng dựa theo các tiêu chí:
++ Ánh sáng: nắng gắt, bóng râm, trong lớp.
++ Nền: bàn học, cỏ, nền gạch,…
++ Góc chụp và khoảng cách: gần/xa, nghiêng/chính diện.
+- Gán nhãn rõ ràng cho mỗi ảnh trước khi kiểm thử.
+- Đặt tên tệp rõ ràng (ví dụ: test\_phuong\_01\_santruong.jpg) và lập danh sách ảnh dùng để kiểm thử.
+Bước 2. Chạy kiểm thử và thu thập kết quả.
+- Mở mô hình ( Preview hoặc Export Model) .
+- Với từng ảnh:
++ Tải ảnh vào mô hình và ghi lại lớp mà máy đoán, phần trăm tin cậy.
++ Ghi chú điều kiện ảnh (ánh sáng, nền, góc,…).
++ Lập bảng thông tin nghiệm thu theo mẫu sau.
+Bảng 5.1. Bảng thông tin nghiệm thu
+| STT   | Tên ảnh        | Nhãn đúng   | Máy đoán   | Loại lỗi (chọn một lỗi)                                        | Mô tả ngắn nguyên nhân                         | Hành động gợi ý                                    |
+|-------|----------------|-------------|------------|----------------------------------------------------------------|------------------------------------------------|----------------------------------------------------|
+| 1     | (VD: bang.jpg) |             |            | (sai hoàn toàn, Không chắc chắn, Chỉ đúng điều kiện nhất định) | (VD: ảnh mờ/vật thể bị che/lớp quá giống nhau) | (VD: bổ sung ảnh, xoá/sửa nhãn, tách lớp, gộp lớp) |
+| ...   | ...            | ...         | ...        | ...                                                            | ...                                            | ...                                                |
+Bước 3. Phân loại lỗi và ghi vào Bảng 5.1.
+- Tiêu chí phân loại lỗi của mô hình:
++  Sai hoàn toàn: Mô hình dự đoán nhầm sang một lớp hoàn toàn khác với lớp đúng.
++  Không chắc chắn: Mô hình không rõ ràng trong dự đoán, khi tỉ lệ xác suất giữa hai (hoặc nhiều) lớp gần bằng nhau (chênh lệch dưới 10%).
++ Chỉ đúng trong điều kiện cụ thể: Mô hình chỉ dự đoán chính xác trong một số bối cảnh nhất định, chẳng hạn như đúng khi chụp trong lớp học nhưng sai khi chụp ngoài sân, hoặc ngược lại.
+- Gợi ý nguyên nhân gây lỗi: thiếu ảnh trong điều kiện đó, ảnh mờ, vật thể trong ảnh bị che khuất, các lớp dữ liệu quá giống nhau,…
+- Hành động đề xuất để cải thiện mô hình: bổ sung ảnh, xoá ảnh sai hay sửa lại nhãn chưa chính xác, tách riêng các lớp, gộp các lớp,…
+Lưu ý: Đếm tổng số lỗi mỗi loại để biết ưu tiên sửa gì trước (ví dụ: nếu có lỗi 'thiếu ánh sáng' xuất hiện nhiều thì bổ sung ảnh trong điều kiện đó).
+2. Đề xuất và thực hiện điều chỉnh dữ liệu, huấn luyện lại và so sánh kết quả.
+Bước 1. Xác định nguyên nhân gây lỗi từ dữ liệu huấn luyện.
+- So sánh số lượng ảnh giữa các lớp: Kiểm tra xem có lớp nào có số lượng ảnh thấp hơn 70% so với lớp khác hay không.
+- Phân tích điều kiện gây lỗi: Nếu các ảnh bị dự đoán sai thường xuất hiện trong cùng một điều kiện (ví dụ: ảnh ngoài trời, ảnh tối,...), rất có thể mô hình chưa được huấn luyện đủ với điều kiện đó.
+- Chất lượng ảnh và nhãn:
++ Loại bỏ hoặc chụp lại những ảnh bị mờ, ngược sáng hoặc có vật cản che khuất.
++ Rà soát và sửa lại các nhãn bị gán sai.
+- Phân biệt giữa các lớp tương tự: Nếu có hai lớp có đặc điểm quá giống nhau (ví dụ: lá bàng non và lá xoài già), cần cân nhắc một trong các hướng: tách lớp, gộp lớp hoặc bổ sung thêm đặc điểm nhận dạng rõ ràng hơn trong dữ liệu huấn luyện.
+Bước 2. Điều chỉnh và nâng cao chất lượng dữ liệu huấn luyện.
+- Bổ sung ảnh: Thêm ảnh mới dựa trên các 'hành động gợi ý' đã nêu trong Bảng 5.1, nhằm khắc phục các điểm yếu cụ thể của mô hình.
+- Tăng tính đa dạng: Bổ sung ảnh với các góc chụp khác nhau, điều kiện ánh sáng đa dạng và nền phong phú để mô hình nhận dạng tốt hơn trong nhiều tình huống thực tế.
+- Xử lí ảnh lỗi: Loại bỏ hoặc chỉnh sửa những ảnh có vấn đề như gán nhãn sai, ảnh mờ không rõ vật thể hoặc ảnh có nhiều vật thể dễ gây nhầm lẫn cho mô hình.
+Bước 3. Huấn luyện lại và so sánh kết quả.
+- Huấn luyện lại mô hình với dữ liệu đã cải thiện.
+- Dùng chính bộ ảnh kiểm thử cũ để so sánh trước và sau (đảm bảo công bằng).
+- Ghi lại kết quả vào bảng theo mẫu Bảng 5.2 sau đây. So sánh kết quả trước và sau khi cải thiện dữ liệu.
+| STT   | Tên ảnh kiểm thử   | Kết quả máy đoán trước khi cải thiện   | Đạt? ( )   | Biện pháp cải thiện         | Kết quả máy đoán sau khi cải thiện   | Đạt? ( )   |
+|-------|--------------------|----------------------------------------|------------|-----------------------------|--------------------------------------|------------|
+| 1     | (VD: phuong.jpg)   | (VD: lá bàng)                          | ( )        | (VD: chụp lại ảnh sáng hơn) | (VD: lá phượng)                      | ( )        |
+| ...   |                    |                                        |            |                             |                                      |            |
+Bảng 5.2. Bảng nghiệm thu kết quả (sau khi cải thiện)

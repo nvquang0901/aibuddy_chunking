@@ -1,0 +1,175 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "640eac9c65638b8e2264adfc0e6b9b6a2a43e599",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 728,
+      "length_token": 360,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Mục tiêu:\n\n## Khởi động:\nCác bạn trong lớp tiếp tục mô phỏng hoạt động của mô hình máy phân loại rác của An và Bình. Nhờ có nhãn \"rác giấy\" và \"rác nhựa\", các bạn đều bỏ rác đúng ngăn.\nTuy nhiên, có bạn nêu ý kiến: 'nếu nhãn bị mờ hoặc người dùng không biết chữ thì vẫn có thể bỏ rác nhầm ngăn'.\nAn đồng ý: 'đúng vậy, bọn mình đang nghĩ cách cải tiến thành mô hình máy thông minh có thể nhìn và nhắc người dùng bỏ rác vào đúng ngăn.'\n\n## Câu hỏi:\n\nHình 1. Mô hình máy phân loại rác biết nhắc người dùng\n- Làm thế nào để máy nhận ra loại rác mà con người bỏ vào?\n- Theo em, máy cần có thêm những bộ phận nào để có thể 'nhìn' thấy rác và 'nói' cho con người biết?"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0a7bbcb62c72c48459e7cc190a332045e7944099",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 297,
+      "length_token": 164,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Mục tiêu:\n0\n68\nBÀI 10. HOẠT ĐỘNG\nCỦA MÁY THÔNG MINH\n国川\nD川\nRic giy\nRic nhua\nTL\n\n\n\nSau bài học này, em sẽ:\n- Đặt được tên cho loại dữ liệu (dùng hình ảnh, màu sắc) trong mô hình.\n- Trình bày được cách máy hoạt động dựa trên dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0636b2265955f26823b7388673237181907d0cc2",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1095,
+      "length_token": 541,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "a84d9b94884d6b9ae5d4e9d2afa875a2c0623dcd",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Khám phá:\n1. Đặt tên cho loại dữ liệu\nMáy chỉ có thể nhận ra loại rác khi được gắn thêm các bộ phận giúp máy nhìn, phân loại và phát thông báo nhắc người dùng. Ca-mê-ra giúp máy nhìn thấy rác, dữ liệu đã học giúp máy phân loại, còn loa phát ra âm thanh hướng dẫn bỏ rác đúng chỗ.\nKhi máy học cách phân loại, dữ liệu cần được chuẩn bị và chia theo từng nhóm rõ ràng. Mỗi loại dữ liệu phải được đặt tên cụ thể, giúp máy hiểu và học cách phân biệt đúng từng nhóm.\nEm có thể dùng hình ảnh hoặc màu sắc dán lên rác làm mẫu, giúp máy học phân biệt các loại rác dễ dàng hơn.\n- Sử dụng hình ảnh:\n- Dán hình giấy báo, sách, vở lên các mẫu rác giấy;\n- Dán hình chai nước, túi ni-lông lên các mẫu rác nhựa.\n- Sử dụng màu sắc:\n- Dùng màu vàng cho các loại rác giấy;\n- Dùng màu xanh lá cây cho các loại rác nhựa.\nHình 2. Các bạn nhỏ dán hình giấy, báo lên rác giấy.\nHình 4. Các bạn nhỏ dán màu xanh lên rác nhựa.\nHình 3. Các bạn nhỏ dán hình chai nhựa, túi ni-lông lên rác nhựa.\nHình 5. Các bạn nhỏ dán màu vàng lên rác giấy.\n## Câu hỏi:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "00701d450320ec17ef51211ed20c867e970af136",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 516,
+      "length_token": 255,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "a84d9b94884d6b9ae5d4e9d2afa875a2c0623dcd",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Khám phá:\n...\nCác bạn nhỏ dán màu vàng lên rác giấy. ## Câu hỏi:\n- Thiết bị nào giúp máy nhìn, nghe và phản hồi được?\n- Vì sao phải đặt tên cho dữ liệu (sử dụng hình ảnh, màu sắc để đặt tên)?\n- Nhờ các bộ phận như ca-mê-ra, dữ liệu và loa, máy có thể thực hiện các hoạt động thông minh giống con người, như: nhìn, hiểu và nói.\n- Việc đặt tên cho dữ liệu giúp máy nhận biết từng loại dữ liệu và phân loại chính xác; từ đó hoạt động đúng theo yêu cầu."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1041a089af656df37d9a82e182faf59e3f6ae100",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 519,
+      "length_token": 245,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Ghi nhớ:\n2. Máy hoạt động dựa trên dữ liệu\nMáy cần dữ liệu để học và hoạt động. Dữ liệu sử dụng để dạy máy là các dữ liệu đã được đặt tên, giúp máy hiểu và ghi nhớ từng loại. Nhờ đó, khi gặp dữ liệu mới, máy có thể so sánh với những gì đã học và thực hiện việc phân loại.\nViệc dạy máy học từ dữ liệu cần được thực hiện qua các phần mềm học máy. Một trong những phần mềm đó là Teachable Machine, giúp máy học từ dữ liệu một cách nhanh chóng và hiệu quả."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8a2940f2692d6faf3ca3620e784acc74e8be4702",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1229,
+      "length_token": 591,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "fd56679e4b3f88006ac156ecaeacb27a65692035",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Thực hành:\nNhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được rác nhựa, rác giấy không.\nHướng dẫn:\nBước 1: Chuẩn bị hai bộ dữ liệu về rác giấy và rác nhựa để máy học phân biệt.\na)\nHình 6. Bộ dữ liệu rác nhựa\nHình 7. Bộ dữ liệu rác giấy\nd)\nBước 2: Chạy thử mô hình bằng cách truy cập vào đường link mô hình đã huấn luyện hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/qjyatebis/\nBước 3:\n- Thử nghiệm bằng cách sử dụng hai hình ảnh máy chưa được học (hình 8, Hình 9) để máy phân loại.\nHình 8. Thử nghiệm hình ảnh rác giấy máy chưa được học và kết quả rác được máy nhận dạng, phân loại là rác giấy.\nHình 9. Thử nghiệm hình ảnh rác nhựa máy chưa được học và kết quả rác được máy nhận dạng, phân loại là rác nhựa.\n- Sử dụng tiếp một hình ảnh mới để máy phân loại:\nHình 10. Thử nghiệm hình ảnh miếng bìa máy chưa được học và kết quả máy phân loại chưa chính xác.\nTrong Hình 10, máy phân loại hình ảnh miếng bìa vào nhóm rác nhựa với tỉ lệ phần trăm cao hơn so với nhóm rác giấy. Việc phân loại chưa chính xác là do trong quá trình học, máy chưa được cung cấp dữ liệu liên quan đến miếng bìa.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "68bd5574db333e08ab5bdf32a9ea048618f610d4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 804,
+      "length_token": 384,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "fd56679e4b3f88006ac156ecaeacb27a65692035",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Thực hành:\n...\nTrong Hình 10, máy phân loại hình ảnh miếng bìa vào nhóm rác nhựa với tỉ lệ phần trăm cao hơn so với nhóm rác giấy. Việc phân loại chưa chính xác là do trong quá trình học, máy chưa được cung cấp dữ liệu liên quan đến miếng bìa.\n1. Chọn đáp án Đúng hoặc Sai cho các nội dung sau:\n- A. Ca-mê-ra giúp máy nhìn và nhận ra loại rác.\n- B. Máy không cần dữ liệu cũng có thể phân loại rác đúng.\n- C. Màu vàng thường dùng để gắn lên rác giấy.\n- D. Loa giúp máy nhận ra loại rác cần phân loại.\n2. Sắp xếp các bước sau theo thứ tự hoạt động của máy phân loại rác thông minh.\n- A. Loa phát lời nhắc phù hợp.\n- B. Ca-mê-ra nhìn và đọc dữ liệu trên rác.\n- C. Người dùng bỏ rác vào máy.\n- D. Máy phân tích dữ liệu để nhận biết loại rác."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "13227c7a5565218d1deb01afcb7549b5072592b2",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 280,
+      "length_token": 143,
+      "title": "",
+      "heading_path": "ttnt/Lop4/LT/lesson10/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 4 Bài 10\"]\n### Vận dụng:\nHoạt động sáng tạo: Thiết kế lại dữ liệu cho máy.\n- Vẽ một thẻ dữ liệu mới (hình ảnh hoặc màu) cho rác giấy, rác nhựa hoặc các loại rác khác (rác hữu cơ);\n- Giải thích lí do em chọn hình ảnh hoặc màu đó."
+  }
+]

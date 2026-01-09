@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b28024bdc283d4a306f2ed9e6cc5dca7c0f63b41",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 381,
+      "length_token": 173,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Hiểu và vận dụng được danh sách (list) để lưu trữ, quản lí dữ liệu phức tạp trong chương trình phần mềm lập trình trực quan.\n- Mô phỏng được thuật toán tìm kiếm tuần tự và thuật toán sắp xếp nổi bọt một cách trực quan trong phần mềm lập trình trực quan."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4949f5c9a29ea7c2cf2f21614cc37733d3c527be",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 510,
+      "length_token": 246,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Danh sách là cách lưu trữ nhiều giá trị cùng loại trong một cấu trúc duy nhất, mang cùng một tên và được truy cập theo chỉ số.\n- Thuật toán tìm kiếm tuần tự thực hiện tìm lần lượt từ đầu danh sách cho đến khi thấy giá trị cần tìm hoặc hết danh sách mà vẫn không tìm thấy.\n- Thuật toán sắp xếp nổi bọt được thực hiện bằng cách hoán đổi nhiều lần các phần tử liền kề nếu giá trị của chúng không đúng thứ tự."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c71253534c5bc7493a073269f4d52186452e4d3a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1016,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "40d14f2a8c2b0bcaa3091d59cb30c1198db3aef6",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Câu hỏi và bài tập:\n- 1.1. Phương án nào sau đây hiểu đúng về danh sách?\n- A. Danh sách chỉ dùng để lưu số.\n- B. Danh sách giúp lưu nhiều thông tin giống như một cái hộp có nhiều ngăn.\n- C. Danh sách tự sắp xếp tên theo thứ tự bảng chữ cái tiếng Anh.\n- D. Không thể xoá phần tử trong danh sách.\n- 1.2. Khi nào thì nên dùng danh sách thay vì dùng nhiều biến riêng lẻ?\n- 1.3. Chọn cụm từ thích hợp ( danh sách, điều kiện, phần tử, giá trị ) thay vào chỗ trống để hoàn thành câu sau:\nThuật toán tìm kiếm tuần tự thực hiện việc duyệt lần lượt từng \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ từ đầu đến cuối danh sách, để so sánh với \\_\\_\\_\\_\\_\\_\\_\\_ cần tìm.\n- 1.4. Chọn cụm từ thích hợp ( dừng lại, kiểm tra, thay thế, sắp xếp ) thay vào chỗ trống để hoàn thành câu sau:\nNếu tìm thấy phần tử có giá trị bằng với giá trị cần tìm, thuật toán sẽ \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. Nếu không tìm thấy, thuật toán sẽ kết thúc sau khi đã \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ tất cả phần tử trong danh sách.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a38519719907af55f2e09234b499cf3d3015b6c1",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1551,
+      "length_token": 685,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "40d14f2a8c2b0bcaa3091d59cb30c1198db3aef6",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- 1.4. Chọn cụm từ thích hợp ( dừng lại, kiểm tra, thay thế, sắp xếp ) thay vào chỗ trống để hoàn thành câu sau:\nNếu tìm thấy phần tử có giá trị bằng với giá trị cần tìm, thuật toán sẽ \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. Nếu không tìm thấy, thuật toán sẽ kết thúc sau khi đã \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ tất cả phần tử trong danh sách.\n- 1.5. Thuật toán tìm kiếm tuần tự được sử dụng để làm gì?\n- A. Tìm phần tử lớn nhất trong danh sách.\n- B. Sắp xếp lại các phần tử trong danh sách.\n- C. Xác định xem phần tử cần tìm có tồn tại trong danh sách không.\n- D. Tạo một danh sách mới từ danh sách ban đầu.\n- 1.6. Thuật toán tìm kiếm tuần tự có thể áp dụng trong tình huống nào sau đây?\n- A. Tính tổng các số trong danh sách.\n- B. Tìm xem 'an' có tên trong danh sách lớp hay không.\n- C. Sắp xếp danh sách theo thứ tự bảng chữ cái.\n- D. Thêm một phần tử mới vào danh sách.\n1.7. Mỗi phát biểu sau đây về thuật toán sắp xếp nổi bọt là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------|--------|-------|\n| a) Thuật toán thực hiện so sánh từng cặp phần tử đứng cạnh nhau trong danh sách. | | |\n| b) Mọi danh sách đều được sắp xếp hoàn chỉnh chỉ sau một vòng lặp. | | |\n| c) Sau mỗi bước lặp, phần tử nhỏ dần 'nổi' lên đầu danh sách. | | |\n| d) Thuật toán dừng ngay khi trong danh sách vẫn còn phần tử chưa đúng vị trí. | | |\n| e) Thuật toán cần lặp lại nhiều lần cho đến khi danh sách được sắp xếp hoàn toàn. | | |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "34aac7318f9eff339fee1b51df781857d80e3fd5",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1519,
+      "length_token": 729,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "40d14f2a8c2b0bcaa3091d59cb30c1198db3aef6",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- D. Thêm một phần tử mới vào danh sách.\n1.7. Mỗi phát biểu sau đây về thuật toán sắp xếp nổi bọt là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------|--------|-------|\n| a) Thuật toán thực hiện so sánh từng cặp phần tử đứng cạnh nhau trong danh sách. | | |\n| b) Mọi danh sách đều được sắp xếp hoàn chỉnh chỉ sau một vòng lặp. | | |\n| c) Sau mỗi bước lặp, phần tử nhỏ dần 'nổi' lên đầu danh sách. | | |\n| d) Thuật toán dừng ngay khi trong danh sách vẫn còn phần tử chưa đúng vị trí. | | |\n| e) Thuật toán cần lặp lại nhiều lần cho đến khi danh sách được sắp xếp hoàn toàn. | | |\n- 1.8. Ghép mỗi bước lặp trong thuật toán sắp xếp nổi bọt với kết quả danh sách tương ứng sau bước lặp đó khi sắp xếp danh sách [3, 5, 4, 1, 2].\nBước thực hiện\na) Bước lặp thứ nhất b) Bước lặp thứ hai\nc) Bước lặp thứ ba d) Bước lặp thứ tư\n| Kết quả danh sách sau bước lặp |\n|---------------------------------------|\n| 1) [3, 1, 2, 4, 5] |\n| 2) [1, 2, 3, 4, 5] |\n| 3) [3, 4, 1, 2, 5] |\n| 4) Kết quả không đổi: [1, 2, 3, 4, 5] |\n- 1.9. Trong mỗi bước của thuật toán sắp xếp nổi bọt, nếu hai phần tử đứng cạnh nhau không theo đúng thứ tự thì điều gì sẽ xảy ra?\n- A. Bỏ qua và chuyển sang so sánh cặp tiếp theo.\n- B. Hoán đổi (đổi chỗ) hai phần tử đó.\n- C. Xoá phần tử nhỏ hơn.\n- D. Thêm một phần tử mới vào danh sách.\n- 1.10. Thuật toán sắp xếp nổi bọt được dùng để làm gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "62710098f4b36a2f0941ac095021bb5ac6c6a226",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 313,
+      "length_token": 148,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "40d14f2a8c2b0bcaa3091d59cb30c1198db3aef6",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- 1.10. Thuật toán sắp xếp nổi bọt được dùng để làm gì?\n- A. Tìm kiếm phần tử trong danh sách.\n- B. Sắp xếp các phần tử theo thứ tự.\n- C. Sao chép các phần tử sang danh sách khác.\n- D. Tính tổng các phần tử trong danh sách."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "86109aa150ba8c5ee4a490956f4c974c4afb508c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1255,
+      "length_token": 551,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f5704112cc10b11ace59393820a6165266a6919d",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Thực hành:\nNhiệm vụ 1.1. Nhật kí điểm danh - Ai đi học hôm nay?\nGiáo viên nhờ em tạo một chương trình giúp ghi lại danh sách học sinh đi học trong ngày. Danh sách này sẽ được dùng để báo cáo tình hình chuyên cần cho giáo viên chủ nhiệm.\nEm hãy thực hiện các yêu cầu sau:\n1. Tạo một danh sách tên là Dihoc.\n2. Nhập lần lượt tên học sinh để thêm vào danh sách. Khi đã xong, gõ '0' để dừng việc nhập.\n3. Sau khi điểm danh xong, hiển thị toàn bộ danh sách học sinh và đưa ra thông báo tổng số học sinh đã đến lớp.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm Scratch (phiên bản 3.0 với bản offline). Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự.)\n1. Tạo danh sách tên là Dihoc.\nTrong giao diện phần mềm Scratch, chọn Các biến số → Chọn Tạo một Danh sách → Đặt tên Danh sách là Dihoc (hình 1.1).\nHình 1.1. Các bước tạo danh sách\n2. Nhập lần lượt tên học sinh để thêm vào danh sách. Khi đã xong, nhập '0' để dừng việc nhập (hình 1.2).\nSau thực hành:\nEm có thể tham khảo chương trình ở đường liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1197695359/ .\nHình 1.2. Khối lệnh tạo danh sách với các phần tử được nhập từ bàn phím\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "8a4c21f7aa3aa30f4dd0033a114a1f1449382405",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1612,
+      "length_token": 736,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f5704112cc10b11ace59393820a6165266a6919d",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Thực hành:\n...\n2. Nhập lần lượt tên học sinh để thêm vào danh sách. Khi đã xong, nhập '0' để dừng việc nhập (hình 1.2).\nSau thực hành:\nEm có thể tham khảo chương trình ở đường liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1197695359/ .\nHình 1.2. Khối lệnh tạo danh sách với các phần tử được nhập từ bàn phím\n3. Sau khi điểm danh xong, hiển thị toàn bộ danh sách học sinh và đưa ra thông báo tổng số học sinh đã đến lớp (hình 1.3).\nHình 1.3. Khối lệnh đưa ra thông báo\nNhiệm vụ 1.2. Thư viện thông minh\nThư viện trường có rất nhiều sách thuộc các chủ đề khác nhau như Truyện tranh, Khoa học, Lịch sử, Kĩ năng sống,.... Để giúp học sinh dễ dàng tra cứu, thủ thư muốn xây dựng một hệ thống tự động phân loại sách theo từng nhóm chủ đề. Em sẽ mô phỏng điều đó bằng cách tạo và xử lí các danh sách tương ứng trong máy tính. Em hãy thực hiện các yêu cầu sau:\n1. Tạo hai danh sách theo chủ đề Truyentranh và Khoahoc.\n2. Thêm ít nhất bốn phần tử (tên sách) cho mỗi danh sách em đã tạo.\n3. Kiểm tra cuốn sách 'khoa học khám phá' có trong thư viện không. Nếu có, đưa ra thông báo 'khoa học khám phá có trong thư viện'. Nếu không, đưa ra thông báo 'không tìm thấy!'\n4. Sắp xếp tên sách trong mỗi danh sách theo thứ tự bảng chữ cái tiếng Anh.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm Scratch (phiên bản 3.0, bản offline). Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự.)\nSử dụng thuật toán tìm kiếm tuần tự để thực hiện yêu cầu 3 và thuật toán sắp xếp nổi bọt để thực hiện yêu cầu 4.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6f2208aa8d7211d37c60a5e0087190d4eff10b1e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1367,
+      "length_token": 644,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f5704112cc10b11ace59393820a6165266a6919d",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Thực hành:\n...\n4. Sắp xếp tên sách trong mỗi danh sách theo thứ tự bảng chữ cái tiếng Anh.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm Scratch (phiên bản 3.0, bản offline). Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự.)\nSử dụng thuật toán tìm kiếm tuần tự để thực hiện yêu cầu 3 và thuật toán sắp xếp nổi bọt để thực hiện yêu cầu 4.\n1. Tạo hai danh sách Truyentranh và Khoahoc. Các bước tạo danh sách tương tự yêu cầu 1 của Nhiệm vụ 1.1.\n2. Thêm ít nhất bốn phần tử (tên sách) cho mỗi danh sách em đã tạo. Bước 1. Hình 1.4 mô tả cách thêm phần tử trong danh sách Khoahoc.\nBước 2 . Thực hành tương tự để thêm phần tử trong danh sách Truyentranh.\nHình 1.4. Khối lệnh thêm phần tử cho danh sách Khoahoc\n3. Kiểm tra cuốn sách 'khoa học khám phá' có trong thư viện không. Nếu có, đưa ra thông báo 'khoa học khám phá có trong thư viện'. Nếu không, đưa ra thông báo 'không tìm thấy!'.\n2. Bước 1. Gán giá trị ban đầu cho các biến.\nHình 1.5. Gán giá trị ban đầu cho các biến\nBước 2. Lặp từ đầu cho đến khi tìm thấy tên 'khoa học khám phá' hoặc hết danh sách.\nHình 1.6. Vòng lặp tìm kiếm tuần tự\nBước 3. Chương trình hoàn chỉnh có thể như Hình 1.7.\nHình 1.7. Chương trình hoàn chỉnh tìm kiếm cuốn sách 'khoa học khám phá' trong danh sách Khoahoc\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "e9813a9d2452e8eaeff788fc675fdc828f87127c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1326,
+      "length_token": 624,
+      "source_file": "ttnt\\Lop7\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f5704112cc10b11ace59393820a6165266a6919d",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 1\"]\n### Thực hành:\n...\n2. Bước 1. Gán giá trị ban đầu cho các biến.\nHình 1.5. Gán giá trị ban đầu cho các biến\nBước 2. Lặp từ đầu cho đến khi tìm thấy tên 'khoa học khám phá' hoặc hết danh sách.\nHình 1.6. Vòng lặp tìm kiếm tuần tự\nBước 3. Chương trình hoàn chỉnh có thể như Hình 1.7.\nHình 1.7. Chương trình hoàn chỉnh tìm kiếm cuốn sách 'khoa học khám phá' trong danh sách Khoahoc\n- Thực hiện tương tự với danh sách Truyentranh.\n4. Sắp xếp tên sách trong mỗi danh sách theo thứ tự bảng chữ cái tiếng Anh. Bước 1. So sánh hai phần tử liền kề, nếu phần tử phía trước đứng sau phần tử phía sau trong bảng chữ cái tiếng Anh thì hoán đổi (đổi vị trí) hai phần tử đó cho nhau.\nHình 1.8. Hoán đổi hai phần tử liền kề nếu chúng không đúng thứ tự\nBước 2. Hoán đổi trên được lặp lại từ cuối về phía đầu danh sách để phần tử nhỏ nhất được 'nổi' lên phía đầu.\nHình 1.9. Vòng lặp để phần tử nhỏ nổi dần lên phía trên\nBước 3. Chương trình hoàn chỉnh sắp xếp tên sách trong danh sách theo thứ tự bảng chữ cái bằng cách dùng thuật toán sắp xếp nổi bọt (bubble sort) có thể như Hình 1.10.\nHình 1.10. Chương trình hoàn chỉnh sắp xếp tên sách trong danh sách theo thứ tự bảng chữ cái bằng cách dùng thuật toán sắp xếp nổi bọt (bubble sort)\n- Thực hiện tương tự với danh sách Truyentranh."
+  }
+]

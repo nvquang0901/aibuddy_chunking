@@ -1,0 +1,152 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+-   Nêu  được  các  ứng  dụng  phổ  biến  của AI  trong  đời  sống  và công  việc.
+-   Trình bày được ảnh hưởng của AI đối với các ngành nghề hiện tại và trong tương lai.
+-   Sử dụng những kĩ năng cần thiết để thích nghi trong thời đại AI.
+-   AI xuất hiện trong nhiều ứng dụng như trợ lí ảo, xe tự lái, phần mềm dịch ngôn ngữ, hay gợi ý nội dung theo sở thích trên các nền tảng số. Những ứng dụng này giúp nâng cao hiệu quả làm việc và chất lượng cuộc sống.
+-   AI đang thay đổi cách con người làm việc. Những nghề có tính chất lặp đi lặp lại như nhập dữ liệu có thể bị thay thế. Trong khi đó, các nghề sáng tạo, lập trình, phân tích dữ liệu lại ngày càng cần thiết. AI xoá bỏ một số công việc cũ nhưng cũng mở ra nhiều cơ hội mới.
+-   Để thích nghi với thời đại AI, con người cần phát triển tư duy, sáng tạo, có khả năng học hỏi và kĩ năng sử dụng công nghệ.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 1.1. Trong giờ học Tin học, cô giáo yêu cầu cả lớp thảo luận về các thiết bị công nghệ có sử dụng AI trong cuộc sống hằng ngày. Một số học sinh nhắc đến các thiết bị quen thuộc như điện thoại, đồng hồ, máy tính bảng, trong khi các bạn khác phân vân không biết thiết bị nào thực sự có AI. Theo em, ứng dụng nào sau đây là ví dụ điển hình về AI trong đời sống?
+- A. Đồng hồ kim.
+- B. Trợ lí ảo (google Assistant, Siri).
+- C. Máy xay sinh tố.
+- D. Bảng trắng.
+- 1.2. Một công ty sử dụng AI để tự động hoá một số công việc như nhập dữ liệu từ hoá đơn, đánh giá thái độ phục vụ khách hàng, phiên dịch viên tiếng Anh,… thay vì thuê người làm các công việc này.
+Nghề nghiệp nào sau đây dễ bị AI thay thế?
+- A. Bác sĩ tâm lí.
+- B. Giáo viên tiểu học.
+- C. Nhân viên nhập dữ liệu.
+- D. Hoạ sĩ thiết kế.
+5. 1.3. Một doanh nghiệp sử dụng AI để xử lí đơn hàng, tự động trả lời khách hàng và phân tích xu hướng tiêu dùng. AI đang thay đổi cách con người làm việc như thế nào?
+- A. Làm cho mọi công việc đều biến mất.
+- B. Khiến con người không cần học tập nữa.
+- C. Tự động hoá các nhiệm vụ lặp lại và hỗ trợ con người làm việc hiệu quả   hơn.
+- D. Thay thế hoàn toàn các ngành nghề sáng tạo.
+10. 1.4. Minh luôn chủ động học hỏi kĩ năng mới, tham gia các cuộc thi tranh biện và biết cách sử dụng phần mềm công nghệ hỗ trợ học tập. Trong thời đại AI, điều nào sau đây giúp con người tăng khả năng thích nghi và không bị thay thế?
+- A. Ghi nhớ thật nhiều kiến thức.
+- B. Tránh sử dụng công nghệ.
+- C. Rèn luyện tư duy phản biện và học hỏi suốt đời.
+- D. Làm việc một mình để không bị ảnh hưởng.
+- 1.5. Một phần mềm AI trong giáo dục có thể đề xuất bài học phù hợp với năng lực học sinh và chấm điểm bài trắc nghiệm tự động. Trong lĩnh vực giáo dục, AI thường không đảm nhiệm công việc nào sau đây?
+- A. Gợi ý bài học phù hợp.
+- B. Ghi nhớ bài giảng cho học sinh.
+- C. Cá nhân hoá lộ trình học.
+- D. Chấm bài tự động.
+- 1.6. Trong giờ học Tin học, cô giáo yêu cầu học sinh phân biệt giữa thiết bị có khả năng xử lí thông tin thông minh và thiết bị thực hiện chức năng theo lệnh cố định. Một nhóm học sinh chọn các ví dụ như: công cụ dịch ngôn ngữ, nền tảng xem video, máy tính cầm tay và phương tiện giao thông thông minh. Ứng dụng nào sau đây không sử dụng AI?
+- A. Google Dịch.
+- B. Youtube đề xuất video.
+- C. Máy tính bỏ túi.
+- D. Xe tự lái.
+- 1.7. Bệnh viện sử dụng AI để phân tích hình ảnh X-quang và hỗ trợ bác sĩ phát hiện dấu hiệu bất thường sớm hơn. AI có thể hỗ trợ ngành y tế bằng cách nào?
+- A. Dạy tiếng Anh cho bác sĩ.
+- B. Phân tích hình ảnh y học để chẩn đoán bệnh.
+- C. Thay thế bác sĩ tâm lí.
+- D. Thiết kế phòng khám bệnh.
+- 1.8. Một công ty cổ phần sách và thiết bị giáo dục đã áp dụng AI để làm việc suốt ngày đêm, xử lí hàng nghìn đơn hàng mà không bị gián đoạn. Vì sao AI có thể giúp nâng cao hiệu quả công việc?
+- A. Vì AI không cần nghỉ ngơi.
+- B. Vì AI có cảm xúc.
+- C. Vì AI biết nói nhiều thứ tiếng.
+- D. Vì AI có thể tự viết sách.
+- 1.9. Hãy ghép mỗi nghề nghiệp ở cột A với một tác động của AI tương ứng ở cột  B.
+A
+- a) Bác sĩ chẩn đoán
+- b) Nhân viên bán hàng
+- c) Giáo viên
+- d) Chuyên gia tài chính
+1. Gợi ý sản phẩm
+2. Phân tích hình ảnh chụp X-quang
+3. Dự đoán đầu tư
+4. Cá nhân hoá học tập
+9. 1.10. Chọn các từ/cụm từ ( tự động hoá, trí tuệ nhân tạo, sáng tạo, chẩn đoán bệnh ) thích hợp thay vào chỗ trống để hoàn thành đoạn văn bản sau:
+AI có thể hỗ trợ bác sĩ trong việc \_\_\_\_(1)\_\_\_\_. Trong nhiều công việc lặp đi lặp lại, AI giúp \_\_\_\_(2)\_\_\_\_ quy trình, tiết kiệm thời gian. Tuy nhiên, với những công việc cần đến tư duy và \_\_\_(3)\_\_\_\_\_, con người vẫn đóng vai trò chủ đạo. Hiện nay, nhiều ứng dụng trong đời sống đã sử dụng \_\_\_\_\_(4)\_\_\_ để hỗ trợ người dùng.
+- 1.11. Trong buổi học về AI và tương lai nghề nghiệp , cô giáo chiếu một video ngắn về cách AI đang được sử dụng trong nhiều lĩnh vực như y tế, giáo dục, nghệ thuật và kinh doanh. Sau khi xem xong, các bạn học sinh bắt đầu bàn luận sôi nổi. Có bạn cho rằng AI sẽ thay hết mọi công việc của con người, có bạn lại nghĩ AI chỉ là công cụ hỗ trợ.
+Mỗi phát biểu sau đây về tình huống trên là đúng hay sai?
+| Phát biểu                                         | Đúng   | Sai   |
+|---------------------------------------------------|--------|-------|
+| a) AI giúp phân tích dữ liệu nhanh hơn con người. |        |       |
+| b) Tất cả các nghề nghiệp sẽ bị AI thay thế.      |        |       |
+| c) AI hỗ trợ cá nhân hoá học tập.                 |        |       |
+| d) Nghệ sĩ sáng tạo dễ bị thay bởi AI.            |        |       |
+B
+- 1.12. Em hãy cho biết hai nghề nghiệp mà em nghĩ sẽ không bị AI thay thế. Giải thích lí do.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1.1. Phân tích tình huống về ứng dụng AI và tác động của chúng tới nghề nghiệp
+- -tình huống:
+Tại một bệnh viện, hệ thống AI được đưa vào sử dụng để phân tích hình ảnh chụp X-quang, MRI nhằm hỗ trợ bác sĩ phát hiện bệnh sớm hơn. Khi bệnh nhân đến khám, AI sẽ phân tích hình ảnh chụp X-quang của bệnh nhân trong vài giây và đưa ra nhận định ban đầu. Bác sĩ sẽ dựa trên kết quả đó để xem xét và đưa ra quyết định cuối cùng.
+- -yêu cầu:
++ AI trong tình huống trên được dùng để làm gì?
++ Em biết những sản phẩm AI nào trong đời sống? (kể 2 - 3 ví dụ)
++ AI tác động thế nào đến công việc của bác sĩ?
+Hướng dẫn:
+Bước 1. Đọc tình huống và xác định vai trò của AI
+- Đọc kĩ tình huống được giao.
+- Trả lời các câu hỏi sau:
++ AI đang được sử dụng để làm gì?
++ Kết quả mà AI đưa ra có vai trò gì trong quá trình khám chữa bệnh?
++ Ai là người đưa ra quyết định cuối cùng?
+Bước 2. Liên hệ với thực tế
+- Suy nghĩ và liệt kê những sản phẩm hoặc dịch vụ có sử dụng AI mà em đã biết. Ví dụ: Một số ví dụ minh hoạ sản phẩm AI trong đời sống:
++ Điện thoại có tích hợp trợ lí ảo (google Assistant, Siri).
++ Youtube, Tiktok đề xuất video theo sở thích.
++ Cửa nhà có hệ thống nhận diện gương mặt để mở khoá.
+- Hoàn thiện bảng thông tin theo mẫu sau:
+Bảng 1.1. Ứng dụng AI trong đời sống
+|   Số thứ tự | Tên ứng dụng/ sản phẩm   | Chức năng của AI                                              | Em gặp ở đâu                    |
+|-------------|--------------------------|---------------------------------------------------------------|---------------------------------|
+|           1 | Youtube                  | Đề xuất video dựa trên lịch sử xem và sở thích của người dùng | Điện thoại thông minh/ Máy tính |
+|           2 | ...                      | ...                                                           | ...                             |
+|           3 | ...                      | ...                                                           | ...                             |
+Bước 3. Phân tích tác động của AI đến nghề nghiệp cụ thể (ví dụ: nghề bác sĩ). Bảng sau cho thấy rõ được sự tác động của AI đến nghề nghiệp.
+Bảng 1.2. Tác động của AI đến nghề bác sĩ
+| Khía cạnh              | Trước khi có AI                       | Khi có AI hỗ trợ                     |
+|------------------------|---------------------------------------|--------------------------------------|
+| Tốc độ chẩn đoán bệnh  | Chậm hơn, tốn thời gian               | Nhanh, xử lí trong vài giây          |
+| Mức độ chính xác       | Phụ thuộc vào trình độ và kinh nghiệm | AI giúp phát hiện các chi tiết nhỏ   |
+| Khối lượng công việc   | Bác sĩ phải làm tất cả các bước       | Giảm bớt nhờ AI hỗ trợ phân tích     |
+| Trách nhiệm quyết định | Bác sĩ chịu hoàn toàn                 | Bác sĩ vẫn quyết định, AI chỉ hỗ trợ |
+- Trả lời các câu hỏi sau:
++ AI có tác động thế nào đối với việc chẩn đoán bệnh?
++ AI có thể thay thế hoàn toàn bác sĩ không? Vì sao?
+Bước 4. Dự đoán và mở rộng
+- Chọn một nghề bất kì mà em quan tâm (ví dụ: giáo viên, kĩ sư, tài xế, đầu bếp,...)
+- Trả lời các câu hỏi sau:
++ Nghề đó hiện nay có AI hỗ trợ không? Nếu có, AI làm những việc gì?
++ Lập bảng tác động của AI tới nghề đó.
++ Nếu AI được sử dụng rộng rãi trong ngành nghề đó, công việc sẽ thay đổi như thế nào?
++ AI hỗ trợ tạo bài giảng, chấm bài trắc nghiệm, đánh giá học lực, đề xuất bài học phù hợp cho học sinh.
++ Lập bảng tác động của AI tới nghề giáo viên theo mẫu sau.
++ Giáo viên sẽ dành nhiều thời gian hơn để hướng dẫn, tư vấn cá nhân cho học sinh.
+Ví dụ: Nghề giáo viên
+| Khía cạnh            | Trước khi có AI     | Khi có AI hỗ trợ           |
+|----------------------|---------------------|----------------------------|
+| Tốc độ tạo bài giảng | Tốn nhiều thời gian | Nhanh, xử lí trong phút 30 |
+| ...                  | ...                 | ...                        |
+| ...                  | ...                 | ...                        |
+Nhiệm vụ 1.2. Chuẩn bị những kĩ năng cần thiết để thích nghi trong thời đại AI
+AI đang được ứng dụng rộng rãi trong nhiều lĩnh vực như giáo dục, y tế, thương mại, sản xuất,… Điều này khiến nhiều công việc thay đổi nhanh chóng. Những ai không bắt kịp sẽ dễ bị tụt lại phía sau.
+Là học sinh trong thời đại AI, em cần sớm chuẩn bị những kĩ năng thiết yếu nào mà máy móc khó thay thế?
+Bước 1. Xác định kĩ năng quan trọng
+Dựa vào bài học, em hãy liệt kê năm kĩ năng mà con người cần rèn luyện để thích nghi trong thời đại AI và giải thích ngắn gọn vì sao mỗi kĩ năng đó lại quan trọng theo bảng mẫu sau.
+Bước 2. Lập kế hoạch rèn luyện kĩ năng còn yếu
+|   STT | Kĩ năng   | Giải thích tầm quan trọng trong thời đại AI   |
+|-------|-----------|-----------------------------------------------|
+|     1 | ...       | ...                                           |
+|     2 | ...       | ...                                           |
+|     3 | ...       | ...                                           |
+|     4 | ...       | ...                                           |
+|     5 | ...       | ...                                           |
+Chọn hai kĩ năng em đánh giá còn yếu để lập kế hoạch cải thiện trong thời gian tới theo mẫu sau.
+| Kĩ năng cần cải thiện   | Lập kế hoạch   |
+|-------------------------|----------------|
+| ...                     | ...            |
+| ...                     | ...            |
+Ví dụ: Kĩ năng cần cải thiện: tư duy phản biện.
+Lập kế hoạch: Viết nhật kí phản biện mỗi tuần 1 bài.

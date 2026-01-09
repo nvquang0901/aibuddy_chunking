@@ -1,0 +1,96 @@
+Bài 4. Máy Cần Nhiều VÍ Dụ
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được máy có thể học từ các ví dụ mà con người cung cấp.
+- Giải thích được việc máy nhận dạng đúng khi có nhiều ví dụ.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- Máy học bằng cách quan sát các ví dụ do con người cung cấp.
+- Khi được học nhiều hình ảnh khác nhau của cùng một sự vật, máy sẽ nhận ra các đặc điểm giống nhau (như màu sắc, hình dạng, kích thước,...).
+
+## Heading: Câu hỏi và bài tập
+
+Câu Hỏi VÀ Bài Tập
+1. Máy học nhận dạng hình ảnh bằng cách nào?
+- A. Nhìn một hình rồi tự đoán tên hình.
+- B. Chỉ nghe con người nhắc tên hình.
+- C. Học nhiều ví dụ do con người dạy.
+2. Em dạy như thế nào để giúp máy học về hình tròn tốt hơn?
+- A. Chỉ dạy một hình tròn to màu vàng.
+- B. Dạy nhiều hình tròn với kích thước và màu sắc khác nhau.
+- C. Dạy cả hình tròn và hình chữ nhật.
+3. Mai dạy máy nhận dạng hình tam giác bằng cách cho máy xem 5 hình tam giác màu đỏ, màu vàng, màu xanh với kích thước lớn, nhỏ khác nhau.
+Khi kiểm tra lại với hình tam giác màu tím, máy vẫn nhận ra đó là hình tam giác. Việc này cho thấy điều gì?
+- A. Máy chỉ học được màu tím.
+- B. Máy nhận ra hình tam giác nhờ học nhiều ví dụ.
+- C. Máy có thể nhận dạng được hình vuông màu tím.
+4. Em có 2 nhóm hình ảnh để dạy máy:
+-  Nhóm A gồm: 1 hình tròn, 1 hình vuông.
+-  Nhóm B gồm: 5 hình tròn, 5 hình vuông với các kích thước và màu sắc khác nhau.
+Máy sẽ học tốt hơn khi được dạy nhóm hình ảnh nào? Vì sao?
+5. Chọn từ  thích  hợp  ( ví  dụ,  giống  nhau,  đúng )  thay  cho  chỗ  trống  trong  mỗi câu sau.
+-  Máy học bằng cách xem các \_\_\_\_\_(1)\_\_\_\_\_ do con người đưa ra.
+-  Học nhiều hình ảnh mẫu giúp máy nhận dạng \_\_\_\_\_(2)\_\_\_\_\_ hơn.
+-  Nhờ  học  nhiều  ví  dụ  của  cùng  một  sự  vật,  máy  nhận  ra  các  đặc  điểm \_\_\_\_\_(3)\_\_\_\_\_ như hình dạng, màu sắc, kích thước.
+6. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+| Phát biểu                                                           | Đúng   | Sai   |
+|---------------------------------------------------------------------|--------|-------|
+| a) Máy không cần học nhiều ví dụ mà vẫn có thể nhận dạng đúng hình. |        |       |
+| b) Máy có thể tự tìm hình ảnh để học.                               |        |       |
+| c) Máy học tốt hơn nếu có nhiều ví dụ do con người cung cấp.        |        |       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Dạy máy học qua nhiều ví dụ
+Chuẩn bị nhiều hình vẽ hình tam giác khác nhau để dạy AI Buddy nhận dạng và kiểm tra kết quả máy học.
+Hướng dẫn:
+a) Vẽ các hình tam giác khác nhau trên công cụ Autodraw
+Bước 1:
+-  Mở trang web Autodraw.com để bắt đầu thao tác vẽ.
+-  Chọn Shape , chọn hình tam giác và vẽ các hình tam giác theo cách của em (hình 1).
+Hình 1. Em vẽ một số hình tam giác khác nhau để dạy máy.
+Bước 2: Tải hình ảnh đã vẽ như các bước ở Hình 2.
+b) Nhấn Download
+Hình 2. Các bước tải ảnh đã vẽ trên Autodraw
+b) Dạy AI Buddy nhận dạng và kiểm tra kết quả máy học
+Bước 1: Truy cập vào link https://aibuddy.vn/.
+Bước 2: Nhập nội dung hoặc nhấn nút Ghi âm câu Lớp 2 bài 4 thực hành để mở bài thực hành.
+Bước 3: Nhấn nút Chụp ảnh (hình 3). Chọn các ảnh hình vẽ vừa tải xuống và nhấn nút Mở để AI Buddy mở ảnh lưu trong máy (hình 4).
+Hình 3. Nhấn nút Chụp ảnh ở góc dưới màn hình
+Tuy chon
+Huy
+Hình 4. Chọn ảnh vẽ hình tam giác và nhấn Mở
+M
+Bước 4: Nhập nội dung hoặc nhấn nút Ghi âm câu Đây là hình tam giác. để dạy máy. Quan sát kết quả AI Buddy trả lời.
+Bước 5: Nhập một hình ảnh hình tam giác mới. Nhập nội dung hoặc nhấn nút Ghi âm câu Đây là hình gì?. Quan sát kết quả AI Buddy trả lời (hình 5).
+Hình 5. Kết quả AI Buddy trả lời
+Nhiệm vụ 2: Dùng Teachable Machine để so sánh kết quả phân loại của máy khi được dạy ít hình ảnh và nhiều hình ảnh
+Em quan sát thầy cô hoặc cha mẹ thực hiện các bước thực hành sau đây để biết được máy có thể có kết quả phân loại khác nhau khi được dạy một hình ảnh và nhiều hình ảnh.
+Hướng dẫn: Các bước dưới đây sử dụng điện thoại thông minh có kết nối Internet để thực hành.
+Bước 1: Truy cập link https://teachablemachine.withgoogle.com.
+Bước 2: Tạo 2 mô hình như sau:
+Chọn Get Started → Chọn Image Project → Chọn Standard image model .
+Bước 3:
+-  Đổi tên các lớp hình thành Hình tròn và Hình vuông (hình 6). Nhấn nút Upload (tải lên) để tải các hình tròn, vuông tương ứng với các lớp.
+Hình 6. Đổi tên các lớp hình
+-  Bấm chọn Choose images from your files, or drag &amp; drop here (tải ảnh từ máy hoặc kéo thả ảnh vào đây) như Hình 7 để đưa hình ảnh cho máy học.
+- a) Máy học với 1 ảnh hình tròn.
+- b) Máy học với 1 ảnh hình vuông.
+- a) Máy học với với 10 ảnh hình tròn.
+Hình 7. Nút lệnh để tải ảnh vào mô hình
+Bước 4: Đưa hình ảnh cho máy học theo hai mô hình như Hình 8 và 9.
+Hình 8. Mô hình 1
+b) Máy học với 10 ảnh hình vuông.
+Hình 9. Mô hình 2
+Bước 5: Sử dụng 2 mô hình đã được huấn luyện để so sánh kết quả phân loại của máy khi học ít hình ảnh và nhiều hình ảnh (hình 10, 11):
+- a) Kết quả máy phân loại hình vuông trong mô hình 1
+- a) Kết quả máy phân loại hình vuông trong mô hình 2
+- b) Kết quả máy phân loại hình tròn trong mô hình 2
+b) Kết quả máy phân loại hình tròn trong mô hình 1
+Hình 10. Mô hình 1: Dạy máy học 1 hình tròn và 1 hình vuông
+Hình 11. Mô hình 2: Dạy máy học 10 hình tròn và 10 hình vuông
+Bước  6: So  sánh  kết  quả  phân  loại hình của hai mô hình và trả lời câu hỏi: Mô  hình  nào  phân  loại  đúng  hơn? Vì sao?

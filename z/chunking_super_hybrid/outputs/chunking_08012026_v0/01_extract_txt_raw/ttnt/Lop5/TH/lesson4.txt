@@ -1,0 +1,97 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Mô tả được một số thiết bị AI trong tương lai.
+- Trình bày được ý kiến của mình về việc nên hay không nên sử dụng một thiết bị AI trong một tình huống cụ thể.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- Các chuyên gia dự đoán, trong tương lai, AI có thể trở thành trợ lí thông minh, hỗ trợ con người ở nhiều lĩnh vực.
+- Những ý tưởng và dự đoán về AI trong tương lai có thể trở thành sự thật nhờ trí tuệ và sự sáng tạo của con người.
+- Sử dụng AI như một công cụ hỗ trợ học tập và làm việc hiệu quả.
+
+## Heading: Câu hỏi và bài tập
+
+Câu Hỏi VÀ Bài Tập
+1. Trong tương lai, một rô-bốt có thể được tạo ra để hỗ trợ em việc chăm sóc ông bà.
+2. Theo em, việc làm nào sau đây của rô-bốt thể hiện sự hỗ trợ hữu ích?
+- A. Nhắc nhở ông bà uống thuốc đúng giờ và đo huyết áp hằng ngày.
+- B. Tự quyết định ông bà nên xem chương trình truyền hình nào.
+- C. Làm thay ông bà mọi việc cá nhân mà ông bà vẫn tự làm được.
+- D. Tự quyết định đưa ông bà đi dạo ở nơi mà rô-bốt cho là phù hợp.
+2. Trong tương lai, có thể những người lính cứu hoả sẽ có rô-bốt AI hỗ trợ. Theo em, cách sử dụng rô-bốt AI nào dưới đây là hiệu quả và tốt nhất?
+- A. Rô-bốt tự phun nước dập tắt đám cháy, những người lính cứu hoả chỉ đứng ngoài xem.
+- B. Rô-bốt tự quyết định có phá cửa một ngôi nhà hay không mà không cần lệnh của chỉ huy.
+- C. Rô-bốt bay vào khu vực nguy hiểm, xác định vị trí của những người cần giải cứu và thông báo cho đội cứu hoả.
+- D. Rô-bốt bật còi báo động thật to để mọi người biết có cháy.
+3. Trong tương lai, nếu quá phụ thuộc vào AI, chúng ta có thể gặp phải những vấn đề gì?
+- A. Có nhiều thời gian rảnh hơn để nghỉ ngơi.
+- B. Trở nên lười suy nghĩ và không muốn tự mình làm việc.
+- C. Mất đi những kĩ năng cơ bản trong cuộc sống.
+- D. Không biết cách giải quyết vấn đề khi không có AI bên cạnh.
+4. Ghép mỗi thiết bị AI trong tương lai với công dụng phù hợp.
+Thiết bị AI tương lai
+- (1) Một chiếc vòng tay theo dõi sức khoẻ
+- (2) Một rô-bốt dọn dẹp đại dương
+- (3) Một cây cọ vẽ thông minh
+- (4)  Một  xe  đẩy  hàng thông minh
+Công dụng
+- (a) Dùng ca-mê-ra để nhận biết, chỉ thu gom rác thải nhựa, tránh xa các loài sinh vật biển.
+- (b) Gợi ý cách pha trộn màu sắc để tạo ra một bảng màu mới theo yêu cầu của người vẽ.
+- (c) Nhận biết các món đồ trong giỏ và gợi ý một thực đơn bữa tối đầy đủ dinh dưỡng.
+- (d)  Phát  hiện  dấu  hiệu  bất  thường  (như  sốt cao) và gửi cảnh báo đến cho bác sĩ.
+5. Phân loại các tình huống sau vào nhóm phù hợp trong bảng:
+- a) Một trợ lí AI giúp em sắp xếp thời gian biểu, nhắc nhở thời gian học và thời gian nghỉ ngơi.
+- b) Một cánh tay rô-bốt chọn và mặc quần áo cho em mỗi sáng, em không cần tự làm.
+- c) Một chiếc bình nước thông minh báo cho em biết khi nào cơ thể cần uống thêm nước.
+- d) Một cây đàn pi-a-nô AI tự động chơi các bản nhạc, em chỉ cần ngồi nghe và nói rằng đó là do mình chơi.
+- e) Một trợ lí học tập AI tạo ra các câu đố vui dựa trên những bài tập em hay làm sai, giúp em ôn tập tốt hơn.
+- g) Một ứng dụng AI tự động trả lời tin nhắn của bạn bè và người thân giúp em.
+6. Hoàn thành các câu dưới đây để thể hiện cách em sử dụng AI một cách hợp lí: giúp ích cho công việc hoặc học tập, nhưng vẫn rèn luyện được kĩ năng của bản thân.
+- a) Trong tương lai, em có một rô-bốt AI giúp dọn dẹp phòng. Để sử dụng rô-bốt này một cách hiệu quả, em sẽ \_\_\_\_(?)\_\_\_\_\_
+| Cách dùng AI hiệu quả (nên)   | Cách dùng AI không hiệu quả (không nên)   |
+|-------------------------------|-------------------------------------------|
+| ?                             | ?                                         |
+)
+(gợi ý: Phân chia công việc giữa em và rô-bốt hay để rô-bốt làm hết công việc?
+- b) Trong tương lai, em có một trợ lí học tập AI. Để không bị phụ thuộc vào trợ lí này, em sẽ chỉ nhờ AI \_\_\_\_(?)\_\_\_\_\_
+(gợi ý: Nhờ AI làm những việc gì để hỗ trợ, thay vì làm hộ?
+- )
+- c) Trong tương lai, một cây đàn ghi-ta thông minh có thể giúp em học nhạc. Để thực sự học được cách chơi đàn, em sẽ sử dụng AI để \_\_\_\_(?)\_\_\_\_\_
+(gợi ý: Em sẽ để cây đàn tự chơi hay nhờ AI chỉ ra lỗi sai khi em tập? )
+7. Đọc câu chuyện sau rồi trả lời câu hỏi.
+An và Toàn có trợ lí AI là rô-bốt nấu ăn.
+Khi  chuẩn  bị  nấu  ăn, An  tự  mình  chọn  món,  sau  đó  nhờ  rô-bốt hướng dẫn từng bước và phụ giúp thái rau củ, chuẩn bị bát đĩa, lau dọn bếp,... An tự tay nấu, tự nêm nếm gia vị và hoàn thành món ăn của mình. Ngược lại, bạn Toàn chỉ cần ra lệnh: 'nấu cho tôi món gà rán!', rô-bốt sẽ tự động nấu món Toàn yêu cầu. Toàn chỉ cần ngồi chờ để ăn.
+-  Theo em, bạn nào đang sử dụng rô-bốt một cách hiệu quả hơn để học hỏi và rèn luyện kĩ năng của bản thân? Vì sao?
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Thiết kế một thiết bị AI hữu ích
+Em sẽ mô tả được một thiết bị AI mình mong muốn để hỗ trợ công việc.
+Hướng dẫn:
+Bước 1: Xác định vấn đề.
+Quan sát cuộc sống xung quanh em: trong gia đình, ở trường học, hoặc với chính bản thân em và xác định một vấn đề hoặc một công việc lặp đi lặp lại mà em muốn cải thiện bằng một thiết bị AI.
+Ví dụ: Tìm đồ vật bị thất lạc, chăm sóc cây cối, hoặc ghi nhớ các từ mới tiếng Anh.
+Hình 1. Suy nghĩ về một vấn đề, một công việc muốn AI hỗ trợ.
+Bước 2: Trình bày ý tưởng.
+Em trình bày ý tưởng của mình bằng cách hoàn thành các mục sau:
+-  Tên thiết bị. (hãy đặt cho thiết bị một cái tên thể hiện được chức năng của nó).
+-  Công dụng chính. (thiết bị sẽ giải quyết vấn đề đã xác định ở Bước 1 như thế nào?).
+-  Cách nhận biết vấn đề. (ví dụ: Thiết bị dùng ca-mê-ra để "nhìn", mi-crô để "nghe", hoặc cảm biến để "cảm nhận").
+Bước 3: Vẽ và mô tả thiết bị.
+-  Em vẽ hình dáng của thiết bị AI mà em đã tưởng tượng ra.
+-  Ghi chú các bộ phận quan trọng của thiết bị (ví dụ: ca-mê-ra, bánh xe, cánh tay rô-bốt, màn hình,...).
+Nhiệm vụ 2: Phân tích cách sử dụng thiết bị AI
+Dựa trên thiết bị AI đã thiết kế, em sẽ phân tích được cách sử dụng AI hiệu quả và cách sử dụng gây ra sự phụ thuộc.
+Hướng dẫn:
+Bước  1: Mô  tả  cách sử dụng hiệu quả.
+Hãy suy nghĩ và mô tả cách  em  sẽ  sử  dụng thiết bị AI của mình như một công cụ hỗ trợ.
+Ví  dụ:  Nếu  em  tạo  ra rô-bốt  chăm  sóc  cây, em sẽ nhờ nó báo khi đất  khô,  và  em  sẽ  là người tự tay tưới nước.
+Hình 2. Rô-bốt hỗ trợ chăm sóc cây, em chủ động tưới nước.
+Bước 2: Mô tả cách sử dụng không hiệu quả.
+Cũng với thiết bị đó, em mô tả cách sử dụng sẽ khiến em trở nên phụ thuộc và không rèn luyện được kĩ năng.
+Ví dụ: Em sẽ để rô-bốt chăm sóc cây tự động làm mọi việc. Em không cần quan tâm đến khu vườn nữa.
+Hình 3. Rô-bốt chăm cây mỗi ngày, em không cần quan tâm vườn cây.
+Bước 3: Rút ra kết luận.
+Qua việc phân tích hai cách sử dụng trên, em hãy rút ra kết luận: Chúng ta cần làm gì để AI chỉ là công cụ hỗ trợ, không làm thay mọi việc?

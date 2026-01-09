@@ -1,0 +1,262 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "cbf74a9df27b0e261807286a29e6129a9046855d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 656,
+      "length_token": 311,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Mục tiêu:\n\n## Khởi động:\nỨng dụng AI tạo sinh như Chatgpt hay các công cụ tạo ảnh bằng AI đã mở ra nhiều hướng đi mới, đồng thời cũng đặt ra không ít thách thức và câu hỏi phức tạp.\n1. Nếu AI mô phỏng hoặc tạo ra một bức tranh gần giống với tác phẩm của một hoạ sĩ nổi tiếng mà không ghi rõ nguồn gốc, liệu điều đó có được xem là công bằng?\n2. Một đoạn video do AI tạo ra có thể khiến nhiều người tin vào thông tin sai lệch, điều này nguy hiểm như thế nào?\n3. Để huấn luyện và vận hành các mô hình lớn về AI tạo sinh cần tiêu thụ lượng điện năng lớn, liệu có ảnh hưởng đến môi trường không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f5fd3af3b282abc3d475ee9fa89b8eae343a6f4b",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 467,
+      "length_token": 229,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Mục tiêu:\nBÀI 6. TÁC ĐỘNG CỦA AI ĐẾN ĐỜI SỐNG CON NGƯỜI\n\n\n\nSau bài học này, em sẽ:\n- Trình bày được các vấn đề đạo đức quan trọng trong AI tạo sinh.\n- Nêu được sự liên kết và tính phức tạp giữa các vấn đề đạo đức trong AI tạo sinh.\n- Trình bày được vấn đề môi trường trong việc huấn luyện và vận hành các mô hình lớn về AI tạo sinh.\n- Nêu được một số giải pháp cho vấn đề môi trường trong AI tạo sinh."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b436ab1560a30caed2c5331583247fc73b890123",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 958,
+      "length_token": 470,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n1. Các vấn đề đạo đức quan trọng, sự liên kết và tính phức tạp của các vấn đề đạo đức trong AI tạo sinh\nAI tạo sinh có khả năng tạo ra nội dung mới (văn bản, hình ảnh, âm thanh, video) một cách nhanh chóng và thuyết phục người dùng. Tuy nhiên, khả năng này cũng đi kèm với nhiều vấn đề đạo đức phức tạp. Có thể chia các vấn đề đạo đức trong AI thành các nhóm vấn đề sau đây.\na) Nhóm vấn đề về an toàn thông tin cá nhân\nTập trung vào việc phản ánh các vấn đề liên quan đến bảo vệ dữ liệu, quyền riêng tư và phòng tránh thông tin sai lệch. Đây là những yếu tố mỗi cá nhân cần chủ động nhận thức và bảo vệ.\n- Về bảo mật, AI có thể bị tấn công để tạo mã độc, soạn thảo thư điện tử lừa đảo hoặc vượt qua hệ thống bảo vệ. Điều này đe doạ an ninh mạng và tài chính cá nhân. Ví dụ, AI có thể tạo thư điện tử lừa đảo khó phân biệt với thư thật, khiến người dùng dễ bị đánh cắp thông tin.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "d28665c5833e0cc6f6de602342ec64fe3028a531",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1364,
+      "length_token": 666,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n...\nĐiều này đe doạ an ninh mạng và tài chính cá nhân. Ví dụ, AI có thể tạo thư điện tử lừa đảo khó phân biệt với thư thật, khiến người dùng dễ bị đánh cắp thông tin.\n- Về quyền riêng tư, dữ liệu huấn luyện AI thường chứa thông tin cá nhân và đôi khi bị AI tái tạo ngoài ý muốn. Hệ quả là nguy cơ rò rỉ dữ liệu nhạy cảm. Chẳng hạn, AI có thể sinh ra văn bản chứa số điện thoại hoặc địa chỉ từ dữ liệu huấn luyện.\n- Về thông tin sai lệch và lừa dối, AI có khả năng tạo nội dung giả mạo một cách thuyết phục, từ đó gây hoang mang trong xã hội và làm suy giảm niềm tin của công chúng. Ví dụ, AI có thể tạo ra bài báo giả về một sự kiện không có thật, dẫn đến hiểu lầm nghiêm trọng trong dư luận.\nb) Nhóm vấn đề về trách nhiệm pháp lí và minh bạch\nTập trung vào yêu cầu tuân thủ pháp luật, quyền sở hữu trí tuệ, trách nhiệm giải trình và tính minh bạch nhằm mục đích đảm bảo AI có thể kiểm soát được và sử dụng một cách có đạo đức.\n- Về bản quyền và sở hữu trí tuệ, AI được huấn luyện trên khối lượng lớn dữ liệu, bao gồm cả nội dung có bản quyền. Do đó, sản phẩm do AI tạo ra đôi khi sao chép hoặc quá giống tác phẩm gốc, dẫn đến nguy cơ xâm phạm quyền tác giả và phát sinh tranh chấp pháp lí. Ví dụ, AI có thể tạo ra một bài hát có giai điệu tương đồng rõ rệt với một ca khúc nổi tiếng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "787eaea8c5d38c32a8bcaa1e3416e1f688427376",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1331,
+      "length_token": 649,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n...\nDo đó, sản phẩm do AI tạo ra đôi khi sao chép hoặc quá giống tác phẩm gốc, dẫn đến nguy cơ xâm phạm quyền tác giả và phát sinh tranh chấp pháp lí. Ví dụ, AI có thể tạo ra một bài hát có giai điệu tương đồng rõ rệt với một ca khúc nổi tiếng.\n- Về trách nhiệm giải trình, một vấn đề nan giải là xác định ai phải chịu trách nhiệm khi AI gây ra hậu quả tiêu cực - nhà phát triển, tổ chức triển khai hay người dùng cuối. Điều này gây khó khăn trong việc quy trách nhiệm pháp lí và đạo đức. Chẳng hạn, nếu một hệ thống AI tư vấn y tế sai khiến bệnh nhân gặp rủi ro, câu hỏi đặt ra là ai sẽ chịu trách nhiệm cho hậu quả đó.\nHình 6.1. Một hội đồng gồm người dùng, lập trình viên và công ty đang tranh luận ai chịu trách nhiệm khi AI gây hại đến sức khoẻ người bệnh\n- Về tính minh bạch, đôi khi rất khó để hiểu cách thức AI đưa ra quyết định hoặc tạo ra nội dung. Các mô hình AI phức tạp thường hoạt động như một 'hộp đen', khiến chúng ta không rõ vì sao chúng lại làm như vậy. Ví dụ, nếu một ứng dụng AI tự động chấm điểm bài tập của em, em có thể không hiểu vì sao mình lại được điểm đó hay vì sao một câu trả lời cụ thể bị đánh giá là sai. Điều này gây khó khăn trong việc kiểm tra tính công bằng, phát hiện sai sót và xây dựng niềm tin vào hệ thống AI.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "7dfc1c8b4776f656a7e4ab3ee805d576f294e679",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1190,
+      "length_token": 584,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n...\nAI tự động chấm điểm bài tập của em, em có thể không hiểu vì sao mình lại được điểm đó hay vì sao một câu trả lời cụ thể bị đánh giá là sai. Điều này gây khó khăn trong việc kiểm tra tính công bằng, phát hiện sai sót và xây dựng niềm tin vào hệ thống AI.\nc) Nhóm vấn đề về tác động đến xã hội và con người\nGồm các vấn đề như thiên vị, ảnh hưởng việc làm, giả mạo (deepfake) và quyền tự chủ - thể hiện những ảnh hưởng rộng lớn của AI đến các giá trị xã hội và phẩm giá con người.\n- Về thiên vị và công bằng, các mô hình AI tạo sinh học từ dữ liệu chúng được huấn luyện. Nếu dữ liệu này có sẵn những thiên vị (ví dụ chỉ chứa ảnh bác\n- sĩ nam và y tá nữ), AI sẽ vô tình tái tạo lại những thiên vị đó. Ví dụ, AI có thể tạo ra hình ảnh hoặc nội dung mà bác sĩ luôn là nam giới da trắng, trong khi y tá luôn là nữ giới, hoặc gợi ý việc làm thiên về một giới tính/chủng tộc nhất định. Điều này dẫn đến việc AI tạo ra nội dung không công bằng, phân biệt đối xử dựa trên giới tính, chủng tộc, tôn giáo và củng cố các thiên vị xã hội.\nHình 6.2. Thiên vị dữ liệu trong AI (mô tả bác sĩ luôn là nam và y tá luôn là nữ)\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "fc25ad06dc41f0afbe40ff1cfe3bf74a4a11b50b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1134,
+      "length_token": 537,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n...\nHình 6.2. Thiên vị dữ liệu trong AI (mô tả bác sĩ luôn là nam và y tá luôn là nữ)\n- AI có thể tạo ra hình ảnh, video, âm thanh sao cho trông (hoặc nghe) giống như thật, nhưng thực chất là giả mạo, khiến việc phân biệt thật - giả rất khó. Ví dụ, có thể xuất hiện video người nổi tiếng phát ngôn điều chưa từng nói, hoặc ghi âm giả mạo giọng người thân để lừa đảo. Điều này dẫn đến lan truyền thông tin sai lệch, tổn hại danh dự và mất niềm tin vào thông tin trực tuyến.\n- Về phẩm giá con người và quyền tự chủ, việc chúng ta phụ thuộc quá mức vào AI hoặc để AI đưa ra mọi quyết định thay thế con người có thể làm suy yếu khả năng suy nghĩ độc lập và giá trị bản thân. Ví dụ, nếu em hoàn toàn dựa vào AI để làm bài tập về nhà, chọn ngành học, hay thậm chí đưa ra lời khuyên về các mối quan hệ cá nhân, em có thể dần mất đi khả năng tư duy phản biện và giải quyết vấn đề. Hậu quả là chúng ta có thể trở nên quá phụ thuộc vào công nghệ, làm giảm đi kĩ năng và quyền tự chủ của chính mình.\nHình 6.3. Hình ảnh người nổi tiếng bị ghép với thông tin sai lệch\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "d663178c4a819d9579da8e114bbb811afd9ee2fd",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 765,
+      "length_token": 366,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Khám phá",
+      "parent_chunk_id": "0bc319bcd29d93bd4863e367d2172b45b2c311ac",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Khám phá:\n...\nHình 6.3. Hình ảnh người nổi tiếng bị ghép với thông tin sai lệch\nd) Sự liên kết và tính phức tạp giữa các vấn đề đạo đức\nCác vấn đề đạo đức trong AI không tồn tại độc lập mà liên kết chặt chẽ với nhau, tạo nên một hệ thống phức tạp. Ví dụ, sự thiếu minh bạch (lack of transparency) trong cách AI hoạt động có thể che giấu những thiên vị (bias) trong dữ liệu, dẫn đến các quyết định không công bằng. Hay việc tạo ra thông tin giả mạo không chỉ gây hoang mang xã hội mà còn làm tổn hại đến danh dự và quyền riêng tư của cá nhân. Vì vậy, để phát triển và sử dụng AI một cách có trách nhiệm, chúng ta cần một cách tiếp cận toàn diện, cân bằng giữa lợi ích công nghệ và các giá trị xã hội."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e1c024cc07a7a5fc6eac6c3546d794e33de0f73b",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1683,
+      "length_token": 809,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Ghi nhớ:\nAI tạo sinh đặt ra những vấn đề đạo đức quan trọng trên ba khía cạnh: an toàn thông tin cá nhân (như quyền riêng tư và bảo mật), trách nhiệm pháp lí và minh bạch (như bản quyền và giải trình), cùng với tác động xã hội và con người (như thiên vị hay thay thế việc làm). Việc phát triển và sử dụng AI tạo sinh cần được định hướng rõ ràng để bảo vệ con người và phục vụ lợi ích chung.\n2. Vấn đề môi trường và các giải pháp trong việc huấn luyện, vận hành các mô hình lớn về AI tạo sinh\na) Vấn đề môi trường trong AI tạo sinh\nViệc phát triển và vận hành các mô hình AI tạo sinh tiêu tốn lượng lớn điện năng cho quá trình huấn luyện và duy trì máy chủ, góp phần làm gia tăng phát thải carbon. Ngoài ra, hệ thống làm mát trung tâm dữ liệu sử dụng nhiều nước và tạo ra rác thải điện tử. Điều này đặt ra yêu cầu cân nhắc về tác động môi trường và phát triển AI theo hướng bền vững.\nHình 6.4. Một trung tâm dữ liệu lớn toả nhiệt, tiêu tốn điện và nước, tạo ra khí thải làm thiên nhiên bị ảnh hưởng\nb) Một số giải pháp cho vấn đề môi trường trong AI tạo sinh\nĐể giảm thiểu tác động tiêu cực đến môi trường, cần có các giải pháp đồng bộ từ nhiều phía:\n- -tối ưu hoá thuật toán: Phát triển các thuật toán hiệu quả hơn để giảm năng lượng tính toán cần thiết.\n- -sử dụng năng lượng tái tạo: Chuyển đổi các trung tâm dữ liệu sang sử dụng năng lượng mặt trời, gió, thuỷ điện.\n- -thiết kế phần cứng hiệu quả: Phát triển chip AI và hệ thống làm mát tiêu thụ ít năng lượng hơn.\n- -giảm thiểu lãng phí: Tái sử dụng và tái chế thiết bị điện tử.\n- -nghiên cứu AI xanh: Đầu tư vào các dự án nghiên cứu AI thân thiện với môi trường."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "4af3905d1f8d9fb171ae3de885642cf08640a51e",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 540,
+      "length_token": 271,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Vấn đề đạo đức nào trong AI tạo sinh liên quan trực tiếp đến việc AI tạo ra video giả mạo người nổi tiếng?\n- A. Quyền riêng tư.\n- C. Trách nhiệm giải trình.\n- B. Giả mạo.\n- D. Thay thế việc làm.\n2. Việc AI tái tạo thiên vị từ dữ liệu huấn luyện thuộc vấn đề đạo đức nào?\n- A. Bảo mật.\n- C. Thiên vị và công bằng.\n- B. Bản quyền.\n- D. Tính minh bạch.\n3. Nêu một trong những tác động môi trường chính của việc huấn luyện các mô hình AI tạo sinh lớn."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "595890c1d4270c0f4d69d32f24045096f327d08f",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 575,
+      "length_token": 278,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Ghi nhớ:\nViệc huấn luyện và vận hành các mô hình AI tạo sinh lớn tiêu thụ một lượng điện năng khổng lồ, đòi hỏi nhiều nước để làm mát hệ thống và tạo ra lượng lớn rác thải điện tử. Tuy nhiên, để giảm thiểu những tác động này, các giải pháp đang được nghiên cứu và triển khai bao gồm: tối ưu hoá thuật toán để AI hoạt động hiệu quả hơn, sử dụng năng lượng tái tạo cho các trung tâm dữ liệu, thiết kế phần cứng tiết kiệm năng lượng, giảm thiểu lãng phí tài nguyên và đẩy mạnh nghiên cứu về 'AI xanh' (green AI)."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "2748b4d26b7096aba546f4d467c3a6bca6242fbb",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 314,
+      "length_token": 152,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop12/LT/lesson6/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 6\"]\n### Vận dụng:\nEm hãy tưởng tượng mình là một nhà phát triển AI. Khi tạo ra một công cụ AI tạo sinh mới (ví dụ: công cụ tạo truyện ngắn tự động), em sẽ làm gì để đảm bảo các vấn đề đạo đức về thiên vị và công bằng, về thông tin sai lệch được giảm thiểu?"
+  }
+]

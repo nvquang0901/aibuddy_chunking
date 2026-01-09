@@ -1,0 +1,62 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "fa351d77a1caf251c7500fb76a606956525e574f",
+      "heading": "Mục tiêu",
+      "length": 182,
+      "length_token": 84
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được một số thiết bị có AI.\n- Mô tả được một số ví dụ về sự trợ giúp của AI trong cuộc sống hằng ngày.\ntóm Tắt Kiến Thức"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ab4bfb6aefe9ec5f4fb22b08ced2483e6791a197",
+      "heading": "Tóm tắt kiến thức",
+      "length": 445,
+      "length_token": 217
+    },
+    "page_content": "- Thiết bị có AI có thể nhìn, nghe, hiểu và tự động thực hiện công việc theo yêu cầu của con người.\n- Các thiết bị có AI hỗ trợ con người trong công việc, học tập và giải trí hằng ngày.\n1. Thiết bị nào sau đây có sử dụng AI?\n- A. Một chiếc quạt máy chỉ có nút bật - tắt.\n- B. Một chiếc bút chì gỗ để viết và vẽ.\n- C. Một chiếc điện thoại thông minh có chức năng mở khoá bằng khuôn mặt.\n- D. Một chiếc máy tính chỉ có chức năng soạn thảo văn bản."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2ea4f2bf2acf6a4b7360f749023504f2806858ea",
+      "heading": "Câu hỏi và bài tập",
+      "length": 1661,
+      "length_token": 816
+    },
+    "page_content": "2. Bạn An ra lệnh bằng giọng nói: 'hãy bật đèn bàn học!', chiếc đèn bàn ngay lập tức phát sáng. Khả năng nào của AI đã được thể hiện trong tình huống này?\n- A. Nhận dạng hình ảnh.\n- B. Nhận dạng giọng nói.\n- C. Tạo ra hình ảnh mới.\n- D. Dịch thuật ngôn ngữ.\n3. Sự khác biệt cơ bản nhất giữa một chiếc ti vi thường và một chiếc ti vi thông minh (smart TV) có AI là gì?\n- A. Kích thước màn hình.\n- B. Khả năng xử lí thông minh và khả năng tương tác linh hoạt với người dùng.\n- C. Âm thanh của ti vi to hay nhỏ.\n- D. Số lượng kênh truyền hình có thể xem.\n4. Ứng dụng bản đồ trên điện thoại gợi ý cho người dùng một lộ trình khác để tránh tắc đường. đây là ví dụ về việc AI hỗ trợ con người trong lĩnh vực nào?\n- A. Nông nghiệp.\n- B. Y tế.\n- C. Giáo dục.\n- D. Giao thông.\n5. Một rô-bốt hút bụi đồ chơi chỉ biết di chuyển theo một đường thẳng cho đến khi đụng vào tường thì dừng lại. để trở thành một rô-bốt hút bụi thông minh, thiết bị cần có thêm đặc điểm quan trọng nhất nào?\n- A. Khả năng phát hiện vật cản và tự động tìm một lối đi khác.\n- B. Có vỏ ngoài được làm bằng kim loại cho bền hơn.\n- C. Có đèn báo sáng khi đang hoạt động.\n- D. Có động cơ mạnh hơn để hút bụi sạch hơn.\n6. Chọn từ thích hợp (hiểu, thực hiện, trợ giúp) thay cho chỗ trống trong đoạn thông tin sau:\nThiết bị AI được tạo ra để \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ con người. Nó có thể \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ được lời nói hoặc hình ảnh để \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ các công việc một cách tự động.\n7. Ghép mỗi tên thiết bị AI với một công việc AI thực hiện tương ứng.\nTên thiết bị AI\n1. Trợ lí ảo học tập\n2. Bàn chải đánh răng thông minh\n3. Ứng dụng mua sắm thông minh\n4. Máy bay giao hàng không người lái"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "1c095bcac58ab8550889c1d9e5835cb04dbf4c9c",
+      "heading": "Thực hành",
+      "length": 3430,
+      "length_token": 1700
+    },
+    "page_content": "Nhiệm vụ 1: Phân biệt thiết bị có AI và thiết bị không có AI\nDưới đây là danh sách một số đồ vật quen thuộc. Em hãy phân loại chúng vào hai nhóm: 'có sử dụng AI' và 'không sử dụng AI', đồng thời giải thích ngắn gọn lí do em lựa chọn như vậy.\nDanh sách đồ vật:\n- 1) Loa thông minh có thể trả lời câu hỏi.\n- 2) Máy ảnh thông minh tự động chụp khi nhận diện được gương mặt.\n- 3) Ứng dụng nghe nhạc gợi ý bài hát mới dựa trên lịch sử nghe.\n- 4) Chiếc đèn bàn học bật -tắt bằng công tắc.\nCông việc AI thực hiện\n- a) Tự động gợi ý những món đồ mà em có thể sẽ thích, dựa vào những gì em đã xem\n- b) Tự tìm đường bay ngắn nhất và an toàn nhất để giao một gói hàng đến đúng địa chỉ\n- c) Trả lời các câu hỏi về bài học, kiểm tra lỗi chính tả và giải thích các từ khó\n- d) Nhắc nhở khi em bỏ sót một số vùng răng chưa được làm sạch\nHướng dẫn:\nBước 1: đọc và hiểu yêu cầu.\n- Xác định nhiệm vụ: Phân loại các thiết bị và giải thích.\n- Xác định tiêu chí phân loại: Dựa vào sự \"thông minh\" (tự nhận biết, học hỏi, ra quyết định) của thiết bị.\nBước 2: Phân tích từng thiết bị.\nTự đặt câu hỏi về mỗi thiết bị:\n- Thiết bị có thể \"nghe\" hoặc \"nhìn\" không?\n- Thiết bị có tự đưa ra quyết định dựa trên thông tin nhận được không hay chỉ thực hiện một hành động đơn giản đã được lập trình sẵn?\nBước 3: hoàn thành bảng phân loại.\nLập bảng phân loại và hoàn thành các nội dung trong bảng theo mẫu:\nBước 4: Chia sẻ và thảo luận.\n| Tên thiết bị | Phân loại (có AI/ Không có AI) | Giải thích ngắn gọn lí do |\n|-----------------------|----------------------------------|------------------------------------------------------------------|\n| 1. Loa thông minh | Có AI | Vì nó có thể hiểu giọng nói và tự tìm kiếm thông tin để trả lời. |\n| 2. Máy ảnh thông minh | ? | ? |\n| 3. Ứng dụng nghe nhạc | ? | ? |\n| 4. Chiếc đèn bàn học | ? | ? |\n- Trình bày kết quả phân loại của em.\n- Thảo luận cùng các bạn: Theo em, điểm khác biệt lớn nhất giữa thiết bị có AI và thiết bị không có AI là gì?\nNhiệm vụ 2: Vẽ lại khoảnh khắc \"AI ra tay!\"\nEm hãy thử tài làm hoạ sĩ truyện tranh, vẽ tranh minh hoạ một câu chuyện ngắn về một lần thiết bị AI đã giúp đỡ em hoặc gia đình.\nHướng dẫn:\nBước 1: Lựa chọn bối cảnh và ý tưởng.\n- Chọn thiết bị AI: Em muốn kể câu chuyện về thiết bị nào? (loa thông minh, ti vi thông minh, điện thoại thông minh, rô-bốt hút bụi,...)\n- Nhớ lại một trải nghiệm hoặc tưởng tượng về một lần thiết bị đó đã giúp đỡ em hoặc gia đình:\n- Tình huống lúc đó là gì? (em đang buồn Chán./em không hiểu một từ tiếng Anh./ Nhà có nhiều bụi./...)\n- AI đã làm gì?\n- Kết quả ra sao?\nBước 2: Phác thảo câu chuyện thành 3 cảnh.\nhãy chia tờ giấy của em thành 3 ô truyện tranh liền nhau và vẽ câu chuyện theo 3 bước:\n- Khung 1: Tình huống.\nVẽ lại cảnh em (hoặc người thân) đang gặp một vấn đề trong cuộc sống.\nVí dụ: Vẽ một căn phòng bừa bộn với nhiều bụi trên sàn.\n- Khung 2: AI hành động.\nVẽ thiết bị AI đang thực hiện công việc để giải quyết vấn đề đó.\nVí dụ: Vẽ một rô-bốt hút bụi đang tự động di chuyển và làm sạch sàn nhà.\n- Khung 3: Kết quả.\nVẽ lại kết quả tốt đẹp sau khi có sự giúp đỡ của AI.\nVí dụ: Vẽ căn phòng trở nên sạch sẽ, sáng bóng.\na) Tình huống\nb) AI hành động\nHình 1. Minh hoạ câu chuyện 'rô-bốt siêu dọn dẹp'\nBước 3: hoàn thiện và viết mô tả.\n- Tô màu cho bức tranh của em thêm sinh động.\n- Bên dưới tác phẩm, viết một câu mô tả ngắn gọn cho câu chuyện của em.\nVí dụ: Nhờ có rô-bốt hút bụi, căn phòng của em trở nên sạch sẽ và sáng bóng.\nc) Kết quả"
+  }
+]

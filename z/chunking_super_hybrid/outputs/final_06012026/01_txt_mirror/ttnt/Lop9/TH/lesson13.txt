@@ -1,0 +1,157 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Trình bày được toàn bộ quá trình và kết quả của dự án.
+- Giải thích được ý nghĩa và tác động của sản phẩm đến cộng đồng.
+- 13.1. Nhóm của An sử dụng Teachable Machine để huấn luyện AI nhận dạng 5 loại đồ vật và muốn biết hiệu quả của mô hình. Dữ liệu nào sau đây không nên dùng để kiểm thử sản phẩm?
+- A. Hình ảnh mới, chưa từng huấn luyện.
+- B. Ảnh giống hoàn toàn với ảnh đã dùng để huấn luyện.
+- C. Ảnh đồ vật trong điều kiện ánh sáng khác.
+- D. Ảnh được chụp từ các góc độ khác.
+- 13.2. An đang kiểm thử mô hình AI nhận dạng sách, bút, cốc, điều khiển ti vi. Để ghi lại kết quả kiểm thử, An nên
+- A. ghi số lần AI đoán sai để bỏ qua.
+- B. ghi lại mô tả sản phẩm thay vì tên đối tượng.
+- C. ghi lại tên đồ vật thử nghiệm, kết quả nhận dạng và độ chính xác.
+- D. ghi lại cảm xúc khi AI nhận sai.
+
+## Heading: Câu hỏi và bài tập
+
+- 13.3. Sau khi kiểm thử, nhóm bạn thấy AI nhận sai nhiều hình ảnh. Việc nào sau đây không phải là bước hoàn thiện và cải tiến sản phẩm?
+- A. Phân tích lỗi và nguyên nhân.
+- B. Huấn luyện lại mô hình.
+- C. Thiết kế poster quảng bá sản phẩm.
+- D. Bổ sung dữ liệu mới.
+- 13.4. Sau khi hoàn thành sản phẩm AI nhận dạng đồ vật, nhóm của An chuẩn bị báo cáo kết quả dự án. Mục tiêu chính của việc viết báo cáo dự án là gì?
+- A. Tạo ấn tượng với giáo viên.
+- B. Trình bày quá trình, kết quả và ý nghĩa của sản phẩm.
+- C. Ghi điểm cao hơn trong bài kiểm tra.
+- D. Trang trí cho bài thuyết trình.
+- 13.5. Trong phần báo cáo dự án, nhóm học sinh cần trình bày kết quả kiểm thử sản phẩm AI. Nội dung nào sau đây nên có trong phần trình bày kết quả kiểm thử?
+- A. Mô tả sở thích của các thành viên nhóm.
+- B. Số trang của báo cáo viết tay.
+- C. Tỉ lệ nhận dạng đúng và ví dụ minh hoạ cụ thể.
+- D. Hình ảnh minh hoạ sản phẩm dán thủ công.
+- 13.6. Sau khi phát hành dự án, nhóm của An thấy có nhiều phản hồi về giao diện khó sử dụng. Nhóm nên làm gì để cải tiến sản phẩm?
+- A. Không cần thay đổi vì sản phẩm đã hoàn tất.
+- B. Bỏ qua phản hồi vì không quan trọng.
+- C. Thu thập phản hồi, điều chỉnh giao diện và thử nghiệm lại.
+- D. Chuyển sang làm sản phẩm mới.
+- 13.7. Trong một dự án AI hỗ trợ người khiếm thị, hệ thống đôi khi không đọc được tên đồ vật. Lỗi này có thể do nguyên nhân nào?
+- A. Giao diện đẹp nhưng thiếu chức năng.
+- B. Không có dữ liệu huấn luyện cho đồ vật đó.
+- C. Hình ảnh chụp đồ vật rõ nét.
+- D. Dữ liệu kiểm thử được chọn kĩ.
+- 13.8. Khi trình bày sản phẩm, nhóm của An nêu rõ số lượng ảnh đã thu thập, công cụ đã dùng và kết quả kiểm thử. Năng lực trình bày dự án tốt được thể hiện ở điểm nào?
+- A. Trả lời ngắn gọn 'tôi không nhớ' khi được hỏi.
+- B. Tự tin, nêu rõ quá trình, sẵn sàng trả lời câu hỏi.
+- C. Dựng clip hoạt hình thay vì thuyết trình.
+- D. Đọc lại toàn bộ nội dung trong sách.
+- 13.9. Hãy ghép một giai đoạn thực hiện dự án ở cột A với mỗi hoạt động tương ứng ở cột B.
+- 13.10. Em hãy nêu một lí do vì sao nên ghi lại kết quả kiểm thử trong bảng thống kê khi đánh giá sản phẩm AI.
+| Cột A                 | Cột B                                                |
+|-----------------------|------------------------------------------------------|
+| a) Huấn luyện mô hình | 1. Tải ảnh vào từng lớp trong Teachable Machine.     |
+| b) Tích hợp mô hình   | 2. So sánh kết quả dự đoán với kết quả đúng.         |
+| c) Kiểm thử sản phẩm  | 3. Kết nối mô hình AI vào ứng dụng RAISE Playground. |
+| d) Cải tiến mô hình   | 4. Bổ sung dữ liệu huấn luyện, huấn luyện lại.       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 13.1. Trình bày toàn bộ quá trình và kết quả dự án bằng sơ đồ tư duy
+Sau khi hoàn thành sản phẩm AI, em cần biết cách trình bày rõ ràng quá trình và kết quả dự án mà nhóm đã thực hiện. Em hãy sử dụng sơ đồ tư duy để thể hiện toàn bộ các bước từ lập kế hoạch, huấn luyện mô hình, kiểm thử đến cải tiến sản phẩm.
+Hướng dẫn:
+Bước 1. Xác định chủ đề chính của sản phẩm
+Trả lời các câu hỏi sau:
+- -tên sản phẩm AI mà nhóm em thực hiện là gì?
+- -sản phẩm này giúp ích cho đối tượng nào trong cộng đồng?
+Gợi ý trả lời câu hỏi:
+- -tên sản phẩm: AI học đếm bằng nhận dạng ngón tay.
+- -mục tiêu: Giúp trẻ mầm non học đếm dễ hơn bằng cách sử dụng AI nhận dạng số ngón tay và phát âm số tương ứng.
+Bước 2. Vẽ các nhánh lớn, mỗi nhánh là một bước chính trong dự án
+Trả lời các câu hỏi sau:
+- -nhóm em đã thực hiện dự án qua những giai đoạn nào?
+- -mỗi giai đoạn gồm những công việc chính nào?
+Gợi ý trả lời câu hỏi:
+Các nhánh chính gồm:
+1. Lập kế hoạch.
+2. Thu thập dữ liệu.
+3. Huấn luyện mô hình AI.
+4. Tích hợp mô hình vào ứng dụng.
+5. Kiểm thử sản phẩm.
+6. Cải tiến và hoàn thiện sản phẩm.
+Bước 3. Thêm ý nhỏ mô tả công việc ở từng nhánh
+Trả lời các câu hỏi sau:
+- -Ở mỗi bước, nhóm em đã thực hiện những công việc gì?
+- -nhóm đã sử dụng công cụ, phần mềm nào?
+Gợi ý trả lời câu hỏi:
+- -thu thập dữ liệu: Chụp 30 ảnh bàn tay với các số ngón tay từ 1 đến 5, ở nhiều góc độ, ánh sáng khác nhau.
+- -huấn luyện mô hình: Dùng Teachable Machine để phân loại ảnh theo từng số lượng ngón tay.
+- -lập trình: Dùng RAISE Playground kết nối mô hình, viết chương trình để nhận dạng và phát âm số.
+Bước 4. Thể hiện kết quả kiểm thử mô hình AI
+Trả lời các câu hỏi sau:
+- -sản phẩm của em nhận dạng đúng bao nhiêu trường hợp khi kiểm thử?
+- -kết quả mô hình có ổn định không?
+Gợi ý trả lời câu hỏi:
+- -ví dụ kiểm thử với 10 ảnh mới thì nhận dạng đúng 9 ảnh, tỉ lệ chính xác là 90%.
+- -khi camera thấy bàn tay giơ 3 ngón, mô hình AI phát âm rõ ràng 'three'.
+Bước 5. Chia sẻ sơ đồ tư duy và thảo luận
+- -trình bày ý kiến trước tập thể.
+- -trả lời các câu hỏi thảo luận:
++ Trong các nhiệm vụ thực hiện dự án, nhiệm vụ nào em thấy khó khăn nhất? Vì sao?
++ Sản phẩm AI của nhóm em đã đạt được mục tiêu ban đầu chưa? Có gì vượt mong đợi hoặc chưa đạt?
+Nhiệm vụ 13.2. Ý nghĩa của dự án
+Sau khi hoàn thành sản phẩm AI, bên cạnh việc kiểm tra xem sản phẩm hoạt động thế nào, em còn phải hiểu rõ ý nghĩa và giá trị mà sản phẩm mang lại cho cộng đồng.
+Em hãy làm rõ với sản phẩm AI học đếm bằng nhận dạng ngón tay, chỉ ra ý nghĩa của sản phẩm.
+Hướng dẫn:
+Bước 1. Xác định đối tượng được hưởng lợi từ sản phẩm
+Trả lời các câu hỏi sau:
+- -sản phẩm của em giúp ai trong cộng đồng?
+- -đối tượng đó gặp khó khăn gì trước khi có sản phẩm?
+Gợi ý trả lời câu hỏi:
+- -trẻ em mầm non không có điều kiện học thêm ở nhà.
+- -không nhớ cách đếm, thiếu sự hỗ trợ từ người lớn; khó luyện tập nhận biết số lượng.
+Bước 2. Mô tả rõ sản phẩm đã giúp gì cho cộng đồng
+Trả lời các câu hỏi sau:
+- -sản phẩm của em hỗ trợ như thế nào?
+- -người dùng sử dụng ra sao? Có thuận tiện không?
+Gợi ý trả lời câu hỏi:
+- -giúp trẻ em học đếm số chủ động hơn mà ít cần sự hỗ trợ của người lớn, có thể luyện tập đếm ở nhà như đang chơi trò chơi.
+- -giảm áp lực,căng thẳng cho phụ huynh, giáo viên khi dạy.
+Bước 3. Phân tích tác động tích cực nếu sản phẩm được áp dụng rộng rãi
+Trả lời các câu hỏi sau:
+- -nếu triển khai rộng rãi thì sản phẩm mang lại lợi ích gì?
+Gợi ý trả lời câu hỏi:
+- -trường mầm non có thể sử dụng như công cụ học thông minh.
+- -người khiếm thị cũng có thể áp dụng nguyên lí tương tự để định vị đồ vật.
+Bước 4. Đề xuất cải tiến để tăng giá trị cộng đồng
+Trả lời các câu hỏi sau:
+- -nếu muốn sản phẩm tốt hơn nữa, em nên làm gì và sẽ bổ sung gì?
+- -làm thế nào để nhiều người có thể tiếp cận và sử dụng sản phẩm?
+Gợi ý trả lời câu hỏi:
+- -để hoàn thiện và mở rộng sản phẩm AI, có thể thu thập phản hồi từ người dùng để cải tiến tính năng và giao diện, đồng thời bổ sung thêm dữ liệu huấn luyện để tăng độ chính xác.
+- -thêm ngôn ngữ tiếng Việt để phát âm số rõ hơn cho trẻ nhỏ. Chia sẻ trên Youtube hoặc website giáo dục miễn phí.
+Bước 5. Chia sẻ sơ đồ tư duy và thảo luận
+- -trình bày ý kiến trước tập thể.
+- -trả lời các câu hỏi thảo luận:
++ Nếu sản phẩm được triển khai rộng rãi thì em nghĩ sẽ có những tác động tích cực nào?
++ Có cách nào để làm cho sản phẩm dễ tiếp cận hơn với nhiều người hơn nữa không?
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: ĐỖ CHÂU GIANG - NGUYỄN VĂN NGUYÊN Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: ĐỖ CHÂU GIANG - NGUYỄN VĂN NGUYÊN
+Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+THỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 9
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...

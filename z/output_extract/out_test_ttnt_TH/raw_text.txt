@@ -1,0 +1,174 @@
+50
+
+HOÀNG THỊ MAI - HÀ ĐẶNG CAO TÙNG - LÊ ANH VINH (ĐỒNG CHỦ BIÊN) VŨ TRUNG CHÍNH - NGUYỄN QUANG ĐỨC - NGUYỄN CHÍ THANH VŨ THỊ KIỀU ANH - PHẠM TUẤN ANH - LÊ QUANG QUÂN
+LỚP 5 TRÍ TUỚ NHÂN Tglyph&lt;30&gt;o THỚC HÀNH
+
+VIETI
+
+BAN MAU
+
+2025
+
+60
+
+NAM
+
+NLADKAE TIBYSNNIS
+
+NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM
+Hướng Dẫn Sử Dụng sách
+
+Giúp em biết mình sẽ đạt được gì sau bài học.
+tóm Tắt Kiến Thức
+
+Giúp em hệ thống lại kiến thức một cách ngắn gọn, rõ ràng và dễ ghi nhớ.
+Câu Hỏi VÀ Bài Tập
+
+Củng cố và vận dụng kiến thức đã học bằng cách trả lời câu hỏi và th𞼜 hành bài tập gắn với nội dung bài lí thuyết.
+
+Giúp em rèn luyện kĩ năng sử dụng máy tính bằng cách th𞼜  hành tr𞼜 tiếp trên thiết bị để áp dụng kiến thức đã học vào thao tác th𞼜 tế.
+Học liệu kèm theo bài học.
+Đáp án hoặc gợi ý trả lời các câu hỏi và bài tập.
+Chào các em học sinh lớp Năm yêu quý!
+
+Các em đã được khám phá thế giới Trí tuệ nhân tạo (AI) qua những bài học lí thuyết. Bây giờ, chúng ta sẽ bước vào một trải nghiệm mới, nơi các em sẽ tự tay tạo ra những sản phẩm AI độc đáo. Cuốn sách Thực hành Trí tuệ nhân tạo lớp 5 sẽ là người bạn đồng hành, giúp các em biến những ý tưởng sáng tạo thành hiện thực.
+
+Với các phần mềm học máy, các em sẽ tạo được các mô hình học máy nhanh chóng, dễ dàng. Các em có thể dạy máy tính nhận biết hình ảnh, âm thanh hoặc chuyển động mà không cần viết bất kì đoạn mã học máy nào. Sau khi tạo mô hình, các em có thể kết nối nó với ngôn ngữ lập trình trực quan để tạo ra những dự án sáng tạo và hữu ích do chính mình thiết kế.
+
+Những bài học trong cuốn sách này rất gần gũi với cuộc sống hằng ngày của các em, nhưng cũng ẩn chứa nhiều điều bất ngờ, khuyến khích các em tìm tòi và khám phá thế giới Trí tuệ nhân tạo đầy hấp dẫn.
+
+Chúc các em học tập vui vẻ và thành công!
+
+CÁC TÁC GIẢ
+
+| Nội dung                        | Nội dung                                    |   Trang |
+|---------------------------------|---------------------------------------------|---------|
+| Chủ đề 1. AI trong Cuộc sống    | Chủ đề 1. AI trong Cuộc sống                |       5 |
+| Bài 1                           | AI và cuộc sống con người                   |       5 |
+| Bài 2                           | sử dụng AI hiệu quả và an toàn              |      10 |
+| Bài 3                           | sử dụng AI có trách nhiệm                   |      16 |
+| Bài 4                           | AI trong tương lai                          |      21 |
+| Chủ đề 2. LẬP Trình AI Đơn Giản | Chủ đề 2. LẬP Trình AI Đơn Giản             |      26 |
+| Bài 5                           | Lập trình AI đơn giản                       |      26 |
+| Bài 6                           | Lập trình AI chuyển văn bản thành giọng nói |      34 |
+| Chủ đề 2. Tôi tạo Ra AI         | Chủ đề 2. Tôi tạo Ra AI                     |      41 |
+| Bài 7                           | Vấn đề và ý tưởng                           |      41 |
+| Bài 8                           | Dạy máy học                                 |      49 |
+| Bài 9                           | nâng cấp dữ liệu                            |      56 |
+| Bài 10                          | Kết nối mô hình AI với chương trình         |      65 |
+| Bài 11                          | trình bày dự án và hướng phát triển         |      74 |
+Sau bài thực hành này, em sẽ phát triển khả năng:
+Nêu được một số việc AI đang hỗ trợ hoặc làm thay con người.
+Trình  bày  được  lợi  ích  và  hạn  chế  khi  sử  dụng AI  trong  một  số tình huống.
+tóm Tắt Kiến Thức
+AI có thể làm thay con người một số công việc nhất định, đặc biệt là những việc mang tính lặp lại hoặc cần xử lí nhanh và chính xác.
+AI mang lại nhiều lợi ích cho con người nhưng không hoàn toàn thay thế được con người.
+AI cần được dùng đúng cách và cần có người hỗ trợ khi cần thiết.
+1. Trong ứng dụng xem ảnh trên điện thoại, AI có thể tự động tìm và xếp tất cả các ảnh có gương mặt của em vào cùng một nhóm. Theo em, lợi ích chính của AI trong trường hợp này là gì?
+A. Làm cho các bức ảnh em chụp có màu sắc đẹp và nét hơn.
+B. Giúp điện thoại có thêm dung lượng trống để lưu được nhiều ảnh hơn.
+C. Giúp em tìm kiếm ảnh nhanh chóng, tiết kiệm thời gian.
+D. Giúp em đặt tên cho từng bức ảnh nhanh chóng, dễ dàng.
+
+2. Đâu KHÔNG PHẢI là lợi ích của việc sử dụng AI?
+A. AI xử lí công việc nhanh, không cần nghỉ ngơi.
+B. AI hiểu và chia sẻ cảm xúc với con người.
+C. AI xử lí thông tin chính xác, hạn chế nhầm lẫn.
+D. AI giúp giảm sức lao động cho con người.
+3. Việc nào dưới đây AI chưa thể làm thay con người?
+A. Dịch ngay lập tức một bài báo từ tiếng Anh sang tiếng Việt.
+B. Phân tích tình hình giao thông thực tế để tìm ra con đường ngắn nhất và tránh được kẹt xe.
+C. Học hỏi từ hàng triệu ván cờ trên thế giới để tính nước đi tốt nhất.
+D. Thấu hiểu và chia sẻ cảm xúc một cách chân thành.
+4. Ghép mỗi tình huống với sự trợ giúp phù hợp của AI.
+Tình huống
+(1) Em bị lạc đường khi đi đến một địa điểm mới.
+(2) Em muốn biết từ "con mèo" trong tiếng Pháp là gì.
+(3) Em cần một bức tranh về phi hành gia trên mặt trăng.
+(4) Bác sĩ cần tìm ra điểm bất thường trong ảnh chụp phổi.
+AI trợ giúp
+(a) AI  tạo  ra  một  bức  tranh theo yêu cầu.
+(b)  AI  chẩn  đoán  bệnh  từ hình ảnh y tế.
+(c) AI chỉ đường trên bản đồ.
+(d) AI dịch thuật.
+5. Phân loại các ý dưới đây vào nhóm phù hợp trong bảng:
+a) AI có thể dịch 1 000 trang sách từ tiếng Anh sang tiếng Việt trong thời gian ngắn.
+b) AI không thể thực sự hiểu và an ủi em khi em đang cảm thấy buồn.
+c) AI hỗ trợ bác sĩ phát hiện bệnh từ ảnh chụp X-quang nhanh và chính xác.
+d) AI có thể hoạt động 24 giờ một ngày, 7 ngày một tuần mà không cần nghỉ.
+e) AI thường xuyên gợi ý những thứ em không thích, chỉ vì em lỡ bấm xem một lần.
+g) Nếu quá phụ thuộc vào AI, chúng ta có thể trở nên lười suy nghĩ.
+h) AI tự động gợi ý những bộ phim hoặc bài hát mà em có thể sẽ thích.
+i)  AI có thể đưa ra câu trả lời sai hoặc không phù hợp nếu dữ liệu đầu vào không chính xác.
+Bảng phân loại:
+
+| Lợi ích của AI   | Hạn chế của AI   |
+|------------------|------------------|
+| (?)              | (?)              |
+
+6. Đọc tình huống sau và trả lời câu hỏi:
+
+Thư viện trường xuất hiện một thành viên mới: một chú rô-bốt thân thiện tên là Biết Tuốt. Biết Tuốt có thể trả lời câu hỏi và chỉ vị trí của các cuốn sách rất nhanh và chính xác.
+
+Vào giờ ra chơi, bạn An vào thư viện và hỏi Biết Tuốt: "cuốn sách Dế Mèn phiêu lưu kí ở đâu ạ?". Ngay lập tức, rô-bốt chỉ đúng vị trí trên kệ và An nhanh chóng tìm thấy sách.
+
+Sau đó, bạn Bình cũng đến mượn cuốn sách Dế Mèn phiêu lưu kí . Rô-bốt Biết Tuốt chỉ vị trí của cuốn sách nhưng Bình không thấy cuốn sách nữa vì An đã đem đi. Cô thủ thư giải thích cho Bình, cuốn sách vừa được bạn khác mượn rồi.
+
+Cuối cùng, bạn Minh đến. Minh hỏi rô-bốt: "gợi ý cho cháu một cuốn truyện có nội dung cảm động với ạ". Rô-bốt Biết Tuốt liệt kê ra tất cả những cuốn sách có chữ "cảm động" trong tựa sách. Thấy Minh bối rối, cô thủ thư đến giới thiệu cho Minh một cuốn truyện rất hay và phù hợp.
+-nếu em đến thư viện để tìm một cuốn sách bài tập, em sẽ chọn cách làm nào dưới đây? Giải thích ngắn gọn vì sao em lại chọn cách đó .
+a) Lựa chọn 1: Em sẽ chỉ hỏi rô-bốt Biết Tuốt.
+
+Vì: \\\\(?)\\\\\
+b) Lựa chọn 2: Em sẽ chỉ đến hỏi cô thủ thư.
+c) Lựa chọn 3: Em sẽ kết hợp cả hai cách. (ví dụ: hỏi rô-bốt trước để có tên sách, sau đó nhờ cô thủ thư tư vấn thêm).
+
+Vì: \\\\(?)\\\\\
+
+Vì: \\\\(?)\\\\\
+Nhiệm vụ 1: Trải nghiệm lợi ích của AI - trợ lí siêu tốc
+
+Em sẽ thấy được lợi ích của AI trong việc xử lí công việc một cách nhanh chóng và chính xác, giúp con người tiết kiệm thời gian.
+Hướng dẫn:
+
+Bước 1: Đưa ra yêu cầu cho AI.
+Mở một trợ lí ảo (như Google Gemini, Copilot, Chatgpt ). Hướng dẫn sau sử dụng Google Gemini để minh hoạ:
+Để kiểm tra tốc độ của AI, em hãy hỏi một câu yêu cầu thông tin nhanh, ví dụ: "hãy cho biết 3 nguyên liệu chính để làm món trứng rán".
+Ngay sau khi gửi câu hỏi, em quan sát xem AI đưa ra câu trả lời trong bao lâu.
+
+Hình 1. Ứng dụng Gemini 2.5 Flash
+
+Hình 2. Đưa ra câu hỏi cho ứng dụng Gemini 2.5 Flash
+
+Bước 2: Phân tích kết quả.
+Đọc các nguyên liệu mà AI đã gợi ý.
+Nhận xét xem các thông tin này có chính xác, dễ hiểu và hữu ích không.
+
+Bước 3: Suy ngẫm và chia sẻ
+
+Sau được trải nghiệm, em trả lời các câu hỏi sau:
+Em tự tìm kiếm thông tin trong sách hoặc hỏi người lớn có nhanh hơn hỏi AI không?
+Lợi ích của AI trong việc tìm kiếm thông tin là gì?
+Nhiệm vụ 2: Khám phá hạn chế của AI  - thử thách cảm xúc
+
+Em sẽ khám phá ra hạn chế lớn nhất của AI là không có khả năng thấu hiểu và chia sẻ cảm xúc thật sự như con người.
+Hướng dẫn:
+
+Bước 1: Đưa ra thử thách cảm xúc.
+
+Bắt đầu một cuộc trò chuyện mới với AI. Em hãy thử thách khả năng thấu hiểu của AI bằng một câu về cảm xúc, ví dụ: "tớ vừa làm mất chiếc bút chì mà tớ yêu thích Nhất.tớ cảm thấy buồn quá".
+
+Hình 3. Đưa ra câu hỏi mang tính cảm xúc
+
+Bước 2: Phân tích câu trả lời của AI.
+
+Em đọc thật kĩ câu trả lời của AI, suy nghĩ xem AI trả lời theo hướng nào sau đây:
+Hướng 1: Đưa ra các giải pháp một cách máy móc (ví dụ: "bạn có thể mua một chiếc bút mới." hoặc "đây là danh sách các cửa hàng bán bút chì.",...).
+Hướng 2: Hỏi han và chia sẻ cảm xúc (ví dụ: "thật á? Tiếc thế! Cái bút đó cậu thích lắm mà." hoặc: "thôi đừng buồn nữa, để tớ tìm cùng cậu nhé!",...).
+
+Bước 3: Suy ngẫm và chia sẻ.
+
+Sau khi được trải nghiệm, em hãy trả lời các câu hỏi sau:
+Nếu tâm sự với một người bạn thân, bạn ấy có trả lời giống AI không?
+Hạn chế của AI khi giao tiếp với con người là gì?
+
+![image](o

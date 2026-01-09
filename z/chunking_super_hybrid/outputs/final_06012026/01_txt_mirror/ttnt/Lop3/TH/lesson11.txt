@@ -1,0 +1,94 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Làm được mô hình máy suy luận đơn giản bằng hộp giấy.
+- Tạo được dữ liệu giúp mô hình máy đưa ra quyết định.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến THỨC
+Trước khi làm mô hình máy suy luận, em cần trình bày được ý tưởng bằng lời nói, chữ viết hoặc bằng cách vẽ đơn giản.
+
+## Heading: Câu hỏi và bài tập
+
+1. Khi muốn làm máy suy luận, em cần chọn điều gì đầu tiên?
+- A. Chọn hộp đẹp nhất.
+- B. Chọn chủ đề để máy suy luận.
+- C. Chọn bút màu.
+2. Khi có điều kiện, thì máy ra quyết định bằng cách nào?
+- A. Đoán theo màu sắc.
+- B. Đoán ngẫu nhiên.
+- C. Suy luận theo quy tắc 'nếu… thì…'.
+3. Bộ phận nào dùng để viết điều kiện suy luận trong mô hình?
+- A. Thân hộp.
+- B. Thẻ Thì…
+- C. Thẻ Nếu…
+4. Hai bạn An và Bình chơi đố vui nhận dạng con vật dựa trên đặc điểm. Em ghép đặc điểm trong thẻ Nếu... với các con vật ở thẻ Thì... để đoán xem máy sẽ suy luận ra con vật nào.
+5. Em hãy chọn một chủ đề em thích (ví dụ: nghề nghiệp, con vật, môn học) và thực hiện các yêu cầu:
+-  Viết ra ít nhất 3 thẻ Nếu... và 3 thẻ Thì... phù hợp.
+-  Vẽ và tô màu mô hình máy suy luận của em.
+-  Viết 1 - 2 câu giới thiệu về chiếc máy suy luận em sẽ làm.
+Hình 1. Mô hình máy suy luận
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Chọn chủ đề cho mô hình máy suy luận
+Trong giờ Công nghệ, cô giáo lớp 3A tổ chức một cuộc thi rất thú vị: Làm mô hình máy suy luận mini bằng hộp giấy. Mỗi bạn sẽ chọn một chủ đề và tạo ra các thẻ Nếu..., Thì... để máy suy luận.
+Em hãy chọn một chủ đề em thích và viết ít nhất 3 thẻ Nếu... và 3 thẻ Thì... phù hợp với chủ đề.
+Hướng dẫn:
+Bước 1: Chọn chủ đề em muốn suy luận.
+Em có thể chọn chủ đề theo gợi ý:
+-  Em muốn máy của mình suy luận về điều gì?
+-  Em thích nhất chủ đề nào?
++  Nghề nghiệp: bác sĩ, giáo viên, công an,…
++  Đồ vật trong lớp học: bút, thước, bảng,…
++  Con vật: chó, mèo, thỏ, cá,…
+-  Viết chủ đề em đã chọn vở.
+Bước 2: Tạo thẻ dấu hiệu đặc trưng (điều kiện - Nếu…).
+Em tìm các dấu hiệu đặc trưng theo gợi ý:
+-  Đặc điểm gì giúp em nhận ra đúng con vật, đồ vật hoặc nghề đó...?
+-  Đặc điểm đó có dễ dàng nhìn thấy không?
+Ví dụ: Em chọn chủ đề nghề nghiệp:
++  Nếu mặc áo trắng, dùng ống nghe
++  Nếu dùng phấn và viết bảng
++  Nếu cầm mic-rô, hát trên sân khấu
+Bước 3: Tạo thẻ kết quả suy luận (quyết định - Thì...)
+-  Với mỗi câu Nếu…, em hãy viết phần suy luận Thì… phù hợp.
+-  Em viết ít nhất 3 cặp thẻ Nếu - Thì
++  Thì là bác sĩ
++  Thì là giáo viên
++  Thì là ca sĩ
+Bước 4: Kiểm tra lại chủ đề
+Hãy kiểm tra lại các suy luận theo gợi ý:
+-  Các thẻ của em có cùng chủ đề không?
+-  Các dấu hiệu có dễ nhận ra không?
+-  Người khác có đoán được không?
+-  Nếu cần, hãy sửa lại hoặc thêm thẻ cho rõ ràng hơn.
+Mở rộng:
+Em hãy sáng tạo thêm một chiếc máy suy luận khác cho chủ đề mà em yêu thích.
+Nhiệm vụ 2: Làm mô hình máy suy luận bằng hộp giấy
+Em làm một chiếc máy suy luận bằng hộp giấy cho chủ đề và các thẻ Nếu…, Thì… mà em đã chuẩn bị ở Nhiệm vụ 1.
+Hướng dẫn:
+Bước 1: Chuẩn bị vật liệu:
+-  Một hộp giấy nhỏ (hộp đựng bánh, hộp đựng giày,...);
+-  Giấy trắng hoặc giấy màu;
+-  Bút màu, bút chì, kéo, hồ dán (hoặc băng dính);
+-  Giấy bìa cứng (để làm thẻ Nếu... và Thì... );
+-  Thước kẻ
+-  Sử dụng hộp giấy và chia làm hai ngăn, một ngăn bỏ thẻ Nếu… , một ngăn bỏ thẻ Thì…
+-  Trang trí thân máy theo ý thích của em.
+Bước 2: Tạo thân máy.
+Hình 2. Hộp suy luận 2 ngăn
+Bước 3: Làm các thẻ Điều kiện ( Nếu… )
+-  Sử dụng các thẻ hình chữ nhật hoặc hình vuông.
+-  Viết điều kiện Nếu và vẽ trang trí lên thẻ.
+Hình 3. Các thẻ điều kiện Nếu…
+Bước 4: Làm thẻ Quyết định ( Thì... ).
+-  Sử dụng các thẻ hình chữ nhật hoặc hình vuông.
+-  Viết quyết định và vẽ trang trí lên thẻ.
+Hình 4. Các thẻ Quyết định Thì…
+Bước 5: Thử nghiệm máy suy luận.
+Em sử dụng các thẻ để đưa vào máy suy luận và đọc to câu phát biểu ghép từ hai thẻ Điều kiện và Quyết định.
+Ví dụ: Nếu mặc áo bờ-lu trắng, dùng ống nghe thì là bác sĩ.
+Mở rộng:
+Thử nghiệm thêm với các thẻ Nếu… và Thì… khác cho chủ đề em yêu thích.

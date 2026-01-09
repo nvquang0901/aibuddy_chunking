@@ -1,0 +1,66 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a379a6052c392c8aa35d0f1dbaf4c381d7df2c70",
+      "heading": "Mục tiêu",
+      "length": 280,
+      "length_token": 120,
+      "source_file": "ttnt\\Lop2\\TH\\lesson10.txt"
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- So sánh được kết quả phân loại hình ảnh của máy và của con người.\n- Nhận biết được kết quả phân loại của máy khi đưa thêm hình ảnh mới.\n- Vẽ được hình bằng công cụ Autodraw và so sánh khả năng đoán hình của con người và của máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d1b933dca925dac4ae6b716f6fa2d343299fbf31",
+      "heading": "Tóm tắt kiến thức",
+      "length": 377,
+      "length_token": 207,
+      "source_file": "ttnt\\Lop2\\TH\\lesson10.txt"
+    },
+    "page_content": "tóm Tắt Kiến Thức\n- Khi gặp hình ảnh mới lạ hoặc không rõ ràng, con người vẫn nhận ra được sự vật, nhưng máy thì dễ bị nhầm lẫn.\n- Muốn máy phân loại đúng, cần dạy máy bằng nhiều hình ảnh khác nhau của sự vật.\n1. Hình ảnh như thế nào giúp máy phân loại đúng?\n- A. Hình ảnh rõ nét, đầy đủ đặc điểm của sự vật.\n- B. Hình ảnh bị mờ.\n- C. Hình ảnh không đầy đủ đặc điểm của sự vật."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c49481cef8fada7a8854a60a4803fb4ddfdc6683",
+      "heading": "Câu hỏi và bài tập",
+      "length": 1687,
+      "length_token": 785,
+      "source_file": "ttnt\\Lop2\\TH\\lesson10.txt"
+    },
+    "page_content": "2. Vì sao khi quan sát hình ảnh bị mờ, con người vẫn nhận ra được sự vật trong ảnh, còn máy thì có thể nhầm lẫn?\n- A. Vì con người dựa vào màu sắc trong hình ảnh.\n- B. Vì con người quan sát hình ảnh lâu hơn máy.\n- C. Vì con người dựa vào kinh nghiệm và trí nhớ của mình.\n3. Máy đã được học 1 hình ảnh của con chó và 1 hình ảnh của con mèo. Nhưng khi phân loại, máy bị nhầm lẫn hai con vật này với nhau. Nếu cho máy học thêm nhiều hình ảnh của con mèo ở các tư thế khác nhau thì kết quả phân loại của máy như thế nào?\n- A. Không nhận ra con mèo.\n- B. Nhầm lẫn giữa con mèo và con chó.\n- C. Nhận ra con mèo dễ dàng và nhanh chóng.\n4. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Chọn từ thích hợp ( che khuất, sai, kinh nghiệm ) thay cho chỗ trống trong mỗi câu sau:\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------------|--------|-------|\n| a) Máy có thể phân loại hình ảnh đúng khi chưa được học hình ảnh đó. | | |\n| b) Con người và máy có thể phân loại khác nhau khi gặp hình ảnh mới lạ. | | |\n| c) Con người có thể nhận dạng đúng dù sự vật bị che khuất một phần hoặc hình ảnh mờ. | | |\n- Máy có thể phân loại \\_\\_(1)\\_\\_\\_ nếu chưa học đủ hình ảnh.\n- Con người có thể nhận ra đúng sự vật nhờ vào \\_\\_\\_(2)\\_\\_\\_ và trí nhớ.\n- Máy có thể phân loại hình ảnh sai khi sự vật trong ảnh bị mờ hoặc bị \\_\\_\\_(3)\\_\\_\\_ một phần.\n6. Minh thấy máy phân loại nhầm con gà thành con vịt vì ảnh con gà bị nghiêng và bị mờ. Minh nên làm gì để giúp máy học tốt hơn?\n7. Cho các đồ vật sau: quả bóng màu đỏ, quyển vở màu đỏ, viên bi màu xanh, quyển sách màu xanh.\nMáy có thể phân loại các đồ vật trên thành các nhóm nào? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "701cdb46493070749d66e87d817c6a760b64e82d",
+      "heading": "Thực hành",
+      "length": 2611,
+      "length_token": 1315,
+      "source_file": "ttnt\\Lop2\\TH\\lesson10.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Vẽ người máy trên công cụ Autodraw\nVẽ hình một người máy bằng những nét vẽ đơn giản trên công cụ Autodraw của Google .\nHướng dẫn:\nBước 1: Truy cập trang web Autodraw.com để bắt đầu thao tác vẽ.\nBước 2: Vẽ người máy\n- Chọn Bút vẽ thông minh trên Autodraw .\n- Vẽ người máy bằng các nét đơn giản:\n+ Thân: hình chữ nhật (hình 1).\n+ Đầu: hình vuông hoặc tròn (hình 2).\nHình 1. Vẽ thân của người máy\nHình 2. Vẽ đầu của người máy\n+ Tay và chân: các đường thẳng hoặc hình chữ nhật nhỏ (hình 3).\n+ Các nút bấm trên người máy (hình 4).\nHình 3. Vẽ tay và chân của người máy\nHình 4. Vẽ thêm các bộ phận cho hình người máy\nBước 3: Để máy đoán.\n- Nhìn lên thanh gợi ý hình xem máy đoán em đang vẽ gì.\n- Nếu thấy hình người máy trên thanh gợi ý đẹp hơn, hãy nháy chuột chọn hình đó.\nHình 5. Máy gợi ý các hình ảnh người máy\nBước 4: Tổng kết.\nSau khi thực hành, em hãy trả lời các câu hỏi sau:\n- Máy nghĩ hình em vẽ có thể là những gì? Máy có đoán đúng ý em không?\n- Vì sao máy có thể đoán được ý định của em?\nNhiệm vụ 2: Người đoán - Máy đoán\nEm vẽ hình đơn giản và cho bạn đoán. Sau đó, em so sánh dự đoán của bạn và của máy. Cuối cùng, em rút ra nhận xét về khả năng đoán hình của máy so với con người.\nHướng dẫn:\nBước 1: Truy cập trang web Autodraw.com để bắt đầu thao tác vẽ.\nBước 2: Vẽ hình gợi ý cho bạn.\n- Chọn Bút vẽ thông minh\n- trên Autodraw .\n- Dùng 3 - 5 nét chính để phác thảo hình của một vật. Chỉ vẽ đặc điểm nổi bật của vật đó, không cần chi tiết. Ví dụ:\n+ Con cá: hình bầu dục + đuôi tam giác.\n+ Ngôi nhà: hình vuông + mái tam giác.\n+ Con mèo: đầu tròn + 2 tai nhọn + 2 mắt chấm tròn.\nLưu ý:\n- Tránh vẽ quá sơ sài, chỉ có 1 nét hoặc 1 hình tròn, vì máy khó nhận ra và bạn khó đoán.\n- Tránh vẽ quá chi tiết hay vẽ đúng và đẹp ngay vì cả người và máy sẽ đoán dễ, không còn thú vị để so sánh.\n- Chưa cần chọn hình gợi ý của máy, giữ nguyên nét vẽ của em.\nBước 3: Người đoán.\n- Đưa hình vẽ cho một bạn khác để đoán và hỏi: 'theo bạn, đây có thể là hình gì?' .\n- Mỗi bạn có thể đoán 1 - 2 khả năng.\nBước 4: Máy đoán.\n- Nhìn lên thanh gợi ý hình của công cụ Autodraw , xem máy đưa ra các hình gì.\n- Ghi lại 1 - 2 hình mà máy đoán giống nhất.\nBước 5: So sánh và nhận xét.\nThực hiện ba lần các thao tác trên và lập bảng ghi lại kết quả theo mẫu dưới đây:\n| Hình em vẽ | Người đoán | Máy đoán | Máy đoán có đúng ý em không? |\n|--------------|--------------|------------|--------------------------------|\n| ? | ? | ? |  Có  Không |\n| ? | ? | ? |  Có  Không |\n| ? | ? | ? |  Có  Không |\n- So sánh dự đoán của người và dự đoán của máy: Người và máy đoán có giống nhau không? Máy đoán có đúng ý em không?"
+  }
+]

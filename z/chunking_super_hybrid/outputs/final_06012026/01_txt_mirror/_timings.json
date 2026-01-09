@@ -1,0 +1,2987 @@
+[
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson8.pdf",
+    "seconds": 51818.405311107635,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson9.pdf",
+    "seconds": 51816.957716703415,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson12.pdf",
+    "seconds": 143.43422985076904,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson13.pdf",
+    "seconds": 128.20651650428772,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson8.pdf",
+    "seconds": 115.37373280525208,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson5.pdf",
+    "seconds": 111.05998682975769,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson8.pdf",
+    "seconds": 108.30627679824829,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson8.pdf",
+    "seconds": 107.57329106330872,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson8.pdf",
+    "seconds": 105.83178210258484,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson2.pdf",
+    "seconds": 102.73232412338257,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson1.pdf",
+    "seconds": 102.45790529251099,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson11.pdf",
+    "seconds": 101.67369389533997,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson8.pdf",
+    "seconds": 100.43452429771423,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson2.pdf",
+    "seconds": 97.74783873558044,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson8.pdf",
+    "seconds": 96.92397594451904,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson3.pdf",
+    "seconds": 95.27432084083557,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson8.pdf",
+    "seconds": 94.90255427360535,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson11.pdf",
+    "seconds": 94.05728673934937,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson3.pdf",
+    "seconds": 91.17134833335876,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson5.pdf",
+    "seconds": 90.45669412612915,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson8.pdf",
+    "seconds": 88.55919790267944,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson11.pdf",
+    "seconds": 87.89223909378052,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson4.pdf",
+    "seconds": 87.45096349716187,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson2.pdf",
+    "seconds": 87.12202167510986,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson5.pdf",
+    "seconds": 87.06264066696167,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson1.pdf",
+    "seconds": 86.57137417793274,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson3.pdf",
+    "seconds": 86.46677923202515,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson4.pdf",
+    "seconds": 86.07442831993103,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson13.pdf",
+    "seconds": 85.75786066055298,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson1.pdf",
+    "seconds": 84.42613053321838,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson9.pdf",
+    "seconds": 84.40810823440552,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson4.pdf",
+    "seconds": 84.31160616874695,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson1.pdf",
+    "seconds": 83.97155666351318,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson2.pdf",
+    "seconds": 83.14248704910278,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson6.pdf",
+    "seconds": 83.03029155731201,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson4.pdf",
+    "seconds": 82.36978912353516,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson4.pdf",
+    "seconds": 82.33377194404602,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson13.pdf",
+    "seconds": 82.00624060630798,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson2.pdf",
+    "seconds": 81.7094898223877,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson4.pdf",
+    "seconds": 81.52280449867249,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson13.pdf",
+    "seconds": 81.42840361595154,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson2.pdf",
+    "seconds": 81.34851241111755,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson7.pdf",
+    "seconds": 81.22055530548096,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson8.pdf",
+    "seconds": 81.21776461601257,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson3.pdf",
+    "seconds": 81.1290831565857,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson12.pdf",
+    "seconds": 80.9054753780365,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson4.pdf",
+    "seconds": 80.81334638595581,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson7.pdf",
+    "seconds": 80.40161728858948,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson7.pdf",
+    "seconds": 80.17480683326721,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson6.pdf",
+    "seconds": 79.7937023639679,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson4.pdf",
+    "seconds": 79.47941017150879,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson5.pdf",
+    "seconds": 79.35358095169067,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson4.pdf",
+    "seconds": 79.32780003547668,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson1.pdf",
+    "seconds": 78.34093570709229,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson3.pdf",
+    "seconds": 78.20570921897888,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson5.pdf",
+    "seconds": 78.1056604385376,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson1.pdf",
+    "seconds": 78.0394196510315,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson8.pdf",
+    "seconds": 77.66247296333313,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson4.pdf",
+    "seconds": 77.48809957504272,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson11.pdf",
+    "seconds": 77.3780746459961,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson8.pdf",
+    "seconds": 77.3558759689331,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson3.pdf",
+    "seconds": 77.26457357406616,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson6.pdf",
+    "seconds": 77.01604461669922,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson1.pdf",
+    "seconds": 76.72008943557739,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson8.pdf",
+    "seconds": 76.60848307609558,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson7.pdf",
+    "seconds": 76.34864068031311,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson8.pdf",
+    "seconds": 76.30620646476746,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson6.pdf",
+    "seconds": 76.29774832725525,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson6.pdf",
+    "seconds": 76.21943926811218,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson2.pdf",
+    "seconds": 75.67678689956665,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson9.pdf",
+    "seconds": 75.60148406028748,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson7.pdf",
+    "seconds": 75.56467652320862,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson3.pdf",
+    "seconds": 75.52573609352112,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson8.pdf",
+    "seconds": 75.47799301147461,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson5.pdf",
+    "seconds": 75.47550225257874,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson10.pdf",
+    "seconds": 75.12460422515869,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson9.pdf",
+    "seconds": 75.1072142124176,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson1.pdf",
+    "seconds": 74.99699568748474,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson7.pdf",
+    "seconds": 74.79922485351562,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson3.pdf",
+    "seconds": 74.68141508102417,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson1.pdf",
+    "seconds": 74.55236577987671,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson2.pdf",
+    "seconds": 74.43611145019531,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson12.pdf",
+    "seconds": 74.2137098312378,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson5.pdf",
+    "seconds": 74.18518567085266,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson6.pdf",
+    "seconds": 74.11242246627808,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson14.pdf",
+    "seconds": 74.0178861618042,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson6.pdf",
+    "seconds": 73.69286584854126,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson2.pdf",
+    "seconds": 73.632009267807,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson4.pdf",
+    "seconds": 73.39982962608337,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson3.pdf",
+    "seconds": 73.39770317077637,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson7.pdf",
+    "seconds": 73.24791073799133,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson1.pdf",
+    "seconds": 73.1906464099884,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson5.pdf",
+    "seconds": 73.18636083602905,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson4.pdf",
+    "seconds": 72.86051988601685,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson8.pdf",
+    "seconds": 72.75288128852844,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson2.pdf",
+    "seconds": 72.74153399467468,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson7.pdf",
+    "seconds": 72.56758260726929,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson7.pdf",
+    "seconds": 72.53990173339844,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson8.pdf",
+    "seconds": 72.27176690101624,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson1.pdf",
+    "seconds": 71.90998816490173,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson6.pdf",
+    "seconds": 71.90260219573975,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson8.pdf",
+    "seconds": 71.80057740211487,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson8.pdf",
+    "seconds": 71.53316521644592,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson8.pdf",
+    "seconds": 71.33002495765686,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson3.pdf",
+    "seconds": 71.2944061756134,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson1.pdf",
+    "seconds": 71.27246069908142,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson2.pdf",
+    "seconds": 71.14900326728821,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson5.pdf",
+    "seconds": 71.12800002098083,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson3.pdf",
+    "seconds": 70.89679670333862,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson10.pdf",
+    "seconds": 70.70532608032227,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson5.pdf",
+    "seconds": 70.64183449745178,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson4.pdf",
+    "seconds": 70.52481770515442,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson1.pdf",
+    "seconds": 70.36781692504883,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson2.pdf",
+    "seconds": 70.32951164245605,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson7.pdf",
+    "seconds": 70.23674058914185,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson13.pdf",
+    "seconds": 70.23115730285645,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson5.pdf",
+    "seconds": 70.17113494873047,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson1.pdf",
+    "seconds": 70.07787322998047,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson2.pdf",
+    "seconds": 69.9194848537445,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson9.pdf",
+    "seconds": 69.78228735923767,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson1.pdf",
+    "seconds": 69.44632411003113,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson7.pdf",
+    "seconds": 69.36092376708984,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson3.pdf",
+    "seconds": 69.20254278182983,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson6.pdf",
+    "seconds": 69.01376724243164,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson8.pdf",
+    "seconds": 68.93142461776733,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson1.pdf",
+    "seconds": 68.92039012908936,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson2.pdf",
+    "seconds": 68.83873987197876,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson6.pdf",
+    "seconds": 68.79045557975769,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson3.pdf",
+    "seconds": 68.65475392341614,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson4.pdf",
+    "seconds": 68.47742462158203,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson7.pdf",
+    "seconds": 68.33159828186035,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop1\\general\\lesson6.pdf",
+    "seconds": 68.2378511428833,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson2.pdf",
+    "seconds": 68.15547585487366,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson6.pdf",
+    "seconds": 68.1279366016388,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson7.pdf",
+    "seconds": 68.12266874313354,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson7.pdf",
+    "seconds": 68.0802104473114,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson1.pdf",
+    "seconds": 68.05796146392822,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson7.pdf",
+    "seconds": 68.0531837940216,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson2.pdf",
+    "seconds": 67.97342586517334,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson5.pdf",
+    "seconds": 67.84273719787598,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop2\\general\\lesson4.pdf",
+    "seconds": 67.79183959960938,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson2.pdf",
+    "seconds": 67.7362949848175,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson8.pdf",
+    "seconds": 67.6611852645874,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson6.pdf",
+    "seconds": 67.63314700126648,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson13.pdf",
+    "seconds": 67.54859972000122,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson1.pdf",
+    "seconds": 67.36413550376892,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson5.pdf",
+    "seconds": 67.11071252822876,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson3.pdf",
+    "seconds": 67.09437298774719,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson4.pdf",
+    "seconds": 66.99621367454529,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson7.pdf",
+    "seconds": 66.97349381446838,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson6.pdf",
+    "seconds": 66.94606733322144,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson3.pdf",
+    "seconds": 66.83871579170227,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson5.pdf",
+    "seconds": 66.62121176719666,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson5.pdf",
+    "seconds": 66.43539762496948,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson7.pdf",
+    "seconds": 66.33660387992859,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson7.pdf",
+    "seconds": 66.27210974693298,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson7.pdf",
+    "seconds": 66.15521550178528,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson6.pdf",
+    "seconds": 66.0954110622406,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson2.pdf",
+    "seconds": 66.05805158615112,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson5.pdf",
+    "seconds": 66.05637192726135,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson6.pdf",
+    "seconds": 66.05219912528992,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson8.pdf",
+    "seconds": 65.93509674072266,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson2.pdf",
+    "seconds": 65.68655824661255,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson8.pdf",
+    "seconds": 65.61088013648987,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson4.pdf",
+    "seconds": 65.60325980186462,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson7.pdf",
+    "seconds": 65.50010824203491,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson6.pdf",
+    "seconds": 65.48040533065796,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson7.pdf",
+    "seconds": 65.38826560974121,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson6.pdf",
+    "seconds": 65.38081312179565,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson8.pdf",
+    "seconds": 65.36465120315552,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson6.pdf",
+    "seconds": 65.2927758693695,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson3.pdf",
+    "seconds": 65.27241325378418,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson9.pdf",
+    "seconds": 65.22298979759216,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson7.pdf",
+    "seconds": 64.93454551696777,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson1.pdf",
+    "seconds": 64.82856249809265,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson4.pdf",
+    "seconds": 64.75814819335938,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson3.pdf",
+    "seconds": 64.74710869789124,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson8.pdf",
+    "seconds": 64.62995338439941,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson7.pdf",
+    "seconds": 64.61692905426025,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson4.pdf",
+    "seconds": 64.5285120010376,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson5.pdf",
+    "seconds": 64.4596803188324,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson2.pdf",
+    "seconds": 64.37743759155273,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson8.pdf",
+    "seconds": 64.23227620124817,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson5.pdf",
+    "seconds": 64.18976306915283,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson1.pdf",
+    "seconds": 64.15415573120117,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson10.pdf",
+    "seconds": 64.12374687194824,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson5.pdf",
+    "seconds": 64.05955743789673,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson12.pdf",
+    "seconds": 64.04375576972961,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson4.pdf",
+    "seconds": 63.81891059875488,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson1.pdf",
+    "seconds": 63.802443742752075,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson11.pdf",
+    "seconds": 63.75311732292175,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson6.pdf",
+    "seconds": 63.712570905685425,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson3.pdf",
+    "seconds": 63.70280742645264,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson4.pdf",
+    "seconds": 63.53337645530701,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson2.pdf",
+    "seconds": 63.481595516204834,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson9.pdf",
+    "seconds": 63.43665266036987,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson1.pdf",
+    "seconds": 63.217018604278564,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson5.pdf",
+    "seconds": 63.196805238723755,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson5.pdf",
+    "seconds": 63.09387731552124,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson6.pdf",
+    "seconds": 63.062310218811035,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop4\\general\\lesson1.pdf",
+    "seconds": 62.9861204624176,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson3.pdf",
+    "seconds": 62.91787123680115,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson2.pdf",
+    "seconds": 62.80890917778015,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson8.pdf",
+    "seconds": 62.71117687225342,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson6.pdf",
+    "seconds": 62.63111162185669,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson6.pdf",
+    "seconds": 62.56552505493164,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson8.pdf",
+    "seconds": 62.51545739173889,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson4.pdf",
+    "seconds": 62.462584495544434,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson7.pdf",
+    "seconds": 62.42378377914429,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson2.pdf",
+    "seconds": 62.36419653892517,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson5.pdf",
+    "seconds": 62.36365818977356,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson2.pdf",
+    "seconds": 62.35157537460327,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson14.pdf",
+    "seconds": 62.30887198448181,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson3.pdf",
+    "seconds": 62.2723069190979,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson1.pdf",
+    "seconds": 62.23196625709534,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson3.pdf",
+    "seconds": 62.23126697540283,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson6.pdf",
+    "seconds": 62.21465253829956,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson6.pdf",
+    "seconds": 62.146973609924316,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson1.pdf",
+    "seconds": 62.03347325325012,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson6.pdf",
+    "seconds": 62.01825165748596,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson3.pdf",
+    "seconds": 61.96656680107117,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson7.pdf",
+    "seconds": 61.88402843475342,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson6.pdf",
+    "seconds": 61.86221766471863,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson5.pdf",
+    "seconds": 61.74664926528931,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson1.pdf",
+    "seconds": 61.702470779418945,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson8.pdf",
+    "seconds": 61.661059617996216,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson7.pdf",
+    "seconds": 61.61173129081726,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson1.pdf",
+    "seconds": 61.56721782684326,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson8.pdf",
+    "seconds": 61.52782154083252,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson2.pdf",
+    "seconds": 61.51423382759094,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson10.pdf",
+    "seconds": 61.47514343261719,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson1.pdf",
+    "seconds": 61.45668625831604,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson3.pdf",
+    "seconds": 61.415173053741455,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson3.pdf",
+    "seconds": 61.1826069355011,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson4.pdf",
+    "seconds": 61.08923816680908,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson2.pdf",
+    "seconds": 61.04791069030762,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson12.pdf",
+    "seconds": 61.001601696014404,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson9.pdf",
+    "seconds": 60.97018623352051,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson2.pdf",
+    "seconds": 60.887797832489014,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson8.pdf",
+    "seconds": 60.820425271987915,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson3.pdf",
+    "seconds": 60.71741247177124,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson6.pdf",
+    "seconds": 60.55691123008728,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson5.pdf",
+    "seconds": 60.45895051956177,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson12.pdf",
+    "seconds": 60.43604826927185,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson3.pdf",
+    "seconds": 60.3934645652771,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson3.pdf",
+    "seconds": 60.373579263687134,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson8.pdf",
+    "seconds": 60.34965753555298,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson9.pdf",
+    "seconds": 60.280394315719604,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson7.pdf",
+    "seconds": 60.1527886390686,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson2.pdf",
+    "seconds": 60.04073095321655,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop11\\general\\lesson6.pdf",
+    "seconds": 59.9385552406311,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson8.pdf",
+    "seconds": 59.90228271484375,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson11.pdf",
+    "seconds": 59.854084730148315,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson6.pdf",
+    "seconds": 59.85124087333679,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop10\\general\\lesson4.pdf",
+    "seconds": 59.8451726436615,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson5.pdf",
+    "seconds": 59.72923731803894,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson12.pdf",
+    "seconds": 59.622827768325806,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson5.pdf",
+    "seconds": 59.56424641609192,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson10.pdf",
+    "seconds": 59.44240188598633,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson4.pdf",
+    "seconds": 59.38688325881958,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson4.pdf",
+    "seconds": 59.38402485847473,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson7.pdf",
+    "seconds": 59.28790307044983,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson7.pdf",
+    "seconds": 59.24062442779541,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson1.pdf",
+    "seconds": 59.05303597450256,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson5.pdf",
+    "seconds": 59.04121732711792,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson11.pdf",
+    "seconds": 59.03440737724304,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson2.pdf",
+    "seconds": 58.90247344970703,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson6.pdf",
+    "seconds": 58.82480049133301,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson3.pdf",
+    "seconds": 58.813745737075806,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson4.pdf",
+    "seconds": 58.75442099571228,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson2.pdf",
+    "seconds": 58.73132586479187,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson3.pdf",
+    "seconds": 58.59824872016907,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop8\\general\\lesson5.pdf",
+    "seconds": 58.58470630645752,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson12.pdf",
+    "seconds": 58.50512933731079,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson6.pdf",
+    "seconds": 58.462828159332275,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop4\\general\\lesson4.pdf",
+    "seconds": 58.413524866104126,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson4.pdf",
+    "seconds": 58.39388370513916,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson1.pdf",
+    "seconds": 58.36063265800476,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson6.pdf",
+    "seconds": 58.29532790184021,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson4.pdf",
+    "seconds": 58.168715476989746,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson7.pdf",
+    "seconds": 58.13464379310608,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson10.pdf",
+    "seconds": 58.090192556381226,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson3.pdf",
+    "seconds": 58.04769229888916,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson10.pdf",
+    "seconds": 57.81729221343994,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson3.pdf",
+    "seconds": 57.569087505340576,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson3.pdf",
+    "seconds": 57.536022663116455,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson9.pdf",
+    "seconds": 57.164623498916626,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson2.pdf",
+    "seconds": 57.1138973236084,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson3.pdf",
+    "seconds": 57.113104820251465,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson6.pdf",
+    "seconds": 57.051231384277344,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson11.pdf",
+    "seconds": 56.99911856651306,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson3.pdf",
+    "seconds": 56.629069566726685,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson1.pdf",
+    "seconds": 56.61864423751831,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson8.pdf",
+    "seconds": 56.562904834747314,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson3.pdf",
+    "seconds": 56.42360162734985,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson2.pdf",
+    "seconds": 56.28858160972595,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson10.pdf",
+    "seconds": 56.209818601608276,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson8.pdf",
+    "seconds": 56.13836312294006,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson4.pdf",
+    "seconds": 55.96240758895874,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson8.pdf",
+    "seconds": 55.95603704452515,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson7.pdf",
+    "seconds": 55.9061598777771,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson6.pdf",
+    "seconds": 55.895347356796265,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson3.pdf",
+    "seconds": 55.79931163787842,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop11\\general\\lesson2.pdf",
+    "seconds": 55.7150616645813,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson5.pdf",
+    "seconds": 55.68049430847168,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson7.pdf",
+    "seconds": 55.65307807922363,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson5.pdf",
+    "seconds": 55.56395697593689,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson5.pdf",
+    "seconds": 55.51581048965454,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson1.pdf",
+    "seconds": 55.44780254364014,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson5.pdf",
+    "seconds": 55.447078227996826,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson2.pdf",
+    "seconds": 55.40848994255066,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson2.pdf",
+    "seconds": 54.858118295669556,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson11.pdf",
+    "seconds": 54.77298283576965,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson3.pdf",
+    "seconds": 54.764917850494385,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson3.pdf",
+    "seconds": 54.60701823234558,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson6.pdf",
+    "seconds": 54.561917781829834,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop3\\general\\lesson5.pdf",
+    "seconds": 54.561593532562256,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson10.pdf",
+    "seconds": 54.48096704483032,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson5.pdf",
+    "seconds": 54.431835412979126,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson12.pdf",
+    "seconds": 54.34264254570007,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson2.pdf",
+    "seconds": 54.3081910610199,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson4.pdf",
+    "seconds": 54.18925380706787,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson3.pdf",
+    "seconds": 54.16005182266235,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson2.pdf",
+    "seconds": 54.026904344558716,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson8.pdf",
+    "seconds": 54.00424575805664,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson1.pdf",
+    "seconds": 53.56474447250366,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson4.pdf",
+    "seconds": 53.54270005226135,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson2.pdf",
+    "seconds": 53.489891052246094,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson3.pdf",
+    "seconds": 53.47229528427124,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson2.pdf",
+    "seconds": 53.45044708251953,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson3.pdf",
+    "seconds": 53.44499635696411,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson11.pdf",
+    "seconds": 53.43706440925598,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson4.pdf",
+    "seconds": 53.18797850608826,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson3.pdf",
+    "seconds": 53.09506559371948,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson7.pdf",
+    "seconds": 53.06610035896301,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson7.pdf",
+    "seconds": 53.00891828536987,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson6.pdf",
+    "seconds": 52.974770069122314,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson5.pdf",
+    "seconds": 52.961833000183105,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson3.pdf",
+    "seconds": 52.87147927284241,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson7.pdf",
+    "seconds": 52.84594249725342,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson4.pdf",
+    "seconds": 52.82192778587341,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop10\\general\\lesson2.pdf",
+    "seconds": 52.81648826599121,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson6.pdf",
+    "seconds": 52.800694942474365,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson2.pdf",
+    "seconds": 52.76811480522156,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson4.pdf",
+    "seconds": 52.65727758407593,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson8.pdf",
+    "seconds": 52.58032464981079,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson5.pdf",
+    "seconds": 52.3415470123291,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson6.pdf",
+    "seconds": 52.17103385925293,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson5.pdf",
+    "seconds": 52.1277277469635,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson9.pdf",
+    "seconds": 52.0690701007843,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson6.pdf",
+    "seconds": 51.88804244995117,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson4.pdf",
+    "seconds": 51.65438175201416,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson5.pdf",
+    "seconds": 51.5180299282074,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson9.pdf",
+    "seconds": 51.18076491355896,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson4.pdf",
+    "seconds": 51.160298347473145,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson9.pdf",
+    "seconds": 50.97941732406616,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson4.pdf",
+    "seconds": 50.9635009765625,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson6.pdf",
+    "seconds": 50.94094681739807,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson5.pdf",
+    "seconds": 50.919795751571655,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop6\\general\\lesson5.pdf",
+    "seconds": 50.83136034011841,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson15.pdf",
+    "seconds": 50.74184203147888,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop8\\general\\lesson7.pdf",
+    "seconds": 50.722691774368286,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson11.pdf",
+    "seconds": 50.702728033065796,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson8.pdf",
+    "seconds": 50.66700601577759,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson4.pdf",
+    "seconds": 50.293657541275024,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson5.pdf",
+    "seconds": 50.25258278846741,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson12.pdf",
+    "seconds": 50.22632598876953,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson7.pdf",
+    "seconds": 50.17001414299011,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson4.pdf",
+    "seconds": 49.70537233352661,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson3.pdf",
+    "seconds": 49.64194297790527,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson13.pdf",
+    "seconds": 49.61687970161438,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson5.pdf",
+    "seconds": 49.60341691970825,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\LT\\lesson5.pdf",
+    "seconds": 49.58085656166077,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson2.pdf",
+    "seconds": 49.47531509399414,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson7.pdf",
+    "seconds": 49.405421018600464,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson1.pdf",
+    "seconds": 49.2394814491272,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson1.pdf",
+    "seconds": 49.234570026397705,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson7.pdf",
+    "seconds": 49.228434324264526,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson12.pdf",
+    "seconds": 49.06529641151428,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson1.pdf",
+    "seconds": 49.01298713684082,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson9.pdf",
+    "seconds": 48.931928396224976,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson1.pdf",
+    "seconds": 48.88450765609741,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop2\\general\\lesson6.pdf",
+    "seconds": 48.84284043312073,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson4.pdf",
+    "seconds": 48.69012951850891,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson9.pdf",
+    "seconds": 48.537476778030396,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson8.pdf",
+    "seconds": 48.472243547439575,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson8.pdf",
+    "seconds": 48.16954803466797,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop12\\general\\lesson1.pdf",
+    "seconds": 48.092506647109985,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop4\\general\\lesson4.pdf",
+    "seconds": 47.982380390167236,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson13.pdf",
+    "seconds": 47.85113477706909,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson2.pdf",
+    "seconds": 47.81761288642883,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson8.pdf",
+    "seconds": 47.78283166885376,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson1.pdf",
+    "seconds": 47.627267599105835,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson4.pdf",
+    "seconds": 47.46908783912659,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson13.pdf",
+    "seconds": 47.37857675552368,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson5.pdf",
+    "seconds": 47.16339421272278,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson6.pdf",
+    "seconds": 47.07045817375183,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson9.pdf",
+    "seconds": 46.865782022476196,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson9.pdf",
+    "seconds": 46.74092960357666,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson3.pdf",
+    "seconds": 46.670387983322144,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson7.pdf",
+    "seconds": 46.41061735153198,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson10.pdf",
+    "seconds": 45.81881499290466,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson1.pdf",
+    "seconds": 45.65450048446655,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson1.pdf",
+    "seconds": 45.44509267807007,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson6.pdf",
+    "seconds": 45.111018657684326,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson5.pdf",
+    "seconds": 45.012521266937256,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson1.pdf",
+    "seconds": 45.011457681655884,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\LT\\lesson4.pdf",
+    "seconds": 44.84607458114624,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson1.pdf",
+    "seconds": 44.66332292556763,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson5.pdf",
+    "seconds": 44.55645227432251,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson3.pdf",
+    "seconds": 44.48774170875549,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop6\\general\\lesson7.pdf",
+    "seconds": 44.39612936973572,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop7\\general\\lesson3.pdf",
+    "seconds": 44.36651015281677,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson7.pdf",
+    "seconds": 44.282997131347656,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop2\\general\\lesson3.pdf",
+    "seconds": 44.22952318191528,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson3.pdf",
+    "seconds": 44.15931677818298,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson12.pdf",
+    "seconds": 44.15710926055908,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson4.pdf",
+    "seconds": 44.114551067352295,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop5\\general\\lesson7.pdf",
+    "seconds": 43.967264890670776,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson8.pdf",
+    "seconds": 43.95565176010132,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson3.pdf",
+    "seconds": 43.798062801361084,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson4.pdf",
+    "seconds": 43.68838286399841,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop3\\general\\lesson3.pdf",
+    "seconds": 43.46912240982056,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop9\\general\\lesson1.pdf",
+    "seconds": 43.36372995376587,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson7.pdf",
+    "seconds": 43.301804065704346,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson12.pdf",
+    "seconds": 43.14809989929199,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson4.pdf",
+    "seconds": 42.9416069984436,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson3.pdf",
+    "seconds": 42.41292595863342,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop9\\general\\lesson4.pdf",
+    "seconds": 42.28020739555359,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson5.pdf",
+    "seconds": 42.02779173851013,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson10.pdf",
+    "seconds": 41.91502904891968,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson4.pdf",
+    "seconds": 41.89732503890991,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson5.pdf",
+    "seconds": 41.77312707901001,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop11\\general\\lesson5.pdf",
+    "seconds": 41.73254132270813,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson13.pdf",
+    "seconds": 41.66367697715759,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson11.pdf",
+    "seconds": 41.61899995803833,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson7.pdf",
+    "seconds": 41.42378258705139,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop1\\general\\lesson1.pdf",
+    "seconds": 41.392083406448364,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson4.pdf",
+    "seconds": 41.36908197402954,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson2.pdf",
+    "seconds": 41.20691394805908,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson11.pdf",
+    "seconds": 41.20470452308655,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson2.pdf",
+    "seconds": 40.830424785614014,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson5.pdf",
+    "seconds": 40.778441429138184,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\LT\\lesson6.pdf",
+    "seconds": 40.68391513824463,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson1.pdf",
+    "seconds": 40.37977075576782,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson5.pdf",
+    "seconds": 39.87154459953308,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson2.pdf",
+    "seconds": 39.719714879989624,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson6.pdf",
+    "seconds": 39.63833260536194,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson6.pdf",
+    "seconds": 39.19264268875122,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson4.pdf",
+    "seconds": 38.988579750061035,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson10.pdf",
+    "seconds": 38.966952085494995,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson7.pdf",
+    "seconds": 38.8961067199707,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson3.pdf",
+    "seconds": 38.890955686569214,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson7.pdf",
+    "seconds": 38.51084494590759,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson3.pdf",
+    "seconds": 38.36525082588196,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson2.pdf",
+    "seconds": 38.35449242591858,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson7.pdf",
+    "seconds": 38.191702127456665,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson5.pdf",
+    "seconds": 38.16502046585083,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson3.pdf",
+    "seconds": 38.081218957901,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson4.pdf",
+    "seconds": 38.07471489906311,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson4.pdf",
+    "seconds": 38.05082845687866,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson8.pdf",
+    "seconds": 38.000062704086304,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson7.pdf",
+    "seconds": 37.847044229507446,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson2.pdf",
+    "seconds": 37.836119651794434,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson2.pdf",
+    "seconds": 37.81439733505249,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson8.pdf",
+    "seconds": 37.63543128967285,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson7.pdf",
+    "seconds": 37.62971496582031,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson1.pdf",
+    "seconds": 37.24049949645996,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson6.pdf",
+    "seconds": 37.18492364883423,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson9.pdf",
+    "seconds": 37.17355728149414,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson5.pdf",
+    "seconds": 37.03094458580017,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson7.pdf",
+    "seconds": 36.85544395446777,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\LT\\lesson4.pdf",
+    "seconds": 36.800599575042725,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson6.pdf",
+    "seconds": 36.5684289932251,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\LT\\lesson6.pdf",
+    "seconds": 36.010735511779785,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson8.pdf",
+    "seconds": 35.98746085166931,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\vhnt\\Lop9\\general\\lesson8.pdf",
+    "seconds": 35.88246130943298,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson10.pdf",
+    "seconds": 35.77932286262512,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop5\\general\\lesson6.pdf",
+    "seconds": 35.77155923843384,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson6.pdf",
+    "seconds": 35.769529819488525,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson8.pdf",
+    "seconds": 35.66616654396057,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson11.pdf",
+    "seconds": 35.454004526138306,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson1.pdf",
+    "seconds": 35.29410696029663,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop7\\general\\lesson8.pdf",
+    "seconds": 35.16741466522217,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop3\\general\\lesson2.pdf",
+    "seconds": 35.065550565719604,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson11.pdf",
+    "seconds": 35.045690298080444,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson4.pdf",
+    "seconds": 34.93810486793518,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop8\\general\\lesson8.pdf",
+    "seconds": 34.93524479866028,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson5.pdf",
+    "seconds": 34.924413204193115,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson11.pdf",
+    "seconds": 34.891374826431274,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson12.pdf",
+    "seconds": 34.82976460456848,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson3.pdf",
+    "seconds": 34.650463342666626,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson1.pdf",
+    "seconds": 33.91190147399902,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson7.pdf",
+    "seconds": 33.823957681655884,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson10.pdf",
+    "seconds": 33.665494203567505,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson5.pdf",
+    "seconds": 33.637451171875,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson4.pdf",
+    "seconds": 33.53668212890625,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson1.pdf",
+    "seconds": 33.5287868976593,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop5\\general\\lesson6.pdf",
+    "seconds": 33.52044677734375,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson10.pdf",
+    "seconds": 33.5069420337677,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson2.pdf",
+    "seconds": 33.408225297927856,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson10.pdf",
+    "seconds": 33.336721897125244,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson1.pdf",
+    "seconds": 33.326358795166016,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson12.pdf",
+    "seconds": 33.31915593147278,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson10.pdf",
+    "seconds": 33.291653633117676,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson11.pdf",
+    "seconds": 33.172281980514526,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson12.pdf",
+    "seconds": 32.93379473686218,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson2.pdf",
+    "seconds": 32.903544425964355,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson5.pdf",
+    "seconds": 32.87985897064209,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson3.pdf",
+    "seconds": 32.7832989692688,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson3.pdf",
+    "seconds": 32.71220350265503,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson2.pdf",
+    "seconds": 32.706644773483276,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson12.pdf",
+    "seconds": 32.62944960594177,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop10\\general\\lesson1.pdf",
+    "seconds": 32.52597713470459,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson10.pdf",
+    "seconds": 32.335227251052856,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson7.pdf",
+    "seconds": 32.24458694458008,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\LT\\lesson1.pdf",
+    "seconds": 32.1307258605957,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson1.pdf",
+    "seconds": 32.01884889602661,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson3.pdf",
+    "seconds": 31.904935359954834,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop12\\general\\lesson8.pdf",
+    "seconds": 31.805116415023804,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson10.pdf",
+    "seconds": 31.79059910774231,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson6.pdf",
+    "seconds": 31.453943252563477,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson9.pdf",
+    "seconds": 31.099103212356567,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson12.pdf",
+    "seconds": 30.81913161277771,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson2.pdf",
+    "seconds": 30.723228693008423,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson11.pdf",
+    "seconds": 30.709688186645508,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson6.pdf",
+    "seconds": 30.559545040130615,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson1.pdf",
+    "seconds": 30.52156114578247,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson9.pdf",
+    "seconds": 30.444716930389404,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson5.pdf",
+    "seconds": 30.238701581954956,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson1.pdf",
+    "seconds": 30.1073739528656,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson12.pdf",
+    "seconds": 30.1065731048584,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson11.pdf",
+    "seconds": 30.06848692893982,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop6\\general\\lesson2.pdf",
+    "seconds": 30.0588481426239,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson6.pdf",
+    "seconds": 29.99109935760498,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson13.pdf",
+    "seconds": 29.89676570892334,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson5.pdf",
+    "seconds": 29.88457226753235,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson7.pdf",
+    "seconds": 29.772290468215942,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop2\\TH\\lesson1.pdf",
+    "seconds": 29.741909980773926,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson7.pdf",
+    "seconds": 29.437869548797607,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson11.pdf",
+    "seconds": 29.21426010131836,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop3\\TH\\lesson11.pdf",
+    "seconds": 28.90326476097107,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson7.pdf",
+    "seconds": 28.69529938697815,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson12.pdf",
+    "seconds": 28.64248013496399,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson10.pdf",
+    "seconds": 28.42220139503479,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson8.pdf",
+    "seconds": 28.238576650619507,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson10.pdf",
+    "seconds": 28.229669094085693,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\LT\\lesson13.pdf",
+    "seconds": 28.156407594680786,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson14.pdf",
+    "seconds": 28.028085470199585,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\LT\\lesson11.pdf",
+    "seconds": 27.959818601608276,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson7.pdf",
+    "seconds": 27.85041332244873,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson9.pdf",
+    "seconds": 27.85018229484558,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson12.pdf",
+    "seconds": 27.708929300308228,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson4.pdf",
+    "seconds": 27.464646339416504,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson1.pdf",
+    "seconds": 27.448397397994995,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\LT\\lesson9.pdf",
+    "seconds": 27.30588412284851,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson6.pdf",
+    "seconds": 26.8759663105011,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson10.pdf",
+    "seconds": 26.665988445281982,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson5.pdf",
+    "seconds": 26.20574975013733,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson2.pdf",
+    "seconds": 26.09570837020874,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson8.pdf",
+    "seconds": 25.924476861953735,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop7\\TH\\lesson8.pdf",
+    "seconds": 25.874370574951172,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\LT\\lesson8.pdf",
+    "seconds": 25.756471157073975,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson13.pdf",
+    "seconds": 25.742953300476074,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\htlt\\Lop12\\general\\lesson2.pdf",
+    "seconds": 25.654513120651245,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson4.pdf",
+    "seconds": 25.5984046459198,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson15.pdf",
+    "seconds": 25.53937530517578,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson1.pdf",
+    "seconds": 25.447264432907104,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson12.pdf",
+    "seconds": 25.127219915390015,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson8.pdf",
+    "seconds": 25.106629133224487,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson6.pdf",
+    "seconds": 25.032923698425293,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson7.pdf",
+    "seconds": 25.00172734260559,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson6.pdf",
+    "seconds": 24.790778636932373,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson1.pdf",
+    "seconds": 24.75731348991394,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson10.pdf",
+    "seconds": 24.70681881904602,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson8.pdf",
+    "seconds": 24.48796248435974,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson5.pdf",
+    "seconds": 24.48348832130432,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson7.pdf",
+    "seconds": 24.405349254608154,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson2.pdf",
+    "seconds": 23.657625198364258,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson9.pdf",
+    "seconds": 23.265300035476685,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop1\\general\\lesson6.pdf",
+    "seconds": 22.53131890296936,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson2.pdf",
+    "seconds": 22.257198572158813,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\TH\\lesson7.pdf",
+    "seconds": 22.251842260360718,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\TH\\lesson9.pdf",
+    "seconds": 21.996283531188965,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop9\\TH\\lesson13.pdf",
+    "seconds": 21.83703327178955,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop10\\LT\\lesson10.pdf",
+    "seconds": 21.7587149143219,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop11\\LT\\lesson8.pdf",
+    "seconds": 21.577053546905518,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson2.pdf",
+    "seconds": 21.487971782684326,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop1\\TH\\lesson13.pdf",
+    "seconds": 20.539711475372314,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\sđ\\Lop7\\general\\lesson8.pdf",
+    "seconds": 19.70205593109131,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson4.pdf",
+    "seconds": 19.61463975906372,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop8\\TH\\lesson11.pdf",
+    "seconds": 19.166091680526733,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson12.pdf",
+    "seconds": 19.101074695587158,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop5\\TH\\lesson3.pdf",
+    "seconds": 18.668070316314697,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop12\\TH\\lesson9.pdf",
+    "seconds": 15.378064155578613,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop6\\TH\\lesson11.pdf",
+    "seconds": 15.360604763031006,
+    "status": "ok"
+  },
+  {
+    "pdf": "E:\\QuangNV\\dataset_lession\\documents_splits\\ttnt\\Lop4\\TH\\lesson9.pdf",
+    "seconds": 14.253630876541138,
+    "status": "ok"
+  }
+]

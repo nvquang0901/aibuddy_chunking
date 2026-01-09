@@ -1,0 +1,332 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5f678dee105569b703d59c8e05af2e4104daba2c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 387,
+      "length_token": 203,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 3. QUYỀN RIÊNG TƯ VÀ QUẢN TRỊ AI\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được khái niệm quyền riêng tư, các rủi ro cần phòng tránh khi sử dụng AI.\n- Trình bày được khái niệm quản trị AI, các nguyên tắc cơ bản và vai trò của quản trị AI trong việc bảo vệ con người, xã hội.\nTÓM TẮT KIẾN THỨC\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "20b72a23cd091d9f3b30c24cb59842dc42b1d7e6",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 349,
+      "length_token": 165,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\n- Mỗi cá nhân đều có quyền bảo vệ thông tin cá nhân của mình khi sử dụng AI.\n- Người dùng cần chủ động trong việc bảo vệ thông tin cá nhân trước những rủi ro mà AI có thể gây ra.\n- Bốn nguyên tắc quản trị AI là: An toàn; Công bằng; Minh bạch; Có thể giải thích được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e9429048bdab4f3eeb081efc63ce873c63e8f6d3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1094,
+      "length_token": 530,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ee71a303d6d54f5a55a9d72ad3e51f992ebbfbd6",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 3.1. Minh chỉnh sửa ảnh của mình bằng công cụ AI. Một tuần sau, ảnh của bạn bị đăng trên trang web quảng cáo mà không rõ lí do. Trường hợp nào sau đây cho thấy AI đã vi phạm quyền riêng tư cá nhân?\n- A. Minh gửi ảnh cho bạn bè qua tin nhắn riêng.\n- B. Ứng dụng AI tự ý sử dụng ảnh của Minh mà không xin phép.\n- C. Minh đăng ảnh lên trang cá nhân.\n- D. Bạn của Minh tải ảnh từ trang cá nhân của Minh về máy.\n5. 3.2. Một ứng dụng học tập tích hợp AI yêu cầu học sinh cung cấp thông tin cá nhân nhưng người dùng có quyền cho phép ứng dụng được truy cập vào hay không. Mục tiêu chính của việc quản trị AI là gì?\n- A. Để AI hoạt động nhanh hơn.\n- B. Để AI tự hoạt động mà không cần kiểm soát.\n- C. Đảm bảo AI hoạt động an toàn, công bằng và minh bạch.\n- D. Giúp AI thay thế hoàn toàn con người.\n10. 3.3. Trong lớp học, AI được dùng để hỗ trợ giáo viên điểm danh học sinh bằng nhận dạng khuôn mặt. Việc AI sử dụng hình ảnh cá nhân nhưng không thông báo trước với học sinh đã vi phạm điều gì?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "bcba503292fb59494540a4c5535f01e8390d71a6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1152,
+      "length_token": 559,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ee71a303d6d54f5a55a9d72ad3e51f992ebbfbd6",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n10. 3.3. Trong lớp học, AI được dùng để hỗ trợ giáo viên điểm danh học sinh bằng nhận dạng khuôn mặt. Việc AI sử dụng hình ảnh cá nhân nhưng không thông báo trước với học sinh đã vi phạm điều gì?\n- A. Có thể giải thích được.\n- B. Công bằng.\n- C. Trách nhiệm.\n- D. Quyền riêng tư.\n15. 3.4. Một công ty AI đã bán dữ liệu của người dùng cho bên thứ ba. Công ty này đã vi phạm nguyên tắc nào trong quản trị AI?\n- A. Minh bạch.\n- B. Sáng tạo.\n- C. Năng suất.\n- D. Đa dạng.\n20. 3.5. AI trong một nền tảng mạng xã hội đưa ra quyết định hiển thị nội dung, thông tin cá nhân nhưng người dùng chưa cho phép và không hiểu vì sao. Điều gì cần có để đảm bảo tính minh bạch trong hệ thống AI?\n- A. Tốc độ xử lí cao.\n- B. Giải thích được cách AI đưa ra quyết định.\n- C. AI phải thay thế toàn bộ nhân lực.\n- D. Không cần người kiểm tra.\n- 3.6. AI hỗ trợ giáo viên chấm điểm bài viết văn, có học sinh viết khác mẫu và AI cho điểm thấp. Nguyên tắc nào sau đây giúp khắc phục sai lệch trong AI?\n- A. Tăng cường tốc độ mạng.\n- B. Huấn luyện AI bằng dữ liệu đa dạng và có kiểm tra.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "02969666815733136ee8c51d300c30043ca1ba3c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1114,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ee71a303d6d54f5a55a9d72ad3e51f992ebbfbd6",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. Huấn luyện AI bằng dữ liệu đa dạng và có kiểm tra.\n- C. Giảm dữ liệu đầu vào.\n- D. Tự động xoá bài sai.\n- 3.7. Một hệ thống AI được thiết kế để theo dõi hành vi của người dùng trên Internet. Hành vi nào sau đây cho thấy rủi ro phổ biến khi AI giám sát quá mức?\n- A. Tăng tính cá nhân hoá.\n- B. Tạo cảm giác bị theo dõi, mất tự do.\n- C. Giúp bảo vệ người dùng tốt hơn.\n- D. Không ảnh hưởng gì.\n- 3.8. Mai phát hiện ứng dụng học tập gửi đoạn quảng cáo có chứa thông tin cá nhân của bạn. Trong trường hợp này, Mai nên làm gì?\n- A. Xoá ứng dụng ngay lập tức.\n- B. Chia sẻ thêm thông tin để nhận ưu đãi.\n- C. Tìm hiểu chính sách quyền riêng tư của ứng dụng và báo cáo vấn đề này với nhà phát triển ứng dụng.\n- D. Không làm gì vì đó là chuyện bình thường.\n- 3.9. Chọn từ/cụm từ thích hợp thay vào chỗ trống trong đoạn văn bản sau.\nMột hệ thống AI học từ dữ liệu của người dùng nhưng không cho biết cách sử dụng. Một hệ thống AI được gọi là minh bạch khi người dùng có thể \\_\\_\\_\\_\\_\\_\\_\\_\\_ cách hệ thống đưa ra quyết định.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5d0609d66923b419d26dd5d9f6793a06a7ee276b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1375,
+      "length_token": 573,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ee71a303d6d54f5a55a9d72ad3e51f992ebbfbd6",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nMột hệ thống AI học từ dữ liệu của người dùng nhưng không cho biết cách sử dụng. Một hệ thống AI được gọi là minh bạch khi người dùng có thể \\_\\_\\_\\_\\_\\_\\_\\_\\_ cách hệ thống đưa ra quyết định.\n- 3.10. Một ứng dụng AI cảnh báo cho người dùng khi họ bị theo dõi qua camera. Điều đó cho thấy ứng dụng AI này luôn minh bạch và không bao giờ làm người dùng lo lắng.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Việc ứng dụng AI đưa ra cảnh báo đồng nghĩa với việc hệ thống luôn minh bạch với người dùng. | | |\n| b) Người dùng vẫn có thể cảm thấy lo lắng nếu không hiểu rõ AI hoạt động như thế nào với dữ liệu camera. | | |\n| c) Một ứng dụng AI có thể vừa cảnh báo nguy cơ theo dõi, vừa là mối đe doạ nếu không kiểm soát quyền truy cập. | | |\n| d) Một hệ thống AI thu thập dữ liệu người dùng một cách âm thầm, không hiển thị bất kì thông báo hay lựa chọn nào, vẫn được coi là tuân thủ nguyên tắc minh bạch nếu kết quả đưa ra là chính xác. | | |\n3.11. Hãy ghép mỗi nguyên tắc quản trị AI ở cột A với một ý nghĩa tương ứng ở cột B.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "25d1bdf5d104c6affc65f1d440dda5c5c3f8d6df",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 625,
+      "length_token": 265,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "ee71a303d6d54f5a55a9d72ad3e51f992ebbfbd6",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n3.11. Hãy ghép mỗi nguyên tắc quản trị AI ở cột A với một ý nghĩa tương ứng ở cột B.\n| A | B |\n|---------------------------|-------------------------------------------------------------------------------|\n| a) An toàn | 1. Kết quả do AI tạo ra cần có lí do rõ ràng, có thể kiểm chứng được |\n| b) Công bằng | 2. Có thể hiểu được cách AI đưa ra quyết định |\n| c) Minh bạch | 3. Không thiên vị, không phân biệt đối xử với bất kì cá nhân hay hội nhóm nào |\n| d) Có thể giải thích được | 4. Không gây nguy hiểm, không tổn hại đến người dùng |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c07fd6808509d117360bcd561b57b8a4a155a3b0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 986,
+      "length_token": 485,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 3.1. Người dùng bảo vệ thông tin cá nhân khi dùng AI\n-tình huống:\nMinh được bạn bè chia sẻ một ứng dụng AI chỉnh sửa ảnh rất thú vị và quyết định tải về. Khi cài đặt, ứng dụng yêu cầu quyền truy cập vào camera, micro, vị trí và toàn bộ thư viện ảnh. Trước các yêu cầu đó, Minh bắt đầu lo lắng về tính an toàn và quyền riêng tư của mình khi sử dụng ứng dụng.\n-yêu cầu:\n+ Xác định vấn đề quyền riêng tư nảy sinh.\n+ Người dùng cần làm gì để bảo vệ thông tin cá nhân trước những rủi ro mà AI\n- có thể gây ra.\nHướng dẫn:\nBước 1. Kể tên những ứng dụng AI mà em đang dùng hoặc đã dùng\n- Trong tình huống trên của Minh, ứng dụng AI chỉnh sửa ảnh đã yêu cầu truy cập những thông tin gì? Tại sao Minh lại lo lắng về tính an toàn và quyền riêng tư khi dùng ứng dụng này?\n- Hãy kể tên những ứng dụng AI mà em đang sử dụng và cho biết ứng dụng AI nào yêu cầu cho phép truy cập vào micro, danh bạ hoặc vị trí,...\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ff726959c7e081f48922d8c1075869d35c546af8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1166,
+      "length_token": 551,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Hãy kể tên những ứng dụng AI mà em đang sử dụng và cho biết ứng dụng AI nào yêu cầu cho phép truy cập vào micro, danh bạ hoặc vị trí,...\n- Em đã dùng ứng dụng nào yêu cầu truy cập vào camera, micro, danh bạ hoặc vị\n- trí chưa?\nTham khảo:\n- Ứng dụng AI chỉnh sửa ảnh yêu cầu quyền truy cập vào camera, micro, vị trí và toàn bộ thư viện ảnh, điều này có thể dẫn đến mất an toàn về dữ liệu riêng tư.\n- Một vài ứng dụng AI:\n+ Chatgpt, Google Assistant (trợ lí ảo),…\n+ Ứng dụng chỉnh ảnh có AI (faceapp, Remini,...).\n+ Ứng dụng học tiếng Anh AI (duolingo, ELSA Speak,...).\nBước 2. Đọc lại tình huống mở đầu và đặt mình vào vị trí của bạn Minh\n- Đọc kĩ tình huống và trả lời các câu hỏi sau:\n+ Nếu em ở vị trí của Minh, em có cho phép ứng dụng truy cập vào camera, micro, vị trí,… không?\n+ Em cảm thấy điều rủi ro trong trường hợp này là gì?\n+ Em nghĩ ứng dụng có cần truy cập micro để chỉnh ảnh không? Truy cập vị trí để làm gì?...\n- Viết lại điều em rút ra từ tình huống trong 1 đến 2 câu. Ví dụ: 'nếu cho phép truy cập tất cả, ảnh của em có thể bị dùng để quảng cáo mà em không biết.'\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cdbf023f81d183217d60cff82278e5c021d87ceb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1081,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Viết lại điều em rút ra từ tình huống trong 1 đến 2 câu. Ví dụ: 'nếu cho phép truy cập tất cả, ảnh của em có thể bị dùng để quảng cáo mà em không biết.'\nTham khảo:\n- Nếu cho phép ứng dụng truy cập tất cả các quyền đó: ảnh cá nhân có thể bị lưu trữ, giọng nói bị ghi lại, vị trí bị theo dõi,...\n- Các thông tin trong đó có sự riêng tư: ảnh cá nhân, vị trí em đang ở, người em liên lạc,...\n- Nếu từ chối một vài quyền truy cập, nhiều ứng dụng vẫn hoạt động bình thường.\nBước 3. Liệt kê 5 việc em sẽ làm để bảo vệ thông tin cá nhân khi dùng ứng dụng có AI\nEm hãy tìm hiểu và phân tích các hành động với lí do ngắn gọn (nếu có thể) theo bảng mẫu sau.\nBảng 3.1. Hành động bảo vệ thông tin cá nhân\n| STT | Việc em sẽ làm để bảo vệ thông tin cá nhân |\n|-------|----------------------------------------------|\n| 1 | ... |\n| 2 | ... |\n| 3 | ... |\n| 4 | ... |\n| 5 | ... |\nVí dụ:\n- Không cho phép ứng dụng truy cập camera nếu không cần thiết.\n- Đọc kĩ chính sách bảo mật trước khi đăng kí, cài đặt ứng dụng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "19dd998512d9a03631c5b5916ec244b9e940b13d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1042,
+      "length_token": 507,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Đọc kĩ chính sách bảo mật trước khi đăng kí, cài đặt ứng dụng.\n- Hỏi người lớn nếu ứng dụng yêu cầu nhiều quyền truy cập vào các công cụ.\n- Không chia sẻ ảnh chân dung cá nhân trong những ứng dụng lạ.\n- Thường xuyên xoá dữ liệu cá nhân không cần thiết.\nBước 4. Chia sẻ và thảo luận\n- Trình bày ý kiến trước tập thể.\n- Thảo luận theo các câu hỏi gợi ý sau:\n+ AI có thể thu thập những thông tin nào từ người dùng?\n+ Điều gì có thể xảy ra nếu thông tin cá nhân bị lộ hoặc sử dụng sai mục đích?\nNhiệm vụ 3.2. Sử dụng AI trong giám sát giao thông\nMột thành phố sử dụng hệ thống AI nhận dạng biển số xe máy khi tham gia giao thông để giám sát. Nếu phát hiện người điều khiển phương tiện không đội mũ bảo hiểm, hệ thống sẽ tự động gửi giấy phạt nguội đến địa chỉ nhà. Tuy nhiên, có lúc AI nhận dạng nhầm vì biển số có thể bị mờ hoặc ánh sáng kém, dẫn đến có người không vi phạm nhưng vẫn bị gửi giấy phạt. Họ không biết lí do và không biết làm thế nào để phản hồi.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "f6cc2879d0b5300538d6287d9d4f4b5965600587",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1523,
+      "length_token": 644,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nMột thành phố sử dụng hệ thống AI nhận dạng biển số xe máy khi tham gia giao thông để giám sát. Nếu phát hiện người điều khiển phương tiện không đội mũ bảo hiểm, hệ thống sẽ tự động gửi giấy phạt nguội đến địa chỉ nhà. Tuy nhiên, có lúc AI nhận dạng nhầm vì biển số có thể bị mờ hoặc ánh sáng kém, dẫn đến có người không vi phạm nhưng vẫn bị gửi giấy phạt. Họ không biết lí do và không biết làm thế nào để phản hồi.\nHướng dẫn:\nBước 1. Hiểu rõ tình huống\nTrả lời các câu hỏi sau:\n- AI được dùng để làm gì?\n- Quyết định của AI ảnh hưởng đến ai?\n- Trong quá trình sử dụng AI, sai sót nào có thể xảy ra?\nBước 2. Phân tích tình huống theo bốn nguyên tắc quản trị AI\nPhân tích vấn đề dựa trên bốn nguyên tắc quản trị AI theo các câu hỏi gợi ý như bảng mẫu sau:\n| Nguyên tắc quản trị AI | Câu hỏi phân tích |\n|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| 1. An toàn | - AI có thể gây hại cho người dân không? - AI có gây lo lắng, bất công hoặc dẫn đến hậu quả sai cho người dân không? - Việc bị phạt sai có ảnh hưởng đến tâm lí, tài chính, danh dự của người dân không? |\n| 2. Công bằng | - Có ai bị xử phạt khi không vi phạm vì AI sai sót? - AI có phân biệt đối xử với nhóm người nào không (ví dụ: người đeo khẩu trang, người da sẫm màu, người đi xe cũ,…)? |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "cc9d17915f69701d8fcf3d5936281c75698a4e32",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1116,
+      "length_token": 534,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n| 2. Công bằng | - Có ai bị xử phạt khi không vi phạm vì AI sai sót? - AI có phân biệt đối xử với nhóm người nào không (ví dụ: người đeo khẩu trang, người da sẫm màu, người đi xe cũ,…)? |\n| 3. Minh bạch | - Người dân có biết lí do bị phạt và tiêu chí nhận dạng không? - AI sử dụng dữ liệu gì để nhận dạng? Quy trình ra quyết định có được công khai không? |\n| 4. Có thể giải thích được | - Có thể tra cứu lại bằng chứng và hiểu lí do AI đưa ra quyết định không? - Nếu có khiếu nại thì người dân có thể kiểm tra lí do AI đưa ra quyết định không? |\nMỗi nguyên tắc phân tích ngắn gọn trong 1 đến 2 câu.\nBước 4. Đề xuất giải pháp\nTrả lời các câu hỏi sau:\n- Làm sao để AI minh bạch hơn?\n- Làm sao để hệ thống AI xử phạt công bằng và người dân có thể phản hồi?\n- Nên bổ sung điều gì để tăng tính minh bạch?\nVí dụ: Thêm bước xác minh từ con người, cho phép phản hồi qua ứng dụng,…\nBước 5. Chia sẻ và phản biện\nTrả lời các câu hỏi sau và trình bày ý kiến trước tập thể.\n- Có nên để AI ra quyết định xử phạt thay cho cảnh sát giao thông không?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "b851f72a3f3c1c389c761cb9c969c21f7f718ae2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 212,
+      "length_token": 96,
+      "source_file": "ttnt\\Lop9\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "75f8fc2341ab6be3c8f4b6cf77a383405a1ca85d",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Có nên để AI ra quyết định xử phạt thay cho cảnh sát giao thông không?\n- Làm thế nào để người dân không bị phạt oan khi AI sai sót?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 3]"
+  }
+]

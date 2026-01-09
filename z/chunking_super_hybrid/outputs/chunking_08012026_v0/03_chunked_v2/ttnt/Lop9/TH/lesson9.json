@@ -1,0 +1,387 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "67920eb3d5888613325163b284a170ff9c6c2739",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 237,
+      "length_token": 110,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Lập được kế hoạch chi tiết cho dự án AI.\n- Nêu được các yếu tố đạo đức liên quan đến dữ liệu và giải pháp.\n- •"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5401126ec8f7a81c9b277fdec032a6f458e0403e",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 341,
+      "length_token": 177,
+      "title": "",
+      "heading_join": "Tóm tắt kiến thức",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Lập kế hoạch chi tiết gồm nhiều bước: Lập kế hoạch (xác định yêu cầu và mục tiêu) → Thu thập dữ liệu → Huấn luyện mô hình → Tích hợp → Kiểm tra → Phát hành.\n- Cần đảm bảo về các yếu tố đạo đức trong AI liên quan đến dữ liệu và giải pháp."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "3fc3e9f13d66e13c8c64b2f246a0ff6f842b1aaf",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 895,
+      "length_token": 446,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Câu hỏi và bài tập",
+      "parent_chunk_id": "3def6417a8a470c63e4f7383801f8cf2ec44161a",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 9.1. Một nhóm học sinh được giao nhiệm vụ xây dựng dự án 'AI phát hiện rác chưa phân loại đúng cách tại trường học'. Một bạn đề xuất quay video thùng rác đầu tiên để huấn luyện AI càng sớm càng tốt, chưa cần lập kế hoạch chi tiết. Việc nào sau đây nên làm trước khi bắt đầu thu thập dữ liệu?\n- A. Tìm hiểu cách huấn luyện mô hình.\n- B. Lập kế hoạch rõ ràng: xác định mục tiêu, phân công, thời gian.\n- C. Chuẩn bị các slide trình bày kết quả.\n- D. Viết báo cáo sản phẩm cuối kì.\n- 9.2. Trong dự án nhận dạng học sinh có đội mũ bảo hiểm khi ngồi sau xe máy đến trường, người ta dự định thu thập hình ảnh từ camera giao thông trước cổng trường. Điều nào sau đây cần cân nhắc để đảm bảo đạo đức?\n- A. Ghi lại cả biển số xe để dễ nhận dạng.\n- B. Không cần xin phép vì ảnh chỉ để huấn luyện.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "f27d5e1facba1dd11cce581622394d4ed5c03c0c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 974,
+      "length_token": 484,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Câu hỏi và bài tập",
+      "parent_chunk_id": "3def6417a8a470c63e4f7383801f8cf2ec44161a",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Câu hỏi và bài tập:\n...\n- B. Không cần xin phép vì ảnh chỉ để huấn luyện.\n- C. Xin phép nhà trường và đảm bảo không lộ danh tính học sinh.\n- D. Đăng ảnh lên mạng để mọi người cùng góp ý về việc học sinh không đội mũ bảo hiểm.\n- 9.3. Nhóm Lan viết kế hoạch như sau: 'huấn luyện AI bằng ảnh gương mặt học sinh buồn, vui, giận để nhận dạng cảm xúc trong lớp.' Điều nào sau đây cần bổ sung để đảm bảo đạo đức dữ liệu?\n- A. Sử dụng hình ảnh có độ phân giải cao.\n- B. Lấy dữ liệu từ mạng xã hội mà không cần hỏi.\n- C. Xin phép học sinh và phụ huynh trước khi thu thập ảnh.\n- D. Dùng ảnh cảm xúc của diễn viên thay cho học sinh.\n- 9.4. Trong kế hoạch dự án 'AI phát hiện học sinh không đội mũ bảo hiểm khi ngồi sau xe máy trước cổng trường', nhóm bạn chia các công việc rất đầy đủ nhưng không xác định rõ các công đoạn sẽ được thực hiện theo thứ tự nào. Kế hoạch của nhóm còn thiếu yếu tố quan trọng nào sau đây?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "5d0836405427adf8b691496cc38c6f48aab2b270",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1249,
+      "length_token": 580,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Câu hỏi và bài tập",
+      "parent_chunk_id": "3def6417a8a470c63e4f7383801f8cf2ec44161a",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Câu hỏi và bài tập:\n...\nán 'AI phát hiện học sinh không đội mũ bảo hiểm khi ngồi sau xe máy trước cổng trường', nhóm bạn chia các công việc rất đầy đủ nhưng không xác định rõ các công đoạn sẽ được thực hiện theo thứ tự nào. Kế hoạch của nhóm còn thiếu yếu tố quan trọng nào sau đây?\n- A. Hình ảnh mô phỏng sản phẩm.\n- B. Thứ tự thực hiện và thời gian hợp lí.\n- C. Giao diện người dùng thân thiện.\n- D. Địa điểm để kiểm tra mô hình AI.\n- 9.5. Một dự án AI giúp phát hiện hành vi gian lận trong thi cử qua camera. Người ta sẽ lưu lại dữ liệu thu được để kiểm tra sau đó. Để đảm bảo quyền riêng tư, dự án đó cần làm gì?\n- A. Chia sẻ công khai dữ liệu cho các nhóm khác tham khảo.\n- B. Chỉ lưu lại video có hành vi đáng nghi.\n- C. Che mặt học sinh khi lưu trữ và không sử dụng vào mục đích khác.\n- D. Lưu toàn bộ dữ liệu lớp học để đối chiếu khi cần.\n- 9.6. Khi lên kế hoạch huấn luyện AI phân biệt rác hữu cơ và vô cơ, nhóm bạn muốn quay video thùng rác trong trường. Trong tình huống trên, đâu là lựa chọn phù hợp nhất về mặt đạo đức khi thu thập dữ liệu?\n- A. Quay toàn bộ khuôn viên kể cả học sinh để tăng dữ liệu.\n- B. Chỉ quay thùng rác và khu vực xung quanh khi không có người.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "7c8b021da62f1472c0ed4d746aeb7f2282e4be14",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1026,
+      "length_token": 515,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Câu hỏi và bài tập",
+      "parent_chunk_id": "3def6417a8a470c63e4f7383801f8cf2ec44161a",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Câu hỏi và bài tập:\n...\n- B. Chỉ quay thùng rác và khu vực xung quanh khi không có người.\n- C. Quay trong giờ học để có ánh sáng đẹp.\n- D. Quay và đăng trực tiếp lên mạng để xin góp ý.\n- 9.7. Một nhóm bạn chia thời gian thực hiện dự án thành 4 tuần, nhưng không có bước kiểm tra mô hình AI trước khi trình bày. Điều gì có thể xảy ra nếu thiếu bước kiểm tra?\n- A. Không ảnh hưởng vì đã huấn luyện rồi.\n- B. Sản phẩm có thể không hoạt động đúng, thiếu minh bạch và trách nhiệm.\n- C. Tiết kiệm thời gian, hoàn thành sớm hơn.\n- D. Có thể bỏ qua vì AI tự học được.\n- 9.8. Khi lập kế hoạch dự án 'AI nhận dạng tiếng ồn trong lớp học', một nhóm học sinh sử dụng micro để ghi âm các tiết học mà không thông báo cho cả lớp. Hành vi này vi phạm nguyên tắc đạo đức nào?\n- A. Công bằng.\n- B. Bảo mật dữ liệu và quyền riêng tư.\n- C. Tính sáng tạo.\n- D. Tối ưu hoá chi phí.\n- 9.9. Hãy ghép mỗi hành động ở cột A với một yếu tố đạo đức cần đảm bảo tương ứng ở cột B.\nCột A\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "c043386e660892760892edbb4074baa0e72d2a26",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1196,
+      "length_token": 551,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Câu hỏi và bài tập",
+      "parent_chunk_id": "3def6417a8a470c63e4f7383801f8cf2ec44161a",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Câu hỏi và bài tập:\n...\nHãy ghép mỗi hành động ở cột A với một yếu tố đạo đức cần đảm bảo tương ứng ở cột B. Cột A\n- a) Ghi hình học sinh để huấn luyện AI mà không xin phép\n- b) Phân chia công việc rõ ràng trong kế hoạch\n- c) Trình bày sai thời gian thực hiện để gây ấn tượng\n- d) Dùng ảnh trên mạng không ghi nguồn\nCột B\n1. Trách nhiệm\n2. Quyền riêng tư và sự đồng thuận\n3. Minh bạch\n4. Bản quyền dữ liệu\n- 9.10. Một nhóm học sinh lập kế hoạch cho dự án 'AI nhận dạng học sinh không mặc đồng phục khi đi học'. Trong quá trình xây dựng kế hoạch, nhóm cần đảm bảo yếu tố đạo đức liên quan đến thu thập dữ liệu hình ảnh, quyền riêng tư và tính minh bạch trong quy trình thực hiện.\nMỗi phát biểu sau đây về kế hoạch trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------|--------|-------|\n| a) Ghi rõ người thực hiện và thời gian cho từng công đoạn. | | |\n| b) Tự ý thu thập ảnh bạn bè để huấn luyện AI. | | |\n| c) Xin ý kiến người giám sát trước khi thu dữ liệu hình ảnh tại cổng trường. | | |\n| d) Lấy kết quả AI sai nhưng vẫn trình bày vì sắp đến hạn. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5fad973b95cae2339cff4facbb449407d40f6020",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 977,
+      "length_token": 440,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 1,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\nNhiệm vụ 9.1. Lập kế hoạch cho dự án ứng dụng AI hỗ trợ học sinh mầm non tập đếm\nTrong Bài 8, em đã đề xuất được giải pháp AI phù hợp hỗ trợ trẻ mầm non học đếm số. Em hãy tiếp tục lập kế hoạch chi tiết cho dự án ứng dụng AI hỗ trợ học sinh mầm non tập đếm.\nHướng dẫn:\n- a) Các bước thực hiện\nBước 1. Lập kế hoạch\nTrước khi bắt đầu thực hiện, em cần xác định rõ vấn đề mà mình muốn giải quyết và mục tiêu cụ thể của dự án theo bảng mẫu sau.\nBảng 9.1. Xác định yêu cầu và mục tiêu cụ thể\n| Vấn đề | Nguyên nhân | Mục tiêu |\n|--------------------------------------------|------------------------------------|-------------------------------------------------------------------------------------------|\n| Vấn đề mà trẻ mầm non đang gặp phải là gì? | Nguyên nhân của vấn đề trên là gì? | Mục tiêu của dự án AI của em sẽ giúp ích như thế Nào?ai là người sử dụng sản phẩm AI này? |\nGợi ý trả lời câu hỏi:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "c7901c59718893edac55b70476733eb5e328570b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1130,
+      "length_token": 483,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 2,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\n| Gợi ý trả lời câu hỏi:\n- -trẻ mầm non không được luyện tập đếm số khi về nhà, khó ghi nhớ bài học.\n- -tạo một ứng dụng AI giúp nhận dạng số ngón tay và phát âm số tương ứng để trẻ luyện tập tại nhà.\n- -người sử dụng là trẻ mầm non và giáo viên.\nBước 2. Thu thập dữ liệu\nDữ liệu là nguyên liệu để huấn luyện AI. Em cần chuẩn bị dữ liệu phù hợp với mục tiêu nhận dạng số ngón tay theo bảng mẫu sau.\nBảng 9.2. Thu thập dữ liệu\n| Thu thập hình ảnh ngón tay | Thu thập hình ảnh ngón tay | Thu thập hình ảnh ngón tay | Thu thập hình ảnh ngón tay |\n|------------------------------|------------------------------|------------------------------|-----------------------------------------------------------------------------------|\n| Nhóm dữ liệu | Tên dữ liệu | Số lượng hình ảnh | Mô tả |\n| Ví dụ: Một ngón tay | Ví dụ: Một ngón | 20 - 30 | Ví dụ: hình ảnh ngón trỏ, chụp ở nhiều góc độ khác nhau, ở hai bàn tay khác nhau. |\nTrả lời các câu hỏi sau trong 1 đến 2 ý ngắn:\n- -em cần thu thập loại dữ liệu gì để AI hoạt động? Dữ liệu này có thể lấy từ đâu?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "1ce6e0907f4015e1c4e1e00014030f60507be3a7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 984,
+      "length_token": 501,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 3,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\n- -em cần thu thập loại dữ liệu gì để AI hoạt động? Dữ liệu này có thể lấy từ đâu?\n- -cần bao nhiêu dữ liệu cho mỗi loại?\nGợi ý trả lời câu hỏi:\n- -cần ảnh bàn tay giơ từ 1 đến 5 ngón, có thể tự chụp bằng điện thoại hoặc tìm hình ảnh có bản quyền trên mạng Internet.\n- -mỗi nhóm dữ liệu nên có ít nhất 20 - 30 ảnh với nhiều góc chụp và ánh sáng khác nhau.\nBước 3. Huấn luyện mô hình\n- -sau khi có dữ liệu, em sẽ huấn luyện AI để nhận biết các nhóm ảnh tương ứng với số lượng ngón tay.\n- -trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:\n+ Em sẽ huấn luyện AI bằng công cụ nào? Có bao nhiêu nhóm phân loại?\n+ Làm sao để biết AI đã học tốt?\nGợi ý trả lời câu hỏi:\n+ Dùng Teachable Machine để huấn luyện mô hình với 5 nhóm tương ứng với số ngón tay từ 1 đến 5.\n+ Kiểm tra bằng cách thử giơ tay thật hoặc dùng ảnh chưa huấn luyện để kiểm tra độ chính xác.\nBước 4. Tích hợp - Kết nối AI với phản hồi âm thanh\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "5f8fb76fba386f05c2bd60328bc54949fccd257c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 971,
+      "length_token": 483,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 4,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\nBước 4. Tích hợp - Kết nối AI với phản hồi âm thanh\n- -khi đã huấn luyện xong, cần kết nối AI với hệ thống phản hồi (ví dụ: đọc số) để giúp trẻ học hiệu quả hơn.\n- -trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:\n+ AI sau khi nhận dạng sẽ phản hồi như thế nào?\n+ Em sẽ sử dụng công cụ gì để phát âm số?\n+ Làm sao để trẻ dễ sử dụng?\nGợi ý trả lời câu hỏi:\n+ Khi AI nhận dạng số ngón tay, hệ thống sẽ phát ra âm thanh đọc số tương ứng.\n+ Có thể dùng RAISE Playground với nhóm lệnh mở rộng Text to Speech hoặc\n- Powerpoint chèn âm thanh.\n+ Trẻ chỉ cần giơ tay trước camera, không cần bấm nút nên dễ thao tác.\nBước 5. Kiểm tra\n- -sau khi tích hợp xong, em cần kiểm tra xem hệ thống đã hoạt động đúng chưa, có lỗi gì không và có cần cải thiện gì thêm.\n- -trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:\n+ AI có nhận dạng đúng các tư thế tay không?\n+ Có tình huống nào hệ thống phản hồi sai không?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "7bdfb4f6f5c58e1bdbc0cec51e5499fe16d70312",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 917,
+      "length_token": 443,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 5,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\n+ AI có nhận dạng đúng các tư thế tay không? + Có tình huống nào hệ thống phản hồi sai không?\n+ Em có thể làm gì để cải thiện mô hình?\nGợi ý trả lời câu hỏi:\n+ AI nhận dạng đúng hầu hết các trường hợp, nhưng có thể sai khi ảnh bị thiếu sáng.\n+ Bổ sung dữ liệu cho nhóm bị sai và huấn luyện lại mô hình.\nBước 6. Phát hành và chia sẻ\n- -trình bày sản phẩm và kế hoạch với người khác để mọi người cùng hiểu và có thể sử dụng.\n- -trả lời các câu hỏi sau:\n+ Em sẽ giới thiệu sản phẩm như thế nào?\n+ Đối tượng sử dụng là ai và cần lưu ý điều gì?\n+ Em muốn nâng cấp hoặc mở rộng tính năng gì sau này?\nGợi ý trả lời câu hỏi:\n+ Em có thể làm slide trình bày hoặc quay video minh hoạ cách sử dụng.\n+ Người dùng là trẻ nhỏ, nên giao diện cần đơn giản, dễ thao tác.\n+ Có thể thêm tính năng nhận dạng cử chỉ tay hoặc kiểm tra kết quả học của trẻ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "8b97cade5586a850f35cd2bebcb4e3b3f49462cc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1584,
+      "length_token": 731,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 6,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\n+ Người dùng là trẻ nhỏ, nên giao diện cần đơn giản, dễ thao tác. + Có thể thêm tính năng nhận dạng cử chỉ tay hoặc kiểm tra kết quả học của trẻ.\nb) Thời gian dự kiến\nThời gian dự kiến cho dự án ứng dụng AI hỗ trợ trẻ mầm non tập đếm được mô tả trong bảng sau.\nBảng 9.3.\nThời gian dự kiến cho dự án\n| Giai đoạn | Thời gian | Người thực hiện | Kết quả | Đánh giá trạng thái |\n|-------------------------------------|-------------|-------------------|------------------------------|--------------------------------------|\n| Xác định yêu cầu và mục tiêu cụ thể | 1 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\n| Thu thập dữ liệu | 2 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\n| Huấn luyện mô hình AI | 2 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\n| Phát triển ứng dụng | 2 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\n| Kiểm tra và đánh giá | 2 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\n| Triển khai và hỗ trợ | 1 tuần | | Hoàn thành:\nChưa hoàn thành:\n| Đạt yêu cầu:\nLàm lại hoặc chỉnh sửa:\n|\nNhiệm vụ 9.2.\nCác yếu tố đạo đức liên quan đến dữ liệu và giải pháp\nXét lại tình huống ứng dụng AI hỗ trợ trẻ mầm non tập đếm:\nỞ một lớp Tiếng Anh mầm non gần nhà em, giáo viên dạy các trẻ học đếm bằng cách giơ ngón tay và đọc số tương ứng.\nTuy nhiên, nhiều trẻ chưa có cơ hội luyện tập thêm khi về nhà hoặc chưa để ý ghi nhớ bài học.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 7,
+      "chunk_id": "613557191e4086dc0289b1f5a6b35dfb250cbac3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1001,
+      "length_token": 507,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 7,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\nỞ một lớp Tiếng Anh mầm non gần nhà em, giáo viên dạy các trẻ học đếm bằng cách giơ ngón tay và đọc số tương ứng. Tuy nhiên, nhiều trẻ chưa có cơ hội luyện tập thêm khi về nhà hoặc chưa để ý ghi nhớ bài học.\nHãy tưởng tượng em là học sinh quan tâm đến việc ứng dụng trí tuệ nhân tạo (AI) để giải quyết các vấn đề trong cộng đồng.\nHướng dẫn:\nBước 1.\nXác định các yếu tố đạo đức cần lưu ý\nKhi xây dựng một dự án AI, ngoài việc xác định mục tiêu và thu thập dữ liệu, chúng ta cần đặc biệt quan tâm đến các yếu tố đạo đức để đảm bảo sản phẩm được sử dụng một cách an toàn, công bằng và có trách nhiệm.\nTrong bước này, em sẽ trả lời các câu hỏi để xác định rõ 4 yếu tố đạo đức quan trọng gồm:\nbảo mật dữ liệu, quyền riêng tư dữ liệu, công bằng và không thiên vị, trách nhiệm và minh bạch.\nHãy trả lời các câu hỏi sau để đảm bảo rằng dự án AI của mình không gây hại cho người dùng và tuân thủ các nguyên tắc đạo đức cơ bản.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 8,
+      "chunk_id": "e0b3bd82738ede5618923dbd64e54dce616841bf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1170,
+      "length_token": 574,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 8,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\nbảo mật dữ liệu, quyền riêng tư dữ liệu, công bằng và không thiên vị, trách nhiệm và minh bạch. Hãy trả lời các câu hỏi sau để đảm bảo rằng dự án AI của mình không gây hại cho người dùng và tuân thủ các nguyên tắc đạo đức cơ bản.\n- -bảo mật dữ liệu:\n+ Dữ liệu của dự án sẽ được lưu ở đâu?\n+ Làm thế nào để đảm bảo dữ liệu không bị rò rỉ hoặc sử dụng sai mục đích?\nGợi ý trả lời câu hỏi:\n+ Dữ liệu (ảnh) sẽ được lưu trong thư mục riêng, không chia sẻ lên mạng.\n+ Không sử dụng các nền tảng trực tuyến lưu trữ công khai nếu chưa mã hoá dữ liệu.\n+ Đặt mật khẩu hoặc sử dụng máy tính cá nhân để đảm bảo an toàn.\n- -quyền riêng tư dữ liệu:\n+ Dữ liệu em dùng có hình ảnh của người khác không? Em đã xin phép người đó chưa?\n+ Có thông báo cho người dùng biết dữ liệu sẽ được sử dụng vào việc gì không?\nGợi ý trả lời câu hỏi:\n+ Em chỉ chụp ảnh tay, không chụp mặt. Nếu chụp bạn trong lớp thì phải có sự đồng ý trước. Em sẽ dùng mẫu đơn xin phép nếu cần thu thập ảnh tay từ người khác.\n+ Em sẽ trình bày rõ trong kế hoạch: dữ liệu chỉ dùng để huấn luyện AI học đếm, không dùng cho mục đích khác.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 9,
+      "chunk_id": "6ebc899d1a5a98c5f4be611d98ae14213d42f24a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1094,
+      "length_token": 531,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 9,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\nEm sẽ dùng mẫu đơn xin phép nếu cần thu thập ảnh tay từ người khác. + Em sẽ trình bày rõ trong kế hoạch: dữ liệu chỉ dùng để huấn luyện AI học đếm, không dùng cho mục đích khác.\n- -công bằng và không thiên vị:\n+ AI có thể nhận dạng đúng tay của mọi người không?\n+ Dữ liệu huấn luyện có đa dạng không (tay to, tay nhỏ, da sáng màu, da tối màu,…)?\n+ Nếu AI nhận dạng sai ở một số người, em sẽ làm gì?\nGợi ý trả lời câu hỏi:\n+ Em đã cố gắng thu thập ảnh tay từ nhiều người khác nhau để đa dạng màu da, kích thước.\n+ Nếu AI nhận dạng sai, em sẽ thêm dữ liệu cho nhóm đó để huấn luyện lại.\n+ Em sẽ kiểm tra AI trên nhiều người, không chỉ trên ảnh của một người.\n- -trách nhiệm và minh bạch:\n+ Em có mô tả rõ AI hoạt động như thế nào không?\n+ Em có ghi lại nguồn dữ liệu, cách huấn luyện không?\n+ Nếu AI hoạt động sai thì ai sẽ kiểm tra và sửa?\nGợi ý trả lời câu hỏi:\n+ Em đã viết rõ quy trình trong báo cáo: AI học từ ảnh bàn tay, phát âm số tương ứng.\n+ Em lưu lại ảnh huấn luyện và ghi chú cách phân nhóm dữ liệu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 10,
+      "chunk_id": "08004e21c6548549538b3d52a087c61cf0cfc186",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 965,
+      "length_token": 470,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson8/Thực hành",
+      "parent_chunk_id": "fc96bf2d7cc8f76ce88581952d6c5679f774b088",
+      "subchunk_index": 10,
+      "subchunk_total": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 8\"]\n### Thực hành:\n...\n+ Em đã viết rõ quy trình trong báo cáo: AI học từ ảnh bàn tay, phát âm số tương ứng. + Em lưu lại ảnh huấn luyện và ghi chú cách phân nhóm dữ liệu.\n+ Em sẽ kiểm tra mô hình sau mỗi lần huấn luyện, nếu sai sẽ điều chỉnh ngay và ghi rõ nguyên nhân.\nBước 2. Đề xuất giải pháp để đảm bảo đạo đức\nTrả lời các câu hỏi sau:\n- -làm thế nào để thu thập dữ liệu đúng cách?\n- -làm sao để AI không thiên vị trong nhận dạng?\n- -em cần làm gì để người dùng hiểu rõ sản phẩm?\nVí dụ: Bảo mật dữ liệu, không lưu dữ liệu cá nhân nếu không cần thiết, dùng thư mục riêng để lưu ảnh,…\nBước 3. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo gợi ý sau:\n+ Nếu em tự chụp ảnh bàn tay để huấn luyện AI, có cần xin phép bạn bè hoặc người thân không? Vì sao?\n+ Nếu nhóm em sử dụng ảnh từ Internet để huấn luyện AI mà không kiểm tra bản quyền, điều gì có thể xảy ra?"
+  }
+]

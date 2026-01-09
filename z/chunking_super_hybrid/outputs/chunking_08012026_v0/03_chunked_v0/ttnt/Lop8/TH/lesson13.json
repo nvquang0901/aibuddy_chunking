@@ -1,0 +1,364 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e91fd97dc5b93b4a118f16e7b5953df1fc7d0bbb",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 377,
+      "length_token": 173,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Sử dụng được phần mềm trực quan để lập trình được các chức năng chính của dự án.\n- Kiểm tra được hoạt động của sản phẩm bằng cách dùng thử.\n- Trình bày được ý tưởng, cách làm và kết quả của dự án.\n- Giải thích được dự án giúp ích gì cho người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b64381a84089b219ed8e2da1f0cc376ad85cba08",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 407,
+      "length_token": 201,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Để xây dựng sản phẩm AI, cần xác định mục tiêu rõ ràng và lập kế hoạch thực hiện. Việc kết hợp mô hình học máy và lập trình trực quan giúp tạo ra sản phẩm có khả năng nhận lệnh và phản hồi tự động.\n- Sản phẩm AI có thể hỗ trợ con người thực hiện công việc thuận tiện hơn qua điều khiển bằng giọng nói."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5707d2858c2814e76e14f212fb791c60ad336bbe",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 929,
+      "length_token": 456,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "3fe5a55ce2acc54da1d0afb7acda0ca2ae2fc60b",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 13.1. Phương án nào sau đây là mục tiêu chính của việc sử dụng phần mềm trực quan?\n- A. Tìm lỗi ngữ pháp trong giao diện.\n- B. Tạo hiệu ứng màu sắc đẹp hơn.\n- C. Viết báo cáo sản phẩm.\n- D. Lập trình các chức năng cho sản phẩm.\n- 13.2. Em cần làm gì trước khi chia sẻ sản phẩm AI với người khác?\n- A. Chạy thử để kiểm tra các chức năng.\n- B. Xoá hết mã nguồn.\n- C. Chỉ kiểm tra phần giao diện.\n- D. Gửi ngay cho người dùng.\n- 13.3. Phần mềm lập trình trực quan như Scratch giúp em làm điều gì dưới đây?\n- A. Học ngữ pháp tiếng Anh.\n- B. Kiểm tra kiến thức Toán học.\n- C. Tạo chương trình mà không cần viết mã.\n- D. Thiết kế hình ảnh minh hoạ.\n- 13.4. Khi thuyết trình về sản phẩm của mình, em nên tập trung vào vấn đề nào sau đây?\n- A. Cách hoạt động, kết quả và lợi ích của sản phẩm.\n- B. Cách làm video trình chiếu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7187589eae43bb879a59c3d4c086a6eff7e6fb92",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1074,
+      "length_token": 483,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "3fe5a55ce2acc54da1d0afb7acda0ca2ae2fc60b",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- B. Cách làm video trình chiếu.\n- C. Lịch sử hình thành phần mềm.\n- D. Số dòng lệnh trong mã nguồn.\n- 13.5. Mỗi phát biểu sau đây về những yếu tố cần kiểm tra khi chạy thử sản phẩm AI nhận dạng màu sắc là đúng hay sai?\n| Yếu tố | Đúng | Sai |\n|--------------------------------|--------|-------|\n| a) Độ chính xác của nhận dạng. | | |\n| b) Giao diện sản phẩm. | | |\n| c) Các tình huống sai lệch. | | |\n| d) Khả năng phát nhạc. | | |\n13.6. Mỗi phát biểu sau đây về đặc điểm của phần mềm trực quan là đúng hay sai?\n| Đặc điểm | Đúng | Sai |\n|-------------------------------------|--------|-------|\n| a) Dễ dùng cho người mới học. | | |\n| b) Không cần gõ mã lệnh. | | |\n| c) Tự động sửa lỗi logic. | | |\n| d) Có thể lập trình bằng hình khối. | | |\n- 13.7. Khi tạo một chatbot giúp học sinh học từ vựng tiếng Anh, phương án nào sau đây là bước cần làm trong khi lập trình?\n- A. Viết báo cáo về ngữ pháp tiếng Anh.\n- B. Dùng các khối kéo thả để lập trình phản hồi phù hợp với từng từ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "23814e0f87ec39cc9536a765a9474d8307b2ed7a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1068,
+      "length_token": 517,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "3fe5a55ce2acc54da1d0afb7acda0ca2ae2fc60b",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- B. Dùng các khối kéo thả để lập trình phản hồi phù hợp với từng từ.\n- C. Làm bài kiểm tra từ vựng.\n- D. Gửi thư điện tử mời bạn thử nghiệm.\n- 13.8. Sau khi làm xong sản phẩm AI nhận dạng cảm xúc, em định chia sẻ với lớp. Em nên trình bày thế nào?\n- A. Trình chiếu ảnh hoạt động ngoài giờ.\n- B. Kể tên tất cả các phần mềm đã dùng.\n- C. Giới thiệu ngắn gọn ý tưởng, cách làm và chạy thử sản phẩm.\n- D. Đọc lại toàn bộ mã lập trình.\n- 13.9. Chọn các cụm từ ( chức năng, chạy thử, trình bày ) thích hợp vào các chỗ trống để hoàn thành câu sau:\n- 13.10. Em hãy trình bày sản phẩm AI của mình có thể giúp ích gì cho người dùng.\n- 13.11. Em hãy mô tả ngắn gọn ý tưởng và các bước chính mà em đã làm khi xây dựng sản phẩm AI.\n- 13.12. Em đã kiểm tra sản phẩm AI của mình như thế nào để biết nó hoạt động tốt?\nSau khi hoàn thành sản phẩm AI, em nên \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_ sản phẩm, kiểm tra kĩ các \\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ và chuẩn bị phần \\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ để chia sẻ với người khác."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "af31b2ce9c27c0772affb9c9721c6f989f498eae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 982,
+      "length_token": 460,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 1,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\nNhiệm vụ 13.1: Mở cửa bằng khuôn mặt\nGia đình Minh vừa lắp đặt một hệ thống 'nhà thông minh' có thể điều khiển các thiết bị điện từ xa. Đặc biệt, cửa ra vào được trang bị tính năng nhận dạng khuôn mặt để chỉ cho phép các thành viên trong gia đình mở cửa.\nMột lần, khi bố Minh kiểm tra lịch sử hoạt động của hệ thống, có thông báo cảnh báo về việc một người lạ cố gắng mở cửa. Minh cảm thấy hệ thống này thật hiện đại và thông minh, nhưng cũng tò mò: Làm thế nào thiết bị có thể phân biệt được người quen và người lạ?\nHãy cùng Minh khám phá thêm về tính năng này nhé.\nHướng dẫn:\nBước 1. Huấn luyện mô hình AI.\n- Truy cập vào Teachable Machine: https://teachablemachine.withgoogle.com\n- Bắt đầu và tạo một dự án nhận dạng hình ảnh ( Image Project ).\n- Tạo các lớp hình ảnh: Nên sử dụng tên lớp đơn giản, dễ nhớ như Hình 13.2.\n+ Lớp me (chính tôi): để mô hình nhận dạng được những người có quyền mở cửa.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1234abbf0fb77138605c73dc26da103300118963",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1168,
+      "length_token": 622,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 2,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\n- Tạo các lớp hình ảnh: Nên sử dụng tên lớp đơn giản, dễ nhớ như Hình 13.2. + Lớp me (chính tôi): để mô hình nhận dạng được những người có quyền mở cửa.\n+ Lớp not\\_me (không phải tôi): để mô hình nhận dạng được những người không có quyền mở cửa.\nHình 13.1. Tạo dự án hình ảnh\nLưu ý: Do tính chất bảo mật cao, mỗi lớp nên có từ 40 - 50 bản mẫu và mỗi mẫu cần có hình ảnh sắc nét, ánh sáng tốt, đa dạng góc nhìn.\n- Một số chú ý khi sử dụng hình ảnh với phần mềm huấn luyện mô hình, giúp mẫu hình ảnh tốt hơn và huấn luyện hiệu quả hơn như sau:\n+ Chụp ảnh rõ ràng, đủ sáng: Đảm bảo hình ảnh không bị mờ, tối hoặc thiếu sáng. Nền đơn giản sẽ giúp mô hình dễ tập trung vào đối tượng chính.\n+ Đa dạng góc chụp và tình huống: Chụp đối tượng từ nhiều góc (trái, phải, trên, dưới) và khoảng cách khác nhau. Thay đổi biểu cảm, tư thế, ánh sáng,... nếu đang huấn luyện nhận dạng người hoặc cử chỉ.\n+ Thu thập đủ mẫu cho mỗi lớp: Mỗi lớp cần ít nhất 40 ảnh để mô hình học tốt. Nếu có thể, dùng ảnh từ nhiều người để tăng khả năng nhận dạng chính xác.\nHình 13.2. Tạo các lớp và thêm mẫu hình ảnh\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "df3ce673a177f6a0ee296cf9c37dabe158bf8075",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 968,
+      "length_token": 471,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 3,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\nHình 13.2. Tạo các lớp và thêm mẫu hình ảnh\n- Trả lời các câu hỏi:\n+ Nếu mô hình nhận dạng nhầm giữa các lớp thì em sẽ xử lí thế nào?\n+ Khi thay đổi góc mặt hoặc ánh sáng thì mô hình có thể nhận biết chính xác không?\n- Bước 2. Xuất mô hình và sử dụng trong phần mềm lập trình.\n- Sau khi huấn luyện xong, cần kiểm tra lại mô hình đã nhận dạng tốt hình ảnh chưa. Sau đó xuất mô hình để sử dụng trong phần mềm lập trình trực quan.\nHình 13.3. Xuất mô hình và sao chép link để sử dụng\n- -truy cập phần mềm lập trình trực quan RAISE Playground:\nhttps://playground.raise.mit.edu\n- Tạo dự án và sử dụng nhóm lệnh mở rộng (góc dưới - bên trái) để liên kết mô hình đã huấn luyện và xuất trước đó.\nHình 13.4. Nhóm lệnh mở rộng Teachable Machine\nBước 3. Thiết kế và vẽ sơ đồ tương tác với AI từ thiết bị.\n- Khi thiết kế cần xây dựng các tương tác đơn giản giữa thiết bị, ứng dụng và mô hình AI.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "2c53182daa7d34d09a9f1a7dbec253f4465b69b0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1323,
+      "length_token": 592,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 4,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\nThiết kế và vẽ sơ đồ tương tác với AI từ thiết bị. - Khi thiết kế cần xây dựng các tương tác đơn giản giữa thiết bị, ứng dụng và mô hình AI.\n- Sau khi thiết kế, việc vẽ mô tả sẽ giúp luồng nhìn trực quan hơn, qua đó có thể điều chỉnh phù hợp với chương trình.\nHình 13.5. Sơ đồ tương tác\nBước 4. Lập trình điều khiển mở cửa.\n- Tạo một nhân vật (sprite) trong phần mềm lập trình trực quan. Ví dụ: mèo, robot,… Em cũng có thể tự tạo một nhân vật giống cửa nhà.\n- Tạo các biến để chứa giá trị lớp nhận được từ mô hình và vị trí của nhân vật\n- Sử dụng các lệnh sử dụng mô hình sau khi đã liên kết để gọi đến các lớp đã huấn luyện trong mô hình. Từ đó, thay đổi giá trị của biến chu\\_nha tương ứng với kết quả của mô hình.\n| Tên biến | Loại giá trị | Mô tả |\n|----------------|----------------|--------------------------------------------------------------------------------------------------|\n| chu_nha | Chữ | Dựa theo kết quả của mô hình để xác định có đúng là chủ nhà hay không, từ đó có xử lí tương ứng. |\n| trang_thai_cua | Chữ | Xác định trạng thái (đóng/mở) của cửa. |\nVí dụ:\nMô hình trả về lớp me thì biến chu\\_nha gán là 'đúng'.\nMô hình trả về lớp not\\_me thì biến chu\\_nha gán là 'sai'.\nHình 13.6. Các khối lệnh liên kết tới mô hình\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "2a6375416e7d08bfdf83a8c0e5993bb2dcebcbd3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 981,
+      "length_token": 473,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 5,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\nHình 13.6. Các khối lệnh liên kết tới mô hình\n- Sử dụng sự kiện bấm cờ màu xanh để cài đặt các giá trị mặc định cho các biến, mở camera và bắt đầu thiết bị.\nHình 13.7. Khởi tạo giá trị biến, mở camera và bắt đầu thiết bị\n- Tạo một hành động, như bấm phím trắng (phím cách) để đóng cửa sau khi xác định đúng là chủ nhà và thông báo mở cửa (sẽ thực hiện ở Hình 13.9). Việc này giúp em chủ động hơn khi kiểm thử và trải nghiệm thiết bị trên phần mềm.\n- Lưu ý có cảnh báo nếu không có hành động đóng cửa sau khi mở cửa. Việc này là một tính năng rất thiết thực của thiết bị trong thực tế và cũng giúp em thuận lợi hơn khi kiểm thử.\n- Cuối cùng là mã lệnh xử lí cho hai tình huống chính: người đang nhận dạng là chủ nhà và người đang nhận dạng không là chủ nhà.\nHình 13.8. Khối lệnh đóng cửa khi bấm phím trắng (phím cách)\nHình 13.9. Khối lệnh cảnh báo mở cửa\nHình 13.10. Đoạn chương trình hoàn chỉnh\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "b1f88b38f61ed725cfc58bebba17eccb08d409f4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1008,
+      "length_token": 486,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 6,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\nKhối lệnh cảnh báo mở cửa\nHình 13.10. Đoạn chương trình hoàn chỉnh\n- Thử chạy chương trình và trả lời các câu hỏi:\n+ Nếu AI nhận dạng nhầm khuôn mặt thì chuyện gì xảy ra?\n+ Nếu muốn thiết bị kiểm tra được nhiều trường hợp hơn như người có trong nhà hay không thì làm như thế nào?\nBước 5. Kiểm tra và tinh chỉnh.\n- Em cùng các bạn hãy kiểm tra kết quả với nhiều khuôn mặt khác nhau.\n- Thử thay đổi với góc độ khác, ánh sáng và khuôn mặt có sử dụng phụ kiện.\n- Điều chỉnh mô hình để nhận dạng hình ảnh tốt hơn và đa dạng hơn.\nBước 6. Trình bày kết quả.\n- Em hãy trình diễn trực tiếp sản phẩm trước lớp hoặc nhóm. Đồng thời:\n+ Giới thiệu tình huống và mục tiêu.\n+ Mô tả cách huấn luyện mô hình hình ảnh và liên kết vào phần mềm lập trình trực quan.\n+ Trình bày cách nhân vật phản ứng với lệnh.\n+ Chia sẻ khó khăn trong quá trình lập trình và cách khắc phục.\n+ Chia sẻ các dự định phát triển những tính năng khác cho sản phẩm.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "e789f4c0bca5546bf2948b4c4a418965d79947b9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 968,
+      "length_token": 480,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 7,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\n+ Chia sẻ khó khăn trong quá trình lập trình và cách khắc phục. + Chia sẻ các dự định phát triển những tính năng khác cho sản phẩm.\n- Trả lời các câu hỏi:\n+ AI đã giúp thiết bị nhận dạng khuôn mặt như thế nào?\n+ Nếu áp dụng vào thực tế, em nghĩ có thể dùng mô hình này ở tình huống như thế nào?\nNhiệm vụ 13.2: Trình bày dự án 'mở cửa bằng khuôn mặt'\nEm đã thực hiện dự án dùng AI nhận dạng khuôn mặt để mô phỏng hệ thống mở cửa ở Nhiệm vụ 13.1. Bây giờ, em sẽ trình bày lại dự án như một sản phẩm thực tế, giúp người khác hiểu được sản phẩm hoạt động thế nào, có ích ra sao.\nHướng dẫn:\nBước 1. Ôn lại dự án.\nThảo luận trong nhóm và trả lời nhanh các câu hỏi sau để ghi nhớ dự án mình đã làm:\n- Dự án này giải quyết vấn đề gì trong thực tế?\n- Tại sao nhóm em chọn dùng AI thay vì kiểm tra bằng tay?\n- Em đã dùng công cụ nào để huấn luyện AI?\n- Kết quả của mô hình có chính xác không?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "0e2f49941b55e341f917c3fc352ee1b6fa27a07d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1082,
+      "length_token": 486,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 8,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\n- Em đã dùng công cụ nào để huấn luyện AI? - Kết quả của mô hình có chính xác không?\n- Điều gì làm em thấy dự án này thú vị?\nBước 2. Ghi thông tin vào bảng trình bày.\n| Nội dung cần trình bày | Câu hỏi định hướng |\n|----------------------------|-------------------------------------------------------------------------------------|\n| Tên dự án | Dự án của em tên là gì? |\n| Vấn đề cần giải quyết | Trong thực tế có tình huống nào cần xác minh người? |\n| Ý tưởng giải pháp | AI trong dự án này giúp làm gì? Vì sao lựa chọn AI làm giải pháp cho tình huống đó? |\n| Cách làm | Em đã làm những bước nào? Dùng công cụ nào? |\n| Kết quả đạt được | Mô hình hoạt động thế nào? Có chính xác không? |\n| AI giúp gì cho người dùng? | Nhờ AI, việc mở cửa có gì tiện lợi hơn? |\nBước 3. Vẽ sơ đồ tương tác với AI.\n- Vẽ sơ đồ minh hoạ cách hệ thống hoạt động (có thể vẽ tay hoặc vẽ trên giấy A4).\n- Gợi ý:\n- Trả lời các câu hỏi:\n+ AI có vai trò gì trong hoạt động của sản phẩm?\n+ Người dùng và AI tương tác ra sao?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 9,
+      "chunk_id": "0fa0a5cdebe0ce25450d29eb7d7ee3a5f56f9d99",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1019,
+      "length_token": 482,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 9,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\n- Gợi ý:\n- Trả lời các câu hỏi:\n+ AI có vai trò gì trong hoạt động của sản phẩm? + Người dùng và AI tương tác ra sao?\n+ Kết quả sẽ xảy ra như thế nào?\nNgười → Camera → AI nhận dạng → So sánh với dữ liệu mẫu\n- → Nếu đúng: Mở cửa\n- → Nếu sai: Cảnh báo\nBước 4. Trình bày sản phẩm.\n- Em hãy trình bày ngắn (2 - 3 phút) về dự án của mình trước lớp hoặc nhóm thảo luận.\n- Lưu ý khi trình bày ba nội dung chính:\n+ Ý tưởng: Nói rõ nhóm em muốn giải quyết vấn đề gì và AI được dùng như thế nào.\n- Ví dụ: 'chúng em muốn chỉ người quen mới mở được cửa. Dùng AI để nhận dạng khuôn mặt.'\n+ Cách làm: Trình bày các công cụ đã dùng (teachable Machine, RAISE Playground), cách huấn luyện mô hình và cách kết nối với RAISE Playground.\n- Ví dụ: 'chúng em thu thập ảnh khuôn mặt từng thành viên rồi huấn luyện AI. Sau đó gắn vào RAISE Playground để mô phỏng mở cửa.'\n+ Kết quả: Nêu rõ mô hình hoạt động ra sao, có phân biệt đúng không, có lỗi gì không.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 10,
+      "chunk_id": "a91ebde6bdafd07228980717b1077a14f71542bd",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1514,
+      "length_token": 771,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 10,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\n- Ví dụ: 'chúng em thu thập ảnh khuôn mặt từng thành viên rồi huấn luyện AI. Sau đó gắn vào RAISE Playground để mô phỏng mở cửa.'\n+ Kết quả: Nêu rõ mô hình hoạt động ra sao, có phân biệt đúng không, có lỗi gì không.\n- Ví dụ:\n'mô hình nhận dạng đúng các bạn trong nhóm, nhưng nếu người lạ có khuôn mặt giống thì có thể nhầm lẫn.'\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH\nPhó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung:\nVŨ THỊ VÂN - TRẦN THỊ CẨM ANH Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ:\nĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in:\nVŨ THỊ VÂN - TRẦN THỊ CẨM ANH\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 8\nMã số:\n...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 11,
+      "chunk_id": "9c1985f4cbe2a0371398aaa2fa707db6be40147e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 315,
+      "length_token": 149,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "e5cdbe89c08a93ddca030d32d30e86ce4cc8f629",
+      "subchunk_index": 11,
+      "subchunk_total": 11
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 13\"]\n### Thực hành:\n...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB:\n.../CXBIPH/.../GD\nSố QĐXB:\n.../…………… ngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN:\n978-604-0-..."
+  }
+]

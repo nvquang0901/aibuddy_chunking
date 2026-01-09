@@ -1,0 +1,84 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Trình bày được một số lợi ích khi sử dụng AI trong công việc.
+- Nêu được một công việc mơ ước có AI hỗ trợ.
+
+## Heading: Khởi động
+
+Ông Mộc là một người nông dân. Ngày nào ông cũng thức dậy từ 4 giờ sáng để ra đồng nhổ cỏ, tưới rau và thu hoạch.
+Con trai ông tặng ông một chiếc máy thông minh có trí tuệ nhân tạo (AI) để hỗ trợ công việc.
+Quan sát các hình dưới đây và trả lời câu hỏi:
+Hình 1. Ông Mộc làm việc ngoài đồng 3 tiếng mỗi buổi sáng để hoàn thành công việc.
+
+## Heading: Câu hỏi
+
+Hình 2. Rô-bốt hoàn thành tất cả các công việc ngoài đồng thay ông Mộc trong 30 phút mỗi sáng.
+So sánh công việc của ông Mộc trước và sau khi có rô-bốt hỗ trợ.
+
+## Heading: Khám phá
+
+1. Lợi ích của AI trong công việc
+Trước khi có máy thông minh, ông Mộc phải làm việc rất cực nhọc, mất nhiều thời gian và sức lực. Sau khi có rô-bốt hỗ trợ, ông làm việc nhanh hơn, nhẹ nhàng hơn và không còn vất vả như trước nữa.
+AI đang giúp con người làm việc hiệu quả hơn mỗi ngày. Nhờ có AI, nhiều công việc trở nên nhanh hơn, dễ hơn và chính xác hơn.
+a) AI giúp con người làm việc nhanh hơn
+AI có thể xử lí dữ liệu, hình ảnh và thông tin rất nhanh. Ví dụ, AI có thể giúp người nông dân dự báo thời tiết nhanh và chính xác, chỉ cần xem qua điện thoại hoặc máy đo thông minh. Nhờ đó, bà con biết lúc nào nên gieo hạt, tưới nước hay thu hoạch.
+b) AI giúp con người làm việc đỡ vất vả
+AI  có  thể  làm  thay  con  người  những  việc nặng nhọc hoặc lặp đi lặp lại. Ví dụ: Nhờ có rô-bốt thông minh, việc mang hành lí và tìm  đường  đi  trở  nên  dễ  dàng  hơn,  giúp hành khách - đặc biệt là người lớn tuổi - đỡ vất vả hơn khi di chuyển.
+c) AI giúp con người làm việc chính xác hơn
+AI không bị mệt, không sao nhãng, nên kiểm tra lỗi hay tính toán rất chính xác. Ví dụ, khi tham gia giao thông, AI có thể giúp người lái  xe  tránh  tai  nạn  bằng  cách  nhận  biết nguy hiểm kịp thời.
+
+## Heading: Câu hỏi
+
+Hãy tưởng tượng một ngày làm việc có AI hỗ trợ và một ngày không có AI. Em nghĩ ngày nào sẽ hiệu quả hơn? Vì sao?
+Hình 3. AI - Người bạn dự báo thời tiết của người nông dân
+Hình 4. Rô-bốt giúp đỡ hành khách tại sân bay.
+Hình 5. AI trong ô tô phát hiện nguy hiểm và tự động phanh để bảo vệ an toàn.
+
+## Heading: Ghi nhớ
+
+AI giúp con người làm việc nhanh hơn, đỡ vất vả và chính xác hơn.
+2. Một công việc mơ ước có AI hỗ trợ
+Ngày nay, có rất nhiều công việc, con người không phải làm tất cả một mình. AI không thay thế bộ não con người, mà sẽ là người bạn thông minh luôn đồng hành cùng con người, để công việc trở nên dễ dàng, sáng tạo và thú vị hơn mỗi ngày. Ví dụ: Khi giao hàng, tài xế vẫn là người lái xe, nhưng AI chỉ đường nhanh và tránh tắc nghẽn, giúp công việc suôn sẻ hơn. Ở công viên, rô-bốt có AI nhắc nhở giữ gìn vệ sinh chung.
+Hình 6. Thiết bị AI chỉ đường Bạn đồng hành của người lái xe
+
+## Heading: Câu hỏi
+
+Hình 7. Rô-bốt AI giúp giữ gìn công viên sạch đẹp.
+Chia sẻ về ước mơ nghề nghiệp tương lai của em. Nếu có một công cụ AI giúp đỡ trong công việc đó, em muốn AI làm gì?
+
+## Heading: Ghi nhớ
+
+AI có thể hỗ trợ trong nhiều công việc của các nghề như: giáo viên, bác sĩ, đầu bếp, kĩ sư,...
+
+## Heading: Luyện tập
+
+1. Ghép công việc với thiết bị AI phù hợp.
+Công việc
+1. Bác sĩ cần phát hiện bệnh qua phim chụp.
+2. Phóng viên đọc tin trên truyền hình.
+3. Nhân viên kho sắp xếp hàng hoá.
+4. Nhân viên chăm sóc khách hàng qua điện thoại.
+Thiết bị AI trợ giúp
+- a. Trợ lí ảo dùng AI trả lời và hỗ trợ khách hàng.
+- b. Rô-bốt tự động phân loại và vận chuyển hàng trong kho.
+- c. Giọng đọc ảo do AI tạo ra.
+- d. Máy AI đọc hình ảnh và hỗ trợ chẩn đoán bệnh.
+2. Chơi trò chơi 'tương lai của em - có AI đồng hành'.
+Cách chơi:
+Bước 1: Chọn nghề nghiệp.
+Mỗi học sinh rút thẻ từ bộ thẻ công việc mơ ước trong tương lai (giáo viên, bác sĩ, kĩ sư, đầu bếp,...).
+Bước 2: Tưởng tượng có AI đồng hành trong công việc.
+-  Đặt tên cho bạn AI.
+-  Mô tả hình dáng, tính năng, khả năng đặc biệt của AI.
+Bước 3: Viết 'thẻ tương lai'.
+Hoàn thành thẻ theo mẫu sau:
+Bước 4: Chia sẻ 'thẻ tương lai' với bạn bè, thầy cô.
+
+## Heading: Vận dụng
+
+Thiết kế 'AI - người bạn đồng hành' của em.
+Tưởng tượng em là một nhà sáng chế. Em sẽ tạo ra một máy thông minh có AI để trợ giúp một công việc vất vả mà con người phải làm mỗi ngày. Chia sẻ về ý tưởng tạo ra máy thông minh đó theo các gợi ý:
+-  Công việc em chọn để tạo ra AI trợ giúp là gì? (ví dụ: quét nhà, tưới cây, mang đồ, tìm sách, dọn bàn ăn,...)
+-  AI của em sẽ làm việc đó như thế nào?
+-  Nó có hình dáng ra sao? Có đặc điểm gì đặc biệt?

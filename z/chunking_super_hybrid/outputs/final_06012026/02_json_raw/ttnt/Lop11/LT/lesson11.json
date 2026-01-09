@@ -1,0 +1,146 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "487978a504a5e7b2ace407bae20777b075060aee",
+      "heading": "Mục tiêu",
+      "length": 318,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Sau bài học này, em sẽ:\n- Sử dụng được từ khoá và prompt phủ định (negative prompt) để tạo ảnh.\n- Điều chỉnh được tỉ lệ khung hình và tham số để kiểm soát ảnh tạo ra.\n- Giải thích được cách tạo ảnh từ ảnh gốc và các kĩ thuật inpainting, outpainting.\n- Thực hiện được việc tạo và chỉnh sửa ảnh bằng các kĩ thuật đã học."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c5e3ffa321ed071c21c82e6db1a09ad30929acb9",
+      "heading": "Khởi động",
+      "length": 413,
+      "length_token": 216,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Thảo muốn tạo một hình ảnh có tỉ lệ khung hình 1:1 mô tả hệ Mặt Trời theo phong cách hiện thực với ánh sáng dịu nhẹ và góc nhìn rộng, không có chữ. Tuy nhiên, hình ảnh được tạo ra có nhiều hành tinh hơn thực tế. Thảo tải ảnh về và tiếp tục yêu cầu mô hình bỏ bớt một số hành tinh trong ảnh.\nEm hãy cho biết:\n1. Thảo đã đưa ra những yêu cầu nào khi tạo hình ảnh?\n2. Khi ảnh chưa được như mong muốn, Thảo đã làm gì?"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0ba17b3088de25e6216333037c415dd1c0366f06",
+      "heading": "Khám phá",
+      "length": 1693,
+      "length_token": 865,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "1. Sử dụng mô hình ngôn ngữ lớn để tạo ảnh\na) Các tham số và từ khoá khi tạo ảnh\nKhi tạo ảnh Thảo đã đưa ra các yêu cầu về tỉ lệ khung hình, phong cách, ánh sáng, góc nhìn. Các yếu tố này ảnh hưởng trực tiếp đến ảnh được tạo ra bởi LLM.\nTỉ lệ khung hình: là tỉ lệ giữa chiều rộng và chiều cao của khung hình. Tỉ lệ khung hình quyết định hình dạng khung ảnh, ngang, vuông, dọc. Lựa chọn tỉ lệ khung hình phụ thuộc vào mục đích, khung ngang giúp chứa nhiều chi tiết, tái tạo cảnh quan; khung vuông/dọc giúp tập trung vào chủ thể.\nPhong cách: là cách thức thể hiện bức ảnh. Một số phong cách hình ảnh phổ biến như tranh sơn dầu (oil painting), màu nước (watercolor), phác thảo chì (pencil sketch), hoạt hình (anime style), hiện thực (photorealistic), Van Gogh (van Gogh style),...\nÁnh sáng: cách bố trí và điều chỉnh ánh sáng trong ảnh gồm nguồn sáng, cường độ, màu sắc, hướng chiếu sáng. Ánh sáng ảnh hưởng tới không khí và cảm xúc của bức ảnh (ấm áp, bí ẩn, vui vẻ,…).\nGóc nhìn: là hướng và vị trí của máy ảnh hoặc người vẽ so với chủ thể trong ảnh, gồm góc cao hoặc thấp, góc nghiêng hoặc thẳng, góc rộng hoặc hẹp.\nNgoài ra, còn có các tham số khác ảnh hưởng tới ảnh được tạo ra như mức độ nghệ thuật hoá (stylize), mức độ đa dạng/lạ (chaos),…\nVí dụ 1. Hình ảnh với các tỉ lệ khung hình khác nhau.\nHình 11.1a. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 1:1\nHình 11.1c. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 4:3\nHình 11.1b. Hình ảnh hệ Mặt Trời được tạo bởi công cụ AI với tỉ lệ khung hình 9:16\nVí dụ 2. Hình ảnh với các phong cách khác nhau.\na) Phong cách hoạt hình\nb) Phong cách phác thảo chì\nHình 11.2. Ảnh lớp học theo phong cách khác nhau"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "703a61b7e7b10670b901839f38e2809e05eef2c7",
+      "heading": "Ghi nhớ",
+      "length": 1504,
+      "length_token": 703,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Khi sử dụng LLM để tạo ảnh, ngoài nội dung ảnh, em cần ghi rõ các yếu tố tỉ lệ khung hình, phong cách, ánh sáng, góc nhìn để có được ảnh như mong muốn.\nb) Prompt phủ định\nNgoài các tham số và từ khoá cung cấp cho mô hình, em cũng có thể yêu cầu mô hình không được đưa một số yếu tố như mờ nền, tay chân thừa, logo vào ảnh. Các yêu cầu này ngăn mô hình ngôn ngữ lớn tạo ra các yếu tố không mong muốn trong ảnh.\nPrompt phủ định (negative prompt) là một chuỗi từ khoá thể hiện những gì em muốn tránh xuất hiện trong ảnh theo cú pháp ' không + &lt;yếu tố&gt; '. Ví dụ: không nhoè, không người, không chữ,… Prompt phủ định giúp giảm khuyết điểm, tăng độ chính xác theo yêu cầu, kiểm soát tốt hơn yếu tố thẩm mĩ (thừa tay, kí tự bất thường, nhoè,…).\nVí dụ, yêu cầu ảnh phong cảnh không có người.\na) Ảnh phong cảnh không sử dụng prompt phủ định \"không người\"\nb) Ảnh phong cảnh có sử dụng prompt phủ định \"không người\"\nHình 11.3\nMô hình ngôn ngữ lớn như Chatgpt, Gemini, Google AI Studio,… có khả năng tạo ra ảnh chi tiết theo yêu cầu của người dùng thông qua prompt mô tả. Việc tạo ảnh này được gọi là tạo ảnh từ prompt (text-to-image). Tuy nhiên, để có thể thu được bức ảnh đúng như mong muốn, em cần cung cấp đầy đủ các thông tin về nội dung bức ảnh, tham số và từ khoá cùng với prompt phủ định.\nKhi sử dụng LLM để tạo ảnh, cấu trúc prompt thường có dạng:\nPrompt = Tạo hình ảnh + &lt;nội dung bức ảnh&gt; + &lt;các tham số, từ khoá&gt; + &lt;prompt phủ định&gt;\nHình 11.4. Cấu trúc một prompt tạo ảnh bằng LLM"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "fb8d2f537f90360bb7216135ea605b9af6ac1cd1",
+      "heading": "Ghi nhớ",
+      "length": 1763,
+      "length_token": 859,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Prompt phủ định (negative prompt) là chuỗi các từ khoá liệt kê các yếu tố không muốn có trong ảnh. Prompt phủ định có dạng: không + &lt;yếu tố&gt; .\nPrompt để tạo ảnh bằng LLM có cấu trúc:\nTạo hình ảnh + &lt;nội dung bức ảnh&gt;\n+ &lt;các tham số, từ khoá&gt; + &lt;prompt phủ định&gt; .\n2. Sử dụng mô hình ngôn ngữ lớn để chỉnh sửa ảnh\nKhi sử dụng LLM để tạo ảnh, bức ảnh Thảo thu được có những điểm chưa như mong muốn, hình ảnh có nhiều hành tinh hơn thực tế. Thảo đã sử dụng LLM để chỉnh sửa bức ảnh ban đầu. Việc chỉnh sửa này không yêu cầu dùng phần mềm chuyên dụng mà được thực hiện bằng chính LLM với prompt đơn giản.\nViệc tạo một ảnh mới từ một ảnh gốc (chỉnh sửa) theo prompt mô tả được gọi là tạo ảnh từ ảnh (image-to-image). Để LLM có thể chỉnh sửa ảnh, em cần cung cấp ảnh gốc và các yêu cầu chỉnh sửa trong prompt. LLM sẽ tạo ra ảnh mới dựa trên hai thông tin này.\nKhi cần chỉnh sửa nội dung bên trong bức ảnh (inpainting), LLM sẽ phân tích nội dung ảnh, xác định vùng cần thay đổi và thực hiện các thay đổi theo yêu cầu. Cuối cùng, LLM kết hợp vùng đã chỉnh sửa trở lại ảnh gốc. Ví dụ, Hình 11.5b sử dụng kĩ thuật inpainting để xoá bớt bốn hành tinh trong ảnh gốc ở Hình 11.5a.\nKhi cần mở rộng ảnh gốc và vẽ thêm các nội dung mong muốn (outpainting), LLM sẽ đặt ảnh gốc vào một khung vẽ lớn hơn, phân tích chi tiết ảnh gốc. Sau đó, LLM vẽ vào vùng mới với nội dung theo yêu cầu và phù hợp với ảnh gốc về kết cấu, phong cách, ánh sáng. Ví dụ, Hình 11.5c sử dụng kĩ thuật outpainting mở rộng ảnh, thêm không gian xung quanh, thêm các ngôi sao và sao chổi vào phần rìa ảnh gốc ở Hình 11.5a.\na) Hình ảnh gốc\nb) Hình ảnh được chỉnh sửa nội dung bên trong ảnh (inpainting)\nc) Hình ảnh được mở rộng và vẽ thêm các nội dung mong muốn (outpainting)\nHình 11.5"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 3,
+      "chunk_id": "31b8b933a1587ca6019f08a4bf15c989851b1ae7",
+      "heading": "Ghi nhớ",
+      "length": 356,
+      "length_token": 166,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Mô hình ngôn ngữ lớn có thể được sử dụng để chỉnh sửa ảnh thông qua prompt mô tả (image-to-image). Em có thể chỉnh sửa các nội dung bên trong ảnh (inpainting) hay mở rộng ảnh với nội dung mong muốn (outpainting) bằng cách cung cấp ảnh gốc và yêu cầu.\n3. Thực hành: Sử dụng LLM để tạo và chỉnh sửa ảnh\n(hướng dẫn dưới đây sử dụng ứng dụng Google AI Studio.)"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "1b361a60a04abc3b35470eb5174b9ba758e91def",
+      "heading": "Thực hành",
+      "length": 681,
+      "length_token": 335,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Sử dụng LLM để tạo ảnh có các tỉ lệ và phong cách khác nhau. Bước 1. Mở trình duyệt web và truy cập vào trang web: https://aistudio.google.com/.\nHình 11.6. Giao diện Google AI Studio\nBước 2. Nháy chuột chọn nút lệnh Generate Media , tiếp theo chọn Imagen .\nHình 11.7. Chọn công cụ Imagen\nBước 3. Lựa chọn tỉ lệ khung hình 1:1 ở khu vực phía bên phải.\nBước 4. Nhập prompt \"tạo hình ảnh về Hệ Mặt Trời, Mặt Trời ở trung tâm bức ảnh, xung quanh là các hành tinh cùng với đường biểu diễn quỹ đạo, phong cách hiện thực, ánh sáng dịu nhẹ, góc nhìn rộng. Không chữ\" và nhấn tổ hợp phím Ctrl + Enter.\nHình 11.8. Giao diện công cụ Imagen\nBước 5. Lưu ảnh đã tạo được về máy tính."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "566d47bebc990516dd167d4f2b90dd624ff0f1c2",
+      "heading": "Thực hành",
+      "length": 490,
+      "length_token": 224,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "Nhiệm vụ 2: Sử dụng LLM để chỉnh sửa ảnh.\n- Bước 1. Mở trình duyệt web và truy cập vào trang web: https://aistudio.google.com/.\n- Bước 2. Nháy chuột chọn nút lệnh Generate Media , tiếp theo chọn Gemini image generation .\nHình 11.9. Chọn công cụ Gemini image generation\nBước 3. Tải ảnh thu được ở Nhiệm vụ 1 lên mô hình.\n- Bước 4. Nhập prompt \"hãy xoá bớt bốn hành tinh trong ảnh\" và nhấn tổ hợp phím Ctrl + Enter .\nHình 11.10. Tải ảnh và nhập prompt\nBước 5. Lưu ảnh đã tạo được về máy tính."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "006294b75f49ee85161e1109d295936cdd52bed5",
+      "heading": "Luyện tập",
+      "length": 1049,
+      "length_token": 476,
+      "source_file": "ttnt\\Lop11\\LT\\lesson11.txt"
+    },
+    "page_content": "1. Tỉ lệ khung hình là:\n- A. Độ sáng và tối của ảnh.\n- B. Tỉ lệ giữa điểm sáng nhất và điểm tối nhất trong ảnh.\n- C. Tỉ lệ giữa chiều rộng và chiều cao của ảnh.\n- D. Tỉ lệ giữa khả năng sáng tạo và khả năng mô tả đúng prompt của mô hình.\n2. Prompt phủ định dùng để làm gì?\n- A. Xác định đối tượng cần có trong ảnh.\n- B. Xác định đối tượng không muốn có trong ảnh.\n- C. Tăng độ phân giải ảnh.\n- D. Tăng tốc độ xử lí ảnh của LLM.\n3. Khẳng định nào sau đây là đúng về sự phân biệt giữa hai khái niệm text-to-image và image-to-image?\n- A. Text-to-image và image-to-image đều tạo ảnh chỉ sử dụng prompt.\n- B. Text-to-image và image-to-image đều tạo ảnh chỉ sử dụng ảnh gốc.\n- C. Text-to-image tạo ảnh chỉ sử dụng prompt, image-to-image tạo ảnh sử dụng prompt và ảnh gốc.\n- D. Text-to-image và image-to-image đều tạo ảnh sử dụng cả prompt và ảnh gốc.\n1. Sử dụng công cụ Imagen trong Google AI Studio tạo một bức ảnh gia đình bốn người giữa khung cảnh thiên nhiên.\n2. Hãy thêm hai người vào ảnh thu được từ Vận dụng 1 bằng công cụ Gemini image generation ."
+  }
+]

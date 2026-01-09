@@ -1,0 +1,71 @@
+BÀI 6. MÁY PHÂN LOẠI GIỐNG CON NGƯỜI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được máy có thể phân loại hình ảnh giống như con người.
+-   Trình bày được một số đặc điểm mà máy dùng để phân loại (như màu sắc, hình dạng, kích thước).
+-   Chỉ ra được kết quả máy phân loại (đúng hoặc sai) sau khi quan sát.
+
+## Heading: Khởi động
+
+Cô giáo lớp em có một chiếc máy thông minh đã được dạy để phân loại ba loại quả: cam, táo, chuối, tên là 'máy phân loại quả'.
+Truy cập link hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/m6ytezsvk/
+Cô giáo có hình ảnh quả táo (hình 1).
+Cô giáo đưa hình ảnh quả táo cho máy phân loại. Kết quả máy phân loại (hình 2).
+Hình 1. Hình ảnh quả táo
+Hình 2. Kết quả máy phân loại quả táo
+Khi cô đưa hình ảnh quả chuối cho máy phân loại (hình 3). Máy đưa ra kết quả phân loại (hình 4).
+Hình 3. Hình ảnh quả chuối
+
+## Heading: Câu hỏi
+
+Hình 4. Kết quả máy phân loại quả chuối
+-  Theo em, máy đã dựa trên đặc điểm gì của quả táo, quả chuối để phân loại đúng?
+-  Em thấy máy phân loại có giống mình không? Vì sao?
+
+## Heading: Khám phá
+
+1. Máy có thể phân loại hình ảnh giống con người
+Chúng ta dựa vào đặc điểm như màu sắc, hình dạng, kích thước,... để phân loại các sự vật. Cũng giống con người, "máy phân loại quả" dựa trên hình dạng để phân loại được quả táo, quả chuối.
+Hình  dạng  quả  chuối khác hẳn quả cam và quả táo nên máy phân loại quả chuối rất chắc chắn (hình 4).
+Quả  cam  và  quả  táo cùng có dạng  hình tròn. Kết quả máy phân loại đúng là quả cam  giống  như  con người, nhưng mức độ  chắc  chắn  không bằng  khi  nhận  dạng quả chuối (hình 6).
+Hình 5. Hình ảnh quả cam
+Hình 6. Kết quả máy phân loại quả cam
+
+## Heading: Câu hỏi
+
+-  Quan sát Hình 5, máy đã nhìn vào đặc điểm nào để nhận ra quả trong ảnh?
+-  Cách máy phân loại có giống cách em làm không?
+
+## Heading: Ghi nhớ
+
+Máy có thể phân loại hình ảnh giống như con người.
+2. Máy phân loại đúng hay sai phụ thuộc vào hình ảnh được học
+Thế giới tự nhiên rất phong phú. Máy sẽ phân loại thế nào nếu hình ảnh các loại quả khác so với những gì máy được học?
+Với hình ảnh quả táo bị hỏng, máy phân loại sai quả táo thành quả cam.
+Hình 7. Hình ảnh quả táo bị hỏng
+Quả lê có đặc điểm của tất  cả  các  loại  quả  mà máy đã được học: hình tròn, màu vàng (hình 9). Kết  quả  máy  phân  loại (hình 10).
+Hình 8. Máy phân loại sai quả táo bị hỏng là quả cam.
+Hình 9. Hình ảnh quả lê
+Hình 10. Máy phân loại quả lê bị sai, nhầm lẫn sang quả cam và quả táo.
+
+## Heading: Câu hỏi
+
+-  Vì sao máy phân loại sai quả táo bị hỏng?
+-  Vì sao máy phân loại sai quả lê?
+
+## Heading: Ghi nhớ
+
+Máy phân loại dựa trên đặc điểm của sự vật, có lúc máy phân loại đúng, có lúc máy phân loại sai.
+
+## Heading: Luyện tập
+
+1. Quan sát kết quả máy phân loại trong Hình 11. Trong mỗi trường hợp, máy phân loại đúng hay sai? Vì sao?
+2. Trong Hình 11 c, máy đã dựa vào đặc điểm nào để phân loại?
+Hình 11. Kết quả máy phân loại sự vật
+
+## Heading: Vận dụng
+
+Hãy tưởng tượng, nếu có một chiếc máy giúp bác nông dân phân loại trái cây, em sẽ dạy máy những đặc điểm nào? Vì sao?

@@ -1,0 +1,100 @@
+BÀI 1. AI XUNG QUANH CHÚNG TA
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được một số thiết bị có AI.
+- Mô tả được cách hoạt động của một số thiết bị có AI.
+- Nêu được một số ví dụ về sự trợ giúp của AI trong cuộc sống hằng ngày.
+
+## Heading: Khởi động
+
+Quan sát cách bạn An và bạn Lan bật ti vi qua hai hình sau và trả lời các câu hỏi.
+Hình 1. Bạn An bật ti vi.
+Hình 2. Bạn Lan bật ti vi.
+
+## Heading: Câu hỏi
+
+-  Bạn An và bạn Lan bật ti vi bằng cách nào?
+-  Ti vi của bạn nào là thiết bị có AI? Vì sao?
+
+## Heading: Khám phá
+
+1. AI xung quanh chúng ta
+Trong hai hình trên, bạn An bật ti vi bằng giọng nói còn bạn Lan phải bật ti vi bằng điều khiển từ xa. Ti vi của bạn An là thiết bị có AI vì ti vi hiểu được lời nói của con người và tự động thực hiện yêu cầu.
+Những thiết bị như loa thông minh, rô-bốt hút bụi, ti vi thông minh,… có thể nghe lệnh, nhìn hình ảnh và tự thực hiện các yêu cầu đều là thiết bị có AI.
+Hình 3. Đèn bàn thông minh có AI tự động bật - tắt bằng giọng nói.
+Hình 4. Điện thoại thông minh có AI nhận diện khuôn mặt và mở khoá màn hình.
+
+## Heading: Câu hỏi
+
+- Kể tên một số thiết bị có AI mà em yêu thích.
+- Vì sao em yêu thích thiết bị ấy?
+2. Cách hoạt động của thiết bị AI
+Mỗi thiết bị AI đều được tạo ra nhằm những mục đích nhất định như: giúp con người học tập, làm việc, chăm sóc sức khoẻ, dọn dẹp nhà cửa hoặc giải trí,...
+Thiết bị AI hoạt động nhờ khả năng nhận biết thông tin thông qua giọng nói, hình ảnh, cử động,… sau đó xử lí và phản hồi lại.
+Ví dụ:
+-  Máy  phát  hiện  sâu  bệnh  giúp  bác nông dân phát hiện sớm khi cây bị sâu hại. Thiết bị này dùng ca-mê-ra để  quét  hình  ảnh  lá  cây,  nếu  thấy dấu  hiệu  bất  thường,  máy  sẽ  gửi thông báo ngay. Nhờ đó, bác nông dân biết để xử lí kịp thời, tránh sâu bệnh lây lan.
+Hình 3. Máy phát hiện sâu bệnh và ra thông báo cho các bác nông dân.
+-  Xe đạp thông minh sử dụng trí tuệ nhân tạo để nhận biết đường đi, chướng ngại vật và thời tiết. Xe đưa ra chỉ dẫn bằng giọng nói, giúp em không bị lạc đường, đi lại an toàn hơn và biết khi nào cần nghỉ ngơi.
+Hình 4. Xe đạp thông minh - Người bạn chỉ đường đáng tin cậy Quan sát các hình dưới đây và trả lời câu hỏi:
+Hình 5. Kính thông minh - Trợ lí học ngôn ngữ
+
+## Heading: Câu hỏi
+
+Hình 6. Tủ lạnh thông minh - Trợ lí bếp tiện lợi
+-  Nêu cách hoạt động của kính thông minh và tủ lạnh thông minh trong Hình 5 và Hình 6.
+-  Mô tả hoạt động của thiết bị thông minh mà em muốn có.
+
+## Heading: Ghi nhớ
+
+Thiết bị có AI hoạt động bằng cách nhìn hoặc nghe để hiểu yêu cầu của con người và tự động thực hiện công việc phù hợp.
+2.  Sự  trợ  giúp  của  AI  trong cuộc sống
+Xung  quanh  chúng  ta  có  rất  nhiều thiết bị thông minh có AI. AI trong các thiết bị này giúp con người trong học tập, công việc và vui chơi giải trí.
+Các thiết bị có AI giúp con người làm việc nhanh chóng, tiết kiệm thời gian và thuận tiện hơn mỗi ngày.
+Hình 5. Cửa thông minh nhận diện khuôn mặt để mở cửa giúp em mà không cần chìa khoá.
+Hình 6. Máy dịch giọng nói giúp em hiểu được các ngôn ngữ khác nhau.
+Hình 8. Lan chơi trò đố vui cùng trợ lí ảo trên máy tính.
+Hình 7. Ứng dụng học tập thông minh giúp em trong học tập.
+
+## Heading: Ghi nhớ
+
+Các thiết bị có AI hỗ trợ con người trong công việc, học tập và giải trí hằng ngày.
+
+## Heading: Câu hỏi
+
+Nếu được chọn một người bạn rô-bốt AI, em sẽ muốn rô-bốt giúp em việc gì nhất (ví dụ: học bài, dọn dẹp hay chơi trò chơi cùng em)? Vì sao?
+
+## Heading: Luyện tập
+
+1. Chọn phương án Đúng hoặc Sai cho các câu dưới đây:
+- A. Rô-bốt hút bụi có AI có thể tự đi quanh nhà để làm sạch sàn nhà.
+- B. Cái bút bi thông thường là một thiết bị có AI.
+- C. Google Maps là một ứng dụng có AI giúp chỉ đường.
+- D. Cái thước kẻ biết nói là thiết bị có AI.
+2. Ghép tên thiết bị thông minh với cách hoạt động và các công việc chúng có thể làm cho phù hợp.
+3. Chọn từ thích hợp ( giọng nói , nhận diện , thông minh ) thay thế cho chỗ trống để hoàn thành nội dung về loa thông minh.
+| Thiết bị thông minh             | Cách hoạt động                                            | Công việc có thể làm                                               |
+|---------------------------------|-----------------------------------------------------------|--------------------------------------------------------------------|
+| 1. Máy chụp ảnh thông minh      | A. Phân tích dữ liệu thời tiết và phản hồi bằng giọng nói | a) Nhắc em đi ngủ, học bài, sinh hoạt đúng giờ                     |
+| 2. Đồng hồ thông minh           | B. Phân tích hình ảnh chất lượng cao                      | b) Nhắc em mang quần áo và đồ dùng thích hợp với thời tiết         |
+| 3. Thiết bị AI dự báo thời tiết | C. Theo dõi các hoạt động và thời gian trong ngày         | c) Tự động nhận diện gương mặt và chọn thời điểm chụp ảnh đẹp nhất |
+Chiếc loa AI rất \_\_(1)\_\_. Loa có thể \_\_(2)\_\_ được \_\_(3)\_\_ của em và mở đúng bài hát em yêu thích.
+4. Chọn phương án đúng cho câu hỏi: Một chiếc đồng hồ thông minh có thể giúp con người việc gì?
+- A. Làm bài tập về nhà.
+- B. Tự động báo giờ, đếm bước chân, đo nhịp tim.
+- C. Vẽ hình chính xác.
+- D. Hỗ trợ làm việc nhà.
+5. Chọn các phương án đúng mô tả hoạt động của máy phát hiện sâu bệnh.
+- A. Máy chỉ quét hình ảnh lá cây mà không gửi thông báo.
+- B. Máy dùng ca-mê-ra quét hình ảnh lá cây để phát hiện dấu hiệu bất thường.
+- C. Nếu thấy lá cây có dấu hiệu bất thường, máy sẽ gửi thông báo ngay.
+- D. Máy chỉ lưu trữ hình ảnh mà không phân tích để phát hiện dấu hiệu bất thường.
+
+## Heading: Vận dụng
+
+Một bạn nhỏ lớp 4 thường hay quên đồ, dễ lạc đường và học tiếng Anh chưa tốt. Hãy gợi ý một thiết bị AI phù hợp nhất để giúp bạn nhỏ đó theo các câu hỏi sau:
+- Em chọn thiết bị AI nào? Thiết bị đó có đặc điểm gì?
+- Thiết bị đó hoạt động như thế nào?
+- Thiết bị đó giúp bạn nhỏ những việc gì?
+- Nếu em được nâng cấp thiết bị đó, em sẽ thêm tính năng gì? Vì sao?

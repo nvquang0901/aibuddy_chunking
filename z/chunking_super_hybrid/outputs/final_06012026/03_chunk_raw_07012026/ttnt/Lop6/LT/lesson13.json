@@ -1,0 +1,373 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2628eca1076beafef1ae73210ee3da3935a2c91a",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 634,
+      "length_token": 294,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nSau khi được tìm hiểu về các ứng dụng của trí tuệ nhân tạo (AI), bạn Chi nhận ra rằng AI không chỉ là kiến thức trong sách vở mà còn có thể hỗ trợ giải quyết nhiều vấn đề thực tế trong cuộc sống hằng ngày. Từ đó, Chi mong muốn có thể tự tay thực hiện một dự án AI sáng tạo - một sản phẩm giúp ích cho việc học tập hoặc sinh hoạt thường ngày.\nĐể hỗ trợ bạn Chi, em hãy suy nghĩ và trả lời câu hỏi sau:\n\"nếu được cùng nhóm thực hiện một sản phẩm AI, em muốn tạo ra sản phẩm gì?\nHình 13.1. Học sinh lập trình sản phẩm trí tuệ nhân tạo (AI Project)\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "580f54c9a4995fc48027bb626e143c6869b5d0d1",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 276,
+      "length_token": 128,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Chọn được chủ đề cho dự án AI của nhóm.\n- Thực hiện được một phần sản phẩm như huấn luyện AI, lập trình Scratch.\n- Trình bày được dự án trước lớp, nói rõ sản phẩm giúp ích gì.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e953784f239758e99c3ecd5d0335cdad3235c096",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 951,
+      "length_token": 470,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "708ac4df36b34ed6913ac85ffbd99658482fc58d",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n1. Xác định chủ đề, ý tưởng và kế hoạch dự án nhóm AI\nĐể có thể tạo dự án AI, em cần thực hiện ba bước lựa chọn vấn đề thực tế.\nBước 1. Xác định tình huống thực tế cần giải quyết.\nTìm một vấn đề gần gũi, quen thuộc trong cuộc sống hằng ngày.\nVí dụ, ở sân trường hoặc công viên, rác thải có thể bị vứt không đúng nơi quy định.\nBước 2. Lựa chọn giải pháp công nghệ sử dụng AI.\nXem xét liệu AI có thể giúp phát hiện, phân loại hoặc phản hồi tình huống không?\nVí dụ, dùng AI nhận dạng tư thế của người, từ đó phản hồi theo tình huống mà người dùng yêu cầu như tiến sang phải, tiến sang trái.\nBước 3. Mô tả sản phẩm thông qua chức năng của nó.\nNêu các chức năng cụ thể mà sản phẩm sẽ thực hiện.\nVí dụ, một mô hình AI nhận dạng tư thế, sử dụng phần mềm lập trình trực quan phản hồi bằng cách tạo nhân vật Robot nhặt rác và có tăng điểm thưởng mỗi khi nhặt được một vật thể rác .\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "eeada4621c68c77a31e6bba083cf49a8bf1fda91",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1020,
+      "length_token": 420,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "708ac4df36b34ed6913ac85ffbd99658482fc58d",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n...\nVí dụ, một mô hình AI nhận dạng tư thế, sử dụng phần mềm lập trình trực quan phản hồi bằng cách tạo nhân vật Robot nhặt rác và có tăng điểm thưởng mỗi khi nhặt được một vật thể rác .\nCác nhóm sẽ điền vào bảng 'nội dung dự án AI sáng tạo':\n| Đề mục | Nội dung gợi ý |\n|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|\n| Chủ đề dự án | Tạo chương trình dọn rác điều khiển bằng nhận dạng tư thế. |\n| Ý tưởng sản phẩm | Điều khiển robot nhặt rác: khi em dùng tư thế giơ tay trái thì robot thu gom rác ở bên trái, khi em giơ tay phải thì robot thu gom rác ở bên phải. |\n| Đối tượng sử dụng | Học sinh trường em. |\n| Các chức năng chính | Điều khiển robot thu nhặt rác bằng tư thế. |\nSau khi điền phiếu, từng nhóm cử đại diện trình bày ngắn gọn ý tưởng của nhóm mình trước lớp. Các nhóm khác và thầy/cô giáo nhận xét, góp ý.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "da1745f3ce2a097fd50811140d75d3949793e780",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 930,
+      "length_token": 448,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nKhi bắt đầu một dự án AI nhóm, cần xác định rõ chủ đề, ý tưởng sản phẩm, đối tượng sử dụng và các chức năng chính của sản phẩm.\n2. Quy trình tạo sản phẩm AI cơ bản\nSau khi xác định được chủ đề, nhóm sẽ tiến hành phát triển sản phẩm. Quá trình thường có 4 bước:\nBước 1. Thu thập dữ liệu: chụp hoặc tìm hình ảnh, văn bản, câu hỏi phù hợp với chủ đề.\nBước 2. Huấn luyện AI: dùng phần mềm học máy để dạy AI nhận dạng, phân loại, trả lời.\nBước 3. Lập trình tích hợp: kết hợp mô hình AI vào phần mềm lập trình trực quan (chẳng hạn như Scratch hoặc RAISE Playground ).\nBước 4. Kiểm tra và hoàn thiện: thử nghiệm, chỉnh sửa, bổ sung để sản phẩm chạy ổn định.\n3. Thực hành: Dự án AI tạo chương trình dọn rác điều khiển bằng nhận dạng tư thế\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine và phần mềm lập trình trực quan RAISE Playground.)\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9d078afad164f706e4e76dfc77bf9ab990b59500",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1193,
+      "length_token": 561,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c08429b2965ef7dc1e0dfb261aa211413728503b",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1.\nSử dụng phần mềm máy học để tạo hai lớp Sang Trái và Sang Phải .\nHướng dẫn\nBước 1.\nTruy cập ứng dụng trực tuyến Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Pose Project để khởi tạo mô hình AI nhận dạng tư thế, chuyển động.\nCửa sổ tạo các lớp dữ liệu mở ra như Hình 13.2.\nHình 13.2.\nTạo mô hình nhận dạng tư thế, chuyển động bằng Teachable Machine\nBước 2.\nĐổi tên cho lớp đối tượng từ Class 1 thành Sang Trái (hình 13.3).\nHình 13.3.\nĐổi tên của lớp dữ liệu\nBước 3.\nĐặt người mẫu ở tư thế ngồi bình thường, giơ tay trái trước camera.\nNhấn giữ nút trái chuột trên nút Hold to Record để chụp liên tiếp nhiều ảnh (hình 13.4).\nHình 13.4.\nNhấn giữ nút trái chuột trên nút Hold to record để chụp liên tiếp nhiều ảnh\nLưu ý.\nDo hiển thị trên phần mềm Teachable Machine bị ngược với ngoài đời thực (khi em giơ tay trái thì hình ảnh của em trong camera giơ tay phải), nên để tránh việc nhầm lẫn trong huấn luyện và xây dựng phần mềm, ta đặt tên lớp là Sang Trái (ứng với người trong ảnh giơ tay phải) và Sang Phải (ứng với người trong ảnh giơ tay trái).\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e4f6f2037a197e100131017bca58a35fa9cf0de4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 910,
+      "length_token": 449,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c08429b2965ef7dc1e0dfb261aa211413728503b",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\n...\nDo hiển thị trên phần mềm Teachable Machine bị ngược với ngoài đời thực (khi em giơ tay trái thì hình ảnh của em trong camera giơ tay phải), nên để tránh việc nhầm lẫn trong huấn luyện và xây dựng phần mềm, ta đặt tên lớp là Sang Trái (ứng với người trong ảnh giơ tay phải) và Sang Phải (ứng với người trong ảnh giơ tay trái).\nKhi đó, lớp Sang Trái ứng với tư thế người mẫu giơ tay trái ngoài đời thực giúp cho em dễ dàng thao tác.\nBước 4.\nSau khi chụp được một số lượng ảnh vừa đủ (tối thiểu 50 mẫu ảnh), nháy chuột vào nút × ở bên phải chữ Webcam .\nLúc này ta sẽ có dữ liệu cho lớp đầu tiên Sang Trái (hình 13.5).\nHình 13.5.\nDữ liệu của lớp Sang Trái\nBước 5.\nThực hiện tương tự Bước 3, Bước 4 , để tạo lớp thứ hai Sang Phải khi người mẫu giơ tay phải (hình 13.6) .\nHình 13.6.\nTạo lớp dữ liệu Sang Phải khi người mẫu giơ tay phải\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c1a394c749c881a0f14c233be25eef5bf187421f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 697,
+      "length_token": 316,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 2. Huấn luyện cho máy tính phân loại các lớp Sang Trái và Sang Phải . Sau đó xuất mô hình để sử dụng trong phần mềm lập trình trực quan RAISE Playground .\nHướng dẫn\nBước 1. Nháy chuột vào nút Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh (hình 13.7).\nHình 13.7. Máy tính học để phân loại đối tượng\nBước 2. Chọn Export Model → Upload my model để tạo và sao chép đường liên kết (link) mô hình (hình 13.8). Đường liên kết này sẽ được tích hợp vào phần mềm lập trình trực quan.\nHình 13.8. Xuất mô hình từ phần mềm học máy để lấy đường liên kết tích hợp vào phần mềm lập trình trực quan\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "306c9d15136dd9de08ad9d89936b859e5c9f8ebf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1013,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "790bb9e36470bfb4610d1684f47eb4db5afea2fa",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 3. Lập trình phần mềm 'dọn rác điều khiển bằng nhận dạng tư thế'. B\nHướng dẫn\nBước 1. Truy cập phần mềm lập trình trực quan RAISE Playground tại địa chỉ: https://playground.raise.mit.edu/httyr/.\nBước 2. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model và dán đường liên kết tới mô hình vào ô liên kết (hình 13.9).\nHình 13.9. Sử dụng liên kết trong phần mềm lập trình trực quan\nBước 3. Sử dụng các lệnh lập trình cho nhân vật Sprite1 như Hình 13.10.\n- Khi bấm vào lá cờ, nhân vật sẽ sử dụng model theo liên kết.\n- Thêm hành động mở video và đặt độ trong suốt của video thành 50 (hình ảnh video mờ đi một nửa so với thông thường).\nHình 13.10. Khối lệnh lập trình cho nhân vật sử dụng model và mở camera\nBước 4. Sử dụng các lệnh lập trình cho nhân vật Sprite1.\n- Sử dụng cấu trúc vòng lặp và rẽ nhánh để kiểm tra điều kiện: nếu mô hình nhận dạng tư thế Sang Trái lớn hơn 0.8 thì nhân vật di chuyển sang bên trái (hình 13.11).\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "58e609d917390bf9490276cb34e91d598f1ce1e9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1171,
+      "length_token": 560,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "790bb9e36470bfb4610d1684f47eb4db5afea2fa",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Sử dụng cấu trúc vòng lặp và rẽ nhánh để kiểm tra điều kiện: nếu mô hình nhận dạng tư thế Sang Trái lớn hơn 0.8 thì nhân vật di chuyển sang bên trái (hình 13.11).\n- Sử dụng cấu trúc vòng lặp và rẽ nhánh để kiểm tra điều kiện: nếu model nhận dạng tư thế Sang Phải lớn hơn 0.8 thì nhân vật di chuyển sang bên phải. Nếu không thoả mãn cả hai điều kiện Sang Trái và Sang Phải thì nhân vật đứng yên (hình 13.12).\nHình 13.11. Khối lệnh lập trình cho nhân vật di chuyển sang trái.\nHình 13.12. Khối lệnh lập trình cho nhân vật di chuyển sang phải\nBước 5. Tạo nhân vật hộp sữa (milk) đóng vai trò \"rác\" trong phần mềm (hình 13.13).\nHình 13.13. Nhân vật Milk\nBước 6. Khởi tạo giá trị biến Điểm và tạo ra các bản sao của nhân vật Milk (hình 13.14).\nHình 13.14. Khối lệnh lập trình cho nhân vật Milk\nBước 7. Lập đoạn chương trình để bản sao của Milk rơi từ trên xuống, nếu chạm vào Sprite1 thì biến mất và được cộng thêm điểm (hình 13.15).\n- Các bản sao của nhân vật Milk được tạo ra sẽ đi tới các vị trí ngẫu nhiên.\n- Nếu bản sao chạm vào nhân vật Sprite1 thì sẽ được cộng điểm và bản sao bị xoá.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "19bc91e027355e2d76e18e7e9994a691e20a9eed",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 415,
+      "length_token": 202,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "790bb9e36470bfb4610d1684f47eb4db5afea2fa",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Nếu bản sao chạm vào nhân vật Sprite1 thì sẽ được cộng điểm và bản sao bị xoá.\n- Các bản sao này liên tục rơi xuống cho đến khi chạm cạnh dưới màn hình (điều kiện là tung độ &lt; -150) thì bị xoá.\nHình 13.15. Đoạn lệnh cho bản sao của nhân vật Milk\nBước 8. Chạy chương trình để xem kết quả (hình 13.16).\nHình 13.16. Chạy chương trình\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "20bb1dfd37e2e9684f27764355ec3eb160605bda",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1363,
+      "length_token": 667,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Chủ đề nào sau đây phù hợp nhất để làm một dự án AI đơn giản trong lớp học?\n- A. Làm bài kiểm tra Toán học lớp 6.\n- B. Nhận dạng khuôn mặt người nổi tiếng.\n- C. Phân loại rác thải trong trường học.\n- D. Thiết kế phần mềm chỉnh sửa video chuyên nghiệp.\n2. Khi sử dụng phần mềm máy học để huấn luyện AI nhận dạng ảnh, nhóm cần thực hiện việc nào dưới đây?\n- A. Viết mã code chi tiết.\n- C. Kiểm tra lại câu hỏi.\n- B. Gán nhãn cho dữ liệu mẫu.\n- D. Chỉ nhập văn bản.\n3. Phương án nào sau đây là ví dụ về chức năng của một sản phẩm AI hỗ trợ học tập?\n- A. Nhận dạng loại trái cây qua ảnh.\n- B. Gợi ý từ mới tiếng Anh khi học sinh hỏi.\n- C. Đếm số bước chân mỗi ngày.\n- D. Gửi cảnh báo khi trời mưa.\n4. Khi giới thiệu sản phẩm AI trước lớp, thông tin nào sau đây nên được trình bày rõ nhất?\n- A. Tên các thành viên trong nhóm.\n- B. Màu yêu thích khi làm giao diện.\n- C. Vấn đề cần giải quyết và cách sản phẩm giúp ích.\n- D. Tổng số tệp đã lưu trong máy.\n1. Đề xuất một cách mở rộng hoặc cải tiến sản phẩm AI mà nhóm đã xây dựng (ví dụ bổ sung chức năng mới, mở rộng phạm vi sử dụng, tích hợp với phần mềm khác,…).\n22. Nêu ý kiến về việc áp dụng sản phẩm vào thực tế trường học hoặc đời sống hằng ngày.\n2. Trao đổi với các nhóm khác về ý tưởng phát triển thêm cho sản phẩm AI.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "014a2f90695e2a5e7a9fe2039b494b12ecb8ad06",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1152,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "6be2da31379e375373cc60df40bd3774e735be32",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\nBẢNG GIẢI THÍCH THUẬT NGỮ\n| Thuật ngữ | Giải thích | Trang |\n|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|\n| C Chatbot | Phần mềm trả lời tự động các câu hỏi, hướng dẫn người dùng bằng AI.\n| 8 |\n| G Gán nhãn | Đặt tên đúng cho dữ liệu để máy tính biết đó là gì và học cho chính xác.\nVí dụ: Một bức ảnh con chó được gán nhãn là 'chó'; Một đoạn tiếng nói vui vẻ được gán nhãn là 'vui'.\n| 33 |\n| Học máy (machine Learning) | Học máy là cách để máy tính tự học từ dữ liệu để đưa ra dự đoán hoặc quyết định, mà không cần người dạy từng việc một.\n| 9 |\n| Huấn luyện (training) | Quá trình con người cung cấp nhiều dữ liệu để máy học cách nhận ra mẫu hoặc quy luật, từ đó biết cách xử lí các tình huống tương tự sau này.\n| 18 |\n| M Mô hình | Một chương trình máy tính, giống như 'bộ não máy', học từ nhiều ví dụ để giúp máy nhận biết hoặc dự đoán dựa trên dữ liệu.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "860690f05d1079414d1d33814059fdf6f19292b5",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 897,
+      "length_token": 432,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "6be2da31379e375373cc60df40bd3774e735be32",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\n| 18 |\n| M Mô hình | Một chương trình máy tính, giống như 'bộ não máy', học từ nhiều ví dụ để giúp máy nhận biết hoặc dự đoán dựa trên dữ liệu.\n| 7 |\n| N Nhận dạng (trong AI) | Quá trình máy tính nhìn, nghe hoặc đọc dữ liệu để nhận ra đó là gì, hay thuộc nhóm nào.\nVí dụ: Máy có thể nhìn vào bức ảnh và nhận ra đó là con mèo.\n| 17 |\n| T Thiên vị | Máy học không công bằng, đưa ra kết quả sai lệch vì dữ liệu huấn luyện không đầy đủ hoặc lệch về một phía.\nVí dụ: Nếu máy chỉ học từ ảnh của mèo trắng, sau đó gặp mèo đen thì không nhận ra vì máy bị thiên vị mèo trắng.\n| 93 |\n| W Webcam | Loại máy ảnh kết nối với máy tính và có thể sử dụng thông qua trình duyệt web.\nTrên laptop, webcam thường được tích hợp sẵn.\n| 18 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "60139b5e8adc977d11210ef7ae107fa2cc13c039",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1129,
+      "length_token": 568,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "6be2da31379e375373cc60df40bd3774e735be32",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\n| 18 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: ĐẶNG THỊ MINH THU - NGUYỄN THỊ THANH XUÂN Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: ĐẶNG THỊ MINH THU - NGUYỄN THỊ THANH XUÂN\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "d85d9fa5811862ec77fd7656c1e8a8aa2f18b5dc",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 593,
+      "length_token": 287,
+      "source_file": "ttnt\\Lop6\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "6be2da31379e375373cc60df40bd3774e735be32",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 6\nMã số: ...\nIn …………\nbản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../……………\nngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý ……\nnăm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 13]"
+  }
+]

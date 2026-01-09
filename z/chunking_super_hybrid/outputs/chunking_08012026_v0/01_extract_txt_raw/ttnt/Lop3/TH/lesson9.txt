@@ -1,0 +1,101 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Nhận biết được rằng máy dễ đoán sai nếu có dữ liệu.
+- Quan sát và ghi lại kết quả sai của máy khi thiếu dữ liệu.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến THỨC
+Nếu có ít dữ liệu để dạy máy học thì máy dễ dự đoán sai.
+
+## Heading: Câu hỏi và bài tập
+
+CÂU HỎI VÀ BÀI TẬP
+1. Bình dùng hình ảnh để dạy cho máy nhận dạng con chó. Nhưng Bình chỉ cho máy học từ đúng một ảnh vẽ con chó. Sau đó, khi đưa một hình ảnh khác về con chó thật để máy nhận dạng, máy không nhận dạng được. Vì sao máy không nhận dạng được?
+- A. Vì máy bị hỏng.
+- B. Vì máy chưa được học nhiều hình ảnh về con chó.
+- C. Vì máy chỉ nhận ra con chó màu đen.
+2. Trong giờ Tin học, cô giáo cho máy học cách phân biệt quả táo và quả cam. Nhưng máy chỉ được học từ hình quả táo màu đỏ. Khi cho máy nhận dạng quả táo màu xanh, máy bị nhầm là quả cam. Điều này cho thấy điều gì?
+- a) Máy chỉ thích quả màu đỏ.
+- b) Máy thích quả cam.
+- c) Máy cần học nhiều hình ảnh quả táo khác nhau để đoán đúng hơn.
+3. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+4. Lan dùng hình ảnh để dạy máy phân biệt cái bàn và cái ghế. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+5. Bạn Nam dùng hình ảnh vẽ bằng tay để dạy máy nhận dạng con mèo. Khi kiểm tra bằng ảnh con mèo thật, máy không nhận dạng đúng.
+- a) Vì sao máy nhận dạng sai?
+- b) Em có thể làm gì để giúp máy nhận dạng đúng hơn?
+| Phát biểu                                                 | Đúng   | Sai   |
+|-----------------------------------------------------------|--------|-------|
+| a) Máy cần xem nhiều hình ảnh khác nhau để học tốt hơn.   |        |       |
+| b) Máy chỉ cần xem một hình là sẽ nhận dạng đúng mọi vật. |        |       |
+| c) Máy có thể bị nhầm nếu chưa học đủ hình ảnh.           |        |       |
+| Phát biểu                                                                                                 | Đúng   | Sai   |
+|-----------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Nếu chỉ học từ những hình ảnh cái bàn hình chữ nhật, máy có thể nhầm cái bàn hình tròn là đồ vật khác. |        |       |
+| b) Máy sẽ học tốt hơn nếu được xem nhiều kiểu bàn và ghế khác nhau.                                       |        |       |
+| c) Máy sẽ luôn đoán đúng tất cả các loại bàn, ghế.                                                        |        |       |
+Hình 1. Bộ ảnh vẽ dùng để dạy máy học về con mèo
+Hình 2. Kết quả máy nhận dạng con mèo thật
+6. Chọn từ ( thêm dữ liệu, học ít ảnh, rõ ràng và đa dạng ) để thay cho chỗ trống trong các phát biểu sau:
+- Máy sẽ đoán sai nếu được \_\_\_\_\_\_(1)\_\_\_\_\_\_.
+- Để giúp máy đoán đúng, em cần \_\_\_\_\_\_(2)\_\_\_\_\_\_.
+- Ảnh để máy học phải \_\_\_\_\_\_(3)\_\_\_\_\_\_ thì máy mới học tốt.
+7. Chọn đúng hoặc sai cho các phát biểu sau:
+8. Hãy nối mỗi nguyên nhân ở cột bên trái với kết quả phù hợp ở cột bên phải.
+| Phát biểu                                          | Đúng   | Sai   |
+|----------------------------------------------------|--------|-------|
+| a) Máy luôn đoán đúng nếu chỉ học một ảnh.         |        |       |
+| b) Máy cần nhiều ảnh khác nhau để học tốt.         |        |       |
+| c) Nếu ảnh kiểm tra mờ, máy vẫn đoán đúng.         |        |       |
+| d) Dữ liệu rõ ràng và đủ loại sẽ giúp máy học tốt. |        |       |
+Nguyên nhân
+1. Máy học ít ảnh
+2. Máy học nhiều ảnh rõ ràng
+3. Ảnh mờ và thiếu góc chụp
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Nhận biết được máy có thể đoán sai nếu chưa học đủ dữ liệu. Biết cách kiểm tra và nhận xét kết quả mà máy đưa ra
+Bạn An muốn dạy máy phân biệt giữa con chó và con mèo. An dùng một số ảnh chó và mèo để cho máy học. Nhưng khi An đưa một ảnh mới mà máy chưa từng thấy, máy lại đoán sai. Em hãy kiểm tra lại dữ liệu mà An dùng để dạy máy về con chó; Quan sát máy đoán như thế nào; Viết lại nhận xét của em về kết quả đoán của máy.
+Hướng dẫn:
+Bước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.
+Kết quả
+- a) Máy nhầm lẫn
+- b) Máy đoán sai
+- c) Máy đoán đúng hơn
+Hình 1. Dữ liệu dạy máy học về con chó
+Bước 2: Thử cho máy nhận dạng.
+-  Vào mô hình AI tại đây:
+Https://teachablemachine.withgoogle.com/models/ltmuqqkvy/
+hoặc quét mã QR
+-  Dùng 1 ảnh mới (máy chưa học) của chó hoặc mèo để thử nghiệm.
+-  Quan sát máy đoán là con chó hay con mèo.
+22238
+a) Hình ảnh cho máy nhận dạng
+b) Kết quả nhận dạng của máy
+Hình 2. Kết quả máy nhận dạng ảnh con chó
+Bước 3: Nhận xét kết quả.
+Em nhận xét kết quả theo gợi ý:
+- a) Máy đoán đúng hay sai?
+- b) Ảnh mới có gì khác với ảnh mà máy đã học?
+- c) Máy cần thêm ảnh gì để đoán tốt hơn?
+Mở rộng:
+Em hãy sử dụng 2 - 3 hình ảnh khác của con chó để máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.
+Nhiệm vụ 2: Kiểm tra lại dữ liệu mà An dùng để dạy máy về con mèo, quan sát máy đoán như thế nào và viết lại nhận xét của em về kết quả đoán của máy Hướng dẫn:
+Bước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.
+Hình 4. Dữ liệu dạy máy học về con mèo
+Bước 2: Thử cho máy nhận dạng.
+-  Vào mô hình AI như Bước 2 Nhiệm vụ 1.
+-  Dùng 1 ảnh mới (máy chưa học) của chó hoặc mèo để thử nghiệm.
+-  Quan sát máy đoán là con chó hay con mèo.
+a) Hình ảnh cho máy nhận dạng
+b) Kết quả máy nhận dạng
+Hình 5. Kết quả máy nhận dạng ảnh con mèo
+Bước 3: Nhận xét kết quả.
+Em nhận xét kết quả theo gợi ý:
+- a) Máy đoán đúng hay sai?
+- b) Ảnh mới có gì khác với ảnh mà máy đã học?
+- c) Máy cần thêm ảnh gì để đoán tốt hơn?
+Mở rộng:
+Em hãy sử dụng 2 - 3 hình ảnh khác của con mèo để máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.

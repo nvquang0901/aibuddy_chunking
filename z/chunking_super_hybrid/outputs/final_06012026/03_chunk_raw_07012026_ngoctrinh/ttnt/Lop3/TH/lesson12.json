@@ -1,0 +1,260 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f24da1dc4be2d29994cce4066e18d6daad7f2018",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 237,
+      "length_token": 111,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Mô phỏng được cách hoạt động của mô hình máy suy luận.\n- Nhận biết được cách máy bắt chước suy luận như con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a5f9df43aa24912d424296f3efe4c8453151a6ef",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 170,
+      "length_token": 83,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nDữ liệu và chương trình giúp máy bắt chước suy luận như con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a15574982ac39dc158ab2a1f777fb65cfefbef24",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1053,
+      "length_token": 523,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1b6023953b444a0394708e7043d201a56ffe7ee2",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Câu hỏi và bài tập:\n1. Em hãy ghép một điều kiện ở cột A phù hợp với quyết định ở cột B để được câu điều kiện hoàn chỉnh về chủ đề động vật.\nA - Điều kiện\n1. Nếu là cá heo\n2. Nếu là lạc đà\n3. Nếu là gấu trắng\nB - Quyết định\n- a) thì sống ở vùng lạnh.\n- b) thì sống ở nước.\n- c) thì sống ở sa mạc.\n2. Em hãy ghép một điều kiện ở cột A phù hợp với quyết định ở cột B để được câu điều kiện hoàn chỉnh về chủ đề phương tiện giao thông.\n2. Em hãy đóng vai là 'máy suy luận' và viết lại mô tả suy luận theo thứ tự sau:\n- Viết câu phát biểu: Nếu [điều kiện] thì [quyết định].\n- Tạo dữ liệu đầu vào: câu phát biểu.\n- Viết câu mô tả suy luận: Máy sẽ kiểm tra dữ liệu đầu vào, sử dụng câu phát biểu và đưa ra quyết định.\n| A - Điều kiện | B - Quyết định |\n|--------------------|------------------------------------|\n| 1. Nếu là tàu hoả | a) thì di chuyển trên không trung. |\n| 2. Nếu là tàu thuỷ | b) thì di chuyển trên đường ray. |\n| 3. Nếu máy bay | c) thì di chuyển trên mặt nước. |\nVí dụ:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "babd4e71c4845158d7682a0273fd1bcffd66980d",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1210,
+      "length_token": 551,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1b6023953b444a0394708e7043d201a56ffe7ee2",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- Viết câu mô tả suy luận: Máy sẽ kiểm tra dữ liệu đầu vào, sử dụng câu phát biểu và đưa ra quyết định.\n| A - Điều kiện | B - Quyết định |\n|--------------------|------------------------------------|\n| 1. Nếu là tàu hoả | a) thì di chuyển trên không trung. |\n| 2. Nếu là tàu thuỷ | b) thì di chuyển trên đường ray. |\n| 3. Nếu máy bay | c) thì di chuyển trên mặt nước. |\nVí dụ:\n+ Câu phát biểu: Nếu trời mưa thì mang áo mưa.\n+ Dữ liệu đầu vào: Hôm nay trời có mưa.\n+ Câu mô tả suy luận: Máy sẽ kiểm tra dữ liệu đầu vào Trời có mưa → máy sử dụng câu phát biểu Nếu trời mưa → máy đưa ra quyết định: Mang áo mưa.\nMở rộng:\nEm hãy viết câu mô tả suy luận dựa vào các câu phát biểu và dữ liệu đầu vào dưới đây:\n| Câu phát biểu | Dữ liệu đầu vào | Câu mô tả suy luận |\n|------------------------------------------------|-----------------------------------------|----------------------|\n| Nếu trời lạnh thì mặc áo ấm. | Hôm nay trời lạnh | ? |\n| Nếu sống dưới nước và biết bơi thì đó là cá. | Con vật sống dưới nước, bơi nhanh. | ? |\n| Nếu sống ở sa mạc và có bướu thì đó là lạc đà. | Con vật sống ở sa mạc, có một bướu lớn. | ? |"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f6bca6c21464b603c836f12d2677618c06d73ec4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 864,
+      "length_token": 442,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\nNhiệm vụ 1: Mô phỏng cách hoạt động của máy suy luận\nAn muốn giúp các bạn trong lớp hiểu cách hoạt động của máy suy luận nên An quyết định vẽ một sơ đồ đơn giản. Sơ đồ này sẽ mô phỏng máy nhận thông tin, suy nghĩ và đưa ra kết luận như con người. Khi quan sát sơ đồ, các bạn sẽ dễ dàng hình dung cách máy suy luận hoạt động.\nEm hãy vẽ một sơ đồ để mô tả cách hoạt động của máy suy luận. Sau đó, em trình bày bằng lời để các bạn hiểu cách máy suy luận hoạt động: từ việc nhận thông tin, xử lí thông tin, cho đến khi đưa ra kết quả giống như suy nghĩ của con người.\nHướng dẫn:\nBước 1: Chuẩn bị vật liệu:\n- Giấy trắng, thước kẻ, bút chì, bút màu\n- Bảng vẽ nhỏ (nếu học trực tiếp trên lớp)\nBước 2: Vẽ phần MÁY SUY LUẬN (nơi xử lí dữ liệu)\n- Em vẽ một hình chữ nhật to ở giữa trang giấy.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1d2d568166b4644d8ddd038ed8ede74040b5c14b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1076,
+      "length_token": 572,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n- Em vẽ một hình chữ nhật to ở giữa trang giấy.\n- Bên trong hình, em ghi dòng chữ: \"MÁY SUY LUẬN\". Đây là nơi máy suy luận phân tích thông tin đầu vào để đưa ra kết luận.\nBước 3: Vẽ các ô Nếu... (điều kiện - dữ liệu đầu vào)\n- Em vẽ 2 - 3 ô vuông ở bên trái phần MÁY SUY LUẬN.\n- Trong mỗi ô, em viết một điều kiện bắt đầu bằng Nếu... .\nVí dụ:\n+ Nếu trời nhiều mây\n+ Nếu nhiệt độ dưới 15°C\n- Vẽ mũi tên từ các ô Nếu... hướng về hộp máy (hình 1).\nĐây là phần dữ liệu đầu vào (input) để máy nhận thông tin và xử lí.\nBước 4: Vẽ các ô Thì... (quyết định - dữ liệu đầu ra)\n- Em vẽ 2 - 3 ô vuông ở bên phải phần MÁY SUY LUẬN.\n- Trong mỗi ô, em viết một kết quả bắt đầu bằng Thì... .\nVí dụ:\n+ Thì nên mang ô\n+ Thì mặc áo ấm\n- Vẽ mũi tên từ hộp máy hướng tới các ô Thì... (hình 1).\nĐây là kết quả trả lời của máy - phần dữ liệu đầu ra (output) .\nHình 1. Sơ đồ mô tả hoạt động của máy suy luận\nBước 5: Thử nghiệm máy suy luận.\nSau khi vẽ xong sơ đồ máy suy luận, em hãy làm như sau để thử nghiệm máy:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e16f06d71a1ee088bc45b4edc0f2b7940f5cc76d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1238,
+      "length_token": 632,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n- Vẽ mũi tên từ hộp máy hướng tới các ô Thì... (hình 1).\nĐây là kết quả trả lời của máy - phần dữ liệu đầu ra (output) .\nHình 1. Sơ đồ mô tả hoạt động của máy suy luận\nBước 5: Thử nghiệm máy suy luận.\nSau khi vẽ xong sơ đồ máy suy luận, em hãy làm như sau để thử nghiệm máy:\n1. Chọn một ô Nếu… ở bên trái. (ví dụ: Nếu trời sắp mưa)\n2. Cho thông tin này \"đi vào\" máy suy luận: em tưởng tượng thông tin đi theo mũi tên vào hộp MÁY SUY LUẬN.\n3. Từ trong hộp, thông tin sẽ được phân tích và đi ra tại một ô Thì... bên phải. (ví dụ: Thì mang theo ô)\n4. Đọc kết quả của máy.\nGhép hai vế Điều kiện ( Nếu… ) và Quyết định ( Thì… ) thành một câu hoàn chỉnh.\nVí dụ: Nếu trời sắp mưa - Thì mang theo ô\nMở rộng:\nEm hãy vẽ sơ đồ và viết 3 - 5 câu để minh hoạ cho hoạt động của máy.\nNhiệm vụ 2: Nhận biết được cách máy bắt chước suy luận như con người qua trò chơi Đoán nghề\nBạn An tạo một chơi trò chơi Đoán nghề cho mô hình máy suy luận và mang đến lớp cho các bạn chơi thử. Trò chơi Đoán nghề được tạo bằng phần mềm Scratch .\nHướng dẫn:\nEm chọn 2 đồ vật bất kì trên màn hình. Máy sẽ suy luận và đoán xem hai đồ vật đó được sử dụng trong nghề nào để đoán tên nghề.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "3992cac65a4cf78951b7bd4cd22e41048e4c86bd",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1556,
+      "length_token": 795,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n4. Đọc kết quả của máy.\nGhép hai vế Điều kiện ( Nếu… ) và Quyết định ( Thì… ) thành một câu hoàn chỉnh.\nVí dụ: Nếu trời sắp mưa - Thì mang theo ô\nMở rộng:\nEm hãy vẽ sơ đồ và viết 3 - 5 câu để minh hoạ cho hoạt động của máy.\nNhiệm vụ 2: Nhận biết được cách máy bắt chước suy luận như con người qua trò chơi Đoán nghề\nBạn An tạo một chơi trò chơi Đoán nghề cho mô hình máy suy luận và mang đến lớp cho các bạn chơi thử. Trò chơi Đoán nghề được tạo bằng phần mềm Scratch .\nHướng dẫn:\nEm chọn 2 đồ vật bất kì trên màn hình. Máy sẽ suy luận và đoán xem hai đồ vật đó được sử dụng trong nghề nào để đoán tên nghề.\n- Nếu 2 đồ vật phù hợp với 1 nghề, thì máy sẽ đoán tên của nghề đó.\n- Nếu 2 đồ vật không liên quan đến nghề nào, máy sẽ nói \"hừm... Tớ chưa biết 2 đồ vật này nghề nào sử dụng. Thử lại nhé!\".\nBước 1:\n- Mở trò chơi Đoán nghề theo link dưới đây:\nhttps://scratch.mit.edu/projects/1201724931 hoặc quét mã QR\n- Nhấn vào để bắt đầu chạy chương trình.\nHình 2. Màn hình trò chơi Đoán nghề\nBước 2: Chọn hai đồ vật bất kì trên màn hình (ví dụ: ống nghe và áo bờ-lu).\n- Em đoán xem 2 đồ vật đó sử dụng trong nghề gì.\nHình 3. Em chọn hai đồ vật là áo bờ-lu và tai nghe\nBước 3: Quan sát kết quả của máy.\n- Máy suy luận nghề qua hai đồ vật em chọn.\n- Em thử chọn hai đồ vật khác và quan sát kết quả máy suy luận.\nHình 4. Kết quả máy đoán nghề qua hai đồ vật em chọn\nHình 5. Em chọn hai đồ vật khác là máy tính và bút chì\nBước 4: Nêu nhận xét của em.\nEm nêu nhận xét theo gợi ý:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "4dec3c302a463ed949b5bda6bddf3b84ac813038",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 393,
+      "length_token": 187,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n- Em thử chọn hai đồ vật khác và quan sát kết quả máy suy luận.\nHình 4. Kết quả máy đoán nghề qua hai đồ vật em chọn\nHình 5. Em chọn hai đồ vật khác là máy tính và bút chì\nBước 4: Nêu nhận xét của em.\nEm nêu nhận xét theo gợi ý:\n- Máy suy luận đúng hay sai?\n- Kết quả suy luận của em có giống với máy không?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "3c339985dff878a43c1215544cec24ca2594c866",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1443,
+      "length_token": 705,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n- Kết quả suy luận của em có giống với máy không?\n- Vì sao máy suy luận được như vậy?\nMở rộng:\nThử chơi trò chơi thêm nhiều lần và quan sát kết quả suy luận của máy.\nHình 6.\nKết quả máy không suy luận được hai đồ vật trên thuộc nghề gì\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung:\nNGUYỄN Thị THANH LOAN - LÊ Hoài THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ:\nĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in:\nNGUYỄN Thị THANH LOAN - LÊ Hoài THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam.\nNhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty CP Công nghệ Giáo dục AI Việt Nam.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "61444d52eedde36065b06dc2769c2b280bbcbff6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1667,
+      "length_token": 827,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12\"]\n### Thực hành:\n...\n- Vì sao máy suy luận được như vậy?\nMở rộng:\nThử chơi trò chơi thêm nhiều lần và quan sát kết quả suy luận của máy.\nHình 6.\nKết quả máy không suy luận được hai đồ vật trên thuộc nghề gì\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung:\nNGUYỄN Thị THANH LOAN - LÊ Hoài THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ:\nĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in:\nNGUYỄN Thị THANH LOAN - LÊ Hoài THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam.\nNhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty CP Công nghệ Giáo dục AI Việt Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 3\nMã số:\n...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB:\n.../CXBIPH/.../GD\nSố QĐXB:\n.../…………… ngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN:\n978-604-0-..."
+  }
+]

@@ -1,0 +1,215 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "856cd1b570350f346f60b86da5f0cb5d2ecc1657",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 978,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thiết kế được nhân vật chatbot có khả năng đặt câu hỏi và chờ người dùng trả lời.\n- Sử dụng được lệnh nếu…thì… để tạo phản hồi phù hợp theo câu hỏi.\n- Viết được đoạn hội thoại đơn giản cho chatbot, gồm các phần: chào hỏi, hỏi tên, giới thiệu bản thân.\n- Lệnh hỏi…và đợi giúp chatbot giống như đang hỏi và chờ người dùng trả lời.\n- Biến trả lời lưu nội dung người dùng nhập vào để sử dụng trong các lệnh tiếp theo.\n- Khi tạo chatbot, hãy nghĩ trước xem người dùng có thể nói gì và muốn chatbot làm gì. Việc phân chia rõ các bước trò chuyện giúp chatbot phản hồi đúng lúc, đúng nội dung.\n- Sử dụng linh hoạt các lệnh nếu…thì… sẽ giúp hội thoại linh hoạt hơn.\n- Tạo chatbot thực hiện được một hội thoại đơn giản giúp chatbot trở nên gần gũi và thân thiện hơn. Em có thể sáng tạo nhiều câu hỏi và câu trả lời khác nhau để giúp cuộc trò chuyện thú vị hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "87b990beb3eacdd6776906d5228f6efb73c36a3e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 888,
+      "length_token": 460,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "7cee4af5b99a8e0701ab25b7c9d667f905402df3",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Câu hỏi và bài tập:\n- 4.1. Trong đoạn hội thoại cơ bản, chatbot thường bắt đầu bằng\n- A. hỏi tên người dùng.\n- B. lời chào.\n- C. giới thiệu bản thân.\n- D. đưa ra yêu cầu.\n- 4.2. Nội dung nào sau đây không nên xuất hiện đầu tiên trong hội thoại của chatbot?\n- A. Xin chào!\n- B. Tôi là chatbot AI.\n- C. Hello, bạn tên là gì?\n- D. Bạn ở đâu?\n- 4.3. Lệnh nếu...thì... dùng để\n- A. lặp lại đoạn lệnh theo điều kiện.\n- B. xác định từ khoá trong câu.\n- C. phản hồi theo điều kiện cụ thể.\n- D. tạo thêm nhân vật mới.\n- 4.4. Nếu người dùng trả lời 'tôi tên là An' thì chatbot nên phản hồi thế nào?\n- A. Tôi thích ăn.\n- B. Xin chào bạn An!\n- C. Tạm biệt An!\n- D. Tôi không hiểu.\n- 4.5. Chatbot hỏi 'bạn tên là gì?'. Người dùng không trả lời. Trong trường hợp này, chatbot nên\n- A. kết thúc hội thoại.\n- B. hỏi lại với lời gợi ý.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7f52cebb0faea602a9259c55f189ca64426de964",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1171,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "7cee4af5b99a8e0701ab25b7c9d667f905402df3",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Câu hỏi và bài tập:\n...\n- B. hỏi lại với lời gợi ý.\n- C. tự đoán tên người dùng.\n- D. tắt chương trình.\n- 4.6. Mỗi phát biểu sau đây về chatbot là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------|--------|-------|\n| a) Chatbot luôn trả lời ngay lập tức, không cần đợi. | | |\n| b) Chatbot có thể đặt câu hỏi và đợi người dùng trả lời. | | |\n- c) Một số chatbot có thiết kế tương tác theo lượt.\n- d) Chatbot không biết khi nào người dùng trả lời.\n4.7. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------------------------------------------------|--------|-------|\n| a) Chatbot phản hồi đúng khi nội dung người dùng nhập vào khớp với điều kiện đã được lập trình. | | |\n| b) Nếu người dùng trả lời đúng từ khoá, chatbot mới phản hồi đúng. | | |\n| c) Chatbot luôn đoán được ý người dùng dù không đúng điều kiện. | | |\n| d) Chatbot không cần điều kiện, chỉ cần ngữ cảnh. | | |\n- 4.8. Chọn từ/cụm từ thích hợp ( Xin chào, Hello, Nam, bạn ) thay vào chỗ trống để hoàn thành các câu sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "aa39ba59d679d154ee7bc5192485a7c67f4cdcf7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 448,
+      "length_token": 220,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "7cee4af5b99a8e0701ab25b7c9d667f905402df3",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Câu hỏi và bài tập:\n...\n- 4.8. Chọn từ/cụm từ thích hợp ( Xin chào, Hello, Nam, bạn ) thay vào chỗ trống để hoàn thành các câu sau:\n- 4.9. Viết một đoạn hội thoại đơn giản gồm ba phần:\n- Chào hỏi.\n- Hỏi tên người dùng.\n- Giới thiệu bản thân chatbot.\nCâu chào đơn giản thường thấy ở đầu đoạn hội thoại: '\\_\\_\\_\\_(1)\\_\\_\\_\\_ bạn!'\nNếu tên = \"nam\" thì nói 'xin chào \\_\\_\\_(2)\\_\\_\\_\\_!'"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e83f4df1200bb4f4c40b89f4ef1d26c44b85d615",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 461,
+      "length_token": 224,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a4d2c2a97b63c77860c6ca526df5a18907463bbb",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Thực hành:\nNhiệm vụ 4.1: Tạo chatbot chào hỏi và hỏi tên người dùng\nMinh đang học lập trình chatbot bằng phần mềm lập trình trực quan. Cô giáo giao cho Minh nhiệm vụ thiết kế một chatbot hỗ trợ học tập có thể chào hỏi người dùng, hỏi tên và phản hồi lại theo tên đó. Minh chưa biết bắt đầu từ đâu, làm như thế nào? Em hãy giúp Minh:\n- Xây dựng được chatbot bằng phần mềm lập trình trực quan.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d6daef433671f96a0e849916d01671bf993fd452",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1408,
+      "length_token": 714,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a4d2c2a97b63c77860c6ca526df5a18907463bbb",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Thực hành:\n...\n- Xây dựng được chatbot bằng phần mềm lập trình trực quan.\n- Tạo chatbot phản hồi theo tương tác của người dùng.\nHướng dẫn:\n( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch )\nEm có thể trải nghiệm chatbot tương tự ở liên kết hoặc mã QR:\nhttps://scratch.mit.edu/projects/1198887289/fullscreen\nBước 1.\nKhởi tạo giao diện và nhân vật.\nChọn một nhân vật chính làm chatbot.\nVí dụ, chọn nhân vật robot trong phần mềm.\nBước 2.\nTạo lời chào mở đầu (hình 4.1).\nDùng lệnh Khi bấm vào để bắt đầu chương trình.\nSau đó, dùng lệnh nói… trong 2 giây để chatbot nói câu mở đầu như:\n'xin chào!\nMình là trợ lí ôn tập kiến thức đây.'\nHình 4.1.\nLệnh chào hỏi\nBước 3.\nĐặt câu hỏi và chờ người dùng trả lời (hình 4.2).\nSử dụng lệnh nói…trong 2 giây để dẫn dắt và đưa yêu cầu chào hỏi.\nSử dụng lệnh hỏi…và đợi để chatbot đặt câu hỏi như:\n'bạn có muốn nói gì không?'.\nTrong phần mềm lập trình trực quan, câu trả lời của người dùng sẽ được phần mềm tự động lưu vào biến mặc định là biến trả lời.\nHình 4.2.\nĐoạn chương trình đặt câu hỏi và chờ người dùng trả lời\nBước 4.\nPhản hồi theo từ khoá (hình 4.3).\nSử dụng khối điều kiện chứa ký tự để kiểm tra lời chào của người dùng và đưa câu hỏi về tên người dùng bằng lệnh hỏi…đợi .\nSau khi người dùng trả lời tên, sử dụng lệnh nói…trong 2 giây để trả lời theo tên người dùng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "4d35cfe768e83867f8977a374f68204e5dba1a08",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1367,
+      "length_token": 688,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a4d2c2a97b63c77860c6ca526df5a18907463bbb",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Thực hành:\n...\nSau khi người dùng trả lời tên, sử dụng lệnh nói…trong 2 giây để trả lời theo tên người dùng.\n'rất vui được gặp bạn [tên người dùng]!'\nCách kết hợp trong phần mềm lập trình trực quan:\nnói (kết hợp ' Rất vui được gặp bạn ' và trả lời).\nĐoạn chương trình có thể như Hình 4.3.\nHình 4.3.\nĐoạn chương trình phản hồi theo từ khoá\nBước 5.\nSử dụng điều kiện để tạo nhánh phản hồi (hình 4.4).\nSử dụng lệnh nếu…thì… để chatbot phản hồi riêng nếu tên người dùng là một tên đặc biệt.\nVí dụ, nếu trả lời = ' Minh ' thì nói ' Ồ, trùng tên với người tạo ra mình rồi!\n'.\nHình 4.4.\nSử dụng điều kiện để tạo nhánh phản hồi\nBước 6.\nThử nghiệm và điều chỉnh lời thoại.\nKhối lệnh A:\nChatbot chào hỏi\nKhối lệnh B:\nChatbot kiểm tra lời chào\nHình 4.5.\nChương trình hoàn thiện Khối lệnh C:\nChatbot phản hồi theo điều kiện Khối lệnh D:\nChatbot yêu cầu chào để bắt đầu\nChạy chương trình, nhập tên khác nhau để kiểm tra chatbot phản hồi có đúng không.\nNếu chatbot phản hồi chưa đúng, em hãy kiểm tra lại phần điều kiện và ghép nối từ.\nBước 7.\nNâng cấp.\nEm hãy viết tiếp một nhiệm vụ nữa cho chatbot ở trên, ví dụ hỏi người dùng muốn ôn tập môn học nào hoặc viết một chatbot mới thực hiện một nhiệm vụ khác tương tự dựa theo các bước đã hướng dẫn.\nNhiệm vụ 4.2:\nPhản hồi phù hợp theo câu trả lời của người dùng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "a23562a9a1da6cf12aa0654ce80533f30b92e407",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 456,
+      "length_token": 221,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a4d2c2a97b63c77860c6ca526df5a18907463bbb",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Thực hành:\n...\nPhản hồi phù hợp theo câu trả lời của người dùng.\nSau khi hoàn thành chatbot chào hỏi và biết tên người dùng, Lan muốn chatbot có thể đặt một câu hỏi khác như ' Bạn có thích trò chơi không?\n' và phản hồi theo từng câu trả lời cụ thể.\nVí dụ:\nnếu người dùng trả lời 'có' thì chatbot nói một câu;\nnếu trả lời 'không' thì nói một câu khác.\nEm hãy tiếp tục giúp Lan lập trình:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "275cae30d49b44a631be8fa49616dbc5f6f65f38",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1321,
+      "length_token": 698,
+      "source_file": "ttnt\\Lop8\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a4d2c2a97b63c77860c6ca526df5a18907463bbb",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 4\"]\n### Thực hành:\n...\nEm hãy tiếp tục giúp Lan lập trình:\n- Sử dụng lệnh nếu… thì…\n- Xây dựng chatbot phản hồi đa dạng hơn bằng phần mềm lập trình trực quan.\nHướng dẫn:\nBước 1. Thêm câu hỏi mới sau phần chào hỏi (khối lệnh A ở Hình 4.5).\nTiếp nối phần chào hỏi, sử dụng lệnh hỏi…và đợi để đặt câu hỏi thứ hai.\nVí dụ: 'bạn có thích chơi trò chơi không?'\nBước 2. Tạo điều kiện kiểm tra câu trả lời.\nSử dụng lệnh nếu… thì… để kiểm tra. Nếu người dùng trả lời là 'có' thì chatbot sẽ phản hồi bằng một câu phù hợp.\nVí dụ: 'Ồ, mình cũng rất thích trò chơi đấy!'\nBước 3. Thêm nhánh phản hồi khác nếu trả lời là 'không'.\nDùng lệnh nếu… thì… thứ hai hoặc lệnh nếu… thì… , nếu không thì…\nVí dụ: 'vậy chắc bạn thích đọc sách hơn nhỉ?'\nBước 4. Xử lí các câu trả lời không rõ ràng.\nThêm điều kiện phụ kiểm tra nếu câu trả lời không phải 'có' hoặc 'không' thì phản hồi chung.\nVí dụ: 'mình chưa hiểu ý bạn lắm, bạn có thể trả lời là có hoặc không nhé.'\nBước 5. Kiểm tra hoạt động của chatbot.\nChạy chương trình và thử nhập các câu trả lời khác nhau để xem chatbot phản hồi đúng chưa.\nThử với các câu: 'có', 'không', 'tuỳ', 'mình không chắc'...\nBước 6. Gợi ý mở rộng.\nHãy thử tiếp tục giải quyết vấn đề khi đã gợi ý câu trả lời 'có' hoặc 'không' mà người dùng vẫn không trả lời."
+  }
+]

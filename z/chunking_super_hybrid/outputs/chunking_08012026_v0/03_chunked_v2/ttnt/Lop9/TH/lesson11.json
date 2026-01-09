@@ -1,0 +1,318 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "aae02bcd4dfd8383b21d8fc7e083aeb8611380a5",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 299,
+      "length_token": 145,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Mục tiêu:\nBÀI 11. XÂY DỰNG SẢN PHẨM\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hiện được việc lập trình hoặc huấn luyện mô hình AI đơn giản.\n- Lập trình và tích hợp được mô hình AI vào môi trường lập trình trực quan."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8866fc9a93b1f997a9df2dd6985d49bbb49aba00",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 523,
+      "length_token": 241,
+      "title": "",
+      "heading_join": "Tóm tắt kiến thức",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Có nhiều công cụ hỗ trợ huấn luyện mô hình AI trực quan (chẳng hạn Teachable Machine). Mô hình sau huấn luyện có thể được xuất để kết nối, sử dụng trong những ứng dụng khác nhau.\n- Các mô hình AI được huấn luyện bằng các công cụ hỗ trợ huấn luyện mô hình AI trực quan (teachable Machine) có thể được nhúng hoặc kết nối vào môi trường lập trình (RAISE Playground), giúp em tạo ra các ứng dụng AI tương tác và trực quan."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "2511147f3fdc990950bb557c0e05d62c9cc50e5b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 944,
+      "length_token": 460,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Câu hỏi và bài tập",
+      "parent_chunk_id": "ab9721cc52ec48241197e80c36c104928db1a3ff",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 11.1. Bạn An muốn tạo một mô hình AI nhận dạng các loại trái cây trong nhà. An đã thu thập dữ liệu và sử dụng Teachable Machine. Việc đầu tiên An cần làm trong phần mềm là gì?\n- A. Xuất mô hình để sử dụng.\n- B. Tạo các lớp dữ liệu (class) tương ứng với từng loại trái cây.\n- C. Lập trình phần phát âm.\n- D. Đánh giá dữ liệu đầu vào.\n- 11.2. Trong quá trình huấn luyện mô hình AI bằng Teachable Machine, An chỉ dùng ảnh chụp từ một góc duy nhất. Điều gì có thể xảy ra khi An huấn luyện mô hình AI?\n- A. AI học nhanh hơn.\n- B. AI không cần thêm ảnh khác.\n- C. AI khó nhận dạng chính xác khi thay đổi góc chụp.\n- D. AI tự động tạo thêm ảnh từ nhiều góc chụp.\n- 11.3. Sau khi huấn luyện mô hình AI nhận dạng các loại trái cây, An kiểm tra kết quả với camera thật và thấy mô hình nhận dạng sai khi ảnh chụp có ánh sáng yếu. An nên làm gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "231093621244e07a2ab05abe8abeec0ee755ecdf",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1194,
+      "length_token": 565,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Câu hỏi và bài tập",
+      "parent_chunk_id": "ab9721cc52ec48241197e80c36c104928db1a3ff",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Câu hỏi và bài tập:\n...\nSau khi huấn luyện mô hình AI nhận dạng các loại trái cây, An kiểm tra kết quả với camera thật và thấy mô hình nhận dạng sai khi ảnh chụp có ánh sáng yếu. An nên làm gì?\n- A. Bỏ qua vì chỉ sai một lần.\n- B. Thêm ảnh mới có ánh sáng yếu và huấn luyện lại.\n- C. Xoá toàn bộ dữ liệu cũ.\n- D. Đổi tên lớp dữ liệu.\n- 11.4. Minh đã huấn luyện mô hình AI phân biệt các loại đồ dùng học tập. Tuy nhiên khi đưa vào ứng dụng, chương trình không phản hồi nhận dạng đúng đồ vật. Nguyên nhân nào sau đây có thể là lí do khiến chương trình không phản hồi?\n- A. Chưa bật camera khi kiểm thử ứng dụng.\n- B. Mô hình chưa được huấn luyện đủ dữ liệu.\n- C. Mô hình chưa được kết nối vào chương trình.\n- D. Tất cả các ý trên.\n- 11.5. Bạn Mai muốn xuất mô hình từ Teachable Machine để dùng trong RAISE Playground. Tệp dữ liệu mô hình nào sau đây phù hợp để kết nối với RAISE Playground?\n- A. Định dạng .docx.\n- B. Định dạng .jpg.\n- C. Liên kết web (URL).\n- D. Định dạng .mp3.\n- 11.6. Trong lập trình ứng dụng nhận dạng hình ảnh, Mai muốn AI phản hồi bằng cách phát âm tên đồ vật. Lệnh nào phù hợp trong kịch bản lập trình?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "d21dce10ea30ac8ff20326ec9f858ffe7a5d5a80",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 923,
+      "length_token": 458,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Câu hỏi và bài tập",
+      "parent_chunk_id": "ab9721cc52ec48241197e80c36c104928db1a3ff",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Câu hỏi và bài tập:\n...\nTrong lập trình ứng dụng nhận dạng hình ảnh, Mai muốn AI phản hồi bằng cách phát âm tên đồ vật. Lệnh nào phù hợp trong kịch bản lập trình?\n- A. Khi nhận dạng thành công thì \"phát âm bằng loa\".\n- B. Gửi dữ liệu về máy chủ.\n- C. Lưu dữ liệu lại.\n- D. Chuyển ảnh thành văn bản.\n- 11.7. Dữ liệu huấn luyện của bạn Mai có 80 ảnh cái bút, 20 ảnh cái cốc và 20 ảnh quyển sách. Điều gì có thể xảy ra trong quá trình AI học?\n- A. AI học đều các nhóm dữ liệu.\n- B. AI ưu tiên nhận dạng cái bút nhiều hơn.\n- C. AI từ chối học nhóm cái cốc.\n- D. AI học chậm hơn.\n- 11.8. Giáo viên yêu cầu học sinh kiểm tra mô hình AI với dữ liệu mới chưa dùng trong huấn luyện. Mục đích của bước kiểm tra là gì?\n- A. Tăng tốc độ máy tính.\n- B. Thêm chức năng mới cho mô hình.\n- C. Đánh giá độ chính xác của mô hình trong thực tế.\n- D. Giảm số lượng dữ liệu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "bed8a502019d86479da7f1d5a20bdcc121ab490d",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1172,
+      "length_token": 504,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Câu hỏi và bài tập",
+      "parent_chunk_id": "ab9721cc52ec48241197e80c36c104928db1a3ff",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Câu hỏi và bài tập:\n...\n- D. Giảm số lượng dữ liệu.\n- 11.9. Lớp 9A thực hiện dự án xây dựng sản phẩm AI giúp nhận dạng các đồ vật quen thuộc trong lớp học như thước kẻ, bút, sách, vở. Các bạn sử dụng Teachable Machine để huấn luyện mô hình và dùng RAISE Playground để lập trình phản hồi bằng giọng nói. Tuy nhiên, khi kiểm thử, một số đồ vật bị nhận dạng sai hoặc không có phản hồi. Cả lớp phải tìm nguyên nhân và cải tiến mô hình.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Việc sử dụng ảnh từ nhiều góc chụp và ánh sáng khác nhau giúp mô hình AI nhận dạng chính xác hơn trong thực tế. | | |\n| b) Sau khi huấn luyện mô hình AI, không cần kiểm thử mà có thể tích hợp trực tiếp vào ứng dụng. | | |\n| c) RAISE Playground là một công cụ lập trình phù hợp để tích hợp mô hình AI đã huấn luyện và tạo phản hồi. | | |\n| d) Nếu mô hình AI nhận dạng sai đồ vật, cách duy nhất là xoá toàn bộ dữ liệu và bắt đầu lại từ đầu. | | |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "ad92284ce43af410ca2f2e5f45ce3dd415e126da",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 291,
+      "length_token": 144,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Câu hỏi và bài tập",
+      "parent_chunk_id": "ab9721cc52ec48241197e80c36c104928db1a3ff",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Câu hỏi và bài tập:\n...\n| d) Nếu mô hình AI nhận dạng sai đồ vật, cách duy nhất là xoá toàn bộ dữ liệu và bắt đầu lại từ đầu. | | |\n- 11.10. Em hãy nêu 2 việc cần làm sau khi huấn luyện mô hình AI để đưa vào ứng dụng thực tế."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7aac8fc07e3687a18ea2444192755b893bfea747",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 927,
+      "length_token": 472,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\nNhiệm vụ 11.1. Huấn luyện mô hình AI hỗ trợ trẻ mầm non tập đếm\nTạo một mô hình AI đơn giản giúp trẻ mầm non học đếm bằng cách nhận dạng số lượng ngón tay giơ ra. Mô hình sẽ được huấn luyện để phân biệt từ 1 đến 5 ngón tay và phản hồi bằng âm thanh tương ứng. Qua nhiệm vụ này, em sẽ thực hiện đầy đủ các bước huấn luyện mô hình bằng Teachable Machine và sẵn sàng tích hợp vào ứng dụng lập trình như RAISE Playground.\nHãy làm theo hướng dẫn từng bước dưới đây và trả lời các câu hỏi gợi ý để hoàn thiện sản phẩm của mình. Liên hệ huấn luyện mô hình AI đơn giản.\nBước 1. Tạo dự án mới và chọn loại mô hình\nTrả lời các câu hỏi sau:\n- -em muốn tạo mô hình AI để làm gì?\n- -em cần chọn loại mô hình nào nếu muốn AI nhìn được hình ảnh bàn tay?\nGợi ý trả lời câu hỏi:\n- -em cần tạo một mô hình AI nhận dạng hình ảnh để phân biệt số ngón tay từ 1 đến 5.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "775a710e8eec03f044434ed0730f4e3d746c423f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1038,
+      "length_token": 505,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nGợi ý trả lời câu hỏi: - -em cần tạo một mô hình AI nhận dạng hình ảnh để phân biệt số ngón tay từ 1 đến 5.\n- -truy cập trang https://teachablemachine.withgoogle.com/, chọn Image Project → Standard image model .\nBước 2. Tạo các lớp dữ liệu (class) và tải hình ảnh lên lớp dữ liệu.\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -mỗi lớp dữ liệu sẽ tương ứng với điều gì trong dự án này?\n- -làm thế nào để dữ liệu huấn luyện đa dạng và chính xác?\nGợi ý trả lời câu hỏi:\n- -em tạo 5 lớp: 'one', 'two', 'three', 'four', 'five' tương ứng với số ngón tay giơ ra.\n- -em có thể dùng điện thoại, máy tính bảng hoặc webcam để chụp ảnh, số lượng ảnh của mỗi lớp giống nhau với góc chụp đa dạng.\nBước 3. Huấn luyện mô hình\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -khi dữ liệu đã sẵn sàng, em làm gì để bắt đầu huấn luyện AI?\n- -em cần kiểm tra điều gì trong quá trình huấn luyện?\nGợi ý trả lời câu hỏi:\n- -chọn Train Model để hệ thống bắt đầu học từ ảnh đã tải lên.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "594263b756979528b94bbf8b23c5c8cefcee9d5e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1103,
+      "length_token": 550,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nGợi ý trả lời câu hỏi: - -chọn Train Model để hệ thống bắt đầu học từ ảnh đã tải lên.\n- -trong quá trình huấn luyện, quan sát tiến trình, xem có lỗi hoặc lớp nào thiếu ảnh không.\nBước 4. Kiểm tra nhanh mô hình\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -em thử mô hình bằng cách nào?\n- -nếu AI nhận sai số ngón tay, em sẽ làm gì?\nGợi ý trả lời câu hỏi:\n- -bật webcam ở phần Preview , giơ ngón tay thật để kiểm tra xem mô hình AI đoán đúng chưa.\n- -nếu mô hình AI đoán sai, bổ sung thêm ảnh ở lớp tương ứng rồi huấn luyện lại để cải thiện.\nHình 11.1. Mô hình nhận dạng đếm số ngón tay\nBước 5. Xuất mô hình\nTrả lời các câu hỏi sau trong 1 đến 2 ý:\n- -sau khi mô hình đã hoạt động tốt, làm sao để lưu lại?\n- -em có thể dùng mô hình này để làm gì tiếp theo?\nGợi ý trả lời câu hỏi:\n- -chọn Export Model → Upload my model rồi sao chép liên kết mô hình.\n- -liên kết này sẽ được dán vào RAISE Playground hoặc công cụ lập trình khác để tạo ứng dụng đếm và phát âm số bằng tiếng Anh hoặc tiếng Việt.\nBước 6. Chia sẻ và phản biện\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "99fc680e4c350013b4a24b7afd35a5c3fd7f47f9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 921,
+      "length_token": 466,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nBước 6. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo các gợi ý sau:\n+ Điều gì xảy ra khi mô hình hoạt động sai hoặc không phản hồi? Em đã xử lí như thế nào?\n+ Nếu tích hợp mô hình không đúng hoặc sai lớp tên, ứng dụng sẽ hoạt động ra sao?\nNhiệm vụ 11.2. Lập trình ứng dụng kết nối với mô hình AI\nTrong Nhiệm vụ 11.1, em đã biết cách thu thập dữ liệu, tạo các lớp, huấn luyện và kiểm tra mô hình AI để nhận dạng số lượng ngón tay. Tuy nhiên, mô hình mới chỉ hoạt động độc lập trong Teachable Machine.\nNhiệm vụ 11.2, em sẽ kết nối mô hình AI đã huấn luyện vào một ứng dụng lập trình thực tế sử dụng camera để nhận dạng ngón tay và phản hồi bằng cách phát âm số tương ứng, hỗ trợ trẻ em học đếm một cách sinh động.\nHướng dẫn:\nBước 1. Chọn nền tảng lập trình phù hợp\nTrả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "c2fd6c1852f02038c8bcb46442b8c92b1af07d94",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 991,
+      "length_token": 469,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nChọn nền tảng lập trình phù hợp Trả lời các câu hỏi sau:\n- -em sẽ chọn công cụ lập trình nào để xây dựng ứng dụng tương tác với mô hình AI mà không cần viết mã phức tạp?\n- -công cụ này có đặc điểm gì phù hợp với học sinh lớp 9?\nGợi ý trả lời câu hỏi:\n- -em có thể chọn RAISE Playground, một công cụ lập trình trực quan dễ sử dụng, phù hợp với người mới bắt đầu, có khả năng kết nối mô hình AI thông qua liên kết URL.\n- -RAISE Playground hoạt động trực tuyến, miễn phí và có thư viện khối lệnh hỗ trợ sẵn mô hình nhận dạng hình ảnh, âm thanh, văn bản.\nThao tác thực hiện với phần mềm lập trình trực quan RAISE Playground:\n+ Mở trình duyệt, truy cập https://playground.raise.mit.edu/httyr/.\n+ Giao diện sẽ có ba phần: khối lệnh (blocks), sân khấu (stage), nhân vật (sprite).\nBước 2. Kết nối mô hình AI đã huấn luyện\nTrả lời các câu hỏi sau:\n- -em đã huấn luyện mô hình AI nhận dạng hình ảnh về đối tượng nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "57c8a1d98afe542af4c86d1550a337d621fde4fb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1194,
+      "length_token": 528,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nTrả lời các câu hỏi sau: - -em đã huấn luyện mô hình AI nhận dạng hình ảnh về đối tượng nào?\n- -làm sao để tích hợp mô hình AI đã huấn luyện từ Teachable Machine vào RAISE Playground?\nGợi ý trả lời câu hỏi:\n- -em đã dùng Teachable Machine để huấn luyện mô hình phân biệt số lượng ngón tay (từ 1 đến 5).\n- -sau khi huấn luyện, em xuất mô hình và sao chép đường liên kết (URL) để dán vào lệnh use model ... trong RAISE Playground theo các thao tác sau:\n+ Truy cập https://teachablemachine.withgoogle.com/.\n+ Chọn mô hình đã tạo rồi chọn Export Model .\n+ Chọn Upload (shareable link) , sau đó sao chép đường liên kết.\n+ Quay lại RAISE Playground và dán đường liên kết.\n+ Đảm bảo đã bật camera để mô hình hoạt động.\nHình 11.2. Kết nối mô hình vào RAISE Playground\nBước 3. Lập trình nhận dạng hình ảnh và xử lí kết quả\nTrả lời các câu hỏi sau:\n- -em muốn ứng dụng phản hồi như thế nào khi AI nhận dạng một số ngón tay?\n- -em cần dùng những khối lệnh nào để lập trình phần phản hồi?\nGợi ý trả lời câu hỏi:\n- -khi mô hình dự đoán là '3', nhân vật trong RAISE Playground sẽ nói 'three' hoặc phát âm thanh 'three.mp3'.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 7,
+      "chunk_id": "a637e8aa47a82c2cc37820e706f8733664bf0321",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1040,
+      "length_token": 490,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson11/Thực hành",
+      "parent_chunk_id": "5248028ede6f46b27a9577275794685c47d67d84",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 11\"]\n### Thực hành:\n...\nGợi ý trả lời câu hỏi: - -khi mô hình dự đoán là '3', nhân vật trong RAISE Playground sẽ nói 'three' hoặc phát âm thanh 'three.mp3'.\n- -em cần dùng lệnh nếu prediction is … thì... nói … và có thể thêm start sound để phát âm (hình 11.3).\nHình 11.3. Đoạn chương trình trình nhận dạng hình ảnh và phản hồi tương ứng\nBước 4. Kiểm tra và sửa lỗi\nTrả lời các câu hỏi sau:\n- -khi giơ 4 ngón tay trước camera, ứng dụng có phản hồi đúng không?\n- -nếu mô hình không hoạt động đúng, em cần kiểm tra những gì?\nGợi ý trả lời câu hỏi:\n- -nếu nhân vật không nói đúng số, có thể là do: đường liên kết mô hình dán sai; tên lớp trong RAISE Playground không trùng với nhãn lớp trong mô hình; mô hình AI chưa được huấn luyện đủ ảnh, cần thêm ảnh và huấn luyện lại.\n- -em có thể vào Teachable Machine bổ sung ảnh hoặc kiểm tra logic của khối lệnh.\nBước 5. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời câu hỏi phản biện: Khó khăn gặp phải khi lập trình là gì?"
+  }
+]

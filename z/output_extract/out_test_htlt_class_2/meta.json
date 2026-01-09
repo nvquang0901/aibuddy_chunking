@@ -1,0 +1,12 @@
+{
+  "pdf": "E:\\QuangNV\\Chunking\\data_book_pdf\\test_lession\\htlt\\2\\lesson2.pdf",
+  "n_pages_requested": 2,
+  "page_slicing_used_markers": false,
+  "docling_markdown_path": "output_extract\\out_test_htlt_class_2\\_docling\\lesson2.md",
+  "raw_text_path": "output_extract\\out_test_htlt_class_2\\raw_text.txt",
+  "raw_with_images_path": "output_extract\\out_test_htlt_class_2\\raw_with_images.txt",
+  "images_json_path": "output_extract\\out_test_htlt_class_2\\images.json",
+  "docling_dir": "output_extract\\out_test_htlt_class_2\\_docling",
+  "test_fast": true,
+  "note": "If page markers not found, fallback to char-based slicing for quick evaluation."
+}

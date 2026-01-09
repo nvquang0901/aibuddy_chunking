@@ -1,0 +1,115 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Thu thập và huấn luyện được mô hình nhận dạng âm thanh đơn giản.
+- Nhận biết được tiếng ồn làm giảm độ chính xác nhưng lớp tiếng ồn nền giúp tăng khả năng chống nhiễu của mô hình.
+- Thêm được lớp 'tiếng ồn nền' để cải thiện mô hình.
+- Tích hợp mô hình âm thanh vào phần mềm lập trình trực quan để tạo phản hồi khác nhau.
+- Ba yếu tố ảnh hưởng đến chất lượng âm thanh:
+- Tiếng ồn môi trường.
+- Phát âm không rõ ràng.
+- Khoảng cách và hướng micro.
+- Ba bước dạy máy tính nhận dạng âm thanh:
+- Ghi âm mẫu cho từng loại âm thanh.
+- Huấn luyện máy tính phân loại âm thanh.
+- Thử nghiệm khả năng nhận dạng âm thanh của máy tính.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 4.1. Trong điều kiện nào trợ lí ảo có thể thu lệnh chính xác nhất?
+- A. Ở nơi yên tĩnh.
+- B. Khi có nhiều tiếng quạt.
+- C. Khi micro đặt quá xa.
+- D. Khi nhiều người nói cùng một lúc.
+- 4.2. Micro ghi lại sóng âm thành dạng nào sau đây để máy tính xử lí?
+- A. Sóng ánh sáng.
+- B. Tín hiệu điện.
+- C. Chuỗi kí tự.
+- D. Hình ảnh.
+- 4.3. Yếu tố nào sau đây không ảnh hưởng đến chất lượng âm thanh?
+- A. Khoảng cách từ miệng đến micro.
+- B. Tiếng ồn nền.
+- C. Cường độ âm thanh.
+- D. Màu sắc micro.
+- 4.4. Khi tạo lớp tiếng ồn nền trong Teachable Machine, mục đích chính là gì?
+- A. Tăng âm lượng phản hồi.
+- B. Giúp mô hình im lặng khi gặp tạp âm.
+- C. Tạo ra âm thanh vui tai.
+- D. Tự động phát nhạc nền.
+- Để mô hình nhận dạng ổn định trong môi trường ồn ào, em cần:
+- 4.5.
+- A. Giảm số lượng lớp.
+- B. Huấn luyện thêm với dữ liệu tiếng ồn nền.
+- C. Tắt chế độ xem trước Preview .
+- D. Đổi tên lớp thành ' Tạp âm '.
+- 4.6. Số mẫu ghi âm tối thiểu của mỗi lớp nền là bao nhiêu?
+- A. 1 đến 2 mẫu.
+- B. 5 đến 8 mẫu.
+- C. 5 đến 7 mẫu.
+- D. 10 mẫu trở lên.
+4.7. Em hãy ghép mỗi thao tác với bước tương ứng trong quy trình học máy:
+Thao tác
+Bước học máy
+- a) Ghi âm 20 đoạn 'xin chào' và 20 đoạn tiếng ồn nền
+1. Thử nghiệm mô hình
+- b) Nháy nút Train Model để mô hình học cách phân loại
+2. Huấn luyện mô hình.
+- c) Vào mục Preview và phát thử âm thanh mới
+- 3.thu thập dữ liệu.
+- 4.8. Em hãy ghép mỗi đặc điểm âm thanh với tác dụng tương ứng trong quá trình huấn luyện mô hình:
+Đặc điểm
+Tác dụng
+- a) Âm thanh rõ và to.
+1. Gây nhầm lẫn, giảm khả năng phân biệt đối tượng của mô hình.
+- b) Âm thanh nhỏ và nhiễu.
+2. Dễ nhận dạng, tăng độ chính xác.
+- c) Ghi âm trong nhiều môi trường khác nhau.
+3. Giúp mô hình tổng quát tốt hơn.
+Chọn từ/cụm từ thích hợp thay vào chỗ trống trong các câu 4.9 và 4.10.
+- 4.9. Bước \_\_\_\_\_\_\_\_\_ trong quy trình học máy giúp mô hình học đặc trưng của tiếng ồn nền.
+- 4.10. Lớp tiếng ồn nền dạy mô hình biết khi nào cần \_\_\_\_\_\_\_\_\_ để không phản hồi sai.
+
+## Heading: Thực hành
+
+Nhiệm vụ 4.1. Trong phần mềm học máy, ghi âm mẫu giọng nói của bản thân với các cụm từ ' Tiến lên ', ' Lùi lại ' và tiếng ồn nền (tiếng quạt, tiếng nhạc, tiếng vỗ tay) để tạo ba lớp: Tiến lên , Lùi lại và Background Noise (tiếng ồn nền).
+Chú ý: Lớp Background Noise không cho phép đổi tên nên để nguyên tiếng Anh như mặc định.
+Hướng dẫn
+(phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.)
+Bước  1. Truy  cập  phần  mềm  học  máy Teachable  Machine tại  trang  web https://teachablemachine.withgoogle.com/.
+Chọn Get Started → Audio Project để hiển thị các bước huấn luyện máy tính
+nhận dạng (hình 4.1).
+Hình 4.1. Khởi tạo mô hình nhận dạng âm thanh
+Bước 2. Chuẩn bị lớp tiếng ồn nền để huấn luyện máy tính (hình 4.2).
+Hình 4.2. Ba bước huấn luyện máy tính nhận dạng âm thanh với công cụ Teachable Machine
+Bước 3. Thêm lớp thứ ba (có tên mặc định là Class 3 ), sau đó đổi tên lớp Class 2 thành Tiến lên , đổi tên lớp Class 3 thành Lùi lại (hình 4.3).
+Hình 4.3 . Thêm lớp mới và đổi tên các lớp
+Bước 4. Xử lí lớp Background Noise .
+Background Noise (lớp tiếng ồn nền) là lớp đặc biệt để huấn luyện máy tính nhận ra khi không có âm thanh cần thiết. Cần ít nhất 20 bản ghi tiếng ồn nền như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,… Có thể thu trực tiếp bằng micro (chọn nút lệnh Mic ) hoặc tải tệp âm thanh lên bằng nút lệnh Upload . Lưu ý, sử dụng thu âm bằng micro dễ sử dụng hơn.
+Khi chọn thu âm bằng micro, cần chọn đúng đầu vào âm thanh trong máy tính để có thể thu nhận được âm thanh. Chọn nút lệnh Record 20 Seconds để thu âm. Sau đó chọn nút lệnh Extract Sample để tách các mẫu âm thanh (hình 4.4).
+Hình 4.4. Chuẩn bị lớp tiếng ồn nền
+Bước 5. Chuẩn bị lớp âm thanh Tiến lên. Em chọn nút lệnh Record 2 Seconds , sau đó liên tục nói ' Tiến lên ' trong 2 giây. Cần ít nhất 8 bản ghi cho âm thanh chính. Có thể thu trực tiếp bằng micro hoặc tải tệp âm thanh lên bằng nút lệnh Upload .
+Do mỗi phần thu âm chỉ được 2 giây nên khi chọn thu âm bằng micro cần thực hiện thao tác thu âm và tách mẫu âm thanh (bằng nút lệnh Extract Sample ) 4 lần (mỗi lần tách 1 bản ghi được 2 mẫu) (hình 4.5).
+Hình 4.5. Chuẩn bị lớp âm thanh Tiến lên.
+Bước 6. Làm tương tự với lớp âm thanh Lùi lại . Em chọn nút lệnh Record 2 Seconds , liên tục nói ' Lùi lại ' trong 2 giây. Thực hiện việc này 4 lần để lấy đủ 8 bản ghi.
+Bước 7. Sau khi chuẩn bị đủ dữ liệu, em nháy chuột vào nút lệnh Train Model để bắt đầu huấn luyện máy tính biết cách phân loại các âm thanh (hình 4.6).
+Hình 4.6. Hướng dẫn máy tính học phân loại âm thanh
+Bước 8. Sau khi máy tính học xong, chuyển sang chế độ Preview để kiểm tra khả năng nhận dạng âm thanh  của  máy  tính  bằng  cách  bật Input từ OFF thành ON (hình 4.7).
+Bước 9. Phát âm thanh và quan sát tỉ lệ cho biết khả năng máy tính nhận dạng âm thanh (hình 4.8).
+Hình 4.7. Bật chế độ thử nghiệm khả năng nhận dạng âm thanh của máy tính
+Hình 4.8. Kiểm tra khả năng nhận dạng âm thanh của máy tính
+Nhiệm vụ 4.2. Tích hợp mô hình âm thanh vào phần mềm lập trình trực quan để tạo phản hồi khác nhau.
+Hướng dẫn
+Bước 1. Chọn nút lệnh Export Model để xuất mô hình đã huấn luyện tạo liên kết (hình 4.9).
+Hình 4.9. Nút xuất mô hình để tạo liên kết
+Bước 2. Chọn Upload (shareable link) → Upload my model →  Sao chép đường liên kết (hình 4.10).
+Hình 4.10. Sao chép liên kết của mô hình
+Bước  3. Truy  cập  trang  web  của  phần  mềm  lập  trình  trực  quan  RAISE Playground: https://playground.raise.mit.edu/httyr/
+Bước 4. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model ... và dán đường dẫn liên kết của mô hình nhận dạng âm thanh đã tạo vào ô use model (hình 4.11).
+Hình 4.11. Hướng dẫn sử dụng cảm biến video
+Bước 5. Sử dụng các lệnh để giúp nhân vật có phản hồi tương ứng (hình 4.12).
+Hình 4.12. Chương trình sử dụng mô hình nhận dạng âm thanh
+Bước 6. Chạy chương trình và kiểm tra kết quả. Khi em hô 'tiến lên' liên tục thì nhân vật sẽ di chuyển lên phía trên màn hình; khi em hô 'lùi lại' liên tục thì nhân vật sẽ di chuyển xuống phía dưới màn hình (hình 4.13).
+a) Em hô 'tiến lên'                b) Em hô 'lùi lại'
+Hình 4.13. Chạy chương trình và kiểm tra kết quả.

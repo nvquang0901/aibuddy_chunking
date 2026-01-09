@@ -1,0 +1,151 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ef8f95c7dbcc00a8ec2afeffbb9cb27f358b8181",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 719,
+      "length_token": 345,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nBạn Mai bắt gặp trên mạng xã hội một đoạn video gây chú ý, trong đó một người nổi tiếng phát biểu những lời khó nghe về người hâm mộ. Mai định chia sẻ ngay đoạn video cho bạn bè cùng xem. Tuy nhiên, Hương (bạn thân của Mai) đã nhanh chóng lên tiếng: 'khoan đã Mai ơi, tớ thấy video này có gì đó không ổn. Cậu có để ý không? Khẩu hình trong video có vẻ không khớp với giọng nói và giọng cũng hơi khác so với bình thường.'\n1. Theo em, việc chia sẻ đoạn video đó ngay mà chưa kiểm tra kĩ có thể dẫn đến những rủi ro nào?\n2. Hãy nêu một số dấu hiệu nhận biết video hoặc hình ảnh do AI tạo ra mà em thấy trên Internet có thể là giả.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "edd33814f5456fc67b7db671a165ea1648954ad2",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 266,
+      "length_token": 122,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Giải thích được bịa đặt (hallucination), giả mạo (deepfake) và nêu rủi ro khi dùng AI tạo sinh.\n- Nhận biết được dấu hiệu thông tin hoặc hình ảnh giả do AI tạo ra.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c0ce07775b14771e4db4b8c71730f1045fb8fee9",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1312,
+      "length_token": 611,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Những rủi ro khi dùng AI tạo sinh\nTrong tình huống Khởi động, nếu Mai chia sẻ ngay video giả, người xem có thể hiểu lầm nội dung là thật, làm ảnh hưởng danh tiếng nhân vật trong video. Việc này cũng khiến bạn bè, thầy cô giáo mất lòng tin vào cách Mai dùng mạng xã hội. Những sự cố như vậy thường do AI tạo ra nhưng chưa được kiểm chứng.\nHình 7.1. Những rủi ro khi dùng AI tạo sinh\nBịa đặt (hallucination) là hiện tượng AI tạo ra thông tin nghe có vẻ hợp lí nhưng thực tế lại không chính xác, do dựa vào dữ liệu chưa được kiểm chứng. Giả mạo (deepfake) là sử dụng AI để tạo ra hình ảnh, video hoặc âm thanh, khiến người xem tưởng rằng ai đó đã nói hoặc làm điều gì đó mà họ thực tế chưa từng làm.\nVí dụ, một học sinh tìm bài thuyết trình về lịch sử trên Internet và sử dụng nội dung do AI tạo ra. Tuy nhiên, trong đó có chi tiết sai về mốc thời gian sự kiện. Nếu không kiểm tra lại với sách giáo khoa, bạn có thể trình bày sai kiến thức trước lớp.\nVì vậy, khi sử dụng nội dung do AI tạo ra hoặc tiếp cận thông tin trên Internet, em cần kiểm chứng qua các nguồn đáng tin cậy như sách giáo khoa, báo chí chính thống hoặc hỏi thầy cô giáo. Điều này giúp tránh hiểu lầm, bảo vệ uy tín cá nhân và hạn chế tác động tiêu cực đến cộng đồng.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "00850c167fea0f95374317541c7a194220ab3bae",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1531,
+      "length_token": 713,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nAI tạo sinh có thể tạo ra nội dung bịa đặt hoặc giả mạo. Nếu không kiểm chứng, việc chia sẻ các nội dung này có thể gây hiểu lầm, làm tổn hại đến uy tín cá nhân, tổ chức hoặc cộng đồng.\n2. Nhận biết thông tin và hình ảnh giả do AI tạo ra\nTrở lại tình huống Khởi động, sau khi biết rằng video nghệ sĩ nổi tiếng thực chất là giả, nhiều bạn trong lớp Mai thắc mắc: 'làm sao để biết được video, hình ảnh đó là thật hay do AI tạo ra?' .\nĐối với video hoặc hình ảnh, em có thể quan sát kĩ các chi tiết như: bàn tay bị vẽ lệch, ánh sáng không đồng đều, chữ viết bị méo, khuôn mặt hơi cứng hoặc chuyển động mắt không tự nhiên. Tuy nhiên, các lỗi này có thể sẽ được công nghệ khắc phục dần theo thời gian.\nĐể nhận biết chính xác hơn, em nên kiểm tra các thông tin đi kèm như: tính chính thống của nguồn tin và người đăng; nếu không phải là sự kiện thật, em sẽ không tìm thấy thông tin xác nhận từ các kênh chính thức như trang web của trường học, cơ quan báo chí uy tín hoặc trang mạng xã hội đã được xác thực.\nNếu đoạn văn bản chứa thông tin không thể tìm thấy trong sách giáo khoa, bài giảng hoặc tài liệu đáng tin cậy, em cần cảnh giác. Một số dấu hiệu của tin giả do AI tạo có thể là: thông tin quá chung chung, không nêu rõ nguồn, hoặc không có dữ kiện cụ thể để kiểm chứng.\nĐể tránh bị lừa bởi nội dung giả, em nên đối chiếu thông tin với sách giáo khoa, trang web chính thức, hỏi thầy cô giáo hoặc tham khảo từ các nguồn nội dung học tập đã được kiểm duyệt.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e71260ad48a478948b29f82a0939435ddc50e1a1",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 679,
+      "length_token": 346,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Khi đọc một đoạn văn do AI tạo ra, em nên làm gì để kiểm tra độ chính xác của đoạn văn đó?\n- A. Tin tưởng hoàn toàn nội dung đoạn văn đó.\n- B. Chia sẻ ngay nội dung đoạn văn đó cho bạn bè.\n- C. Đối chiếu nội dung đoạn văn đó với nguồn chính thống.\n- D. Diễn đạt lại theo ý mình và không cần kiểm tra lại độ chính xác của đoạn văn được tạo ra.\n2. Ghép mỗi hiện tượng ở cột bên trái với một khái niệm tương ứng ở cột bên phải.\nHiện tượng\n- A. Một đoạn văn trôi chảy nhưng chứa thông tin không đúng.\n- B. Một video giả mạo người nổi tiếng đang phát biểu.\nKhái niệm\n1. Bịa đặt.\n2. Giả mạo.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c5a98e771f6490ca565423b5e598c4906dfa4bca",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 401,
+      "length_token": 185,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể nhận biết nội dung do AI tạo ra có thể là giả, em nên quan sát kĩ các chi tiết bất thường, như hình ảnh bị méo, ánh sáng không tự nhiên, giọng nói lạ, thông tin không rõ nguồn,... Em cần kết hợp kiểm tra nguồn đăng tải, đối chiếu với sách giáo khoa, trang web chính thức, hỏi ý kiến thầy cô giáo,... để xác thực thông tin.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7d5a99aa0e57e00fa833a0701eaa057867999074",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 680,
+      "length_token": 321,
+      "source_file": "ttnt\\Lop10\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson7/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nEm tham gia cuộc thi thuyết trình với chủ đề 'nguy cơ từ nội dung giả do AI tạo ra'. Hãy chọn một trong hai tình huống sau và viết một đoạn kịch bản thuyết trình ngắn (từ 5 - 7 câu), trong đó em cần lồng ghép khái niệm bịa đặt hoặc giả mạo.\nTình huống 1: Một đoạn video gây tranh cãi lan truyền trên Internet, khiến nhiều người hiểu lầm.\nTình huống 2: Một bài viết do AI tạo ra chứa thông tin sai nhưng nghe rất thuyết phục.\nLưu ý: Bài thuyết trình cần ngắn gọn, rõ ràng, phù hợp với học sinh Trung học phổ thông và thể hiện được nhận thức đúng đắn về việc sử dụng AI một cách an toàn và có trách nhiệm.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 7\"]"
+  }
+]

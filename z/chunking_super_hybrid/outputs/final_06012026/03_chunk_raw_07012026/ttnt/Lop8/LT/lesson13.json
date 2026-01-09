@@ -1,0 +1,370 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7d0873e6422569eddf5f5e2806278e81c7d4327c",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 737,
+      "length_token": 369,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nVới đề tài điều khiển bật/tắt đèn từ xa bằng giọng nói ở bài học trước, em đã xác định được nhu cầu thực tế, đề xuất ý tưởng giải quyết bằng AI và vẽ sơ đồ tương tác cơ bản. Đây là bước khởi đầu quan trọng để thiết kế một sản phẩm có tính ứng dụng cao.\nTrong bài này, em sẽ tiếp tục phát triển ý tưởng đó thành sản phẩm hoàn chỉnh. Để sản phẩm hoạt động tốt, em cần lập trình các chức năng chính, kiểm tra lại hoạt động của từng phần và chuẩn bị cách trình bày để mọi người hiểu rõ dự án của mình.\n1. Theo em, cần làm gì để một sản phẩm vừa dễ sử dụng, vừa chạy tốt?\n2. Nếu là người nghe thì em muốn người trình bày nói điều gì để hiểu được dự án?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b09f57e850b9bc7f8f0d89445560c45cafb90aaa",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 397,
+      "length_token": 199,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 13. PHÁT TRIỂN SẢN PHẨM VÀ TRÌNH BÀY DỰ ÁN\n\n\n\nSau bài học này, em sẽ:\n- Sử dụng được phần mềm kéo thả để lập trình được các chức năng chính của dự án.\n- Kiểm tra được hoạt động của sản phẩm bằng cách dùng thử.\n- Trình bày được ý tưởng, cách làm và kết quả của dự án.\n- Giải thích được dự án giúp ích gì cho người dùng.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fc5d70f1dcad23a6201d06173b22fda8add571cc",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 144,
+      "length_token": 71,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Thực hành: Phát triển sản phẩm AI bật/tắt đèn từ xa bằng giọng nói\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "03d1695b9aa32828940f820cbb7c205b35e6ba24",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1063,
+      "length_token": 494,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng phần mềm lập trình trực quan Scratch và phần mềm học máy Teachable Machine để phát triển sản phẩm AI bật/tắt đèn từ xa bằng giọng nói.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan RAISE Playground và phần mềm học máy Teachable Machine.)\nBước 1. Chuẩn bị mô hình AI nhận dạng âm thanh.\nTrong sản phẩm này, em cần sử dụng mô hình nhận dạng âm thanh để nhận lệnh từ người dùng, chẳng hạn yêu cầu 'bật đèn\" hay \"tắt đèn'. Sau khi huấn luyện, em cần kiểm tra lại độ chính xác của mô hình.\nLưu ý: Số lượng mẫu càng nhiều và môi trường càng yên tĩnh sẽ giúp mô hình nhận biết tốt hơn.\nHình 13.1. Mô hình nhận biết lệnh \"tắt đèn\"\nSau khi đã huấn luyện mô hình và kiểm tra kết quả nhận dạng tốt, em cần xuất mô hình để sử dụng trong phần mềm lập trình trực quan.\nỞ mục Preview , chọn Export Model → Update my cloud model → Copy để sao chép đường liên kết tới mô hình, liên kết này được sử dụng trực tuyến trong phần mềm lập trình trực quan.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "92aac9889cd2cb66c9ec495ec5869a686d0b8109",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1072,
+      "length_token": 522,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nỞ mục Preview , chọn Export Model → Update my cloud model → Copy để sao chép đường liên kết tới mô hình, liên kết này được sử dụng trực tuyến trong phần mềm lập trình trực quan.\nHình 13.2. Xuất mô hình dạng đường liên kết để sử dụng trực tuyến\nBước 2. Thiết kế luồng.\nKhi thiết kế cần xây dựng luồng đơn giản nhưng vẫn đảm bảo trải nghiệm của người dùng tốt, dễ sử dụng và thân thiện.\nSau khi thiết kế, vẽ mô tả sẽ giúp luồng nhìn trực quan hơn, qua đó có thể điều chỉnh phù hợp với chương trình (hình 13.3).\nHình 13.3. Luồng hội thoại cho chương trình\nBước 3. Thiết kế nhân vật.\nThiết kế giao diện có thể sử dụng các nhân vật và nền có sẵn được cung cấp bởi phần mềm trực quan. Nếu muốn tuỳ chỉnh giao diện có thể tải ảnh có sẵn lên ( Tải Nhân vật lên - Hình 13.4a) để tạo nhân vật và nền riêng.\na) Tải nhân vật lên\nHình 13.4. Tạo nhân vật\nGiao diện của chương trình có thể như Hình 13.5. Trong đó sử dụng:\n- Nền có sẵn của phần mềm;\n- Nhân vật robot, nhân vật người có sẵn của phần mềm;\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "25a66882c2b54ea59e0e11dffaf8dc22931b0e02",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1062,
+      "length_token": 477,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Nhân vật robot, nhân vật người có sẵn của phần mềm;\n- Nhân vật bóng đèn theo thiết kế có hai trang phục (costum) tương ứng với các hình ảnh bật đèn, tắt đèn như Hình 13.4b.\nHình 13.5. Giao diện chương trình\nb) Nhân vật bóng đèn\nBước 4. Tạo các biến trạng thái để lưu trữ và xử lí: trang\\_thai\\_den và nhan\\_lenh (hình 13.6).\n- Biến trang\\_thai\\_den: dùng lưu trữ thông tin về trạng thái bật/tắt tương ứng của đèn.\n- Biến nhan\\_lenh: dùng lưu trữ thông tin đèn đã thay đổi trạng thái, được sử dụng ở khối lệnh logic của chương trình.\nHình 13.6. Các biến trong chương trình\nBước 5. Gắn mô hình vào phần mềm lập trình trực quan.\nĐể sử dụng được mô hình nhận dạng âm thanh đã huấn luyện, mở phần mềm lập trình trực quan RAISE Playground ở địa chỉ https://playground.raise.mit.edu/.\nChọn Open Playground để tạo dự án Scratch trên RAISE Playground. Nháy chuột chọn để mở danh sách các nhóm lệnh mở rộng. Chọn Teachable Machine (hình 13.7) để thêm mô hình vào chương trình trực quan.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "7f2c3d5969c1e48b8636a29359f0951b05f3fe4c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1124,
+      "length_token": 521,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nChọn Open Playground để tạo dự án Scratch trên RAISE Playground. Nháy chuột chọn để mở danh sách các nhóm lệnh mở rộng. Chọn Teachable Machine (hình 13.7) để thêm mô hình vào chương trình trực quan.\nHình 13.7. Mô tả lựa chọn mô hình\nSau đó sử dụng lệnh use model &lt;url&gt; để gắn liên kết của mô hình đã sao chép ở Bước 1 vào chương trình (hình 13.8).\nHình 13.8. Lệnh giúp gắn mô hình vào chương trình\nBước 6. Sử dụng các lệnh của nhóm lệnh Teachable Machine .\nSau khi đã gắn mô hình vào chương trình để nhận biết yêu cầu từ người dùng, lệnh when model detects... xác định điều kiện nhận dạng lớp từ mô hình nhận dạng âm thanh như sau:\nHình 13.9. Xác định điều kiện nhận dạng lớp\nỨng với hai lớp dữ liệu ta có hai khối lệnh cho nhân vật bóng đèn như Hình 13.10. Các khối lệnh đó dùng để thay đổi trang phục nhân vật và thay đổi giá trị của biến trang\\_thai\\_den và nhan\\_lenh tương ứng với kết quả nhận dạng của mô hình.\n- a) Khối lệnh tắt đèn\nb) Khối lệnh bật đèn\nHình 13.10. Các khối lệnh của nhân vật bóng đèn ứng với kết quả nhận dạng\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "fce1af7fb7684a5e73c7d57ff7c830a8c3891140",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1081,
+      "length_token": 499,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nHình 13.10. Các khối lệnh của nhân vật bóng đèn ứng với kết quả nhận dạng\nBước 7. Xây dựng logic chương trình.\nHình 13.11 là khối lệnh xử lí logic theo biến trạng thái cho nhân vật robot để giúp chương trình giao tiếp với người dùng:\n- Khi mở đầu, chương trình thực hiện chào hỏi người dùng và cài đặt các giá trị mặc định cho các biến đã tạo.\n- Sau đó, chương trình liên tục kiểm tra giá trị của biến trang\\_thai\\_den và nhan\\_lenh. Khi có thay đổi giá trị của biến thì khối lệnh tương ứng được thực hiện.\n- Sau khi đã phản hồi đến người dùng, các biến được đặt lại trạng thái mặc định để phân biệt với trạng thái thay đổi khi người dùng yêu cầu.\nHình 13.11. Cấu trúc đoạn lệnh chính của chương trình\nBước 8. Chạy thử toàn bộ chương trình.\nTuỳ theo kết quả từ mô hình, chương trình sẽ phản hồi thông tin tương ứng như Hình 13.12.\nĐây là bước rất quan trọng nhằm kiểm tra xem chương trình có hoạt động đúng như mong muốn hay không, có cần điều chỉnh thêm gì để chương trình hoạt động tốt không,...\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "973c714be530f16f92e1053aa3fe98acb622f2aa",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1070,
+      "length_token": 521,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nĐây là bước rất quan trọng nhằm kiểm tra xem chương trình có hoạt động đúng như mong muốn hay không, có cần điều chỉnh thêm gì để chương trình hoạt động tốt không,...\nBước này có thể được thực hiện khi luồng hoàn thiện hoặc khi có thay đổi hoặc khi hoàn thành chương trình.\na) Khi người dùng nói bật đèn\nb) Khi người dùng nói tắt đèn\nHình 13.12. Chạy thử chương trình\n2. Trình bày về dự án\nĐể trình bày dự án cho người khác, em cần nêu được ý tưởng của dự án, cách làm và kết quả của dự án đó.\n- Ý tưởng: Dự án Nhà thông minh là xây dựng một hệ thống, trong đó có thể nhận lệnh bằng giọng nói để điều khiển bật đèn/tắt đèn từ xa.\n- Để hoàn thành dự án, cần thực hiện:\n+ Sử dụng phần mềm học máy để huấn luyện mô hình nhận dạng giọng nói, với các câu lệnh như 'bật đèn', 'tắt đèn',…\n+ Dùng phần mềm kéo thả trực quan để kết nối mô hình vào chương trình.\n+ Thiết kế giao diện để người dùng nói và nhận phản hồi từ hệ thống.\n+ Kiểm tra hoạt động bằng cách thử nói nhiều câu lệnh khác nhau.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "c4147a69a6fc7a795534e921eb987ef5aee46ef0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 313,
+      "length_token": 159,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n+ Kiểm tra hoạt động bằng cách thử nói nhiều câu lệnh khác nhau.\n- Kết quả: Dự án nhận dạng được nhiều câu lệnh và phản hồi đúng yêu cầu của người dùng. Ví dụ, khi người dùng nói 'bật đèn' thì đèn sáng lên và có thông báo đã bật đèn.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "915f12a2e346846ecde74028c90576e7f12fd102",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 824,
+      "length_token": 413,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể xây dựng sản phẩm AI, cần xác định mục tiêu rõ ràng và lập kế hoạch thực hiện. Việc kết hợp mô hình học máy và lập trình kéo thả giúp tạo ra sản phẩm có khả năng nhận lệnh và phản hồi tự động.\n3. Mục đích của dự án\nDự án Nhà thông minh giúp người dùng điều khiển thiết bị trong nhà từ xa bằng giọng nói một cách thuận tiện. Mục đích chính bao gồm:\n- -thuận tiện: Người dùng có thể bật/tắt đèn, điều khiển cửa từ xa bằng giọng nói.\n- -tiết kiệm thời gian và năng lượng: Tự động hoá hoạt động giúp giảm thao tác lặp lại hằng ngày.\n- -tiện lợi với người già và những người có khó khăn khi di chuyển: Hệ thống hỗ trợ điều khiển thiết bị dễ dàng hơn.\nDự án là một ví dụ đơn giản nhưng gần gũi về cách trí tuệ nhân tạo có thể hỗ trợ cuộc sống hằng ngày.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e08cef6345a055b805ec526c6e034c8725aaf218",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 702,
+      "length_token": 340,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Mục đích chính của việc huấn luyện mô hình giọng nói trong dự án là gì?\n- A. Để máy tự viết lời thoại.\n- B. Để máy nhận biết và hiểu câu lệnh từ người dùng.\n- C. Để trang trí giao diện đẹp hơn.\n- D. Để kết nối Internet.\n2. Phương án nào sau đây là ưu điểm của dự án Nhà thông minh?\n- A. Giúp robot chơi nhạc.\n- B. Thay thế hoàn toàn con người trong nhà.\n- C. Giúp điều khiển thiết bị trong nhà dễ dàng bằng giọng nói.\n- D. Tăng tốc độ mạng Internet.\n1. Nếu có thêm thời gian, em sẽ bổ sung tính năng gì cho sản phẩm Nhà thông minh của nhóm mình?\n2. Hãy tự triển khai thêm tính năng cảnh báo khi cửa mở quá lâu.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c075ca4027e860342b2f87e66813ccfa278121eb",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 175,
+      "length_token": 81,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nSản phẩm AI có thể hỗ trợ con người thực hiện công việc thuận tiện hơn qua điều khiển bằng giọng nói.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2a99246e3130cedc2290568cd57aeff60822474f",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1126,
+      "length_token": 463,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "380d122c6509e67ff81edd2d01efcc0b70b7e544",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Vận dụng:\nBẢNG GIẢI THÍCH THUẬT NGỮ\n| Thuật ngữ | Giải thích | Trang |\n|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|---------|\n| C Chatbot | Trợ lí ảo dựa trên AI được thiết kế để tương tác với người dùng bằng ngôn ngữ tự nhiên, mô phỏng các cuộc trò chuyện giống con người.\n| 12 |\n| G Giao diện người dùng (UI) | Phần hiển thị trên thiết bị hoặc ứng dụng để người dùng nhìn thấy và thao tác, gồm nút, hình, chữ.\n12 | |\n| K Kịch bản hội thoại | Lời thoại chi tiết giữa chatbot và người dùng trong từng tình huống cụ thể.\n| 38 |\n| L Luồng hội thoại | Trình tự các bước hỏi - đáp giữa chatbot và người dùng theo logic hợp lí.\n| 29 |\n| N Nhận dạng cảm xúc | Khả năng của máy tính hoặc hệ thống AI phát hiện và hiểu được cảm xúc của con người qua giọng nói, nét mặt, cử chỉ hoặc cách viết.\n| 48 |\n| P Phản hồi | Thông tin được (người hoặc máy) gửi lại cho hệ thống AI sau một hành động, giúp AI đánh giá và điều chỉnh để hoạt động tốt hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "147acf4fc6d5b87b01c0f4bf2db27f15e9f7ce72",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1460,
+      "length_token": 740,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "380d122c6509e67ff81edd2d01efcc0b70b7e544",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Vận dụng:\n...\n| 48 |\n| P Phản hồi | Thông tin được (người hoặc máy) gửi lại cho hệ thống AI sau một hành động, giúp AI đánh giá và điều chỉnh để hoạt động tốt hơn.\n| 6 |\n| Tính cách của chatbot | Cách chatbot thể hiện qua lời nói và phản hồi, có thể thân thiện, hài hước hoặc nghiêm túc.\n| 40 |\n| Trải nghiệm người dùng (UX) | Cảm nhận của người dùng khi sử dụng một sản phẩm: có dễ hiểu, dễ dùng, thoải mái không.\n| 14 |\n| Trạng thái (state) | Vị trí hoặc tình huống hiện tại trong cuộc hội thoại, giúp chatbot nhớ điều đã xảy ra trước đó.\n| 29 |\n| Tương tác người - máy | Cách con người giao tiếp, điều khiển hoặc nhận phản hồi từ máy, như nói chuyện, bấm nút.\n| 6 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d3ac0916562ebba3488e52af23ecfe61df85e742",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1260,
+      "length_token": 647,
+      "source_file": "ttnt\\Lop8\\LT\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson13/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "380d122c6509e67ff81edd2d01efcc0b70b7e544",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Vận dụng:\n...\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 8\nMã số: ...\nIn …………\nbản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../……………\nngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý ……\nnăm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 13]"
+  }
+]

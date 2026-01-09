@@ -1,0 +1,332 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bfde3475a19a92ce2a8af7ed9aca9b6fda414454",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 515,
+      "length_token": 230,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 6. KHAI THÁC THƯ VIỆN NGUỒN MỞ LLM\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Giải thích được sự khác biệt, khả năng bổ trợ giữa Langchain và Llamaindex trong xây dựng ứng dụng AI và trình bày được cách thức hoạt động của AI Agent khi kết hợp hai thư viện này.\n- Vận dụng được kiến thức về Langchain và Llamaindex để hình thành giải pháp cho các tình huống thực tế và xác định các thành phần chính của một AI Agent cơ bản.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0c33d285d876d74a6af1b71cbdb25accad557938",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 512,
+      "length_token": 251,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Langchain và Llamaindex là hai thư viện nguồn mở bổ trợ nhau khi xây dựng ứng dụng LLM.\n- Llamaindex chuyên về quản lí và truy xuất dữ liệu (tải, lập chỉ mục, truy xuất) cho LLM, đặc biệt hiệu quả cho RAG.\n- Langchain tập trung vào logic và luồng ứng dụng, điều phối LLM và kết nối với các công cụ.\n- Kết hợp cả hai giúp tận dụng tối đa sức mạnh của mỗi thư viện, xây dựng ứng dụng AI phức tạp và hiệu quả.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a60ed7cea827a15cd2a52f3456b86a4325b9d355",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1031,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "79add586d71d2cb2b066dcebd5f25b5caf2118d4",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 6.1. Trong việc xây dựng một hệ thống hỏi đáp dựa trên tài liệu riêng, Llamaindex có vai trò chính là gì?\n- A. Điều phối các bước suy luận của LLM.\n- B. Quản lí lịch sử hội thoại của trợ lí ảo.\n- C. Lập chỉ mục và truy xuất dữ liệu từ kho kiến thức riêng.\n- D. Tạo ra giao diện người dùng cho ứng dụng.\n- 6.2. Để một Agent trong Langchain có thể truy cập và sử dụng thông tin từ một kho dữ liệu do Llamaindex quản lí, Llamaindex thường được tích hợp vào Langchain dưới dạng thành phần nào?\n- A. Prompt Template.\n- B. Chain.\n- C. Tool (công cụ).\n- D. Memory (bộ nhớ).\n- 6.3. Phát biểu nào sau đây không đúng khi nói về khả năng bổ trợ giữa Langchain và Llamaindex?\n- A. Llamaindex chuyên về quản lí và truy xuất dữ liệu, Langchain chuyên về điều phối logic ứng dụng.\n- B. Langchain chỉ có thể hoạt động nếu không có Llamaindex.\n- C. Llamaindex có thể cung cấp thông tin đáng tin cậy cho Langchain để LLM trong Langchain đưa ra câu trả lời.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "888541dd2301a7b0d430bd22bb7b0cc58925b694",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1241,
+      "length_token": 513,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "79add586d71d2cb2b066dcebd5f25b5caf2118d4",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Llamaindex có thể cung cấp thông tin đáng tin cậy cho Langchain để LLM trong Langchain đưa ra câu trả lời.\n- D. Langchain giúp LLM trong Llamaindex có khả năng \"ghi nhớ\" hội thoại.\n- 6.4. Hoạt động nào sau đây không phải là bước điển hình do Llamaindex đảm nhiệm khi xây dựng một Agent có khả năng truy xuất dữ liệu?\n- A. Đọc dữ liệu từ các tệp văn bản hoặc CSV.\n- B. Tạo các đoạn (chunks) từ tài liệu.\n- C. Quyết định khi nào cần sử dụng một công cụ cụ thể.\n- D. Xây dựng chỉ mục (index) cho dữ liệu đã được biểu diễn vector.\n6.5. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Langchain chịu trách nhiệm chính trong việc xây dựng chỉ mục cho dữ liệu trong các hệ thống RAG. | | |\n| b) Llamaindex có thể được sử dụng để tạo một công cụmà Langchain Agent có thể gọi. | | |\n| c) Mục đích chính của việc tích hợp Langchain và Llamaindex là giúp LLM tạo ra câu trả lời ngắn gọn hơn. | | |\n| d) Khi một Langchain Agent cần thông tin từ kho dữ liệu riêng, nó sẽ yêu cầu Llamaindex cung cấp. | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c0935d8a63937747ae828fc592d47f6becc6c21b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1169,
+      "length_token": 533,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "79add586d71d2cb2b066dcebd5f25b5caf2118d4",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| d) Khi một Langchain Agent cần thông tin từ kho dữ liệu riêng, nó sẽ yêu cầu Llamaindex cung cấp. | | |\n- 6.6. Chọn cụm từ thích hợp ( Langchain, Llamaindex, Data Embedding, Prompt Template ) thay vào chỗ trống trong câu sau:\nTrong một ứng dụng AI phức tạp, \\_\\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ được dùng để tổ chức và truy xuất dữ liệu từ kho kiến thức riêng, trong khi \\_\\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_\\_ điều phối luồng logic và cho phép AI sử dụng các công cụ.\n- 6.7. Giải thích vì sao Langchain và Llamaindex được xem là bổ trợ cho nhau, mà không phải là đối thủ.\n- 6.8. Trong một hệ thống RAG, nếu Llamaindex cung cấp thông tin không liên quan hoặc sai lệch, điều gì sẽ xảy ra với câu trả lời của Langchain Agent?\n- 6.9. Một công ty muốn xây dựng một chatbot hỗ trợ khách hàng. Chatbot này cần: (1) Trả lời các câu hỏi về sản phẩm dựa trên một bộ hướng dẫn sử dụng và FAQ của công ty (có sẵn dưới dạng PDF); (2) Ghi nhớ lịch sử trò chuyện với từng khách hàng để cung cấp hỗ trợ cá nhân hoá.\n- a) Em sẽ sử dụng thư viện nào (langchain hay Llamaindex) để giải quyết yêu cầu (1)? Tại sao?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5b73dfe02c10d4ff91f4674a10229a6c869a9ba4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 885,
+      "length_token": 423,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "79add586d71d2cb2b066dcebd5f25b5caf2118d4",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- a) Em sẽ sử dụng thư viện nào (langchain hay Llamaindex) để giải quyết yêu cầu (1)? Tại sao?\n- b) Em sẽ sử dụng thư viện nào để giải quyết yêu cầu (2)? Tại sao?\n- c) Để xây dựng chatbot hoàn chỉnh, em có cần cả hai thư viện không? Giải thích.\n4. 6.10. Em hãy đề xuất một ý tưởng ứng dụng AI trong thực tế mà cần sự kết hợp của cả Langchain và Llamaindex. Giải thích ngắn gọn vai trò của mỗi thư viện trong ứng dụng đó.\n5. -chuẩn bị: Máy tính cá nhân có kết nối Internet và tài khoản Google (để sử dụng Google Colab) và Key API của LLM.\n6. -trong phần này, các em sẽ thực hành tích hợp Langchain và Llamaindex để xây dựng một trợ lí ảo hỗ trợ học tập môn Lịch sử. Trợ lí ảo này có thể truy vấn thông tin từ một kho kiến thức. Em sẽ sử dụng các mô hình LLM từ Groq để có tốc độ xử lí nhanh hơn.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f0d53721ad17dea78b4f2ba94adc78dbc0e78216",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1008,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\nCác bước cơ bản để bắt đầu trên Google Colab:\n- 1) Truy cập địa chỉ: https://colab.research.google.com/.\n- 2) Tạo Sổ tay mới.\n- 3) Đổi tên sổ tay thành Bai\\_th6.\nLưu ý quan trọng: Cần lấy Groq API Key:\n- 1) Truy cập trang web của Groq tại địa chỉ: https://console.groq.com/.\n- 2) Đăng kí tài khoản (nếu chưa có) hoặc đăng nhập.\n- 3) Vào phần API Keys và tạo một API Key mới. Lưu trữ khoá này cẩn thận, vì em sẽ cần sử dụng trong các bước tiếp theo.\nNhiệm vụ 6.1. Xây dựng kho kiến thức về Lịch sử với Llamaindex\n- -tình huống: Em có một đoạn văn bản tóm tắt về Chiến dịch Điện Biên Phủ và muốn tổ chức dữ liệu sử dụng Llamaindex để có thể tìm kiếm nhanh.\n- -yêu cầu:\n+ Tạo tệp văn bản chien\\_dich\\_dien\\_bien\\_phu.txt chứa dữ liệu lịch sử.\n+ Cài đặt các thư viện cần thiết (llama-index, llama-index-llms-groq, llama-index-embeddings-huggingface).\n+ Cấu hình Llamaindex để sử dụng LLM từ Groq và Embedding Model từ Huggingface.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5d7eefb90b174d8fc9f421864f1d7336b9159df3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1195,
+      "length_token": 520,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n+ Cấu hình Llamaindex để sử dụng LLM từ Groq và Embedding Model từ Huggingface.\n+ Tạo chỉ mục vector từ dữ liệu đã chuẩn bị.\n+ Kiểm tra khả năng truy vấn trực tiếp của chỉ mục bằng cách thực hiện một số câu hỏi.\nHướng dẫn: (thực hiện các bước dưới đây trong Google Colab và chạy để kiểm tra kết quả.)\nBước 1. Cài đặt thư viện Llamaindex và Embedding từ Huggingface.\nCài đặt các thư viện cần thiết để sử dụng Llamaindex, mô hình ngôn ngữ từ Groq và thư viện chuyển văn bản thành vector từ Huggingface.\nHugging Face là một nền tảng nổi tiếng chuyên cung cấp các mô hình AI mã nguồn mở. Tại đây, người dùng có thể dễ dàng tìm kiếm, tải về và sử dụng các mô hình ngôn ngữ, thị giác máy tính, xử lí âm thanh,...\nEm nhập đoạn mã sau vào ô viết mã trong sổ tay Bai\\_th6 vừa mới tạo ở trên và nháy chuột vào nút Chạy .\n```\n!pip install llama-index llama-index-llms-groq\n```\nllama-index-embeddings-huggingface\nỞ Bài 5, em đã biết cách tạo các ô viết mã mới và cách Chạy ô viết mã, kiểm tra tệp được tạo. Ở bài này các em cũng thực hành các bước tương tự với các nội dung mã lệnh được viết trong mỗi khung chứa mã lệnh.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cdd1d6d3f77952cb2e8719a467e96fc1a285b0ef",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1125,
+      "length_token": 540,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\nỞ Bài 5, em đã biết cách tạo các ô viết mã mới và cách Chạy ô viết mã, kiểm tra tệp được tạo. Ở bài này các em cũng thực hành các bước tương tự với các nội dung mã lệnh được viết trong mỗi khung chứa mã lệnh.\nBước 2. Chuẩn bị dữ liệu.\nTrong bước này, em tạo một tệp chien\\_dich\\_dien\\_bien\\_phu.txt đơn giản chứa nội dung về chiến dịch Điện Biên Phủ. Đây là dữ liệu đầu vào mà mô hình sẽ sử dụng để trả lời câu hỏi.\nTạo tệp dữ liệu về chiến dịch Điện Biên Phủ with open('chien\\_dich\\_dien\\_bien\\_phu.txt', 'w', encoding='utf-8') as f: F.write('''chiến dịch Điện Biên Phủ diễn ra từ ngày 13 tháng 3 đến ngày 7 tháng 5 năm 1954 tại Điện Biên Phủ, Việt Nam. Đây là trận đánh quyết định trong Chiến tranh Đông Dương lần thứ nhất giữa Quân đội Nhân dân Việt Nam và Quân đội Pháp. Tổng chỉ huy chiến dịch của Việt Nam là Đại tướng Võ Nguyên Giáp. Kết thúc chiến dịch, quân Pháp bị đánh bại hoàn toàn, buộc phải kí Hiệp định Genève, chấm dứt chế độ thực dân Pháp ở Việt Nam.''') print('  Đã tạo tệp chien\\_dich\\_dien\\_bien\\_phu.txt thành công.')\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "da7ab5e58ddc67dc3dabae6d96b6ee2ad869678b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1414,
+      "length_token": 556,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\nKết thúc chiến dịch, quân Pháp bị đánh bại hoàn toàn, buộc phải kí Hiệp định Genève, chấm dứt chế độ thực dân Pháp ở Việt Nam.''') print('  Đã tạo tệp chien\\_dich\\_dien\\_bien\\_phu.txt thành công.')\nBước 3. Tạo chỉ mục tìm kiếm.\nTrong bước này, em nạp dữ liệu từ tệp .txt, thiết lập mô hình LLM và embedding, sau đó xây dựng chỉ mục vector - giúp mô hình truy xuất thông tin nhanh và chính xác.\nLưu ý: Em cần thay YOUR\\_GROQ\\_API\\_KEY bằng khoá API\\_KEY thật từ Groq để sử dụng LLM.\n```\nfrom llama_index.core import Simpledirectoryreader, Vectorstoreindex from llama_index.llms.groq import Groq from llama_index.embeddings.huggingface import Huggingfaceembedding # Thiết lập LLM và Embedding llm = Groq(model='llama3-8b-8192', Api_key='your_groq_ API_KEY') embed_model = Huggingfaceembedding(model_name='sentencetransformers/all-minilm-l6-v2') # Tạo chỉ mục từ tệp văn bản documents = Simpledirectoryreader(input_files=['chien_ dich_dien_bien_phu.txt']).load_data()\n```\n```\nindex = Vectorstoreindex.from_documents(documents, llm=llm, embed_model=embed_model) print('  Đã tạo chỉ mục Vector Index thành công.')\n```\nBước 4. Tạo công cụ hỏi đáp và chạy truy vấn (không dùng Langchain).\nBây giờ, em dùng query\\_engine để gửi câu hỏi và nhận câu trả lời dựa trên dữ liệu đã tạo. Mô hình sẽ xử lí, tìm thông tin liên quan và trả lời.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "14c364db1c7e686b2cb1ae3bcb93501b38ec9e6c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1073,
+      "length_token": 482,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\nMô hình sẽ xử lí, tìm thông tin liên quan và trả lời.\nKết quả: Em sẽ nhận được câu trả lời tương tự như sau:\nHình 6.1. Kết quả trả lời của mô hình\nNhiệm vụ 6.2. Thiết lập và vận hành Langchain Agent sử dụng Llamaindex Tool\n- -tình huống: Em muốn xây dựng một Agent thông minh sử dụng Langchain, có khả năng tự động tra cứu thông tin lịch sử từ Llamaindex Index đã được tạo ở Nhiệm vụ 6.1. Agent này không chỉ đơn thuần trả lời mà còn tư duy có bước trung gian, sử dụng công cụ tìm kiếm khi cần thiết.\n-yêu cầu:\n+ Kết nối Llamaindex Query Engine với Langchain qua Tool.\n+ Tạo một Agent kiểu React biết sử dụng công cụ để suy luận và trả lời.\n+ Hỏi - đáp qua nhiều lượt với luồng: Suy nghĩ → Hành động → Quan sát.\nBước 1. Cài đặt thư viện cần thiết.\nCài đặt tất cả thư viện liên quan: Langchain, Langgraph, Llamaindex, Groq LLM và Embedding.\n```\n!pip install -U langgraph langchain-tavily langgraph-checkpoint-sqlite llama-index\n```\nBước 2. Tạo chỉ mục truy vấn từ dữ liệu bằng Llamaindex.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "38b1855e03773aafde4048003ba700e4a779cbf3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1477,
+      "length_token": 517,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Tạo chỉ mục truy vấn từ dữ liệu bằng Llamaindex.\n```\nllama-index-llms-groq llama-index-embeddings-huggingface\n```\nĐọc dữ liệu từ tệp, chuyển đổi sang vector và xây dựng hệ thống truy vấn thông minh.\n```\nfrom llama_index.core import Simpledirectoryreader, Vectorstoreindex from llama_index.llms.groq import Groq from llama_index.embeddings.huggingface import Huggingfaceembedding # Khởi tạo LLM và embedding llm = Groq(model='llama3-8b-8192', Api_key='your_groq_ API_KEY') # Thay bằng khoá Groq thật embed_model = Huggingfaceembedding(model_name=\n```\n```\n'sentence-transformers/all-minilm-l6-v2')\n```\n```\nĐọc và xử lí dữ liệu documents = Simpledirectoryreader(input_files=['chien_ dich_dien_bien_phu.txt']).load_data() index = Vectorstoreindex.from_documents(documents, embed_ model=embed_model) # Tạo Queryengine từ index + LLM query_engine = index.as_query_engine(llm=llm)\n```\nBước 3. Tạo công cụ truy vấn lịch sử từ Llamaindex dưới dạng Tool cho Agent. Biến Queryengine thành một công cụ mà Agent có thể sử dụng để trả lời câu hỏi.\n```\nfrom langchain_core.tools import tool cấu trúc @tool def tra_cuu_lich_su(question: str) -> str: dịch Điện Biên Phủ bằng Tiếng Việt\"\"\" return str(query_engine.query(question))\n```\nBước 4. Khởi tạo Agent có bộ nhớ.\n```\nTạo tool bằng decorator @tool để Langchain hiểu được \"\"\"truy vấn thông tin lịch sử từ dữ liệu về Chiến tools = [tra_cuu_lich_su]\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "3148b05959c63a6b5e80c63b55488930dd4d1733",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1470,
+      "length_token": 524,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n```\nTạo tool bằng decorator @tool để Langchain hiểu được \"\"\"truy vấn thông tin lịch sử từ dữ liệu về Chiến tools = [tra_cuu_lich_su]\n```\nKhởi tạo mô hình LLM có bộ nhớ.\n```\nfrom langchain.chat_models import init_chat_model from langgraph.prebuilt import create_react_agent\n```\n```\nfrom langgraph.checkpoint.memory import Memorysaver\n```\n```\nBộ nhớ hội thoại memory = Memorysaver() # Mô hình ngôn ngữ (LLM) dùng trong agent (có thể đổi sang openai/groq/xai) model = init_chat_model(\"groq:llama3-8b-8192\", api_key=\" YOUR_GROQ_API_KEY \") # phải cài API key trước hoặc dùng biến môi trường # Tạo Agent kết hợp model + tools + memory agent_executor = create_react_agent( model=model, tools=tools, checkpointer=memory)\n```\nBước 5. Gửi câu hỏi và nhận câu trả lời từ Agent.\nGửi một hoặc nhiều câu hỏi đến trợ lí và xem cách agent sử dụng công cụ để trả lời.\n```\nconfig = {\"configurable\": {\"thread_id\": \"lich_su_demo\"}} # Lượt hỏi 1 input_message = {\"role\": \"user\", \"content\": \"chiến dịch Điện Biên Phủ diễn ra khi nào và ở đâu?\"} for step in agent_executor.stream({\"messages\": [input_ message]}, config, stream_mode=\"values\"): step[\"messages\"][-1].pretty_print() # Lượt hỏi 2 input_message2 = {\"role\": \"user\", \"content\": \"ai là tổng chỉ huy chiến dịch đó?\"} for step in agent_executor.stream({\"messages\": [input_ message2]}, config, stream_mode=\"values\"): step[\"messages\"][-1].pretty_print()\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "32824153212ef79a4855213315679fa31a200233",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 664,
+      "length_token": 234,
+      "source_file": "ttnt\\Lop12\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "ae91c0593ee749b9550e341533f77a8a4386adb5",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n```\nconfig = {\"configurable\": {\"thread_id\": \"lich_su_demo\"}} # Lượt hỏi 1 input_message = {\"role\": \"user\", \"content\": \"chiến dịch Điện Biên Phủ diễn ra khi nào và ở đâu?\"} for step in agent_executor.stream({\"messages\": [input_ message]}, config, stream_mode=\"values\"): step[\"messages\"][-1].pretty_print() # Lượt hỏi 2 input_message2 = {\"role\": \"user\", \"content\": \"ai là tổng chỉ huy chiến dịch đó?\"} for step in agent_executor.stream({\"messages\": [input_ message2]}, config, stream_mode=\"values\"): step[\"messages\"][-1].pretty_print()\n```\nKết quả:\nHình 6.2. Kết quả trả lời của Agent\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 6\"]"
+  }
+]

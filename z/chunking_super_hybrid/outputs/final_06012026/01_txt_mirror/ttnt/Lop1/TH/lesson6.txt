@@ -1,0 +1,80 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhớ lại được những điều đã học về cách máy nghe và nhìn giống như con người.
+- Nêu được những việc máy thông minh có thể làm theo yêu cầu.
+- Vẽ được máy thông mình bằng công cụ vẽ hình có ứng dụng AI (như Autodraw ).
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến Thức
+Máy thông minh có thể làm theo yêu cầu của con người.
+
+## Heading: Câu hỏi và bài tập
+
+1. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+2. Nhà Lan có một chiếc quạt thông minh. Khi Lan nói: 'quạt ơi, thổi mạnh hơn!', quạt thông minh tự động thổi mạnh hơn. Vì sao?
+- A. Vì quạt biết Lan đang nóng.
+- B. Vì quạt có mi-crô nghe được yêu cầu của Lan và thực hiện theo.
+- C. Vì quạt tự suy nghĩ là đã đến giờ thổi mạnh hơn.
+| Phát bi ể u                                                       | Đúng   | Sai   |
+|-------------------------------------------------------------------|--------|-------|
+| a) Một số máy thông minh có thể nghe được tiếng động.             |        |       |
+| b) Ti vi thông minh có thể bật - tắt khi nhìn thấy cử chỉ của em. |        |       |
+| c) Máy thông minh không thể làm theo lời nói của con người.       |        |       |
+3. Chọn từ thích hợp ( Ca-mê-ra, tai, mắt) thay cho mỗi chỗ trống để hoàn thành câu sau:
+2. \_\_(1)\_\_  giống như \_\_(2)\_\_ của máy, giúp máy nhìn được. Mi-crô giống như
+3. \_\_(3)\_\_ của máy, giúp máy nghe được.
+4. Chiếc loa thông minh đang phát nhạc rất to. Nếu Nam muốn loa phát tiếng nhỏ đi thì bạn ấy cần làm gì?
+- A. Không nói gì cả, loa thông minh tự hiểu.
+- B. Nói: 'tắt nhạc đi loa ơi!'.
+- C. Nói: 'loa ơi, mở nhỏ tiếng thôi!'.
+5. Máy giặt thông minh sẽ làm gì khi nghe thấy em nói: 'bắt đầu giặt quần áo!'? A. Máy sẽ giặt quần áo.
+- B. Máy sẽ tắt.
+- C. Máy không làm gì cả.
+6. Ghép tên máy thông minh với hành động của máy cho phù hợp.
+Máy thông minh
+1. Đèn thông minh
+2. Máy quét khuôn mặt
+3. Loa thông minh
+Hành động của máy
+- a) Nhận ra gương mặt học sinh và thông báo học sinh đã đến lớp
+- b) Bật nhạc theo yêu cầu
+- c) Tự động bật khi có người đi đến
+7. Kể  tên  một  chiếc  máy  thông  minh  mà  em  biết.  Chiếc  máy  thông  minh  đó có thể giúp việc gì?
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Vẽ một chiếc máy thông minh trên công cụ Autodraw
+Vẽ một chiếc máy thông minh mà em muốn có trên công cụ Autodraw của Google.
+Hướng dẫn:
+Bước 1:
+- -mở trang web Autodraw.com (hình 1).
+- -chọn để bắt đầu vẽ (hình 2). Start Drawing
+Autodraw
+Fastdrawingforeveryone.
+Startdrawing
+Fast How-to
+Hình 1. Màn hình khi mở trang web Autodraw.com
+Hình 2. Màn hình để thực hiện thao tác vẽ
+Bước 2: Chọn bút vẽ thông minh và vẽ một chiếc máy thông minh theo cách của em (ví dụ: máy giặt thông minh, cửa thông minh,…) (hình 3).
+Hình 3. Hình vẽ máy giặt thông minh
+Bước 3:
+- -nhìn lên dãy các hình do máy gợi ý phía trên xem máy đoán em vẽ gì (hình 4).
+- -chọn một hình được gợi ý và máy sẽ hiển thị hình mà em chọn (hình 5).
+Hình 4. Dãy các hình do máy gợi ý
+Hình 5. Hình gợi ý mà em chọn
+Bước 4: Tô màu cho máy (hình 6).
+Hình 6. Tô màu cho máy
+Nhiệm vụ 2: Yêu cầu AI Buddy thực hiện theo lời em nói
+Hướng dẫn:
+Bước 1 : Truy cập vào đường link https://aibuddy.vn/.
+- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 6 thực hành
+để mở bài thực hành.
+- Bước 3: Nhấn Ghi âm và nói lần lượt các yêu cầu sau:
+| Câu em nói          | Kết quả mong đợi                            |
+|---------------------|---------------------------------------------|
+| Làm toán!           | Máy hiển thị các câu hỏi ôn tập Toán lớp 1. |
+| Kể chuyện cổ tích!  | Máy hiển thị hoặc phát truyện Tấm Cám .     |
+| Bật nhạc thiếu nhi! | Máy phát một bài hát thiếu nhi bất kì.      |
+Hình 7. Kết quả AI Buddy làm theo yêu cầu của em

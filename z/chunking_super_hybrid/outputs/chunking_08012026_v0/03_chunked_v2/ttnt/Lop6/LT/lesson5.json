@@ -1,0 +1,190 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "1837f8d967276367600838a502d71faf005b65dd",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 880,
+      "length_token": 448,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Mục tiêu:\n\n## Khởi động:\nHình 5.1 minh hoạ hành động người đi bộ dưới nhiều góc chụp và tư thế khác nhau. Tất cả đều là hành động đi bộ nhưng mỗi hình lại thể hiện sự khác biệt về dáng đi, hướng nhìn, trang phục và ánh sáng. Khi quan sát, chúng ta dễ dàng nhận ra hành động dù đó là những người khác nhau nhưng với máy tính thì việc nhận dạng hành động như đi bộ không đơn giản.\nHình 5.1. Hình ảnh minh hoạ các dáng đi\nĐể xây dựng mô hình nhận dạng tư thế và chuyển động, chúng ta cần thu thập nhiều hình ảnh đa dạng, phong phú. Các hình ảnh đó phải khác nhau về ánh sáng, khoảng cách, góc chụp, trang phục,… Nhờ đó, mô hình mới có thể nhận dạng chính xác và cải thiện độ chính xác khi gặp tình huống thực tế phức tạp hơn.\nTheo em, nếu ánh sáng yếu làm ảnh bị mờ hoặc mặc quần áo sặc sỡ thì máy có dễ nhận ra không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a64c53ca073f10601efa35db3b315afd32648d60",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 309,
+      "length_token": 153,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Nhận biết được yếu tố ảnh hưởng như ánh sáng, khoảng cách, trang phục.\n- Tạo được mô hình nhận dạng tư thế và chuyển động cơ bản trên phần mềm học máy.\n- Cải thiện được mô hình bằng cách thêm dữ liệu đa dạng."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0e6629ff35bb477e5b18d52fb61f80f3c7bd9fb5",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1141,
+      "length_token": 585,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Khám phá"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Khám phá:\n1. Các yếu tố ảnh hưởng đến việc nhận dạng tư thế và chuyển động\nĐể AI nhận dạng được tư thế và chuyển động của con người (như đứng yên, giơ tay, đi lại,…), máy cần được học từ nhiều hình ảnh. Tuy nhiên, có một số yếu tố có thể khiến máy nhận dạng sai, kể cả khi người dùng thực hiện đúng các hành động kể trên.\nDưới đây là những yếu tố quan trọng ảnh hưởng đến độ chính xác của mô hình nhận dạng:\na) Ánh sáng\nNếu ánh sáng quá yếu hoặc quá mạnh, hình ảnh có thể bị mờ hoặc loá. Lúc đó, mô hình sẽ khó phân biệt được tay, chân hoặc tư thế của người dùng. Do đó, cần chọn nơi đủ sáng, tránh bóng tối hoặc ngược sáng.\nb) Khoảng cách\nNếu người dùng đứng quá gần hoặc quá xa camera, máy sẽ khó nhìn rõ tay chân hoặc toàn bộ cơ thể. Do đó, người dùng nên đứng cách camera một khoảng vừa phải (khoảng từ 1 đến 2 mét), để máy 'nhìn thấy' toàn bộ cơ thể.\nc) Trang phục\nNếu người dùng mặc áo quá rối mắt, nhiều hoạ tiết hoặc trùng màu với nền, máy có thể bị nhầm lẫn giữa người và phông nền. Vì vậy, người dùng nên chọn áo màu trơn, khác màu nền và không có hoạ tiết phức tạp."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ef4a2895aefabac2ccd02272f6095570a3e6d265",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2000,
+      "length_token": 1001,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Ghi nhớ:\nĐể AI nhận dạng đúng tư thế và chuyển động cần đảm bảo: ánh sáng rõ; khoảng cách phù hợp; trang phục đơn giản khi thu thập dữ liệu.\n2. Dạy máy nhận dạng tư thế, chuyển động\nTrong phần Khởi động, em có thể thấy việc nhận biết dáng đi bộ của mỗi người có thể dễ hoặc khó, tùy vào điều kiện như ánh sáng, quần áo hay khoảng cách. Để máy tính cũng nhận ra được các tư thế hoặc chuyển động này, chúng ta phải 'dạy' máy bằng cách cung cấp nhiều hình ảnh mẫu, sau đó cho máy 'học' và kiểm tra lại khả năng nhận dạng\nKhi thu thập dữ liệu để huấn luyện mô hình nhận dạng tư thế hoặc chuyển động, cần chú ý những điểm sau để giúp mô hình nhận dạng chính xác và linh hoạt hơn:\n- a) Nhiều người mẫu. Sử dụng nhiều người với hình dáng, kích cỡ, quần áo khác nhau để thực hiện cùng một tư thế giúp mô hình tổng quát hoá tốt hơn, không bị phụ thuộc vào người thực hiện tư thế.\n- b) Đa dạng tư thế và góc chụp. Chụp cùng một tư thế được thực hiện theo những cách khác nhau, từ nhiều góc chụp khác nhau để mô hình không nhầm lẫn khi gặp tình huống mới.\n- c) Đa dạng bối cảnh và hướng ánh sáng. Thu thập dữ liệu ở các điều kiện ánh sáng khác nhau (sáng, tối, ngược sáng,…) và với phông nền đa dạng để mô hình nhận dạng đúng trong nhiều môi trường.\n- d) Nhất quán trong phân loại. Đảm bảo các ảnh của cùng một tư thế chỉ được gán vào một nhãn duy nhất. Tránh nhầm lẫn hoặc gán nhãn không rõ ràng khiến máy tính học sai.\nCác bước thực hiện:\nBước 1. Nhập hình ảnh mẫu: Chọn các tư thế cần nhận dạng (ví dụ: giơ tay trái, giơ tay phải, đứng yên) và thu thập nhiều ảnh mẫu cho từng tư thế.\n- Bước 2. Huấn luyện mô hình: Sử dụng các bức ảnh đã thu thập để huấn luyện máy tính phân loại tư thế vào các lớp cụ thể.\nBước 3. Thử nghiệm mô hình: Thử nghiệm với các hình ảnh mới để kiểm tra xem máy tính có phân loại đúng các tư thế hay không.\n3. Thực hành: dạy máy tính phân loại\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine.)"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "3688359a176ab6a75f6d18a90d4134cbda1682a8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1331,
+      "length_token": 642,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Thực hành"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Thực hành:\nNhiệm vụ 1. Trong phần mềm học máy Teachable Machine, tạo một lớp của tư thế ngồi tập trung.\nHướng dẫn\nBước 1. Truy cập phần mềm học máy Teachable Machine của Google tại trang web https://teachablemachine withgoogle.com/.\nChọn Get Started → Pose Project để hiển thị các bước dạy máy nhận dạng (hình 5.2).\nHình 5.2. Ba bước dạy máy tính nhận dạng tư thế trên Teachable Machine\nBước 2. Đặt tên cho lớp đối tượng từ Class 1 thành Ngồi tập trung và chọn một cách nhập hình ảnh. (hình 5.3)\n- Nút lệnh Webcam : nhập hình ảnh bằng cách chụp hình từ Webcam.\n- Nút lệnh Upload : nhập hình ảnh nếu đã có sẵn hình ảnh trên máy tính.\nHình 5.3. Nhập tên và hình ảnh của lớp các tư thế\nTrong bài học này, chúng ta sẽ thực hành với việc nhập hình ảnh bằng cách chụp hình từ Webcam.\nBước 3. Đặt hình ảnh hoặc người mẫu ở tư thế ngồi bình thường trước camera. Nhấn giữ nút trái chuột trên nút Hold to Record để chụp liên tiếp nhiều ảnh (hình 5.4).\nHình 5.4. Nhấn giữ nút trái chuột trên nút Hold to record để chụp liên tiếp nhiều ảnh\nBước 4. Sau khi chụp được một số lượng ảnh vừa đủ (tối thiểu 50 mẫu ảnh), nhấn vào nút ˟ ở bên phải chữ Webcam. Lúc này chúng ta sẽ có lớp (class) đầu tiên là lớp Ngồi tập trung (hình 5.5).\nHình 5.5. Tạo lớp đầu tiên là lớp Ngồi tập trung"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "fcbfcfe8a3e22aa04b4bbd82505bf79c3ceb4af3",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 516,
+      "length_token": 252,
+      "title": "",
+      "heading_join": "Thực hành + Luyện tập",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Thực hành:\n\n## Luyện tập:\nEm hãy thực hiện các yêu cầu sau:\n- a) Bổ sung class 'ngồi ngủ' vào mô hình.\n- b) Thu thập 10 ảnh tư thế ngồi ngủ có chất lượng cao và 5 ảnh có chất lượng thấp.\n- c) Chọn cách nhập hình ảnh từ tệp ( Upload ).\n- d) Huấn luyện lại mô hình, kiểm tra và ghi lại kết quả.\n1. Xây dựng một mô hình nhận dạng các tư thế, chuyển động diễn ra trong một lớp học (ngồi tập trung, ngủ gật, ghi bài, giơ tay phát biểu, nói chuyện riêng,…)."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "a9b7a4e1b245677ccc42aaeb9244b4ba535b924c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 900,
+      "length_token": 440,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Thực hành"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Thực hành:\nNhiệm vụ 2. Dạy (huấn luyện) cho máy tính phân loại các đối tượng qua các tư thế, chuyển động khác. Kiểm tra xem máy tính phân loại đối tượng đúng hay không. Ví dụ: giơ tay phải, giơ tay trái, ngồi tập trung.\nHướng dẫn\nBước 1. Tương tự Nhiệm vụ 1, chuẩn bị dữ liệu hình ảnh cho lớp Giơ tay phải (người mẫu giơ tay phải), Giơ tay trái (người mẫu giơ tay trái) để máy tính học (hình 5.6).\nHình 5.6. Tạo lớp Giơ tay phải và lớp Giơ tay trái\nBước 2. Nháy chuột vào nút lệnh Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh của chúng (hình 5.7).\nHình 5.7. Máy tính học để phân loại đối tượng\nBước 3. Sau khi máy học xong, chọn Preview để kiểm tra khả năng phân loại tư thế của máy.\nChọn nút lệnh Webcam và bật Input từ OFF thành ON (hình 5.8).\nHình 5.8. Kiểm tra khả năng phân loại tư thế của máy tính"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5630336e7b33759a486fac19e4170fddaf1b369e",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 876,
+      "length_token": 443,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Vận dụng",
+      "parent_chunk_id": "ebfed019d13db1e183ecf385e07ba21b753235eb",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Vận dụng:\n2. Thực hành\nĐể kiểm tra năng lực học của máy tính, em hãy nhập những ảnh mẫu về các tư thế được chụp trong điều kiện kém thuận lợi.\n- a) Ánh sáng yếu\n- Cách thực hiện: Tắt bớt đèn, chỉ dùng ánh sáng từ màn hình máy tính hoặc một bóng đèn nhỏ.\n- Hiệu ứng: Ánh sáng yếu làm cho màu sắc của cơ thể và quần áo trở nên tối, nhiều điểm ảnh (pixel) không phân biệt được các đặc điểm quan trọng của tư thế.\n- b) Trang phục phức tạp\n- Cách thực hiện: Chọn trang phục có hoạ tiết phức tạp hoặc có màu sắc tương đồng với nền (ví dụ mặc áo sọc, hoạ tiết rối mắt).\n- Hiệu ứng: Trang phục phức tạp hoặc có nhiều màu sắc khiến AI khó phân biệt được dáng người và tư thế do sự lẫn lộn giữa cơ thể và trang phục.\n- c) Khoảng cách gần hoặc xa\n- Cách thực hiện: Đặt người mẫu quá gần hoặc quá xa camera để chụp ảnh.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "7831938b1ce4ef278e17ee723e6edac5decbacf5",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1109,
+      "length_token": 484,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop6/LT/lesson5/Vận dụng",
+      "parent_chunk_id": "ebfed019d13db1e183ecf385e07ba21b753235eb",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 5\"]\n### Vận dụng:\n...\n- c) Khoảng cách gần hoặc xa - Cách thực hiện: Đặt người mẫu quá gần hoặc quá xa camera để chụp ảnh.\n- Hiệu ứng: Khoảng cách quá gần hoặc quá xa làm cho các chi tiết tư thế trở nên mờ, ảnh hưởng đến độ chính xác của mô hình nhận dạng.\n- d) Tư thế bị che khuất\n- Cách thực hiện: Che một phần tay hoặc cơ thể khi thực hiện tư thế.\n- Hiệu ứng: Khi một phần cơ thể bị che khuất, AI không thể dạng đầy đủ tư thế và có thể đưa ra kết quả sai.\n3. Thực hành\nSau khi huấn luyện, em hãy kiểm thử và ghi kết quả vào bảng sau.\n| Thứ tự | Điều kiện chụp | Kết quả | Nhận xét |\n|----------|-------------------------------------------------------------------------|---------------------------------------------|-----------------------------------------------------------|\n| 1 | Ghi rõ: 'thiếu sáng', 'nền phức tạp', 'hướng nghiêng' hay 'độ nét thấp' | Ghi tỉ lệ. Ví dụ '7/10 đúng', '3/10 đúng',… | Ví dụ: Màu tối AI nhầm bóng, không nhận ra tư thế rõ ràng |\n| 2 | Trang phục phức tạp | | |\n| 3 | Khoảng cách | | |\n| 4 | Tư thế bị che khuất | | |"
+  }
+]

@@ -1,0 +1,74 @@
+BÀI 1. AI VÀ CUỘC SỐNG CON NGƯỜI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được một số việc AI đang làm thay con người.
+- Nêu được một số lợi ích và hạn chế khi sử dụng AI.
+
+## Heading: Khởi động
+
+Bố của Bình đi công tác ở Anh. Tại sân bay, bố Bình sử dụng máy biometric check-in (thiết bị tự động cho phép hành khách tự làm thủ tục lên máy bay bằng sinh trắc học, thay vì phải xếp hàng tại quầy).
+Đây là chiếc máy có tích hợp trí tuệ nhân tạo (AI) có chức năng nhận diện khuôn mặt, kiểm tra thông tin chuyến bay và tự động in thẻ lên máy bay cùng thẻ hành lí. Bố Bình làm thủ tục nhanh chóng, không cần xếp hàng chờ đợi.
+Hình 1. Bố của Bình sử dụng máy check-in thông minh để làm thủ tục lên máy bay.
+
+## Heading: Câu hỏi
+
+Theo  em,  máy check-in  ở  sân bay đang  làm thay  công  việc của ai?
+
+## Heading: Khám phá
+
+1. AI có thể làm thay con người một số công việc
+Khi bố của Bình làm thủ tục check-in bằng máy biometric check-in có tích hợp AI tại sân bay, chiếc máy đã làm thay công việc của nhân viên quầy. Người làm thủ tục đứng trước máy, AI sẽ nhận diện khuôn mặt và đối chiếu với thông tin chuyến bay. Sau đó, máy tự động in thẻ hành lí và thẻ lên máy bay.
+Nhờ khả năng xử lí thông tin nhanh, chính xác và làm việc liên tục không cần nghỉ, AI có thể làm thay con người một số công việc nhất định, đặc biệt là những công việc mang tính lặp lại hoặc cần xử lí nhanh và chính xác. Ví dụ: AI hỗ trợ bác sĩ chẩn đoán bệnh, hướng dẫn giao thông, chăm sóc khách hàng, tìm kiếm thông tin,…
+Hình 2. AI hỗ trợ bác sĩ đọc phim X quang.
+
+## Heading: Câu hỏi
+
+Hình 3. AI hỗ trợ chỉ đường cho du khách.
+Kể tên một số công việc mà AI có thể làm thay con người.
+
+## Heading: Ghi nhớ
+
+AI làm thay con người một số công việc nhất định, đặc biệt là những việc mang tính lặp lại hoặc cần xử lí nhanh và chính xác.
+2. Lợi ích và hạn chế khi sử dụng AI
+Máy check-in tích hợp AI ở sân bay giúp cho việc xác minh danh tính trở nên nhanh chóng và chính xác, tránh nhầm lẫn hoặc giả mạo. Ngoài ra, hành khách không cần nhập thông tin bằng tay nhiều, tiết kiệm thời gian và hạn chế sai sót. Ở một số nơi, máy còn có thể hỗ trợ nhiều loại ngôn ngữ và phản hồi bằng giọng nói, giúp hành khách dễ dàng hơn khi sử dụng.
+Tuy nhiên, không phải ai cũng dễ dàng sử dụng máy. Người lớn tuổi hoặc những người không quen với công nghệ có thể gặp khó khăn khi thao tác với máy. Trong một số tình huống đặc biệt như mất giấy tờ hay cần giải thích rõ, máy không thể phản ứng linh hoạt như con người. Vì vậy, AI không thay thế hoàn toàn con người mà vẫn cần có con người hỗ trợ khi cần thiết.
+Hình 4. AI gây khó khăn cho người cao tuổi hoặc người không quen sử dụng thiết bị công nghệ.
+Hình 5. AI gây khó khăn khi bị lỗi hoặc sai dữ liệu.
+AI có thể thay thế con người hoàn toàn được không? Vì sao?
+
+## Heading: Câu hỏi
+
+## Heading: Ghi nhớ
+
+-  AI mang lại nhiều lợi ích cho con người, nhưng không hoàn toàn thay thế được con người.
+-  AI cần được dùng đúng cách và cần có người hỗ trợ khi cần thiết.
+3. Trò chơi: 'AI giỏi việc gì?'
+Hình 6. Trò chơi 'AI giỏi việc gì?'.
+Cách chơi:
+-  Giáo viên hoặc một bạn được cử làm quản trò nói to tên một công việc (ví dụ: dịch tiếng Anh sang tiếng Việt, nhắc em uống nước mỗi ngày, an ủi khi em buồn ,…).
+-  Học sinh suy nghĩ thật nhanh, sau đó:
+- -giơ tay lên nếu nghĩ AI làm được việc đó.
+- -không giơ tay nếu nghĩ AI không làm được.
+1. Công việc nào dưới đây AI chưa thể làm thay con người?
+- A. Giải bài toán đơn giản và đưa ra kết quả.
+- B. Tư vấn cảm xúc và an ủi một người đang buồn.
+- C. Dịch một đoạn văn tiếng Anh sang tiếng Việt.
+- D. Tìm kiếm thông tin nhanh trên Internet.
+2. Việc nào dưới đây AI làm được mà con người không làm được?
+- A. Ghi nhớ hàng triệu thông tin trong thời gian rất ngắn.
+- B. Gấp quần áo gọn gàng vào tủ.
+- C. Giải một bài toán đơn giản.
+- D. Quét nhà, lau nhà hằng ngày.
+3. Lựa chọn những lợi ích khi AI làm việc thay con người.
+- A. Làm việc nhanh, chính xác.
+- B. Giảm sức lao động cho con người.
+- C. Tiết kiệm thời gian.
+- D. Không xử lí linh hoạt.
+
+## Heading: Luyện tập
+
+## Heading: Vận dụng
+
+Nêu một công việc mà em muốn có AI hỗ trợ hoặc làm thay (ví dụ: AI quản lí giao thông, AI giúp phân loại rác, AI giúp học ngoại ngữ ,…). Vì sao em chọn công việc đó?

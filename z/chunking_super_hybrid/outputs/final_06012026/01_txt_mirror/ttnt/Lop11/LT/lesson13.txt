@@ -1,0 +1,121 @@
+BÀI 13. BÀI TẬP DỰ ÁN
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Trình bày được các bước để khám phá vấn đề xã hội với sự hỗ trợ của AI.
+-   Hoàn thiện được sản phẩm báo cáo về một vấn đề xã hội.
+-   Phát triển kĩ năng tư duy phản biện, trình bày logic và sáng tạo sản phẩm mang dấu ấn cá nhân.
+
+## Heading: Khởi động
+
+Trên  đường  đến  trường,  Thanh nghe  loa  phường  cảnh  báo  chất lượng  không  khí  kém,  người  dân nên  hạn  chế  ra  ngoài.  Vào  lớp, Thanh thấy các bạn bàn tán về khói bụi dày đặc và bầu trời mờ mịt, ai cũng  phải  đeo  khẩu  trang  khiến Thanh chợt suy nghĩ: 'đây là vấn đề nghiêm trọng, nếu mình tìm hiểu kĩ  rồi  chia  sẻ,  cả  lớp  có  thể  cùng phân tích và tìm cách bảo vệ môi trường.'
+Hình 13.1. Chất lượng không khí kém
+Tuy nhiên, khi tra cứu, Thanh choáng ngợp trước 'rừng' thông tin từ báo chí, nghiên cứu đến mạng xã hội. Bạn nhận ra cần tổng hợp, sắp xếp dữ liệu khoa học để trình bày hiệu quả. Thanh liền nghĩ đến việc dùng công cụ AI làm trợ thủ để tìm kiếm và hệ thống hoá thông tin.
+Theo em, Thanh có thể dùng AI để hỗ trợ tra cứu và tổng hợp thông tin như thế nào?
+
+## Heading: Khám phá
+
+1. Khám phá vấn đề xã hội và chuẩn bị thuyết trình với sự hỗ trợ của AI
+Bên cạnh vấn đề ô nhiễm không khí mà bạn Thanh đang muốn tìm hiểu trong tình huống ở phần Khởi động, trong đời sống hằng ngày, chúng ta thường xuyên bắt gặp nhiều vấn đề xã hội có ảnh hưởng trực tiếp đến con người, như biến đổi khí hậu, an toàn thông tin trên mạng hay sức khoẻ tinh thần của học sinh,… Việc tìm hiểu những vấn đề này không chỉ giúp em mở rộng hiểu biết và rèn luyện khả năng khám phá tri thức, phân tích khoa học, mà còn nâng cao ý thức trách nhiệm đối với cộng đồng và giúp em chủ động ứng phó với những vấn đề có thể xảy đến trong tương lai.
+Các chủ đề có sức 'nóng' trong xã hội thường thu hút sự quan tâm lớn của mọi người, đi kèm với đó là rất nhiều thông tin từ nhiều nguồn khác nhau. Ngày nay, nhờ sự hỗ trợ của các công cụ AI, em có thể dễ dàng tra cứu, thu thập các thông tin và sắp xếp theo cấu trúc hợp lí để tổng hợp nhằm mục đích lưu trữ hoặc chia sẻ, trình bày quan điểm với mọi người theo cách rõ ràng, chặt chẽ, đầy thuyết phục.
+a) Quy trình khám phá vấn đề xã hội với sự hỗ trợ của AI
+Để thực hiện việc khám phá một vấn đề xã hội hiệu quả và có hệ thống, em có thể thực hiện theo quy trình 6 bước như Hình 13.1.
+Hình 13.2. Quy trình khám phá vấn đề xã hội với sự hỗ trợ của AI
+Bước 1. Xác định vấn đề.
+Để bắt đầu, em cần xác định một vấn đề cụ thể mà mình quan tâm, ưu tiên các chủ đề xã hội gần gũi hoặc ảnh hưởng trực tiếp đến cuộc sống. Việc chọn đúng vấn đề sẽ tạo động lực tìm hiểu sâu và hứng thú chia sẻ sau này. Em có thể tìm ý tưởng từ các kênh tin tức uy tín, sử dụng AI để gợi ý các chủ đề phù hợp với địa phương, đồng thời nên tham khảo lời khuyên từ thầy cô, bạn bè và gia đình để có lựa chọn tốt nhất.
+Bước 2. Thu thập và đánh giá thông tin.
+Sau khi xác định được vấn đề, em cần tìm kiếm và thu thập thông tin từ các nguồn chính thống như thời sự, báo chí, cổng thông tin điện tử của cơ quan chức năng, hoặc các báo cáo nghiên cứu. Vì thông tin trên Internet rất đa dạng, em cần chọn lọc và kiểm tra độ tin cậy cẩn thận. AI có thể hỗ trợ em bằng cách gợi ý từ khoá tìm kiếm, lọc nguồn uy tín và tóm tắt nhanh nội dung để em dễ dàng nắm bắt thông tin.
+Bước 3. Tổng hợp thông tin với sự hỗ trợ của AI.
+Khi đã có đủ tài liệu, em cần tổng hợp để hệ thống hoá thông tin. Em có thể dùng các công cụ AI như Gemini, Chatgpt, Google AI Studio để so sánh, tìm điểm chung, xây dựng dàn ý và tạo bản tóm tắt. Tuy nhiên, hãy luôn đọc lại, chỉnh sửa để đảm bảo nội dung chính xác và phù hợp với mục tiêu của mình, tránh phụ thuộc hoàn toàn vào AI.
+Bước 4. Hoàn thiện nội dung và lập báo cáo.
+Sau khi có bản tổng hợp, em cần rà soát, điều chỉnh và hoàn thiện báo cáo. Hãy phân tích sâu thông tin, kiểm chứng và bổ sung các số liệu, dẫn chứng thực tế để nội dung logic và thuyết phục. Việc tự mình hoàn thiện sẽ giúp em hiểu sâu vấn đề và tạo dấu ấn cá nhân, thay vì sao chép máy móc. Ở bước này, AI có thể hỗ trợ bằng cách gợi ý ví dụ minh hoạ, đề xuất dẫn chứng liên quan và giúp kiểm tra lại cách diễn đạt.
+Bước 5. Tạo sản phẩm minh hoạ nội dung báo cáo.
+Khi đã hoàn thiện nội dung, em hãy làm cho báo cáo sinh động và hấp dẫn hơn bằng cách tạo các sản phẩm minh họa như poster, infographic, bài trình chiếu hoặc video. Các công cụ AI có thể hỗ trợ em tạo ra những sản phẩm này một cách đẹp mắt và lôi cuốn.
+Bước 6. Chia sẻ thông tin và kêu gọi hành động.
+Cuối cùng, sau khi hoàn thành sản phẩm, em hãy chia sẻ thông tin với mọi người để lan toả nhận thức và kêu gọi hành động. Em có thể trình bày trước lớp, đăng lên mạng xã hội, hoặc gửi cho thầy cô và bạn bè. Điều quan trọng là thể hiện trách nhiệm, khơi gợi sự quan tâm và đề xuất những hành động cụ thể để cùng nhau tạo ra thay đổi tích cực.
+b) Một số lưu ý quan trọng
+Trong quá trình khám phá vấn đề xã hội với sự hỗ trợ của AI, em cần lưu ý:
+- -chọn lọc thông tin chất lượng: Ở Bước 2, nguồn thông tin quyết định độ chính xác cho các bước sau. Hãy ưu tiên tài liệu từ cơ quan chuyên môn, tạp chí khoa học, có số liệu và dẫn chứng rõ ràng.
+- -kiểm chứng kĩ lưỡng: Đừng dựa vào một nguồn duy nhất. Cần đối chiếu nhiều nguồn để xác thực. AI có thể gợi ý và tóm tắt nhanh, nhưng chính em phải đọc, phân tích và quyết định thông tin nào phù hợp.
+- -thể hiện dấu ấn cá nhân : AI chỉ là công cụ hỗ trợ. Nội dung báo cáo phải phản ánh tư duy, quan điểm và phong cách riêng. Nếu sao chép nguyên văn từ AI, bài làm sẽ thiếu thuyết phục và không thể hiện năng lực thực sự. Một sản phẩm giá trị là sản phẩm vừa chính xác về dữ liệu, vừa có phân tích và thông điệp riêng.
+Ngoài ra, việc tổng hợp thông tin từ tài liệu sẵn có chỉ là bước đầu. Để nội dung sinh động và gắn thực tiễn hơn, em có thể khảo sát, phỏng vấn hoặc gửi phiếu hỏi đến thầy cô, bạn bè, người thân hay cộng đồng mạng. Những dữ liệu trực tiếp này giúp báo cáo đa chiều, cụ thể và thuyết phục hơn. AI có thể hỗ trợ em thiết kế bảng hỏi hoặc nội dung phỏng vấn để khai thác thông tin đầy đủ, chi tiết.
+
+## Heading: Ghi nhớ
+
+-   Để khám phá vấn đề xã hội với sự hỗ trợ của AI, em cần xác định vấn đề cụ thể, thu thập thông tin đa dạng, tin cậy và tổng hợp để xây dựng báo cáo hoàn chỉnh. Cuối cùng, em nên tạo ra các sản phẩm minh hoạ để làm sinh động, tăng sức hút cho nội dung và cần chia sẻ rộng rãi tới những người xung quanh để lan toả giá trị tích cực.
+-   Sau khi tổng hợp thông tin từ các nguồn có sẵn, em có  thể  khảo  sát  hoặc  phỏng  vấn  mọi  người  xung quanh để hiểu rõ vấn đề từ thực tiễn, giúp bổ sung dẫn chứng cho báo cáo đa chiều và thuyết phục hơn.
+2. Thực hành khám phá vấn đề xã hội với sự hỗ trợ của AI
+
+## Heading: Thực hành
+
+Nhiệm vụ: Em hãy thực hiện khám phá một vấn đề xã hội với sự hỗ trợ của AI theo quy trình được giới thiệu ở Mục 1 và trình bày báo cáo tại lớp học.
+Hướng dẫn
+(ví  dụ  dưới  đây  mô  tả  một  số  bước  chính  để  xây  dựng  bài  báo  cáo  'vấn  đề ô nhiễm không khí ở thành phố Hà Nội'.)
+Bước 1. Xác định vấn đề.
+Lựa chọn vấn đề làm báo cáo là 'Ô nhiễm không khí ở Hà Nội'.
+Bước 2. Thu thập và đánh giá thông tin.
+H ãy sử dụng Google và Google Scholar với các từ khoá như 'ô nhiễm không khí Hà Nội', 'thực trạng, nguyên nhân, giải pháp của việc ô nhiễm không khí', 'chỉ số AQI Hà Nội',…
+Sau khi sàng lọc, hãy thu thập các bài báo, số liệu và báo cáo đáng tin cậy về vấn đề này từ các nguồn uy tín như Cổng thông tin điện tử Chính phủ, Báo Nhân Dân, Báo Lao Động, cùng các nghiên cứu của World Bank và các tạp chí khoa học quốc  tế  như Environmental  Research và Science  of  The  Total  Environment (elsevier). Ghi chú đầy đủ thông tin trích dẫn (tác giả, năm, tiêu đề, nguồn/link, ngày truy cập).
+Bước 3 . Tổng hợp thông tin với sự hỗ trợ của AI.
+- -lưu tất cả các bài báo và báo cáo đã chọn lọc từ Bước 2 thành các tệp pdf. Tiếp theo, em mở công cụ Google AI Studio, tải toàn bộ các tệp pdf này lên không gian làm việc của công cụ.
+- -sử dụng một số prompt để yêu cầu AI thực hiện, như: 'dựa vào các tài liệu tôi đã cung cấp, hãy xây dựng giúp tôi một dàn ý chi tiết cho bài trình bày về vấn đề ô nhiễm không khí ở Hà Nội, bao gồm các mục chính: Thực trạng, Nguyên nhân, Hậu quả và Giải pháp' , sau đó đặt câu hỏi để hỗ trợ tổng hợp thông tin theo từng phần nội dung.
+Bước 4. Hoàn thiện nội dung và lập báo cáo.
+Sau khi có bản tổng hợp từ AI ở Bước 3, em hãy:
+- -kiểm tra cẩn thận thông tin và số liệu để đảm bảo chính xác.
+- -viết lại các ý chính bằng cách diễn đạt của riêng em cho gần gũi, mạch lạc.
+- -bổ sung các liên hệ, quan sát thực tế từ cuộc sống hằng ngày để bài báo cáo sâu sắc và mang dấu ấn cá nhân.
+Bước 5. Tạo sản phẩm minh hoạ nội dung báo cáo.
+Để làm báo cáo sinh động và hấp dẫn hơn, em hãy:
+- -tải  nội  dung  văn  bản  lên phần mềm Gamma để tạo bài trình chiếu nhanh chóng.
+- -dùng Google AI Studio thiết kế hình ảnh minh hoạ phù hợp.
+- -tạo  một  video  ngắn  nhằm truyền tải thông điệp bảo vệ môi  trường  trực  quan  và mạnh mẽ.
+Hình 13.3. Bảo vệ môi trường
+Bước 6. Chia sẻ thông tin và kêu gọi hành động.
+Sau khi hoàn thành báo cáo và các sản phẩm minh hoạ, em hãy:
+-  Trình bày rõ thực trạng và nguyên nhân ô nhiễm không khí.
+-  Đưa ra các lưu ý thiết thực giúp bảo vệ sức khoẻ, như đeo khẩu trang đạt chuẩn và theo dõi chỉ số AQI hằng ngày.
+
+## Heading: Luyện tập
+
+1. Vì sao cần thể hiện phong cách và dấu ấn cá nhân sau khi sử dụng AI?
+- A. Để cải thiện AI cho ra sản phẩm tốt hơn trong tương lai.
+- B. Để tránh bị thầy cô phát hiện có sử dụng AI.
+- C. Để sản phẩm có tính thuyết phục và thể hiện năng lực riêng.
+- D. Vì AI chỉ có thể tổng hợp và tóm tắt thông tin thành các đoạn văn ngắn.
+2. Theo em, nếu chỉ hoàn toàn sử dụng AI và sao chép nguyên văn nội dung do AI tạo ra mà không tự kiểm tra lại thì những điều gì có thể xảy ra với bài báo cáo của mình?
+3. Giả sử có một bạn cùng lớp đang tìm hiểu cùng vấn đề với em nhưng có số liệu trong hai bài báo cáo khác nhau, khi đó, em có thể làm gì để cùng bạn tìm ra thông tin chính xác nhất?
+
+## Heading: Vận dụng
+
+Em hãy sử dụng sản phẩm đã hoàn thiện ở lớp để chia sẻ với người thân trong gia đình hoặc cộng đồng nơi em sinh sống. Từ đó, thiết kế và thực hiện khảo sát, phỏng vấn để ghi nhận thêm ý kiến, kinh nghiệm thực tiễn của mọi người về vấn đề em đã tìm hiểu rồi bổ sung các kết quả thu thập được vào nội dung báo cáo.
+BẢNG GIẢI THÍCH THUẬT NGỮ
+|    | Thuật ngữ                             | Giải thích                                                                                                                                                                                                                                      |   Trang |
+|----|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| C  | Chuỗi tư duy (chain-of- Thought)      | Thành phần trong prompt nhằm hướng dẫn mô hình suy nghĩ và trình bày từng bước một để đi đến câu trả lời, thay vì chỉ đưa ra kết quả cuối cùng.                                                                                                 |       9 |
+| J  | JSON (javascript Object Notation)     | Định dạng văn bản dùng để lưu trữ và trao đổi dữ liệu dưới dạng các cặp {khoá : giá trị}.                                                                                                                                                       |      19 |
+|    | Prompt không ví dụ (zero-shot prompt) | Dạng lệnh mà người dùng không cần cung cấp mẫu đầu vào để AI hiểu yêu cầu.                                                                                                                                                                      |       8 |
+| P  | Prompt có ví dụ (few-shot prompt)     | Dạng yêu cầu mà người dùng đưa ra cho AI, kèm theo một vài ví dụ mẫu để hướng dẫn cách xử lí.                                                                                                                                                   |       8 |
+| N  | Ngữ cảnh                              | Thành phần của prompt cung cấp thông tin nền hoặc tình huống sử dụng, giúp mô hình hiểu rõ mục tiêu tạo nội dung. Ví dụ: 'dành cho học sinh lớp 10', 'bạn là trợ lí học tập', 'trong giờ học môn Sinh học',…                                    |       8 |
+| R  | RAG (retrieval- Augmented Generation) | Kĩ thuật giúp AI tìm thông tin từ tài liệu bên ngoài như bài báo, sách, hoặc website, rồi dùng thông tin đó để trả lời câu hỏi. Nhờ vậy, câu trả lời chính xác và cập nhật hơn so với chỉ dựa vào kiến thức có sẵn.                             |      32 |
+| T  | Transformer                           | Một kiến trúc AI được thiết kế để xử lí chuỗi văn bản bằng cách sử dụng cơ chế tự chú ý (self-attention). Kiến trúc này giúp mô hình xác định các từ quan trọng và mối liên hệ giữa các từ trong câu, từ đó hiểu được nội dung văn bản tốt hơn. |      26 |
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên -tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: HOÀNG THỊ THANH - NGUYỄN THÀNH ĐẠT Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: HOÀNG THỊ THANH - NGUYỄN THÀNH ĐẠT
+Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+TRÍ TUỆ NHÂN TẠO LỚP 11
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...

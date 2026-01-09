@@ -1,0 +1,96 @@
+Bài 11. Thực Hành Phân Loại Hình Ảnh Cùng Với Máy
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Trình bày được máy có thể giúp gì cho con người khi phân loại hình ảnh.
+-   Vẽ được hình bằng công cụ Autodraw và phân loại các hình ảnh thành từng nhóm dựa trên đặc điểm chung.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- Có thể phân loại hình ảnh theo nhóm có đặc điểm chung. Quan sát kĩ đặc điểm giúp phân loại đúng hơn.
+- Máy có thể phân loại hình ảnh nhanh và đúng nếu được học nhiều hình ảnh.
+1. Khi phân loại hình ảnh, em cần làm gì để phân loại đúng?
+- A. Nhờ bố mẹ, thầy cô giúp đỡ.
+- B. Quan sát kĩ để tìm ra đặc điểm giống nhau của các sự vật trong ảnh.
+- C. Chỉ phân loại những hình ảnh mà em thích.
+
+## Heading: Câu hỏi và bài tập
+
+2. Minh đưa cho máy xem hình ảnh có 1 chiếc ghế màu đỏ, 1 cái bàn màu đỏ và 1 cái li màu đỏ để máy phân loại. Kết quả máy xếp cả 3 hình ảnh đó vào một nhóm. Theo em, máy đang phân loại theo đặc điểm nào?
+- A. Theo màu sắc.
+- B. Theo hình dạng.
+- C. Theo kích thước.
+3. Khi máy được học rất ít hình ảnh, điều gì có thể xảy ra?
+- A. Máy sẽ phân loại nhanh hơn.
+- B. Máy sẽ phân loại sai vì chưa học đủ.
+- C. Máy sẽ phân loại đúng trong tất cả các trường hợp.
+4. Thư viện trường em có rất nhiều cuốn sách khác nhau. Máy có thể giúp cô thủ thư phân loại hình ảnh như thế nào để dễ dàng tìm kiếm được sách?
+- A. Phân loại theo màu sắc của bìa sách mà không cần biết nội dung.
+- B. Đặt tất cả sách vào cùng một nhóm vì không phân biệt được.
+- C.   Nhìn  bìa  sách  để  phân  loại  đúng  vào  các  nhóm.  Ví  dụ:  sách Toán,  sách Tiếng Việt, sách Đạo đức,…
+5. Trong nhà máy, các cô, chú công nhân cần kiểm tra bao bì của các sản phẩm làm ra. Máy có thể phân loại hình ảnh để giúp đỡ con người như thế nào?
+- A. Đếm số lượng sản phẩm.
+- B. Giao hàng tận nhà cho khách hàng.
+- C. Phân loại bao bì sản phẩm đúng hay bị lỗi.
+6. Trong siêu thị, máy có thể phân loại hình ảnh để giúp nhân viên kiểm tra trái cây bằng cách nào?
+- A. Phân loại hình ảnh trái cây tươi và hỏng.
+- B. Cân khối lượng của trái cây.
+- C. Tính tiền trái cây cho khách hàng.
+7. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+| Phát biểu                                                                       | Đúng   | Sai   |
+|---------------------------------------------------------------------------------|--------|-------|
+| a) Máy giúp con người phân loại hình ảnh nhanh chóng và không mệt mỏi.          |        |       |
+| b) Máy có thể phân loại được hình ảnh dựa trên những đặc điểm chung của sự vật. |        |       |
+| c) Con người và máy luôn có kết quả phân loại giống nhau.                       |        |       |
+8. Ghép mỗi thông tin ở cột A với thông tin phù hợp ở cột B để tạo thành câu đúng.
+| A                                                |
+|--------------------------------------------------|
+| 1. Máy có thể phân loại hình ảnh                 |
+| 2. Nhờ có máy phân loại hình ảnh, con người      |
+| 3. Dựa vào những đặc điểm giống nhau của sự vật, |
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Vẽ chiếc xe đạp trên công cụ Autodraw
+Vẽ một chiếc xe đạp trên công cụ Autodraw của Google .
+Hướng dẫn:
+Bước 1: Truy cập trang web Autodraw.com để bắt đầu thao tác vẽ.
+Bước 2: Vẽ chiếc xe đạp bằng nét đơn giản.
+-  Chọn Bút vẽ thông minh trên Autodraw .
+-  Vẽ 2 vòng tròn to làm bánh xe (hình 1).
+-  Vẽ 1 vòng tròn nhỏ ở giữa 2 bánh xe và nối điểm giữa hai vòng tròn (hình 2).
+| B                                                   |
+|-----------------------------------------------------|
+| a) có thể có các cách phân loại khác nhau.          |
+| b) khi được dạy kĩ và được quan sát nhiều hình ảnh. |
+| c) tiết kiệm thời gian và công sức hơn.             |
+Hình 1
+Hình 2
+-  Vẽ thêm một số đường nối làm khung xe (hình 3).
+-  Vẽ thêm ghi-đông và yên xe bằng nét thẳng hoặc nét cong đơn giản (hình 4).
+Hình 3
+Hình 4
+Chú ý: Không cần vẽ đẹp, chỉ cần các hình tròn và đường nối để máy dễ nhận ra. Bước 3: Chọn hình gợi ý phù hợp trên máy.
+-  Nhìn lên dãy gợi ý hình phía trên máy, em chọn một trong những biểu tượng xe đạp.
+-  Khi thấy biểu tượng xe đạp, nháy chuột vào biểu tượng để chọn một hình phù hợp. Lúc này, hình vẽ nguệch ngoạc sẽ đổi thành hình chiếc xe đạp đẹp.
+Hình 5. Chọn hình chiếc xe đạp trên dãy hình gợi ý
+Bước 4: Vẽ thêm 2 - 3 đồ vật khác.
+-  Vẽ chiếc xe ô tô hoặc xe máy theo cách tương tự ở các Bước trên.
+-  Mỗi lần vẽ, chọn gợi ý hình của máy để được hình phù hợp.
+Bước 5: Tổng kết.
+Sau khi thực hành, em hãy trả lời các câu hỏi sau:
+-  Dựa vào đâu để máy đưa ra các gợi ý hình?
+-  Việc máy đưa ra gợi ý hình giúp ích gì cho em khi vẽ?
+Nhiệm vụ 2: Phân loại hình ảnh đơn giản bằng công cụ Autodraw
+Sử dụng công cụ Autodraw của Google để vẽ và phân loại các đồ vật thành nhóm theo đặc điểm giống nhau để người xem dễ nhận ra các nhóm.
+Hướng dẫn:
+Bước 1: Truy cập trang web Autodraw.com để bắt đầu thao tác vẽ.
+Bước 2: Vẽ 6 - 10 hình thuộc 2 - 3 nhóm khác nhau. Ví dụ:
+-  Nhóm 1: Phương tiện giao thông: ô tô, thuyền, máy bay,...
+-  Nhóm 2: Đồ dùng, vật dụng: bàn, ghế, đàn,...
+-  Nhóm 3: Cây cối, hoa trái: cây dừa, quả lê, quả che-ry,...
+Bước 3: Sau khi vẽ xong mỗi hình, em hãy dùng gợi ý của Autodraw để có được các hình rõ ràng và đẹp hơn.
+Bước 4: Sắp xếp các hình thành từng nhóm riêng biệt trên cùng trang vẽ. Ghi tên nhóm dưới mỗi nhóm hình. Em được kết quả như Hình 8.
+Hình 8. Sắp xếp các hình đã vẽ thành từng nhóm

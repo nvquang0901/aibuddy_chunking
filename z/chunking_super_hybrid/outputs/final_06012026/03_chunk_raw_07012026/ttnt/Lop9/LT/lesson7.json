@@ -1,0 +1,184 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c0a14a0493db272515acbf620ad577b2836ea9be",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 563,
+      "length_token": 265,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Nhận biết được vai trò của AI trong phục vụ người khuyết tật.\n- Trình bày được lợi ích và hạn chế khi dùng AI trong phục vụ người khuyết tật.\n\n## Khởi động:\nChú Côi vốn bị mù. Nhờ có chú chó robot dẫn đường, chú Côi có thể đến được nơi mình muốn. Chú không còn e ngại, lo sợ khi đi qua đường hay đến những nơi đông người nữa.\n1. Chú chó robot có trang bị AI đã hỗ trợ chú Côi như nào?\n2. So với một chú chó thật thì chú chó robot có những điểm gì tốt và chưa tốt?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "057e66e3699d254c5be0c5831674752bc70b4450",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 925,
+      "length_token": 444,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "3fe6664eaa9e83e4491dd9ed8208a48d99d07966",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n1. AI hỗ trợ người khuyết tật\nAI là công cụ đắc lực giúp cải thiện cuộc sống của người khuyết tật. Với khả năng xử lí dữ liệu, học hỏi và tương tác thông minh, AI có thể tạo ra những ứng dụng mang tính đột phá, giúp người khuyết tật vượt qua rào cản về vận động, thị giác, thính giác và giao tiếp. Điều này không chỉ mang lại sự tiện lợi trong sinh hoạt hằng ngày mà còn mở rộng cơ hội học tập, làm việc và hoà nhập xã hội cho họ.\nHình 7.1. Robot hỗ trợ người khiếm thính và khiếm thị\nMột số ứng dụng cụ thể của AI:\n- -hỗ trợ người khiếm thị:\n+ Các ứng dụng AI nhận dạng vật thể, văn bản và chuyển đổi thành giọng nói (như Seeing AI).\n+ Robot hoặc thiết bị đeo tay thông minh giúp định hướng đường đi, phát hiện chướng ngại vật.\n+ Robot chó dẫn đường có khả năng nhận lệnh bằng giọng nói, hỗ trợ an toàn khi di chuyển.\n- -hỗ trợ người khiếm thính:\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e4c4c5b70e374d8321d7a0bbd0632e48dcab61a6",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 945,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "3fe6664eaa9e83e4491dd9ed8208a48d99d07966",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n...\n- -hỗ trợ người khiếm thính:\n+ Công nghệ AI chuyển giọng nói thành văn bản theo thời gian thực.\n+ Hệ thống dịch ngôn ngữ kí hiệu sang lời nói và ngược lại, giúp giao tiếp thuận tiện hơn.\n+ Robot có thể biểu đạt bằng ngôn ngữ kí hiệu để hỗ trợ người khiếm thính trong nhiều tình huống.\n- -hỗ trợ người khuyết tật về vận động:\n+ Xe lăn thông minh có tích hợp AI để tự động tránh vật cản.\n+ Cánh tay robot hỗ trợ ăn uống, làm việc hoặc sinh hoạt cá nhân.\n+ Hệ thống điều khiển bằng giọng nói hoặc chuyển động của đồng tử giúp người khuyết tật về vận động có thể thao tác trên máy tính, điện thoại.\n- -hỗ trợ giao tiếp và học tập:\n+ Chatbot AI có thể trò chuyện bằng ngôn ngữ tự nhiên, giúp người khuyết tật giao tiếp dễ dàng hơn.\n+ Các ứng dụng AI tuỳ chỉnh bài học theo nhu cầu và năng lực của từng học sinh khuyết tật.\nHình 7.2. Robot giúp người khuyết tật đi qua suối\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e41b3e85fbf9aba40264754b76eb50c0a3671973",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1060,
+      "length_token": 510,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "bae243a046d98724b3a66d33b9469e54377d416a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\nCác ứng dụng AI có thể hỗ trợ người khuyết tật vượt qua rào cản về vận động, thị giác, thính giác và giao tiếp.\n2. Hạn chế trong việc người khuyết tật tiếp cận AI\nMặc dù AI mở ra nhiều cơ hội cho người khuyết tật nhưng vẫn còn nhiều hạn chế như chi phí cao, sự chính xác và vấn đề đảm bảo an toàn,... của các ứng dụng AI.\n- -chi phí: Các ứng dụng AI càng có nhiều người dùng thì giá thành càng rẻ. Thị trường dành cho người khuyết tật thường có quy mô nhỏ hơn so với thị trường chung nên sản phẩm AI thường có giá cao. Ngoài ra, nhu cầu của người khuyết tật khác nhau nên mỗi ứng dụng chỉ phục vụ được một nhóm nhỏ. Những điều đó khiến các nhà phát triển ứng dụng AI e ngại khi nghiên cứu triển khai ứng dụng AI cho người khuyết tật.\n- -vấn đề chính xác và an toàn: Dù hiện đại đến đâu, hệ thống AI vẫn có thể mắc sai sót và gây nguy hiểm cho người khuyết tật. Ví dụ, xe lăn thông minh có thể nhận nhầm chướng ngại vật hoặc phản ứng chậm, làm ảnh hưởng đến sự an toàn của người dùng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "77d2a3dfc7d972bfa979a3c00ad72571c010ad08",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1090,
+      "length_token": 536,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "bae243a046d98724b3a66d33b9469e54377d416a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\n- -vấn đề chính xác và an toàn: Dù hiện đại đến đâu, hệ thống AI vẫn có thể mắc sai sót và gây nguy hiểm cho người khuyết tật. Ví dụ, xe lăn thông minh có thể nhận nhầm chướng ngại vật hoặc phản ứng chậm, làm ảnh hưởng đến sự an toàn của người dùng.\n- -rào cản vùng miền, ngôn ngữ và văn hoá: Những người khuyết tật ở các vùng sâu vùng xa sẽ khó tiếp cận với các ứng dụng AI hơn các vùng miền khác. Những hạn chế về cơ sở hạ tầng (như thiếu kết nối Internet ổn định), về ngôn ngữ và văn hoá (như công cụ AI không hỗ trợ ngôn ngữ dân tộc thiểu số) và thiếu kiến thức, kĩ năng số cũng gây khó khăn cho người khuyết tật ở các vùng sâu vùng xa tiếp cận với các ứng dụng AI.\nNhững vấn đề trên cần được giải quyết để xây dựng một xã hội công bằng và văn minh. Giải pháp thiết thực là huy động sự tham gia của cộng đồng nhằm hỗ trợ người khuyết tật tiếp cận AI. Chẳng hạn có thể tổ chức các khoá học giới thiệu AI, phát triển thêm ứng dụng dành cho người khuyết tật hoặc tạo cơ hội việc làm mới nhờ sự phát triển của AI.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7df393129e00f981e41551ad9c451078524c6071",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 749,
+      "length_token": 367,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Những hoạt động nào sau đây là hỗ trợ người khuyết tật?\n- a) Robot giúp người bị hạn chế vận động có thể bơi lội.\n- b) Robot dạy người vừa mù, câm và điếc.\n- c) Robot cứu hoả cứu người khuyết tật vận động khỏi đám cháy.\n- d) Robot giúp người khiếm thị chơi điện tử.\n2. Biện pháp nào sau đây không giúp tăng khả năng tiếp cận AI cho người khuyết tật?\n- A. Hỗ trợ một phần chi phí mua và thuê các ứng dụng AI cho người khuyết tật.\n- B. Tài trợ một số thiết bị trang bị ứng dụng AI cho người khuyết tật.\n- C. Chi tiền mua tặng kính thực tế ảo cho tất cả người khuyết tật.\n- D. Sáng kiến phát triển ứng dụng AI dịch sách văn học sang chữ nổi cho người khiếm thị.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6b992bb67be86e996d523377834ba3feb5839b99",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 372,
+      "length_token": 180,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nMột số hạn chế trong việc người khuyết tật tiếp cận AI gồm có: quy mô thị trường nhỏ, độ chính xác và đảm bảo an toàn chưa cao, khác biệt về vùng miền, ngôn ngữ và văn hoá. Để khắc phục, cần có sự chung tay của xã hội trong việc đưa ra và thực hiện các sáng kiến hỗ trợ người khuyết tật tiếp cận AI.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4a88b894af190b900cddd576c7d338be88d82174",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 919,
+      "length_token": 464,
+      "source_file": "ttnt\\Lop9\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson7/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nHoạt động theo nhóm, mỗi nhóm hãy chọn một tình huống cụ thể mà người khuyết tật có thể gặp khó khăn trong cuộc sống (ví dụ: đi lại, giao tiếp, học tập, làm việc, tham gia hoạt động văn hoá - xã hội,...).\nSau đó đề xuất cách ứng dụng AI hoặc robot để hỗ trợ giải quyết khó khăn đó.\nSản phẩm cuối cùng là thiết kế poster hoặc infographic thể hiện ý tưởng của nhóm. Trong đó cần nêu rõ:\n- -tình huống/hoạt động (ví dụ: Người khiếm thị qua đường, học sinh khiếm thính học trên lớp, người ngồi xe lăn di chuyển lên bậc thềm của toà nhà,...).\n- -ứng dụng AI (ví dụ: robot chó dẫn đường, ứng dụng AI dịch ngôn ngữ kí hiệu, robot trợ lực bê xe lăn,...).\n- -lợi ích (ví dụ: giúp tăng tính độc lập, đảm bảo sự an toàn, hoà nhập xã hội,…).\n- -khó khăn/hạn chế (ví dụ: chi phí cao, phụ thuộc hạ tầng, nguy cơ hỏng hóc, hạn chế trong môi trường phức tạp,…).\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 7]"
+  }
+]

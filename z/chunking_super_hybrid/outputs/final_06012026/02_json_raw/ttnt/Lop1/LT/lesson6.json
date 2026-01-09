@@ -1,0 +1,98 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "789403b3d4accf8ba8673b116646f8f344be9fdb",
+      "heading": "Mục tiêu",
+      "length": 165,
+      "length_token": 86,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "BÀI 6. MÁY HIỂU EM QUA TỪ KHOÁ\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được máy hiểu em qua những từ em nói.\n- Sử dụng được đúng từ khoá trong câu hỏi để máy trả lời."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "e90427d7dee89dd8e5f40d22af495f9a61802a0d",
+      "heading": "Khởi động",
+      "length": 251,
+      "length_token": 131,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "Toàn đi vào bàn học. Toàn nói: 'bật đèn!', đèn thông minh tự động bật sáng.\n\n## Câu hỏi:\n\nHình 1. Đèn thông minh tự động bật khi Toàn nói 'bật đèn!'.\n- Toàn đã nói từ khoá gì để đèn bật sáng?\n- Theo em, nếu Toàn nói: 'tớ muốn sáng.', đèn có bật không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "77ba6e914d9616212ca3c05673112968dd679029",
+      "heading": "Khám phá",
+      "length": 290,
+      "length_token": 158,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "1. Máy hiểu những từ quan trọng\nKhi Toàn nói 'bật đèn!', máy nghe những từ như 'bật' và 'đèn' để hiểu điều Toàn nói. Máy hiểu lời nói qua những từ trong câu.\nHình 2. Đèn bật sáng khi nghe yêu cầu của Toàn.\n\n## Câu hỏi:\n\nDuy nói gì để máy chụp ảnh?\nHình 4. Ti vi tự động bật khi Nam yêu cầu."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "082f035f921924c7fd6a1a09be6f31a9e96b387a",
+      "heading": "Ghi nhớ",
+      "length": 649,
+      "length_token": 322,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "Máy hiểu em qua những từ quan trọng trong câu nói.\nHình 3. Duy ra lệnh cho chiếc máy ảnh thông minh.\n\n## Câu hỏi:\n\nNam nói gì để ti vi tự bật lên?\n2. Trò chơi 'máy hiểu - máy không hiểu'\na)\nb)\nHình 6. Nam yêu cầu máy mở nhạc.\nCách chơi:\nBước 1: Giáo viên nói to một câu lệnh có hoặc không có từ khoá cho máy.\nBước 2:\n- Học sinh đưa tay lên cao nếu đó là câu có từ khoá giúp máy hiểu được và làm theo yêu cầu.\n- Học sinh xua tay nếu câu đó không có từ khoá, máy không hiểu được.\n1. Chọn phương án đúng: Khi muốn bật quạt, em sẽ dùng từ khoá nào?\n- A. Bật quạt!\n- B. Tăng tốc!\n- C. Tắt quạt!\n2. Quan sát tranh và tìm từ khoá trong câu hỏi của bạn Nam."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "3ba4c9096d48fed9727242af2345dd2149e37056",
+      "heading": "Luyện tập",
+      "length": 44,
+      "length_token": 25,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "Hình 5. Trò chơi 'máy hiểu - máy không hiểu'"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "5ed03b533589bc50271e0a77a0191af3ac04275d",
+      "heading": "Vận dụng",
+      "length": 206,
+      "length_token": 115,
+      "source_file": "ttnt\\Lop1\\LT\\lesson6.txt"
+    },
+    "page_content": "1. Kể với bạn bên cạnh về chiếc máy thông minh mà em mơ ước:\n- Đó là chiếc máy gì?\n- Chiếc máy đó có thể làm gì?\n2. Viết 2 - 3 câu lệnh em sẽ nói với chiếc máy mơ ước của mình.\nVí dụ: Mở loa!; Đóng rèm!;..."
+  }
+]

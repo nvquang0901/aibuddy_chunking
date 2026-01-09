@@ -1,0 +1,126 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Trình bày được dự án AI một cách logic, rõ ràng và thuyết phục, kết hợp demo sản phẩm và phản hồi câu hỏi.
+- Giải thích được ý nghĩa, tác động của sản phẩm và rút ra bài học từ quá trình thực hiện dự án.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+Bài học hướng dẫn trình bày dự án AI rõ ràng, thuyết phục và có cấu trúc, bao gồm giới thiệu vấn đề, giải pháp, quá trình xây dựng, demo sản phẩm và kết quả giúp học sinh rèn luyện kĩ năng thuyết trình, phản biện và đánh giá tác động thực tiễn của sản phẩm. Qua đó, học sinh thể hiện được giá trị, ý nghĩa và tiềm năng mở rộng của dự án AI mình đã thực hiện.
+
+## Heading: Câu hỏi và bài tập
+
+- 15.1. Trong cấu trúc một bài trình bày dự án AI hiệu quả, phần nào sau đây của bài trình bày có giới thiệu vấn đề và mục tiêu của dự án?
+- A. Kết thúc.
+- B. Nội dung chính.
+- C. Mở đầu.
+- D. Phần demo sản phẩm.
+- 15.2. Phương án nào sau đây là mục đích chính của phần trình diễn (demo) sản phẩm AI trong bài trình bày?
+- A. Để tăng thời gian của bài trình bày.
+- B. Để làm cho người nghe thấy sản phẩm đã hoàn thiện 100%.
+- C. Để thuyết phục người nghe về tính khả thi và hiệu quả của giải pháp AI thông qua trải nghiệm thực tế.
+- D. Để hiển thị tất cả các dòng mã đã viết.
+- 15.3. Khi trả lời câu hỏi từ người nghe trong phần góp ý, kĩ năng nào sau đây là quan trọng nhất để thể hiện sự chuyên nghiệp và tự tin?
+- A. Trả lời thật nhanh chóng mà không cần suy nghĩ.
+- B. Chỉ trả lời những câu hỏi dễ và bỏ qua câu hỏi khó.
+- C. Lắng nghe cẩn thận, bình tĩnh và trả lời rõ ràng, hoặc ghi nhận nếu không biết.
+- D. Thuyết phục người hỏi rằng câu hỏi của họ không quan trọng.
+- 15.4. Phương án nào sau đây là lợi ích chính của việc suy ngẫm về toàn bộ quá trình thực hiện dự án AI (từ ý tưởng đến trình bày)?
+- A. Để tìm ra lỗi của các thành viên khác trong nhóm.
+- B. Để tổng kết lại các tài liệu đã tham khảo.
+- C. Để nhận diện những kĩ năng đã được cải thiện và kinh nghiệm học được cho các dự án tương lai.
+- D. Để có thêm nội dung cho slide trình bày.
+- 15.5. Yếu tố nào sau đây góp phần quan trọng nhất vào việc tạo ra các slide trình bày dự án AI một cách hiệu quả và thu hút?
+- A. Sử dụng nhiều hiệu ứng chuyển động và màu sắc rực rỡ.
+- B. Viết đầy đủ tất cả các thông tin chi tiết vào slide.
+- C. Sử dụng hình ảnh, biểu đồ minh hoạ và trình bày rõ ràng, súc tích các ý chính.
+- D. Chỉ dùng chữ viết đen trắng để trông chuyên nghiệp.
+- 15.6. Khi khán giả đặt một câu hỏi mà người trình bày không biết câu trả lời chính xác thì nên xử lí theo phương án nào sau đây?
+- A. Cố gắng bịa đặt một câu trả lời để không bị mất mặt.
+- B. Nói rằng câu hỏi đó không liên quan và bỏ qua.
+- C. Thành thật nói rằng chưa có thông tin chính xác và hứa sẽ tìm hiểu thêm sau.
+- D. Chuyển câu hỏi đó cho một thành viên khác trong nhóm mà không báo trước.
+- 15.7. Lí do nào sau đây giải thích được ý nghĩa và tác động của sản phẩm AI là một phần quan trọng trong bài trình bày dự án?
+- A. Vì nó là yêu cầu bắt buộc của giáo viên, không có lí do nào khác.
+- B. Để sản phẩm trông khoa học hơn dù không có tác động thực tế.
+- C. Để thuyết phục người nghe về giá trị, tiềm năng và tầm quan trọng của sản phẩm đối với cộng đồng hoặc lĩnh vực mục tiêu.
+- D. Để lấp đầy thời gian còn trống trong bài trình bày.
+- 15.8. Phương án nào sau đây là mục đích chính của việc quản lí thời gian hiệu quả trong một buổi trình bày dự án?
+- A. Để kết thúc bài trình bày càng nhanh càng tốt.
+- B. Để đảm bảo tất cả các phần của bài trình bày được trình bày đầy đủ và không bị cắt ngang do hết giờ.
+- C. Để có nhiều thời gian hơn cho phần demo.
+- D. Để người nghe cảm thấy thoải mái hơn khi bạn trình bày nhanh.
+15.9. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                                                                    | Đúng   | Sai   |
+|----------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Kiểm tra môi trường chạy ổn định (kết nối Internet, tài khoản) trước khi bắt đầu phần demo sản phẩm AI là cần thiết.                      |        |       |
+| b) Khi đánh giá và góp ý cho bài trình bày của bạn bè, chúng ta nên chỉ tập trung vào việc chỉ ra các điểm yếu và lỗi sai của họ.            |        |       |
+| c) Phần giới thiệu vấn đề trong bài trình bày dự án chỉ nên được trình bày ngắn gọn, không cần chi tiết vì người nghe đã biết vấn đề đó rồi. |        |       |
+| d) Mục đích chính của bài trình bày dự án AI là để khoe sản phẩm đã hoàn thiện và chứng minh mình đã làm việc chăm chỉ.                      |        |       |
+
+## Heading: Thực hành
+
+Mục tiêu:
+-  Chuẩn bị và cấu trúc bài trình bày dự án AI một cách logic và thuyết phục.
+-  Giải thích được ý nghĩa và tác động của sản phẩm AI đã xây dựng.
+-  Thực hiện buổi trình diễn (demo) sản phẩm AI một cách trôi chảy và hiệu quả.
+-  Áp dụng các kĩ năng trình bày quan trọng như giao tiếp rõ ràng, thuyết phục, tự tin trả lời câu hỏi và quản lí thời gian.
+-  Suy ngẫm về toàn bộ quá trình thực hiện dự án và những kĩ năng đã được cải thiện.
+-  Đánh giá các bài trình bày của bạn bè và đưa ra góp ý mang tính xây dựng.
+Chuẩn bị:
+-  Máy tính có kết nối Internet và phần mềm trình chiếu (ví dụ: Google Slides, Powerpoint).
+-  Sản phẩm AI cuối khoá mà nhóm em đã xây dựng (đã hoàn thiện ở Bài 13 và Bài 14).
+-  Tài liệu nghiên cứu và ghi chú về dự án của nhóm.
+Yêu cầu: Nhóm em đã hoàn thành dự án AI cuối khoá. Bây giờ là lúc chuẩn bị cho buổi trình bày chính thức trước lớp và giáo viên.
+Nhiệm vụ 15.1. Cấu trúc và chuẩn bị nội dung trình bày
+Hướng dẫn:
+Bước 1. Phân công vai trò: Cả nhóm cùng nhau phân công rõ ràng vai trò của từng thành viên trong buổi trình bày (ví dụ: người trình bày phần giới thiệu, người demo, người nói về tác động, người quản lí Q&amp;a,…).
+Bước 2. Lập dàn ý chi tiết: Dựa trên cấu trúc bài trình bày hiệu quả đã học (mở đầu, Nội dung chính, Kết thúc), nhóm em hãy lập một dàn ý chi tiết cho bài trình bày của mình, bao gồm:
+-  Mở  đầu:  Giới  thiệu  nhóm,  tên  dự  án,  vấn  đề  cần  giải  quyết,  mục  tiêu  của sản phẩm.
+-  Nội dung chính:
++  Giải pháp AI đã chọn (LLM, RAG, Agent, no-code,...) và lí do lựa chọn.
++  Quá trình xây dựng sản phẩm (các bước chính, công cụ sử dụng, những khó khăn đã vượt qua).
++  Kết  quả  đạt  được  (các  tính  năng  chính  của  sản  phẩm,  hình  ảnh/video minh hoạ).
++  Kịch bản trình diễn (demo) sản phẩm: Các bước cụ thể để trình diễn sản phẩm một cách trôi chảy, làm nổi bật các tính năng quan trọng và trải nghiệm người dùng.
+-  Kết thúc:
++  Ý nghĩa và tác động của sản phẩm đối với cộng đồng/lĩnh vực mục tiêu.
++  Định hướng phát triển sản phẩm trong tương lai (nếu có).
++  Lời cảm ơn và kêu gọi đặt câu hỏi.
+Bước 3. Chuẩn bị slide: Thiết kế các slide trình bày dựa trên dàn ý. Đảm bảo slide rõ ràng, súc tích, có hình ảnh/biểu đồ minh hoạ và không quá nhiều chữ.
+Nhiệm vụ 15.2. Luyện tập và thực hiện trình bày
+Hướng dẫn:
+Bước 1. Luyện tập nhóm: Cả nhóm cùng nhau luyện tập trình bày nhiều lần. Đảm bảo mỗi thành viên đều nắm vững phần của mình và toàn bộ bài trình bày diễn ra trôi chảy.
+-  Căn thời gian: Sử dụng đồng hồ bấm giờ để đảm bảo bài trình bày nằm trong giới hạn thời gian cho phép (ví dụ: 10 - 15 phút).
+-  Tập trả lời câu hỏi: Các thành viên đóng vai người nghe để đặt câu hỏi phản biện, giúp người trình bày rèn luyện kĩ năng trả lời.
+Bước 2. Chuẩn bị demo: Đảm bảo sản phẩm AI của nhóm chạy ổn định, có kết nối Internet (nếu cần). Luyện tập các bước demo theo kịch bản đã chuẩn bị ở Nhiệm vụ 15.1.
+Bước 3. Trình bày chính thức: Thực hiện buổi trình bày dự án AI của nhóm trước lớp và giáo viên.
+Nhiệm vụ 15.3. Suy ngẫm và đánh giá
+-  Suy ngẫm cá nhân: Sau khi hoàn thành buổi trình bày, mỗi thành viên trong nhóm tự suy ngẫm về toàn bộ quá trình thực hiện dự án (từ khâu ý tưởng, lập kế hoạch, xây dựng, hoàn chỉnh, đến trình bày) và ghi lại:
++  Khó khăn lớn nhất mà cá nhân gặp phải và cách vượt qua.
++  Những kĩ năng nào của bản thân đã được cải thiện nhiều nhất trong suốt quá trình dự án (ví dụ: tư duy giải quyết vấn đề, làm việc nhóm, lập trình, kiểm thử, hay kĩ năng trình bày,…).
++  Bài học quan trọng nhất mà em rút ra từ dự án này.
+-  Đánh giá bài trình bày của bạn bè: Quan sát và lắng nghe bài trình bày của các nhóm khác. Chọn ít nhất hai nhóm để đánh giá và đưa ra góp ý mang tính xây dựng. Mỗi nhóm cần có:
++  Ba điểm tốt nhất của bài trình bày.
++  Từ 1 đến 2 điểm có thể cải thiện (và cách cải thiện).
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH
+Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: PHẠM THỊ THANH NAM - ĐỖ CHÂU GIANG Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: PHẠM THỊ THANH NAM - ĐỖ CHÂU GIANG
+Bản quyền © (2025) thuộc Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam. Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Công ty CP Công nghệ Giáo dục AI Việt Nam và Nhà xuất bản Giáo dục Việt Nam.
+THỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 12
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...

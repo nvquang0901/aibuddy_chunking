@@ -1,0 +1,335 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "551fc9ac3c8ddae94648d9dfc8513b6f9c4f5862",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 868,
+      "length_token": 424,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được vai trò của AI và một số ứng dụng của AI trong giáo dục.\n- Nêu được một số hạn chế khi sử dụng AI trong giáo dục.\n- Trong giáo dục, AI giúp việc dạy và học trở nên cá nhân hoá, linh hoạt và hiệu quả hơn.\n- Ứng dụng AI trong giáo dục mang lại nhiều lợi ích cho người dùng. Tuy nhiên, người dùng cũng phải đối mặt với nhiều thách thức về chính sách, hạ tầng, dữ liệu, đạo đức và nguy cơ lệ thuộc khi sử dụng AI.\n- 5.1. Minh dùng một ứng dụng học tiếng Anh có khả năng điều chỉnh độ khó bài học dựa trên kết quả làm bài trước đó. Ứng dụng này đang thể hiện tính năng nào của AI trong giáo dục?\n- A. Phân tích giọng nói tiếng Anh.\n- B. Dạy tiếng Anh bằng video hoạt hình.\n- C. Cá nhân hoá lộ trình học tập.\n- D. Ghi âm và dịch bài nói.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1767f4ee5dceefbc34ae3a965542697c7dc04aae",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1002,
+      "length_token": 482,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6ed7f6c1b364262b25dd81ff85ff1586ad0bfdcd",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 5.2. Giáo viên sử dụng một công cụ AI để chấm bài kiểm tra của học sinh. Hệ thống có thể phát hiện lỗi sai phổ biến của học sinh và gợi ý điều chỉnh bài giảng cho giáo viên. Công cụ AI này đang hỗ trợ giáo viên ở khía cạnh nào?\n- A. Tự động ghi học bạ.\n- B. Chấm điểm và phân tích kết quả học tập.\n- C. Dạy trực tuyến thay giáo viên.\n- D. Gợi ý trò chơi ôn tập.\n- 5.3. Học sinh lớp 9 được học môn Sinh học bằng cách sử dụng kính VR và phần mềm AI để khám phá, 'tham quan' các bộ phận trong cơ thể người sinh động như thật. Trải nghiệm học tập trên là ví dụ về sự kết hợp giữa AI và công nghệ nào?\n- A. Bảng thông minh.\n- B. Camera nhận dạng chuyển động.\n- C. Công nghệ thực tế ảo.\n- D. Hệ thống điểm danh tự động.\n- 5.4. Bạn An dùng AI để tìm hiểu thông tin cho bài thuyết trình môn Lịch sử. Tuy nhiên, một số thông tin do AI cung cấp chưa chính xác. Tình huống trên thể hiện hạn chế nào của AI trong giáo dục?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c102910173b36bcd880e37926131085b0207048e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1169,
+      "length_token": 547,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6ed7f6c1b364262b25dd81ff85ff1586ad0bfdcd",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 5.4. Bạn An dùng AI để tìm hiểu thông tin cho bài thuyết trình môn Lịch sử. Tuy nhiên, một số thông tin do AI cung cấp chưa chính xác. Tình huống trên thể hiện hạn chế nào của AI trong giáo dục?\n- A. Cung cấp tài liệu nâng cao chưa phù hợp với cấp học.\n- B. Thay thế giáo viên trong lớp học.\n- C. Khiến con người lệ thuộc nhiều vào việc sử dụng công nghệ.\n- D. Có thể đưa ra thông tin sai lệch nếu không kiểm chứng.\n- 5.5. Một trường học sử dụng hệ thống học tập AI để theo dõi tiến độ học tập của từng học sinh và cho biết học sinh nào cần hỗ trợ thêm. Tác dụng của hệ thống AI trong tình huống này là gì?\n- A. Làm thay nhiệm vụ của giáo viên.\n- B. Phát hiện học sinh gian lận trong thi cử.\n- C. Hỗ trợ tư vấn học tập cá nhân hoá.\n- D. Tự động tạo video bài giảng.\n- 5.6. Cùng là học sinh lớp 9, nhưng bạn Bình ở thành phố có thiết bị học tập hiện đại và thường xuyên dùng AI để ôn luyện các môn học, còn bạn Hoà sống ở vùng sâu, vùng xa không có máy tính và mạng Internet ổn định để học tập. Tình huống trên cho thấy điều gì?\n- A. AI tạo ra nhiều trò chơi học tập thú vị.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "020287ef90503573d5eec464e32d70dda0920978",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 981,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6ed7f6c1b364262b25dd81ff85ff1586ad0bfdcd",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- A. AI tạo ra nhiều trò chơi học tập thú vị.\n- B. Học sinh ở thành phố hay nông thôn đều dễ dàng sử dụng AI để học tập.\n- C. Có khoảng cách về cơ hội tiếp cận AI trong giáo dục.\n- D. Al chỉ có thể giúp cho học sinh ở nông thôn học tập hiệu quả.\n3. 5.7. Một giáo viên soạn bài giảng bằng AI, giao bài tập tự động và chỉ giảng theo gợi ý của phần mềm. Sau một thời gian, cả giáo viên và học sinh đều cảm thấy lớp học thiếu sự tương tác. Điều gì có thể xảy ra khi lạm dụng AI trong dạy học?\n- A. Giảm chi phí mua sách giáo khoa.\n- B. Tăng chất lượng học sinh giỏi.\n- C. Làm giảm sự sáng tạo của giáo viên.\n- D. Tăng thời lượng học sinh sử dụng sách giấy.\n8. 5.8. Ứng dụng học tập Socratic cho phép học sinh chụp ảnh bài toán và nhận được hướng dẫn giải chi tiết theo từng bước giúp học sinh hiểu rõ bài tập. Chức năng chính của ứng dụng này là gì?\n- A. Tư vấn chọn ngành nghề cho học sinh.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "1a02a53e9124070139a3e2e0f2dec27f29e99867",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1188,
+      "length_token": 477,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6ed7f6c1b364262b25dd81ff85ff1586ad0bfdcd",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- A. Tư vấn chọn ngành nghề cho học sinh.\n- B. Hướng dẫn học sinh giải bài tập cụ thể.\n- C. Dạy học qua phim hoạt hình.\n- D. Tự động kiểm tra sức khoẻ tâm lí học sinh.\n13. 5.9. Lớp 9A được giao nhiệm vụ ôn tập cho bài kiểm tra Lịch sử. Minh sử dụng chatbot AI để tìm hiểu về một sự kiện lịch sử và nhận được thông tin rất nhanh. Tuy nhiên, khi đối chiếu với sách giáo khoa và tài liệu chính thống, Minh phát hiện có một vài thông tin mà chatbot cung cấp bị thiếu hoặc không chính xác.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Học sinh có thể hoàn toàn tin tưởng vào thông tin do chatbot AI cung cấp mà không cần kiểm tra lại từ sách giáo khoa. | | |\n| b) Việc Minh kiểm tra lại thông tin AI cung cấp cho thấy học sinh cần chủ động và tư duy phản biện khi sử dụng công nghệ. | | |\n| AI không thể hỗ trợ gì cho học sinh trong việc học các môn như Lịch sử vì không thể cung cấp thông tin chính xác. | c) |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "5827c467aae854efc7431dfb54af557d015ecdf6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 669,
+      "length_token": 254,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6ed7f6c1b364262b25dd81ff85ff1586ad0bfdcd",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| AI không thể hỗ trợ gì cho học sinh trong việc học các môn như Lịch sử vì không thể cung cấp thông tin chính xác. | c) |\n|---------------------------------------------------------------------------------------------------------------------------------------------|------|\n| d) Chatbot AI có thể giúp tiết kiệm thời gian trong việc tìm kiếm thông tin, nhưng học sinh cần sử dụng kết hợp với các nguồn đáng tin cậy. | |\n- 5.10. Trường em chuẩn bị triển khai hệ thống AI theo dõi tiến độ học tập của học sinh. Em hãy nêu một lợi ích và một điều cần lưu ý khi sử dụng hệ thống này.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9161717dd3fdca3c44714c8bfa536ea76e1f0b67",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 924,
+      "length_token": 453,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 5.1. Vai trò của AI trong giáo dục\n- -tình huống: Trong giờ ôn tập môn Toán, Minh sử dụng một ứng dụng học tập tích hợp AI để chụp ảnh bài tập giúp bạn ấy giải các bài tập nâng cao. Ứng dụng không chỉ đưa ra đáp án mà còn giải thích từng bước giúp Minh hiểu cách làm. Còn cô giáo của Minh sử dụng một công cụ chấm bài bằng AI, giúp tiết kiệm thời gian và phát hiện lỗi sai mà học sinh hay gặp phải để điều chỉnh bài giảng cho phù hợp.\n- -yêu cầu: Em hãy liên hệ đến vai trò và một số ứng dụng của AI trong giáo dục.\nHướng dẫn:\nBước 1. Đọc tình huống và xác định vai trò của AI trong giáo dục\n- -đọc kĩ tình huống được giao.\n- -trả lời các câu hỏi:\n+ AI đã hỗ trợ bạn Minh như thế nào?\n+ AI hỗ trợ gì cho cô giáo?\n+ Em có từng sử dụng công cụ học tập nào có tích hợp AI không?\n- -viết tóm tắt lại tình huống trong 2 đến 3 câu ngắn gọn.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "423b5117ac537866e0619119ed5e5b6c92fb16dc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1462,
+      "length_token": 551,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n- -viết tóm tắt lại tình huống trong 2 đến 3 câu ngắn gọn.\nBước 2. Vai trò của một số ứng dụng AI trong giáo dục\nEm hãy tìm hiểu một vài ý nghĩa của các vai trò AI trong giáo dục. Với mỗi vai trò của AI trong giáo dục, học sinh trình bày từ 2 đến 3 ý nghĩa cụ thể theo bảng mẫu sau.\nBảng 5.1. Vai trò và ý nghĩa của AI\n| Vai trò của AI | Ý nghĩa |\n|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Cá nhân hoá việc học tập. Ví dụ: Ứng dụng Duolingo điều chỉnh độ khó của bài học dựa vào kết quả làm bài của học sinh. | AI có thể giúp học sinh học theo trình độ và tốc độ riêng như thế nào? Ví dụ: theo dõi kết quả học tập của từng học sinh; điều chỉnh nội dung, độ khó cho phù hợp với trình độ của học sinh;… |\n| Hỗ trợ giáo viên trong giảng dạy và chấm bài. Ví dụ: Gradescope hỗ trợ chấm bài tự luận và tổng hợp lỗi sai mà học sinh hay mắc phải. | AI giúp giáo viên tiết kiệm thời gian và phát hiện lỗi học sinh hay mắc phải như thế nào? Ví dụ: AI giúp chấm bài nhanh, chính xác; tổng hợp lỗi học sinh hay mắc phải; giáo viên dễ dàng điều chỉnh bài giảng;… |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e1e624f08c8151793dc0b3ebe3a5e594ecb7c6da",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1244,
+      "length_token": 609,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n| Hỗ trợ giáo viên trong giảng dạy và chấm bài. Ví dụ: Gradescope hỗ trợ chấm bài tự luận và tổng hợp lỗi sai mà học sinh hay mắc phải. | AI giúp giáo viên tiết kiệm thời gian và phát hiện lỗi học sinh hay mắc phải như thế nào? Ví dụ: AI giúp chấm bài nhanh, chính xác; tổng hợp lỗi học sinh hay mắc phải; giáo viên dễ dàng điều chỉnh bài giảng;… |\n| Tạo trải nghiệm học tập sinh động, hấp dẫn. Ví dụ: Học tập môn Sinh học bằng kính VR giúp học sinh quan sát mô hình 3D cơ thể người. | AI có thể giúp bài học trở nên sinh động và dễ hiểu hơn ra sao? Ví dụ: kết hợp AI với VR/AR để mô phỏng bài học; học sinh quan sát, tương tác trực quan với nội dung;… |\n| Tư vấn và phát hiện sớm học sinh gặp khó khăn. Ví dụ: Dreambox Learning phân tích tiến độ học tập và cảnh báo cho giáo viên nếu học sinh chậm tiến độ. | AI có thể nhận biết khi học sinh cần hỗ trợ học tập bằng cách nào? Ví dụ: AI theo dõi tiến độ học tập, phát hiện học sinh học yếu; gửi cảnh báo cho giáo viên hoặc gợi ý bài học bổ sung;… |\nBước 3. Chia sẻ và thảo luận\n- -trình bày ý kiến trước tập thể.\n- -trả lời các hỏi thảo luận theo các gợi ý sau:\n+ AI có thể thay thế hoàn toàn giáo viên không?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "97d78c17e5d2b18c2df012327b4e6c8f9cd17a71",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 954,
+      "length_token": 460,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n+ AI có thể thay thế hoàn toàn giáo viên không?\n+ Theo em, điều gì cần lưu ý khi dùng AI để học tập?\nNhiệm vụ 5.2. Hạn chế khi sử dụng AI trong giáo dục\n- -tình huống: Mỗi khi Mai được giao nhiệm vụ viết bài văn nêu cảm nghĩ về một truyện ngắn, thay vì suy nghĩ và tự viết bài, Mai thường sử dụng một ứng dụng học tập tích hợp AI để nhập đề bài vào và chép nguyên văn kết quả. Sau nhiều lần như vậy, Mai không còn tự viết được vì không biết mở đầu hay trình bày các ý như nào. Khi kiểm tra trên lớp, Mai lúng túng và không làm được bài.\n- -yêu cầu: Em hãy liên hệ đến những hạn chế của AI trong giáo dục.\nHướng dẫn:\nBước 1. Đọc tình huống và xác định vai trò của AI trong giáo dục\n- -đọc kĩ tình huống.\n- -trả lời các câu hỏi:\n+ AI đã giúp gì cho bạn Mai?\n+ Vì sao bạn Mai gặp khó khăn khi kiểm tra viết trên lớp?\n+ Điều gì xảy ra nếu học sinh nào cũng làm như bạn Mai?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "c8212224b4aa72cc7579ae3f281d142cca151f70",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1077,
+      "length_token": 510,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n+ Điều gì xảy ra nếu học sinh nào cũng làm như bạn Mai?\n- -viết tóm tắt lại tình huống trong 2 đến 3 câu ngắn gọn.\nBước 2. Sự lệ thuộc vào AI của bạn Mai\n- -phân tích tình huống và trả lời các câu hỏi:\n+ Bạn Mai có hình thành kĩ năng viết và tư duy độc lập không? Vì sao?\n+ Bài viết của Mai có mang tính cá nhân, sáng tạo không?\n+ Mai có trung thực khi làm vậy không?\n+ Hệ quả của việc lệ thuộc:\n- Hiệu quả học tập của Mai trên lớp có cao không? Tại sao lại có sự khác biệt so với ở nhà?\n- Bạn Mai có thể nhầm tưởng điều gì nếu tiếp tục dựa vào điểm số do AI giúp mang lại?\nGợi ý trả lời câu hỏi:\n- -vì Mai không luyện tập thường xuyên nên khả năng viết và suy nghĩ độc lập bị giảm sút. Mai chép nguyên văn kết quả từ AI nên bài viết trở nên rập khuôn, thiếu cảm xúc và không phản ánh suy nghĩ của chính bạn Mai.\n- -nhờ AI trợ giúp, bạn Mai đạt điểm cao khi được giao nhiệm vụ viết bài văn ở nhà, nhưng khi làm thật, Mai không làm được vì không hiểu rõ nội dung, không có kĩ năng trình bày ý.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "1a7fd4425c0b2e55ac326af20c1880d6dadf4f57",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1336,
+      "length_token": 533,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n- -nhờ AI trợ giúp, bạn Mai đạt điểm cao khi được giao nhiệm vụ viết bài văn ở nhà, nhưng khi làm thật, Mai không làm được vì không hiểu rõ nội dung, không có kĩ năng trình bày ý.\n- -bạn Mai chưa trung thực về bài làm của mình khi đã chép bài trên ứng dụng mà không tự viết.\n- -bạn Mai có thể nghĩ mình đã học tốt nhưng thật ra bạn không nắm chắc được kiến thức. Điều này dễ khiến bạn đạt kết quả không tốt trong các kì kiểm tra thực tế.\nBước 3. Liên hệ với những hạn chế khi sử dụng AI trong giáo dục Lập bảng mô tả những hạn chế khi sử dụng AI trong giáo dục theo bảng mẫu sau.\nBảng 5.2. Mô tả những hạn chế khi sử dụng AI trong giáo dục\n| Vai trò của AI | Ý nghĩa |\n|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Thiếu quy định rõ ràng | - AI có thu thập thông tin cá nhân không? - Điều gì sẽ xảy ra nếu thông tin cá nhân của học sinh bị thu thập và sử dụng không minh bạch? |\n| Khoảng cách về công nghệ | - Tại sao học sinh ở thành phố dễ tiếp cận AI hơn học sinh ở vùng nông thôn? - Học sinh ở vùng sâu, vùng xa có gặp bất lợi gì khi không được sử dụng AI như các bạn ở nơi khác? |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "d070aa1664cb4c21389ea671a247cc83be94e61a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1115,
+      "length_token": 541,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n| Khoảng cách về công nghệ | - Tại sao học sinh ở thành phố dễ tiếp cận AI hơn học sinh ở vùng nông thôn? - Học sinh ở vùng sâu, vùng xa có gặp bất lợi gì khi không được sử dụng AI như các bạn ở nơi khác? |\n| Dữ liệu đầu vào bị sai lệch | - AI lấy kiến thức từ đâu? - Khi AI trả lời không chính xác, học sinh có thể hiểu sai điều gì? |\n| Nguy cơ lệ thuộc vào AI | - Học sinh có đang dùng AI quá mức thay vì tự học không? - Nếu học sinh quen phụ thuộc vào AI, kĩ năng tư duy và tự học có bị ảnh hưởng không? |\nBước 4. Đề xuất giải pháp hạn chế phụ thuộc vào AI\nTrả lời các câu hỏi sau:\n- -làm sao để không quá lệ thuộc vào AI?\n- -em sẽ làm gì để AI chỉ hỗ trợ, chứ không làm bài thay em?\n- -làm sao để vừa sử dụng AI, vừa rèn luyện được khả năng tư duy và tự học?\n- -khi dùng AI để làm bài, em có nên kiểm tra lại nội dung không? Vì sao?\nBước 5. Chia sẻ và phản biện\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo các gợi ý sau:\n+ Làm thế nào để dùng AI giúp học tốt hơn mà không làm giảm khả năng tư duy?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "533a525dda957e772325bc178adf2fcac4c4e240",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 223,
+      "length_token": 105,
+      "source_file": "ttnt\\Lop9\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "42815ed62490ed1723c84da4721a654e9e5c35d3",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "### Thực hành:\n...\n+ Làm thế nào để dùng AI giúp học tốt hơn mà không làm giảm khả năng tư duy?\n+ Em có sẵn sàng cung cấp thông tin cá nhân cho AI không? Vì sao?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 5\"]"
+  }
+]

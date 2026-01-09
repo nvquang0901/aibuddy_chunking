@@ -1,0 +1,157 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e7791773c0fb81a81b8f432b783c95ccb9e0e748",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 218,
+      "length_token": 100,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Chỉ ra được cách giúp máy đoán tốt hơn.\n- Thử lại và kiểm tra được kết quả sau khi thêm dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "90dcbc3f27d4b648ea49cb28245da30931d968b2",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 189,
+      "length_token": 101,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nĐể máy nhận biết và dự đoán sự vật chính xác hơn, ta cần dạy máy bằng dữ liệu đa dạng."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8af4da54b7d60998ee7b59556b7cc7647cd53e07",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 849,
+      "length_token": 451,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n1. Tình huống 1: Nam dùng các hình ảnh để dạy máy nhận dạng các loại quả cam, quýt. Khi dạy máy học, Nam sử dụng các hình ảnh quả còn nguyên vỏ. Khi thử với ảnh quả cam đã bóc vỏ, máy đoán sai.\nHình 1. Ảnh máy học về quả cam\nHình 2. Ảnh mới về quả cam để máy nhận dạng\nEm hãy chọn đáp án đúng cho các câu hỏi sau:\n- a) Vì sao máy nhận dạng sai hình ảnh quả cam đã bóc vỏ?\n- A. Máy chưa từng học hình cam bóc vỏ.\n- B. Máy bị hỏng.\n- C. Máy không nhìn rõ ảnh.\n- b) Theo em, đặc điểm nào giúp máy phân biệt quả cam chưa bóc vỏ và quả cam đã bóc vỏ?\n- A. Máy dựa vào màu sắc và hình dáng của từng quả cam.\n- B. Máy có thể ngửi mùi của quả cam.\n- C. Máy chỉ dựa vào màu sắc của từng quả cam.\n- c) Nam nên làm gì tiếp theo để máy dự đoán tốt hơn?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "9118a951c302a5ba6e67e89c9cef1d57af6f5153",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1000,
+      "length_token": 521,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Câu hỏi và bài tập:\n...\nMáy chỉ dựa vào màu sắc của từng quả cam. - c) Nam nên làm gì tiếp theo để máy dự đoán tốt hơn?\n- A. Xoá bỏ hết dữ liệu cũ máy đã học về quả cam.\n- B. Dạy máy học lại từ đầu với các hình ảnh quả đã bóc vỏ.\n- C. Cho máy học thêm các hình ảnh quả cam đã bóc vỏ.\n- d) Máy có thể đoán sai khi:\n- A. Có nhiều hình ảnh rõ ràng.\n- B. Được học đủ các dữ liệu.\n- C. Dữ liệu không đầy đủ hoặc không đa dạng.\n2. Tình huống 2:\nEm quan sát hình ảnh dưới đây và trả lời câu hỏi:\nHình 3. Hình ảnh quả chuối máy được học\nHình 4. Kết quả máy nhận dạng hình ảnh mới\n- a) Em thấy ảnh quả chuối máy nhận dạng trong hình khác gì so với ảnh máy đã học?\n- b) Em sẽ bổ sung thêm ảnh gì để giúp máy đoán đúng hơn?\n- c) Em rút ra điều gì về việc dạy máy bằng hình ảnh?\n3. Tình huống 3: Quan sát hình ảnh dạy máy học về cái cốc và lon nước trong Hình 5 và trả lời câu hỏi.\n- a) Chọn câu trả lời đúng: Lon nước khác cái cốc ở điểm gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "85623ba73afd8930510a7911c3afe91bca1f64f1",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 658,
+      "length_token": 341,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Câu hỏi và bài tập:\n...\nTình huống 3: Quan sát hình ảnh dạy máy học về cái cốc và lon nước trong Hình 5 và trả lời câu hỏi. - a) Chọn câu trả lời đúng: Lon nước khác cái cốc ở điểm gì?\n- A. Không có quai.\n- B. Không có nắp.\n- C. Tất cả các đáp án trên.\n- b) Cho máy nhận dạng hình ảnh cốc ở Hình 6, em hãy dự đoán kết quả nhận dạng của máy và giải thích dự đoán của em.\n- c) Để máy nhận dạng đúng chiếc cốc trong trường hợp này, em hãy đưa ra cách để giúp máy nhận dạng được đúng.\nHình 5. Hình ảnh sử dụng để dạy máy học về cái cốc và lon nước\nHình 6. Hình ảnh mới cho máy nhận dạng chiếc cốc"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0104cb0b7a0d3878a18cc304f5d6d5b3c80179c8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1021,
+      "length_token": 498,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "724caba986a1d287685cbdec6f8bec301961b25a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Thực hành:\nNhiệm vụ 1: Nhận biết được cách giúp máy đoán tốt hơn. Sau đó thử lại và kiểm tra kết quả dự đoán của máy sau khi thêm dữ liệu.\nBạn An muốn dạy máy phân biệt con chó và con mèo chính xác hơn so với kết quả thử nghiệm ở Bài 9. An đã bổ sung thêm các hình ảnh khác nhau của chó và mèo để máy học. Sau đó, khi thử lại với ảnh mới, An thấy máy đoán đúng.\nKiểm tra lại dữ liệu mà An thêm để dạy máy. Quan sát kết quả máy nhận dạng. Viết lại nhận xét của em về kết quả.\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nHình 7. Bộ dữ liệu dạy máy học về con chó\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI tại link:\nHttps://teachablemachine.withgoogle.com/models/1lj80j2po hoặc quét mã QR\n- Sử dụng lại hình ảnh con chó đã dùng ở Nhiệm vụ 1 (bài 9) để thử nghiệm.\n- Quan sát kết quả máy nhận dạng.\nHình 8. Ảnh để máy thử nghiệm\nHình 9. Kết quả máy nhận dạng ảnh con chó\nBước 3: Nhận xét kết quả.\nEm nhận xét kết quả theo các câu hỏi gợi ý:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "34682e76b9273dfa5be9cfacdc069b2ca9f737b8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1252,
+      "length_token": 637,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "724caba986a1d287685cbdec6f8bec301961b25a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9\"]\n### Thực hành:\n...\nKết quả máy nhận dạng ảnh con chó\nBước 3: Nhận xét kết quả. Em nhận xét kết quả theo các câu hỏi gợi ý:\n- Máy đoán đúng hay sai?\n- Ảnh mới có khác gì so với các ảnh cũ? (ví dụ: góc chụp, màu sắc, kích thước,…)\n- Máy cần học thêm những loại ảnh nào để đoán đúng hơn?\nMở rộng:\nEm hãy sử dụng 2 - 3 hình ảnh mới của con chó để cho máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.\nNhiệm vụ 2: Sử dụng một mô hình AI khác đã được học thêm hình ảnh về con mèo để nhận dạng. Quan sát máy đoán như thế nào. Viết lại nhận xét của em về kết quả đoán của máy\nHình 10. Dữ liệu dạy máy học về con mèo\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI tại link:\nHttps://teachablemachine.withgoogle.com/models/1lj80j2po hoặc quét mã QR\n- Sử dụng lại hình ảnh con mèo đã dùng ở Nhiệm vụ 2 (bài 9) để thử nghiệm.\n- Quan sát kết quả máy nhận dạng.\nHình 11. Kết quả máy nhận dạng hình con mèo\nBước 3: Nhận xét kết quả.\nMáy đã nhận dạng đúng sau khi được học thêm các hình ảnh khác.\nMở rộng:\nThực hiện cho máy nhận dạng ảnh con mèo theo gợi ý: tìm kiếm một số hình ảnh con chó và con mèo khác để cho máy thử nhận dạng."
+  }
+]

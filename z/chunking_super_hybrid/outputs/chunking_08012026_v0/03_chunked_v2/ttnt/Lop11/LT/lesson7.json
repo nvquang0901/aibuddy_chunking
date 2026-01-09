@@ -1,0 +1,190 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0fa51debd39d5ad02279f9aaaa8a2d1873a3efd7",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 801,
+      "length_token": 375,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Mục tiêu:\n\n## Khởi động:\nHà và Hùng cần viết phần giới thiệu cho trang web của trường. Hà sử dụng LLM và nhập prompt 'viết đoạn giới thiệu về trường Trung học phổ thông Minh Khai, nhấn mạnh vào thành tích học tập và hoạt động ngoại khoá.'\nChỉ sau vài giây, Hà nhận được đoạn văn rất hay. Tuy nhiên, đoạn văn có một số thông tin không đúng như số lượng huy chương đạt được hoặc tên một số câu lạc bộ của trường. Hà đã sửa lại để tránh lan truyền thông tin sai. Hùng cũng lưu ý rằng cần ghi rõ đoạn văn được hỗ trợ bởi AI để đảm bảo minh bạch.\nEm hãy cho biết:\n1. Hà đã gặp vấn đề gì khi sử dụng mô hình ngôn ngữ lớn để hỗ trợ công việc?\n2. Vì sao Hà và người phát triển công cụ AI đều cần có trách nhiệm khi sử dụng và cung cấp mô hình?"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "29a960e947627f069861287ac83b6479d9b609d9",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 353,
+      "length_token": 163,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Nhận biết được các nguyên tắc: an toàn, công bằng, minh bạch, bảo vệ dữ liệu.\n- Giải thích được vai trò và trách nhiệm của cả người dùng và nhà phát triển trong hệ sinh thái AI.\n- Giải thích được vấn đề đạo đức và bản quyền khi dùng AI tạo ảnh, video."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "3666ac9a7619f518da6086c66a40a9f2559f0db6",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 931,
+      "length_token": 460,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Khám phá",
+      "parent_chunk_id": "a4ddbe1826683e305e03764dac52b64f25763e3a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Khám phá:\n1. Đạo đức, pháp luật và văn hoá khi sử dụng mô hình ngôn ngữ lớn\nTrong tình huống ở phần Khởi động, kết quả mà LLM tạo ra chứa thông tin không chính xác và Hà đã phải sửa lại để tránh lan truyền thông tin sai sự thật. Hùng cũng nhắc nhở Hà ghi rõ đã sử dụng AI khi viết. Đây là những vấn đề liên quan đến đạo đức khi sử dụng LLM.\nKhi sử dụng LLM, em cần chú ý một số nguyên tắc cần tuân thủ về đạo đức, pháp luật và văn hoá như sau:\n- -an toàn: Không sử dụng LLM để tạo ra những nội dung độc hại, sai lệch.\n- Ví dụ: Không sử dụng LLM để tạo bài viết, ảnh hay video có nội dung bạo lực.\n- -công bằng: Đảm bảo tính khách quan trong kết quả từ LLM, không có sự phân biệt đối xử dựa trên tôn giáo, giới tính, chủng tộc,…\n- Ví dụ: Khi được hỏi về nghề nghiệp, LLM có xu hướng liên kết kĩ sư với nam giới, y tá với nữ giới, phản ánh định kiến về giới tính.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "c9c2efe42cc1dafd51a2a549480682da6e3f677a",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 818,
+      "length_token": 394,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Khám phá",
+      "parent_chunk_id": "a4ddbe1826683e305e03764dac52b64f25763e3a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Khám phá:\n...\ntính khách quan trong kết quả từ LLM, không có sự phân biệt đối xử dựa trên tôn giáo, giới tính, chủng tộc,… - Ví dụ: Khi được hỏi về nghề nghiệp, LLM có xu hướng liên kết kĩ sư với nam giới, y tá với nữ giới, phản ánh định kiến về giới tính.\n- -minh bạch: Nếu sử dụng LLM trong học tập hay công việc, cần cung cấp đầy đủ thông tin một cách trung thực.\nVí dụ: Khi sử dụng ảnh do LLM tạo, cần nêu rõ ảnh được tạo bởi LLM.\n- -bảo vệ dữ liệu: Kết quả do LLM tạo ra không chứa các thông tin cá nhân. Không sử dụng LLM để tìm kiếm các thông tin cá nhân của người khác.\nVí dụ: Câu trả lời của LLM không được chứa thông tin cá nhân như: họ và tên, địa chỉ, tài khoản ngân hàng,…\nHình 7.1. Nguyên tắc đạo đức, pháp luật và văn hoá khi sử dụng LLM"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e9e96d5ffacdf4ea1e0a1ee5dedbafb46ce8afd6",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2695,
+      "length_token": 1334,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Ghi nhớ:\nKhi ứng dụng mô hình ngôn ngữ lớn, cần quan tâm đến các yếu tố đạo đức, pháp luật và văn hoá , đảm bảo các nguyên tắc về an toàn, công bằng, minh bạch và bảo vệ dữ liệu .\n2. Vai trò và trách nhiệm của người dùng và nhà phát triển trong hệ sinh thái AI\nQua tình huống trong phần Khởi động, Hà đã phải kiểm tra lại và chỉnh sửa, đồng thời ghi rõ việc mình đã sử dụng AI. Với vai trò là người dùng, em cần sử dụng AI một cách thận trọng, kiểm tra thông tin trước khi chia sẻ và tôn trọng quyền riêng tư của bản thân và người khác. Nhà phát triển (bên cung cấp dịch vụ về AI) có trách nhiệm xây dựng hệ thống an toàn, công bằng và minh bạch, giúp người dùng biết cách sử dụng đúng.\nTrong hệ sinh thái AI chỉ có bên cung cấp và người dùng, không có bộ phận 'kiểm duyệt'. Do đó, AI hoàn toàn có thể đưa ra các thông tin sai, lỗi thời hoặc gây định kiến xã hội,… Vì vậy cần nâng cao vai trò và trách nhiệm của người dùng cũng như của nhà phát triển để đảm bảo AI được sử dụng an toàn, chính xác, tôn trọng đạo đức và bảo vệ dữ liệu.\nNgười dùng và nhà phát triển cùng hợp tác sẽ giúp AI mang lại lợi ích và hạn chế rủi ro. Vai trò và trách nhiệm của cả hai bên trong hệ sinh thái AI được tổng hợp trong bảng sau:\nBảng 7.1. Vai trò và trách nhiệm của người dùng và nhà phát triển trong hệ sinh thái AI\nNgười dùng\nNhà phát triển\nVai trò\n- -đưa ra yêu cầu cho AI: để mô hình xử lí và tạo kết quả.\n- -thiết kế và xây dựng mô hình AI: xây dựng kiến trúc và huấn luyện.\n- -sử dụng kết quả từ mô hình AI: như văn bản, hình ảnh, video,…\n- -vận hành, giám sát hệ thống AI: đảm bảo vận hành ổn định, an toàn và công bằng.\n- -cung cấp phản hồi: giúp cải thiện mô hình (nếu có cơ chế).\n- -cung cấp hướng dẫn cho người dùng: giúp người dùng hiểu rõ cách sử dụng và giới hạn của công nghệ.\nTrách nhiệm\n- -sử dụng có ý thức: Hiểu khả năng và hạn chế của công cụ.\n- -an toàn và bảo mật: Thiết kế mô hình giảm thiểu rủi ro, chống lạm dụng.\n- -sử dụng có đạo đức: Tránh tạo hoặc lan truyền nội dung có hại, sai lệch, thiên vị.\n- -bảo vệ dữ liệu: Cẩn trọng với thông tin chia sẻ.\n- -tuân thủ quy định: Thực hiện đúng pháp luật, điều khoản sử dụng, quy định của tổ chức.\n- -học hỏi liên tục: Cập nhật kiến thức về công nghệ và rủi ro.\n- -công bằng: Đảm bảo khách quan trong dữ liệu và mô hình.\n- -minh bạch: Cung cấp thông tin về cách mô hình hoạt động, dữ liệu huấn luyện, hạn chế (ở mức độ phù hợp).\n- -giải trình được: Có cơ chế chịu trách nhiệm khi có sự cố hoặc hậu quả tiêu cực.\n- -bảo vệ riêng tư: Tuân thủ các quy định bảo vệ dữ liệu người dùng.\n- -nghiên cứu và đánh giá tác động: Liên tục nghiên cứu các rủi ro tiềm ẩn và tác động xã hội."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "2bec038c221769e924f8b5b5969ecbc7ab8bc4fe",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1718,
+      "length_token": 820,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Ghi nhớ:\nNgười dùng cần sử dụng AI cẩn thận, kiểm tra thông tin và tôn trọng quyền riêng tư. Nhà phát triển có trách nhiệm xây dựng hệ thống an toàn và minh bạch. Khi cả hai bên cùng hợp tác, AI sẽ mang lại nhiều lợi ích và giảm thiểu rủi ro.\n3. Vấn đề đạo đức và bản quyền khi dùng AI tạo ảnh, video\nMặc dù AI có thể tạo, chỉnh sửa ảnh và tạo video nhưng em cần chú ý vấn đề đạo đức và bản quyền khi sử dụng những tính năng này. Vấn đề bản quyền có thể liên quan đến ảnh, video được sử dụng trong quá trình huấn luyện hoặc sản phẩm có AI tạo ra. Khả năng tạo ảnh và video của LLM cũng có thể bị lợi dụng vào những hành động vi phạm pháp luật và đạo đức.\na) Bản quyền dữ liệu huấn luyện\nVấn đề: Quá trình huấn luyện AI sử dụng một số lượng rất lớn hình ảnh, video từ Internet mà không có sự đồng ý rõ ràng của tác giả hình ảnh, video hoặc người trong ảnh, video.\nHậu quả: Xâm phạm quyền tác giả của ảnh, video, vi phạm quyền hình ảnh của những người xuất hiện trong ảnh, video.\nVí dụ, AI sử dụng một bức ảnh trên Internet để huấn luyện mà không có sự đồng ý từ người đã chụp bức ảnh đó.\nb) Bản quyền của sản phẩm do AI tạo ra\nVấn đề: Ai sở hữu bản quyền của ảnh, video do AI tạo ra? Người viết prompt? Công ty AI? Hay không ai cả?\nHậu quả: Khó khăn trong việc bảo vệ và thương mại hoá các tác phẩm do AI tạo ra. Ví dụ, Mỹ hiện không cấp bản quyền cho tác phẩm hoàn toàn do AI tạo ra.\nc) Đạo đức và pháp luật khi sử dụng AI tạo ảnh và video\nVấn đề: AI có thể được sử dụng để tạo ảnh, video giả mạo.\nHậu quả: Lợi dụng AI để lừa đảo, trả thù cá nhân và các hành vi vi phạm pháp luật khác.\nVí dụ, sử dụng Deepfake tạo cuộc gọi video để lừa đảo chuyển tiền."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "000ada07e216650ab37df715f9a380c9b875be7e",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1293,
+      "length_token": 644,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Khi sử dụng LLM cần tuân thủ nguyên tắc nào sau đây?\n- A. Sáng tạo, trách nhiệm, chăm chỉ.\n- B. Chỉ sử dụng LLM khi không thể tự giải quyết được vấn đề.\n- C. Không được sử dụng LLM cho các mục đích thương mại.\n- D. An toàn, công bằng, minh bạch, bảo vệ dữ liệu.\n2. Nguyên tắc minh bạch trong việc sử dụng LLM yêu cầu người dùng phải:\n- A. giấu nguồn gốc của nội dung được tạo bởi LLM.\n- B. ghi rõ ràng nội dung có sự hỗ trợ của LLM.\n- C. chỉ sử dụng LLM trong môi trường bí mật.\n- D. xoá lịch sử sử dụng LLM sau mỗi lần dùng.\n3. Nguyên tắc giải trình được khi phát triển AI là:\n- A. Đảm bảo khách quan trong dữ liệu và mô hình.\n- B. Cung cấp thông tin về cách mô hình hoạt động, dữ liệu huấn luyện, hạn chế.\n- C. Câu trả lời từ AI được thể hiện rõ quá trình suy luận, giúp người dùng dễ dàng theo dõi và kiểm tra.\n- D. Có cơ chế chịu trách nhiệm khi có sự cố hoặc hậu quả tiêu cực.\n4. Ví dụ nào sau đây là vi phạm bản quyền trong huấn luyện AI?\n- A. Dùng nhiều ảnh vẽ tay để tạo video hoạt hình bằng công cụ AI.\n- B. Dùng ảnh từ Internet để huấn luyện mà chưa được sự cho phép.\n- C. Sử dụng ảnh ở định dạng PNG và JPEG để huấn luyện.\n- D. Sử dụng ảnh tạo bởi AI để làm video bằng một công cụ AI khác."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "41ae719483e7da044bd53caa93ae0e988eb5b94d",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 337,
+      "length_token": 173,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Ghi nhớ:\nKhi sử dụng AI, em cần chú ý đến vấn đề đạo đức và bản quyền. Bản quyền của ảnh, video sử dụng cho huấn luyện AI và do AI tạo ra vẫn chưa được xác định rõ ràng. Ngoài ra, AI còn có thể bị lợi dụng để tạo nội dung giả mạo nhằm lừa đảo hoặc gây hại cho người khác."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7d3e95f7f184abb4accd4612bc983a4da53b099c",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 245,
+      "length_token": 116,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop11/LT/lesson7/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 7\"]\n### Vận dụng:\nKhi sử dụng Chatgpt, trong một số trường hợp, Chatgpt trả về hai kết quả và yêu cầu người dùng chọn kết quả phù hợp. Cơ chế này cho phép người dùng thể hiện vai trò nào?"
+  }
+]

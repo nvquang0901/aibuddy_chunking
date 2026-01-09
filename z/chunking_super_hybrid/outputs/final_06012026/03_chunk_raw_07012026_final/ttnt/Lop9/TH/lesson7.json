@@ -1,0 +1,308 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cf783437adcb131f702c1b2279421420323f4595",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 230,
+      "length_token": 112,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được một ứng dụng AI vì cộng đồng.\n- Thực hành được kĩ năng thuyết trình và trả lời câu hỏi.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4432edb674a679e9c3f3ac0a2b63acd9b04c02a4",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 211,
+      "length_token": 113,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\nAI vì cộng đồng giúp giải quyết các vấn đề xã hội và tạo ra môi trường sống an toàn, bền vững cho mọi người.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3675660515aa24ceef6b5e4aa07422c5ee458662",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 875,
+      "length_token": 449,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "a78c761e48c4c90ffcff493a1c9b80f9ebb15555",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 7.1. Một thư viện địa phương muốn sử dụng AI để hỗ trợ người đọc tìm sách nhanh hơn. Họ đang cân nhắc giữa việc dùng AI gợi ý sách theo sở thích và AI hỗ trợ tìm kiếm theo từ khoá. Giải pháp AI nào sau đây thể hiện đúng vai trò của AI vì cộng đồng trong tình huống trên?\n- A. AI vẽ minh hoạ truyện tranh tự động.\n- B. AI nhận dạng khuôn mặt người mượn sách.\n- C. AI gợi ý sách phù hợp với sở thích người đọc.\n- D. AI tạo ảnh bìa sách bằng mô hình sáng tạo.\n- 7.2. Một trường học sử dụng hệ thống AI điểm danh bằng nhận dạng khuôn mặt vào mỗi buổi sáng. Tuy nhiên, đôi lúc AI nhận dạng nhầm học sinh. Nguyên nhân nào sau đây có thể khiến AI nhận dạng sai?\n- A. Mạng Wi-fi yếu.\n- B. Dữ liệu huấn luyện thiếu đa dạng khuôn mặt.\n- C. Học sinh mặc đồng phục giống nhau.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "050891d4ac5eb7b10632cd34c0ee23b7878f6f47",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1115,
+      "length_token": 537,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "a78c761e48c4c90ffcff493a1c9b80f9ebb15555",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Học sinh mặc đồng phục giống nhau.\n- D. Không có giáo viên giám sát.\n- 7.3. Tại một bệnh viện, bác sĩ sử dụng hệ thống AI để hỗ trợ đọc kết quả chụp CT và đưa ra gợi ý về hướng điều trị ban đầu. Hệ thống AI trên đang thực hiện bước nào trong quy trình y tế?\n- A. Tiếp nhận thông tin hành chính của bệnh nhân.\n- B. Chẩn đoán hình ảnh và phân tích dữ liệu y tế.\n- C. Phân công lịch làm việc cho bác sĩ.\n- D. Giao tiếp với người nhà bệnh nhân.\n- 7.4. Một hệ thống AI được triển khai để phân tích chất lượng không khí từ cảm biến đặt khắp thành phố, từ đó đề xuất biện pháp hạn chế ô nhiễm. Vai trò chính của AI trong hệ thống trên là gì?\n- A. Phân tích chất lượng năng lượng trong thành phố.\n- B. Tạo báo cáo thống kê theo yêu cầu người dân.\n- C. Phân tích dữ liệu môi trường và hỗ trợ ra quyết định.\n- D. Tăng tốc độ kết nối Internet tại các trạm.\n- 7.5. Một nền tảng học trực tuyến sử dụng AI để theo dõi tiến độ học của học sinh và tự động đề xuất bài học phù hợp với từng bạn. Ứng dụng AI này thể hiện khả năng nào?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "9edbff6bfb7316e893056fa046dfbd0e37c137fd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1130,
+      "length_token": 545,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "a78c761e48c4c90ffcff493a1c9b80f9ebb15555",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 7.5. Một nền tảng học trực tuyến sử dụng AI để theo dõi tiến độ học của học sinh và tự động đề xuất bài học phù hợp với từng bạn. Ứng dụng AI này thể hiện khả năng nào?\n- A. Cá nhân hoá nội dung học tập.\n- B. Chấm bài thi tự động.\n- C. Thay thế hoàn toàn giáo viên trên lớp.\n- D. Tạo video bài giảng cho mọi môn học.\n- 7.6. Một đội cứu hộ sử dụng drone (máy bay không người lái) tích hợp AI để tìm người bị nạn trong rừng thông qua ảnh hồng ngoại và phân tích hình ảnh. Ưu điểm chính của việc tích hợp AI vào drone trong tình huống trên là gì?\n- A. Làm tăng chi phí hoạt động của drone.\n- B. Cho phép drone quay phim chất lượng cao.\n- C. Drone tự động nhận biết dấu hiệu sinh tồn mà không cần con người điều khiển.\n- D. Thay thế hoàn toàn nhiệm vụ của đội cứu hộ.\n3. 7.7. Một nhóm bạn phát triển phần mềm dùng AI để hỗ trợ học sinh khuyết tật học Toán qua giao tiếp bằng giọng nói. AI trong ví dụ trên giúp thực hiện điều nào sau đây?\n- A. Cạnh tranh với giáo viên.\n- B. Loại trừ học sinh yếu.\n- C. Tăng tính công bằng trong giáo dục.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "3f12804f55f64e32035544941a22ded88a64deb7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1115,
+      "length_token": 495,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "a78c761e48c4c90ffcff493a1c9b80f9ebb15555",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Tăng tính công bằng trong giáo dục.\n- D. Chỉ phục vụ học sinh giỏi.\n8. 7.8. Một hệ thống AI đề xuất hỗ trợ người có hoàn cảnh khó khăn tiếp cận thông tin về việc làm, chăm sóc y tế và giáo dục. Hệ thống AI này đang hướng tới mục tiêu nào?\n- A. Giảm khoảng cách giàu nghèo nhờ cung cấp việc làm cho người có hoàn cảnh khó khăn.\n- B. Giúp người có hoàn cảnh khó khăn được học hành đầy đủ và có việc làm.\n- C. Phát triển cộng đồng bền vững.\n- D. Giúp người có hoàn cảnh khó khăn được chăm sóc y tế đầy đủ.\n13. 7.9. Một trường học triển khai hệ thống AI nhận dạng xem học sinh có mang bình nước cá nhân đến lớp hay không. Hệ thống sẽ nhắc nhở khi học sinh quên, nhằm khuyến khích thói quen uống đủ nước để tăng cường sức khoẻ.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------|--------|-------|\n| a) Việc Dùngai để nhắc học sinh mang bình nước là một ứng dụng vì sức khoẻ cộng đồng. | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "fefa7436e6d540bc434f57e815b01f48919e41f7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 748,
+      "length_token": 369,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "a78c761e48c4c90ffcff493a1c9b80f9ebb15555",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| a) Việc Dùngai để nhắc học sinh mang bình nước là một ứng dụng vì sức khoẻ cộng đồng. | | |\n| b) Hệ thống AI trong tình huống này cần thu thập dữ liệu về chiều cao, cân nặng của học sinh. | | |\n| c) AI có thể giúp hình thành thói quen tốt mà không cần ép buộc hay trừng phạt. | | |\n| d) Việc sử dụng AI này cần đảm bảo không làm lộ hình ảnh cá nhân của học sinh. | | |\n7.10. Hãy ghép mỗi vấn đề cộng đồng ở cột A với một giải pháp AI tương ứng ở cột B.\nCột A\n- a) Người khiếm thị khó nhận biết vật xung quanh.\n- b) Ô nhiễm không khí ngày càng nghiêm trọng.\n- c) Lũ lụt gây thiệt hại lớn ở vùng lũ.\n- d) Người cao tuổi không quen dùng điện thoại thông minh.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2dde68b1b68cc75161d319294119578b67852fa3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 908,
+      "length_token": 466,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 7.1. AI cảnh báo ô nhiễm không khí\n- -tình huống: Tại các thành phố lớn, tình trạng ô nhiễm không khí ngày càng nghiêm trọng, nhất là vào giờ cao điểm hoặc gần các khu công nghiệp. Tuy nhiên, nhiều người dân không biết khi nào không khí ô nhiễm đến mức nguy hại, đặc biệt là với trẻ nhỏ, người già hoặc người có bệnh hô hấp. Một số thành phố đã triển khai hệ thống AI phân tích dữ liệu cảm biến môi trường để dự báo mức độ ô nhiễm theo thời gian thực và gửi cảnh báo qua điện thoại hoặc màn hình công cộng, giúp người dân chủ động bảo vệ sức khoẻ.\n- -yêu cầu: Em hãy liên hệ đến các ứng dụng AI vì cộng đồng.\nHướng dẫn:\nBước 1. Đọc tình huống và xác định vấn đề cộng đồng\n- -đọc kĩ tình huống.\n- -trả lời các câu hỏi:\n+ Vấn đề cộng đồng trong tình huống là gì?\n+ Những ai dễ bị ảnh hưởng nếu không có cảnh báo ô nhiễm?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fbb460e50d499ff8cba5b43fbf1681daa21f96b4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1073,
+      "length_token": 523,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n+ Những ai dễ bị ảnh hưởng nếu không có cảnh báo ô nhiễm?\nViết tóm tắt lại tình huống trong 2 đến 3 câu.\nBước 2. Tìm hiểu một ứng dụng AI cụ thể\n- -tìm hiểu một ví dụ thực tế về AI vì cộng đồng thông qua công cụ tìm kiếm hoặc hỏi AI.\nCột B\n1. AI dự báo chất lượng không khí và đưa ra cảnh báo sức khoẻ.\n2. AI phân tích hình ảnh camera và mô tả bằng âm thanh.\n3. Chatbot AI điều khiển bằng giọng nói giúp tra cứu thông tin đơn giản.\n4. AI xử lí ảnh vệ tinh để dự đoán và cảnh báo sớm vùng nguy hiểm.\n- -chọn một trong các lĩnh vực sau: Giao thông; Y tế; Môi trường; Hỗ trợ người khuyết tật, yếu thế; Giáo dục.\nHọc sinh có thể tham khảo các gợi ý sau:\n- -truy cập một trong các công cụ tìm kiếm: Google: https://www.google.com; Chatgpt: https://chat.openai.com; Youtube (nếu muốn tìm video minh hoạ).\n- -một số từ khoá gợi ý: ' AI giúp cảnh báo ô nhiễm không khí '; ' AI hỗ trợ chẩn đoán bệnh '; ' AI bảo vệ môi trường '; ' AI giúp người khiếm thị đọc chữ '; ' Ứng dụng AI giúp cộng đồng '.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c12e85a7fab083236d828ef2cef03e717cc665bc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1449,
+      "length_token": 589,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- -một số từ khoá gợi ý: ' AI giúp cảnh báo ô nhiễm không khí '; ' AI hỗ trợ chẩn đoán bệnh '; ' AI bảo vệ môi trường '; ' AI giúp người khiếm thị đọc chữ '; ' Ứng dụng AI giúp cộng đồng '.\n- -prompt gợi ý nếu dùng Chatgpt:\n+ Hãy giới thiệu một ứng dụng AI trong lĩnh vực Giao thông; Y tế; Môi trường; Hỗ trợ người khuyết tật, yếu thế; Giáo dục;... giúp cộng đồng.\n+ Ứng dụng đó tên là gì? Hoạt động như thế nào? Mang lại lợi ích gì cho xã hội?\nSau khi tìm kiếm đủ thông tin, em hãy lập bảng về các lợi ích của AI cho cộng đồng theo bảng mẫu sau.\nBảng 7.1. Lợi ích của AI cho cộng đồng\n| Lĩnh vực | Tên ứng dụng AI | Cách thức hoạt động | Lợi ích cho cộng đồng |\n|------------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|\n| Lĩnh vực AI lựa chọn là gì? Ví dụ: Môi trường. | Em tìm được tên cụ thể của ứng dụng AI nào? Ví dụ: Airvisual (iqair). | AI hoạt động như thế nào? Ví dụ: AI phân tích dữ liệu từ cảm biến không khí, dự báo và cảnh báo chất lượng không khí. | Ứng dụng đó giúp giải quyết vấn đề gì? Ví dụ: Giúp người dân phòng tránh ô nhiễm, bảo vệ sức khoẻ hô hấp. |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "e87034826f74c448c7187c216b0f7d27982c3c8c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1203,
+      "length_token": 637,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n| Lĩnh vực AI lựa chọn là gì? Ví dụ: Môi trường. | Em tìm được tên cụ thể của ứng dụng AI nào? Ví dụ: Airvisual (iqair). | AI hoạt động như thế nào? Ví dụ: AI phân tích dữ liệu từ cảm biến không khí, dự báo và cảnh báo chất lượng không khí. | Ứng dụng đó giúp giải quyết vấn đề gì? Ví dụ: Giúp người dân phòng tránh ô nhiễm, bảo vệ sức khoẻ hô hấp. |\nHọc sinh viết từ 1 đến 2 ý cho mỗi nội dung trả lời.\nBước 3. Chia sẻ và thảo luận\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi thảo luận. Ví dụ:\n+ Theo em, hệ thống AI này có thể gặp những khó khăn gì khi hoạt động?\n+ Nếu là người thiết kế ứng dụng, em sẽ muốn cải tiến điều gì?\nNhiệm vụ 7.2. Vẽ sơ đồ tư duy về AI vì cộng đồng\nEm tìm hiểu các ứng dụng AI đang giúp ích cho cộng đồng trong các lĩnh vực như: Giao thông; Y tế; Môi trường; Hỗ trợ người khuyết tật, yếu thế;... rồi tóm tắt nội dung đã tìm hiểu dưới dạng sơ đồ tư duy và thuyết trình trước lớp (hoặc nhóm nhỏ).\nHướng dẫn:\nBước 1. Tìm hiểu các ứng dụng AI vì cộng đồng\n- -em chọn tối thiểu ba lĩnh vực trong số các lĩnh vực sau: Giao thông; Y tế; Môi trường; Hỗ trợ người khuyết tật, yếu thế.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "9278ffd0f15ac084adc94a0746f5b10097eb353a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1145,
+      "length_token": 571,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- -em chọn tối thiểu ba lĩnh vực trong số các lĩnh vực sau: Giao thông; Y tế; Môi trường; Hỗ trợ người khuyết tật, yếu thế.\n- -tra cứu và ghi lại tên một số ứng dụng AI cụ thể trong mỗi lĩnh vực, cùng với vai trò và lợi ích của chúng.\nHọc sinh có thể tham khảo các từ khoá và các câu hỏi gợi ý như sau:\n- -một số từ khoá tìm kiếm trên Google hoặc Chatgpt: 'AI giúp y tế cộng đồng'; 'ứng dụng AI cảnh báo ô nhiễm không khí'; 'AI hỗ trợ học sinh học tốt hơn'; 'AI bảo vệ môi trường như thế nào?';…\n- -một số câu hỏi gợi ý: Ứng dụng AI tên là gì? AI giúp ai trong cộng đồng? AI làm việc như thế nào? Kết quả mang lại là gì?...\nBước 2. Thiết kế sơ đồ tư duy (mind map)\n- -em hãy trình bày những kết quả tìm hiểu ở Bước 1 dưới dạng sơ đồ tư duy với chủ đề trung tâm là 'AI vì cộng đồng'.\n- -trình bày trên giấy A4 hoặc dùng công cụ như https://www.mindmeister.com; Canva hoặc Powerpoint.\n- -sơ đồ có ít nhất ba nhánh chính: mỗi nhánh là một lĩnh vực (ví dụ: AI trong y tế; AI trong môi trường;...). Mỗi nhánh có: tên một ứng dụng AI; cách hoạt động; lợi ích cụ thể.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "b66d7e3a99b67ceb2d7fac61cbcc3a960ba2290c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 602,
+      "length_token": 310,
+      "source_file": "ttnt\\Lop9\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7f1d0267adcc7960f239aad3f062eed448866d3a",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- -sơ đồ có ít nhất ba nhánh chính: mỗi nhánh là một lĩnh vực (ví dụ: AI trong y tế; AI trong môi trường;...). Mỗi nhánh có: tên một ứng dụng AI; cách hoạt động; lợi ích cụ thể.\nVí dụ:\nHình 7.1. Lợi ích của AI trong cộng đồng\nBước 3. Thuyết trình, chia sẻ và phản biện\n- -thuyết trình bài làm và chia sẻ ý kiến trước tập thể.\n- -trả lời các câu hỏi phản biện theo các gợi ý sau:\n+ AI có thể giúp ích gì cho xã hội mà con người khó làm nhanh hoặc hiệu quả bằng?\n+ Nếu lạm dụng AI trong cộng đồng thì điều gì có thể xảy ra?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 7\"]"
+  }
+]

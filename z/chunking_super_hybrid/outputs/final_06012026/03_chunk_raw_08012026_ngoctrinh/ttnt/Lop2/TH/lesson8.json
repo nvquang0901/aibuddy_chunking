@@ -1,0 +1,140 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "900c8b38cb2cdd425ecb6d2c0daa9e157bce9613",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 359,
+      "length_token": 167,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được máy có thể phân loại hình ảnh giống như con người.\n- Trình bày được một số đặc điểm mà máy dùng để phân loại (như màu sắc, hình dạng, kích thước).\n- Chỉ ra được kết quả máy phân loại (đúng hoặc sai) sau khi quan sát."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8bad6103035ff4dd20ceaade8823a12e7d48fb71",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 483,
+      "length_token": 262,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Máy có thể phân loại hình ảnh giống như con người.\n- Máy phân loại dựa trên đặc điểm của sự vật, có lúc máy phân loại đúng, có lúc máy phân loại sai.\n1. Có 4 đồ chơi: xe ô tô đồ chơi màu đỏ, quả bóng màu đỏ, gấu bông màu đỏ, búp bê màu xanh dương. Máy phân loại thành 2 nhóm: xe ô tô đồ chơi màu đỏ, quả bóng màu đỏ, gấu bông màu đỏ vào 1 nhóm; búp bê màu xanh dương vào 1 nhóm."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2eb3c163c416a0f58cbb7726d36638d915c126e1",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1152,
+      "length_token": 559,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "3b2a22ece36df72d8a33ea2c0b769588f1d8cd25",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Câu hỏi và bài tập:\nMáy đã phân loại các đồ vật theo đặc điểm gì?\n- A. Kích thước.\n- B. Hình dạng.\n- C. Màu sắc.\n2. Máy phân loại hình vuông nhỏ màu đỏ và hình vuông to màu xanh vào một nhóm. Cách phân loại đó là đúng hay sai. Vì sao?\n- A. Đúng, vì 2 hình có cùng màu sắc.\n- B. Sai, vì 2 hình khác kích thước.\n- C. Đúng, vì 2 hình cùng hình dạng.\n3. Máy đã được học hình ảnh quả táo màu đỏ, hình tròn. Khi cho máy nhìn quả cà chua màu đỏ, hình tròn, máy phân loại đó là quả táo đỏ. Vì sao máy phân loại sai?\n- A. Vì máy nhận ra quả cà chua có màu đỏ, hình tròn giống quả táo.\n- B. Vì máy không thể nhận dạng được các màu khác ngoài màu đỏ.\n- C. Vì máy không thể học được các loại quả có cùng màu sắc.\n4. Ghép nhóm đồ vật với đặc điểm mà máy dùng để phân loại.\n| Nhóm đồ vật máy đã phân loại | Đặc điểm dùng để phân loại |\n|----------------------------------------------------|------------------------------|\n| 1. Quả cam vàng, áo phông màu vàng, ba lô màu vàng | a) Kích thước |\n| 2. Bánh xe, quả bóng, quả địa cầu | b) Màu sắc |\n| 3. Các bát đĩa có cùng kích thước | c) Hình dạng |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7b328381574912cdb656e92a60a5813781643ad2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1360,
+      "length_token": 608,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "3b2a22ece36df72d8a33ea2c0b769588f1d8cd25",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Câu hỏi và bài tập:\n...\n4. Ghép nhóm đồ vật với đặc điểm mà máy dùng để phân loại. | Nhóm đồ vật máy đã phân loại | Đặc điểm dùng để phân loại | |----------------------------------------------------|------------------------------| | 1. Quả cam vàng, áo phông màu vàng, ba lô màu vàng | a) Kích thước | | 2. Bánh xe, quả bóng, quả địa cầu | b) Màu sắc | | 3. Các bát đĩa có cùng kích thước | c) Hình dạng |\n5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------|--------|-------|\n| a) Máy có thể phân loại hình ảnh giống như con người. | | |\n| b) Máy phân loại được hình ảnh nhờ những đặc điểm giống nhau của sự vật. | | |\n| c) Kết quả phân loại của máy luôn đúng vì máy rất thông minh. | | |\n6. Chọn từ thích hợp ( sai, kích thước, học ) thay cho chỗ trống trong mỗi câu sau.\n- Máy cần được \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ để có thể phân loại hình ảnh.\n- Máy dựa vào đặc điểm về màu sắc, hình dạng và \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ của sự vật để phân loại.\n- Máy có thể phân loại \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ nếu chưa học đủ ví dụ.\n7. Máy đã được học nhận dạng cái bút từ nhiều hình ảnh chụp cái bút chì nằm ngang. Nếu bạn An đưa cho máy nhận dạng một cái bút chì chụp dọc thì máy có nhận ra không? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1a0dfb6a73e588343f912b8545493514a7365cfe",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 901,
+      "length_token": 460,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "bfa484f4416ccf234ffeece51e452c026b350c0f",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Thực hành:\nNhiệm vụ 1: Chơi trò chơi: 'đoán nhanh cùng máy phân loại'\nHướng dẫn:\nBước 1: Em sưu tầm một số hình ảnh con vật: gà, mèo, chó, vịt như ví dụ dưới đây:\nHình 1. Ví dụ hình ảnh con vật em cần sưu tầm\nBước 2: Với sự trợ giúp của thầy cô hoặc người thân, em hãy truy cập link dưới đây:\nhttps://teachablemachine.withgoogle.com/models/vml-b0zro/\nhoặc quét mã QR:\nđể phân loại hình ảnh các con vật mà em sưu tầm được.\nBước 3: Quan sát kết quả máy phân loại như ví dụ ở Hình 2.\nHình 2. Ví dụ kết quả phân loại của máy\nBước 4: Nhận xét kết quả phân loại của máy.\nNhiệm vụ 2: Phân loại hình ảnh con vật với AI Buddy\nDùng AI Buddy để phân loại hình ảnh con chó và con mèo.\nHướng dẫn:\nBước 1: Truy cập vào link https://aibuddy.vn/.\nBước 2: Nhập nội dung hoặc nhấn nút Ghi âm , nói Lớp 2 bài 8 thực hành để mở bài thực hành.\nBước 3 :\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "15abef21559130267edf56ca5eb5911480ab5586",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1271,
+      "length_token": 627,
+      "source_file": "ttnt\\Lop2\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "bfa484f4416ccf234ffeece51e452c026b350c0f",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 8\"]\n### Thực hành:\n...\nem hãy truy cập link dưới đây: https://teachablemachine.withgoogle.com/models/vml-b0zro/ hoặc quét mã QR: để phân loại hình ảnh các con vật mà em sưu tầm được. Bước 3: Quan sát kết quả máy phân loại như ví dụ ở Hình 2. Hình 2. Ví dụ kết quả phân loại của máy Bước 4: Nhận xét kết quả phân loại của máy. Nhiệm vụ 2: Phân loại hình ảnh con vật với AI Buddy Dùng AI Buddy để phân loại hình ảnh con chó và con mèo. Hướng dẫn: Bước 1: Truy cập vào link https://aibuddy.vn/. Bước 2: Nhập nội dung hoặc nhấn nút Ghi âm , nói Lớp 2 bài 8 thực hành để mở bài thực hành. Bước 3 :\n- Nhấn nút Chụp ảnh (hình 3). Chọn một hình ảnh có cả hai con vật chó và mèo trên ổ đĩa máy tính và nhấn nút Mở để mở ảnh trong AI Buddy (hình 4).\nHình 3. Nhấn nút chụp ảnh ở góc dưới màn hình\nHình 4. Chọn ảnh Chó và mèo và nhấn Mở\n- Nhập nội dung hoặc nhấn nút Ghi âm và hỏi Bạn thấy gì trong hình ảnh này?. Quan sát kết quả AI Buddy trả lời (hình 5)\n- Nhập nội dung hoặc nhấn nút Ghi âm , hỏi Làm sao bạn phân biệt được chú chó và chú mèo trong hình ảnh này?. Quan sát kết quả AI Buddy trả lời (hình 6). Em có đồng ý với câu trả lời của AI Buddy không?\nHình 5. Kết quả AI Buddy trả lời\nHình 6. Kết quả AI Buddy trả lời"
+  }
+]

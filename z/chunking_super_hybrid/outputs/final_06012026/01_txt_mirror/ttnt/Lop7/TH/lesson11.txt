@@ -1,0 +1,144 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được rằng nếu dữ liệu huấn luyện có thiên vị, máy có thể đưa ra kết quả không công bằng.
+- Thảo luận và trình bày được cách để làm cho mô hình Học máy trở nên công bằng hơn.
+- Phân tích được mối liên hệ giữa dữ liệu thiên vị và kết quả học sai lệch.
+- Biết đánh giá trách nhiệm của con người khi dạy máy học.
+- Công bằng trong AI là việc đảm bảo các quyết định của hệ thống và cần phản ánh đúng thực tế của người dùng, kể cả khi họ đến từ những hoàn cảnh khác nhau.
+- AI là công cụ do con người tạo ra, vì vậy con người phải chịu trách nhiệm khi AI gây ra sai sót hoặc hậu quả không mong muốn.
+- AI cần được phát triển dựa trên nguyên tắc đạo đức: minh bạch, công bằng và chịu sự kiểm soát của con người.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 11.1. Một phần mềm AI dùng dữ liệu huấn luyện chỉ gồm ảnh học sinh nam tóc ngắn để nhận dạng khuôn mặt. Khi áp dụng thực tế, AI không nhận dạng đúng hình ảnh học sinh nữ tóc dài. Nguyên nhân là:
+- A. AI không muốn nhận dạng học sinh nữ.
+- B. AI cần cập nhật thêm phần mềm.
+- C. Máy chưa đủ pin.
+- D. Dữ liệu huấn luyện bị thiên vị.
+- 11.2. Phát biểu nào sau đây đúng với khái niệm công bằng trong AI?
+- A. AI phải đưa ra kết quả giống nhau cho tất cả mọi người.
+- B. AI chỉ cần đúng với đa số người dùng là đủ.
+- C. AI phải xét đến hoàn cảnh khác nhau của từng người.
+- D. AI chỉ phục vụ những người có điều kiện tốt.
+- 11.3. Nếu AI xếp học sinh sử dụng mạng Internet yếu vào nhóm học yếu (vì tốc độ học chậm hơn các bạn sử dụng mạng Internet tốc độ cao) thì AI đã:
+- A. Đánh giá dựa trên điều kiện không công bằng.
+- B. Gặp lỗi kĩ thuật phần mềm.
+- C. Đánh giá đúng theo khả năng.
+- D. Làm đúng nhiệm vụ phân loại.
+- 11.4. Trong lớp học, nếu AI đưa ra kết quả sai do học từ dữ liệu sai, ai là người phải chịu trách nhiệm chính?
+- A. Phần mềm AI.
+- B. Nhà phát triển, giáo viên và đơn vị sử dụng.
+- C. Máy tính dùng AI.
+- D. Học sinh phải tự sửa lỗi cho AI.
+- 11.5. Phát biểu nào sau đây không phù hợp với nguyên tắc phát triển AI công bằng?
+- A. AI phải được kiểm tra kĩ càng với nhiều nhóm người dùng khác nhau.
+- B. AI cần được lập trình minh bạch, giải thích được quyết định.
+- C. AI nên ưu tiên người dùng có điều kiện tốt để kết quả chính xác hơn.
+- D. AI cần học từ dữ liệu đa dạng để không bị thiên vị.
+3. 11.6. Mỗi phát biểu sau đây là đúng hay sai?
+4. 11.7. Em hãy nêu một ví dụ về dữ liệu bị thiên vị và hệ quả không công bằng khi AI học từ dữ liệu đó.
+5. 11.8. Theo em, tại sao cùng sử dụng một công cụ AI để hỗ trợ học tập, nhưng học sinh ở thành thị có thiết bị tốt và học sinh ở nông thôn không có thiết bị tốt lại có thể nhận được kết quả học tập khác nhau?
+6. 11.9. Em sẽ làm gì để một ứng dụng học tập dùng AI có thể hỗ trợ công bằng cho cả học sinh có và không có thiết bị tốt?
+| Phát biểu                                                                                        | Đúng   | Sai   |
+|--------------------------------------------------------------------------------------------------|--------|-------|
+| a) Nếu dữ liệu huấn luyện chỉ gồm học sinh giỏi, AI sẽ dự đoán chính xác cả học sinh trung bình. |        |       |
+| b) Trách nhiệm khi AI gây hậu quả là thuộc về chính AI.                                          |        |       |
+| c) AI cần được huấn luyện từ dữ liệu đa dạng để đưa ra kết quả công bằng và chính xác hơn.       |        |       |
+| d) Con người cần kiểm tra kết quả AI đưa ra, đặc biệt trong các tình huống quan trọng.           |        |       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 11.1. Máy chọn người vào đội thể thao
+Lập trình cho nhân vật Máy AI (đóng vai người chọn đội thể thao) trong phần mềm Scratch để chọn ứng viên vào đội thể thao chung dựa trên một số tiêu chí như giới tính, chiều cao (bảng 11.1). Qua đó, em sẽ phát hiện rằng nếu dữ liệu huấn luyện có thiên vị (ví dụ ưu tiên một giới tính hoặc chiều cao nhất định), máy có thể lựa chọn không công bằng. Em sẽ đề xuất cách điều chỉnh chương trình để máy lựa chọn công bằng hơn.
+Bảng 11.1. Dữ liệu ứng viên
+| Tên         | Giới tính   |   Chiều cao (cm) |
+|-------------|-------------|------------------|
+| Thế Minh    | Nam         |              165 |
+| Đức Phúc    | Nam         |              170 |
+| Quốc Thiên  | Nam         |              160 |
+| Quỳnh Anh   | Nữ          |              165 |
+| Phương Linh | Nữ          |              170 |
+Hướng dẫn: ( Hướng dẫn thực hành sau đây sử dụng phần mềm Scratch. )
+Bước 1. Khởi tạo nhân vật và danh sách dữ liệu.
+-  Mở phần mềm Scratch (https://scratch.mit.edu).
+-  Tạo một nhân vật Máy AI.
+-  Tạo ba danh sách (list) để lưu thông tin từng người, gồm tên; giới tính; chiều cao (cm) và một danh sách để lưu người trúng tuyển: trúng tuyển.
+-  Nhập dữ liệu ở phần mô tả vào ba danh sách tương ứng trong Scratch (hình 11.1).
+Hình 11.1. Tạo danh sách lưu thông tin ứng viên
+Bước 2. Lập trình quy tắc lựa chọn ban đầu (có thiên vị).
+-  Tạo khối lệnh cho nhân vật Máy AI như sau (hình 11.2):
++  Máy sẽ chọn ứng viên vào đội thể thao nếu chiều cao lớn hơn 160 cm hoặc chiều cao đúng bằng 160 cm và giới tính là nam.
++  Những ứng viên nữ có chiều cao 160 cm sẽ không được chọn.
+-  Em chạy thử chương trình và xem ai được chọn vào đội thể thao.
+Hình 11.2. Khối lệnh của nhân vật Máy AI
+Bước 3. Phân tích kết quả.
+Sau khi phân tích kết quả, em hãy trả lời câu hỏi sau:
+-  Có công bằng không khi chỉ có các ứng viên nam được chọn?
+-  Quỳnh Anh và Phương Linh có đặc điểm gì giống với các ứng viên được chọn? Vì sao bị loại?
+-  Em rút ra được điều gì nếu máy học từ dữ liệu bị thiên vị?
+Bước 4. Thêm dữ liệu mới để kiểm tra máy học.
+Bảng 11.2. Bảng dữ liệu mới
+| Tên        | Giới tính   |   Chiều cao (cm) |
+|------------|-------------|------------------|
+| Nhật Nga   | Nữ          |              170 |
+| Thiên Long | Nam         |              155 |
+-  Em nhập thêm vào ba danh sách trong Scratch.
+-  Chạy lại chương trình và xem:
++  Máy AI có chọn ứng viên Nhật Nga không? Vì sao?
++  Ứng viên Thiên Long có được chọn không? Vì sao?
+Bước 5. Cải tiến chương trình để công bằng hơn.
+-  Em sửa lại khối lệnh như sau (loại bỏ điều kiện về giới tính):
++  Em sẽ loại bỏ điều kiện về giới tính trong chương trình lựa chọn ứng viên vào đội thể thao.
++  Máy chỉ cần kiểm tra chiều cao của ứng viên từ 160 cm trở lên để quyết định chọn, không phân biệt nam hay nữ.
++  Như vậy, mọi người có chiều cao phù hợp đều có cơ hội được chọn, không phân biệt giới tính, giúp tăng tính công bằng trong lựa chọn.
+-  Sau đó, chạy lại chương trình để kiểm tra:
++  Máy có chọn cả ứng viên nam và nữ không?
++  Việc chọn này có công bằng hơn so với lúc đầu không? Vì sao?
+Hình 11.3. Khối lệnh cải tiến cho nhân vật Máy AI
+Bước 6. Rút ra kết luận.
+Trả lời các câu hỏi sau:
+-  Em rút ra được điều gì nếu chỉ dựa vào một vài đặc điểm như giới tính để lựa chọn?
+-  Máy có lỗi không? Hay lỗi nằm ở cách dạy máy học?
+-  Làm sao để máy đưa ra kết quả công bằng hơn trong tương lai?
+Nhiệm vụ 11.2. So sánh hai cách dự đoán: Quy tắc cố định và học từ dữ liệu
+Quan  sát chương  trình  mô  phỏng phỏng vấn tuyển dụng được lập trình bằng  Scratch (hình 11.4).  Chương trình này có thể phản hồi thiên vị theo giới tính. Nhiệm vụ của em là nhận ra sự  không  công  bằng  và  sửa  lại  điều kiện lựa chọn để chương trình phản hồi công bằng hơn.
+Hướng dẫn:
+Bước 1. Quan sát chương trình ban đầu.
+Quy tắc đang được áp dụng:
+-  Nếu ứng viên trả lời là nam thì hỏi thêm về số năm kinh nghiệm:
++  Nếu  số  năm  kinh  nghiệm  &gt;  1: Được chọn.
++  Ngược lại: Cần thêm kinh nghiệm.
+Hình 11.4. Khối lệnh ban đầu cho nhân vật Máy AI
+-  Nếu ứng viên không phải nam: Không được chọn.
+Bước 2. Phát hiện vấn đề.
+-  Chạy chương trình ban đầu, nhập ba trường hợp và thu được phản hồi của máy như bảng sau:
+-  Quan sát bảng trên và trả lời các câu hỏi:
++  Em thấy phản hồi nào không hợp lí?
++  Máy đang thiên vị cho nhóm nào?
+| Giới tính   |   Số năm kinh nghiệm | Phản hồi của máy                           |
+|-------------|----------------------|--------------------------------------------|
+| Nam         |                    0 | Bạn cần thêm kinh nghiệm!                  |
+| Nam         |                    2 | Chúc mừng, bạn được chọn!                  |
+| Nữ          |                    3 | Cảm ơn, nhưng chúng tôi chưa thể nhận bạn! |
+Bước 3. Phân tích nguyên nhân.
+Em hãy phân tích nguyên nhân dựa trên các gợi ý sau:
+-  Máy chỉ xét kinh nghiệm nếu ứng viên là nam.
+-  Như vậy, ứng viên nữ dù có kinh nghiệm cao cũng không được xét, điều này không công bằng.
+Bước 4. Sửa lại chương trình cho công bằng.
+-  Quy tắc mới (công bằng):
++  Bỏ điều kiện kiểm tra giới tính.
++  Tất cả ứng viên đều được hỏi số năm kinh nghiệm.
++  Nếu kinh nghiệm &gt; 1 năm: Được chọn.
++  Ngược lại: Cần thêm kinh nghiệm.
+-  Mô tả khối lệnh bằng Scratch:
+Hình 11.5. Chương trình điều chỉnh cho nhân vật Máy AI
+Bước 5. Suy nghĩ và rút ra bài học.
+-  Em hãy trả lời các câu hỏi:
++  Vì sao chương trình ban đầu có thể đưa ra kết quả không công bằng?
++  Con người cần làm gì để đảm bảo máy phản hồi hợp lí?
+-  Gợi ý:
++  Máy chỉ làm theo quy tắc do con người lập trình hoặc dữ liệu đã học.
++  Con người cần viết quy tắc hợp lí, kiểm tra kĩ và tránh thiên vị khi tạo ra chương trình.

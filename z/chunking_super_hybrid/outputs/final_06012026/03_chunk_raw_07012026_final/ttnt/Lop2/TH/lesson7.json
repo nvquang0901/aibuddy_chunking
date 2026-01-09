@@ -1,0 +1,188 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "73331e395213861f188e30ec1672a36a4b02ea13",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 313,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được các nhóm đồ vật có đặc điểm giống nhau.\n- Phân loại được các đồ vật theo nhóm dựa trên những đặc điểm giống nhau.\n- Trình bày được một số cách phân loại đồ vật khác nhau.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6b714d1c389f5dca39158e5342d4995f9c640b93",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 368,
+      "length_token": 192,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Các đồ vật có thể có những đặc điểm giống nhau.\n- Đồ vật được phân loại theo đặc điểm giống nhau như hình dạng, màu sắc, kích thước,...\n1. Vì sao các sự vật ở Hình 1 được xếp chung vào một nhóm?\n- A. Vì đều là đồ ăn.\n- B. Vì đều là đồ chơi.\n- C. Vì đều có màu đỏ.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dc0ca9f8612dcdcdb5c7c3cf7cb6370ca3964489",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 997,
+      "length_token": 469,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4a9ac9c56c0ee10f918e85b06d77a58e92d873f4",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\nHình 1. Các sự vật đã được phân loại.\n2. Nếu muốn xếp thêm một đồ vật vào nhóm 'trang phục', em sẽ chọn đồ vật nào?\n- A. Một cái mũ.\n- B. Một quả bóng.\n- C. Một cái cốc.\n3. Quan sát Hình 2, nếu phân loại các hộp quà theo kích thước thì hai hộp nào được xếp vào nhóm 'hộp nhỏ'?\n- A. Hộp đỏ và hộp xanh.\n- B. Hộp xanh và hộp vàng.\n- C. Hộp đỏ và hộp vàng.\n4. Cái đĩa tròn, quả bóng, cái bánh xe đều có điểm gì giống nhau?\n- A. Có màu sắc giống nhau.\n- B. Có kích thước giống nhau.\n- C. Có hình dạng giống nhau.\n5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\nHình 2. Ba hộp quà có kích thước và màu sắc khác nhau.\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------|--------|-------|\n| a) Chỉ có một cách duy nhất để phân loại đồ vật. | | |\n| b) Những đồ vật trong cùng một nhóm phải có ít nhất một đặc điểm giống nhau. | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fc00e98c7267f4ec69d0d96ecea9e03db3d32963",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 980,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4a9ac9c56c0ee10f918e85b06d77a58e92d873f4",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| b) Những đồ vật trong cùng một nhóm phải có ít nhất một đặc điểm giống nhau. | | |\n| c) Một quả táo và một quyển vở đều có màu đỏ, vì vậy chúng có thể được xếp vào cùng một nhóm. | | |\n6. Ghép cách phân loại đồ vật với ví dụ tương ứng.\nCách phân loại đồ vật\n1. Theo hình dạng\n2. Theo màu sắc\n3. Theo kích thước\nVí dụ minh hoạ\n- a) Cục tẩy màu xanh, cái bút màu xanh\n- b) Quyển sách dày, quyển vở dày\n- c) Mắt kính hình chữ nhật, hộp bút hình chữ nhật\n7. Chọn từ thích hợp ( giống nhau, hình dạng, kích thước ) thay cho chỗ trống trong mỗi câu sau:\n- Đồ vật có thể giống nhau về màu sắc, hình dạng, \\_\\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_\\_.\n- Các đồ vật có đặc điểm \\_\\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_\\_ được xếp vào một nhóm.\n- Chúng ta có thể phân loại đồ vật theo \\_\\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_\\_ như tròn, vuông, chữ nhật.\n8. Viết đoạn văn (từ 3 - 5 câu) kể về cách em sắp xếp đồ dùng trong cặp sách của mình.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "ad8387a2c8c20fb5ccceaa8d0c599ebd7a4237fa",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 289,
+      "length_token": 155,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4a9ac9c56c0ee10f918e85b06d77a58e92d873f4",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n8. Viết đoạn văn (từ 3 - 5 câu) kể về cách em sắp xếp đồ dùng trong cặp sách của mình.\nGợi ý:\n- Em sắp xếp đồ dùng vào mỗi ngăn của cặp sách như thế nào? Vì sao?\n- Cách sắp xếp đó giúp ích gì cho em?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "26589564c2a7a6dca0f48a8dfca7a46ba5f8cec1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 880,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "82fca7a51af58bbfce7ac4add362128a2d4b5633",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Phân loại đồ vật theo đặc điểm giống nhau\nEm hãy quan sát các đồ vật ở Hình 3 và thực hành phân loại chúng vào các nhóm cho phù hợp.\nHướng dẫn:\nBước 1: Chuẩn bị các thẻ hình.\nEm hãy quan sát 6 thẻ hình trong Hình 3. Chú ý đến màu sắc, hình dạng và kích thước của chúng.\nHình 3. Các thẻ hình để phân loại.\nBước 2: Phân loại theo màu sắc.\n- Em đặt tất cả 6 thẻ hình lên bàn.\n- Em hãy xếp các thẻ hình thành hai nhóm dựa trên màu sắc.\n- Em thu tất cả các thẻ lại.\n- Em hãy xếp chúng lại thành hai nhóm mới dựa trên hình dạng.\n- Một lần nữa, em hãy thu tất cả các thẻ lại.\n- Cuối cùng, hãy xếp chúng thành hai nhóm dựa trên kích thước.\nBước 3: Phân loại theo hình dạng.\nBước 4: Phân loại theo kích thước.\nBước 5: Tổng kết.\nSau khi hoàn thành tất cả các lần phân loại, em hãy trả lời câu hỏi:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "4dcf177f51a00e369a5d964e2ba03aa4d429af6b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 499,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "82fca7a51af58bbfce7ac4add362128a2d4b5633",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nSau khi hoàn thành tất cả các lần phân loại, em hãy trả lời câu hỏi:\nTheo em, vì sao quyển sách màu đỏ và cái đồng hồ màu xanh (hình 3) khi xếp theo kích thước thì chúng ở chung một nhóm, nhưng khi xếp theo màu sắc thì chúng lại ở hai nhóm khác nhau?\nNhiệm vụ 2: Tìm và sửa lỗi phân loại\nMột bạn đã xếp các đồ vật vào hai hộp nhưng có một vài nhầm lẫn. Em hãy tìm ra lỗi sai và sắp xếp lại cho đúng.\nHướng dẫn:\nBước 1: Quan sát các hộp bị xếp sai (hình 4).\nHình 4. Đồ vật trong hai chiếc hộp đã bị phân loại sai.\nBước 2: Xác định lỗi sai.\n- Em hãy cho biết:\n+ Trong Hình a, đồ vật nào không thuộc nhóm 'đồ vật màu xanh'? Vì sao?\n+ Trong Hình b, đồ vật nào không thuộc nhóm 'đồ vật hình tròn? Vì sao?\nBước 3: Sắp xếp lại cho đúng.\nDựa vào Hình 4 a và Hình 4 b, em hãy vẽ lại hai chiếc hộp với các đồ vật tương ứng.\nGợi ý:\n- Hộp có chữ 'đồ vật màu xanh', em sẽ vẽ đồ vật gì?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "eac0c6d5ca05c827db9db77ba0284cdd384e4056",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 265,
+      "length_token": 148,
+      "source_file": "ttnt\\Lop2\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "82fca7a51af58bbfce7ac4add362128a2d4b5633",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Hộp có chữ 'đồ vật màu xanh', em sẽ vẽ đồ vật gì?\n- Hộp có chữ 'đồ vật hình tròn', em sẽ vẽ đồ vật gì?\n- Còn bình nước màu đỏ và hộp quà hình vuông em sẽ sắp xếp như thế nào? Vì sao?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 2 Bài 7\"]"
+  }
+]

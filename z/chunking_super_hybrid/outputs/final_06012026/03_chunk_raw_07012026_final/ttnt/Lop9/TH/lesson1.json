@@ -1,0 +1,263 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "382697983d8a2ef558a98e48b14f811f94bea2ff",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 962,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được các ứng dụng phổ biến của AI trong đời sống và công việc.\n- Trình bày được ảnh hưởng của AI đối với các ngành nghề hiện tại và trong tương lai.\n- Sử dụng những kĩ năng cần thiết để thích nghi trong thời đại AI.\n- AI xuất hiện trong nhiều ứng dụng như trợ lí ảo, xe tự lái, phần mềm dịch ngôn ngữ, hay gợi ý nội dung theo sở thích trên các nền tảng số. Những ứng dụng này giúp nâng cao hiệu quả làm việc và chất lượng cuộc sống.\n- AI đang thay đổi cách con người làm việc. Những nghề có tính chất lặp đi lặp lại như nhập dữ liệu có thể bị thay thế. Trong khi đó, các nghề sáng tạo, lập trình, phân tích dữ liệu lại ngày càng cần thiết. AI xoá bỏ một số công việc cũ nhưng cũng mở ra nhiều cơ hội mới.\n- Để thích nghi với thời đại AI, con người cần phát triển tư duy, sáng tạo, có khả năng học hỏi và kĩ năng sử dụng công nghệ.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6e9ba99a212325a6ec8f1f791a5588c3142eef81",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1054,
+      "length_token": 505,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1c28800c33db456180b0b83e637392036f7bc7ff",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 1.1. Trong giờ học Tin học, cô giáo yêu cầu cả lớp thảo luận về các thiết bị công nghệ có sử dụng AI trong cuộc sống hằng ngày. Một số học sinh nhắc đến các thiết bị quen thuộc như điện thoại, đồng hồ, máy tính bảng, trong khi các bạn khác phân vân không biết thiết bị nào thực sự có AI. Theo em, ứng dụng nào sau đây là ví dụ điển hình về AI trong đời sống?\n- A. Đồng hồ kim.\n- B. Trợ lí ảo (google Assistant, Siri).\n- C. Máy xay sinh tố.\n- D. Bảng trắng.\n- 1.2. Một công ty sử dụng AI để tự động hoá một số công việc như nhập dữ liệu từ hoá đơn, đánh giá thái độ phục vụ khách hàng, phiên dịch viên tiếng Anh,… thay vì thuê người làm các công việc này.\nNghề nghiệp nào sau đây dễ bị AI thay thế?\n- A. Bác sĩ tâm lí.\n- B. Giáo viên tiểu học.\n- C. Nhân viên nhập dữ liệu.\n- D. Hoạ sĩ thiết kế.\n5. 1.3. Một doanh nghiệp sử dụng AI để xử lí đơn hàng, tự động trả lời khách hàng và phân tích xu hướng tiêu dùng. AI đang thay đổi cách con người làm việc như thế nào?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "8d9c45084e2e63a38e1380e709d99f0ab0445eae",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1080,
+      "length_token": 535,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1c28800c33db456180b0b83e637392036f7bc7ff",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n5. 1.3. Một doanh nghiệp sử dụng AI để xử lí đơn hàng, tự động trả lời khách hàng và phân tích xu hướng tiêu dùng. AI đang thay đổi cách con người làm việc như thế nào?\n- A. Làm cho mọi công việc đều biến mất.\n- B. Khiến con người không cần học tập nữa.\n- C. Tự động hoá các nhiệm vụ lặp lại và hỗ trợ con người làm việc hiệu quả hơn.\n- D. Thay thế hoàn toàn các ngành nghề sáng tạo.\n10. 1.4. Minh luôn chủ động học hỏi kĩ năng mới, tham gia các cuộc thi tranh biện và biết cách sử dụng phần mềm công nghệ hỗ trợ học tập. Trong thời đại AI, điều nào sau đây giúp con người tăng khả năng thích nghi và không bị thay thế?\n- A. Ghi nhớ thật nhiều kiến thức.\n- B. Tránh sử dụng công nghệ.\n- C. Rèn luyện tư duy phản biện và học hỏi suốt đời.\n- D. Làm việc một mình để không bị ảnh hưởng.\n- 1.5. Một phần mềm AI trong giáo dục có thể đề xuất bài học phù hợp với năng lực học sinh và chấm điểm bài trắc nghiệm tự động. Trong lĩnh vực giáo dục, AI thường không đảm nhiệm công việc nào sau đây?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "79c81ceff711c6af69229ffd745ee9110b4a39f7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1109,
+      "length_token": 550,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1c28800c33db456180b0b83e637392036f7bc7ff",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- 1.5. Một phần mềm AI trong giáo dục có thể đề xuất bài học phù hợp với năng lực học sinh và chấm điểm bài trắc nghiệm tự động. Trong lĩnh vực giáo dục, AI thường không đảm nhiệm công việc nào sau đây?\n- A. Gợi ý bài học phù hợp.\n- B. Ghi nhớ bài giảng cho học sinh.\n- C. Cá nhân hoá lộ trình học.\n- D. Chấm bài tự động.\n- 1.6. Trong giờ học Tin học, cô giáo yêu cầu học sinh phân biệt giữa thiết bị có khả năng xử lí thông tin thông minh và thiết bị thực hiện chức năng theo lệnh cố định. Một nhóm học sinh chọn các ví dụ như: công cụ dịch ngôn ngữ, nền tảng xem video, máy tính cầm tay và phương tiện giao thông thông minh. Ứng dụng nào sau đây không sử dụng AI?\n- A. Google Dịch.\n- B. Youtube đề xuất video.\n- C. Máy tính bỏ túi.\n- D. Xe tự lái.\n- 1.7. Bệnh viện sử dụng AI để phân tích hình ảnh X-quang và hỗ trợ bác sĩ phát hiện dấu hiệu bất thường sớm hơn. AI có thể hỗ trợ ngành y tế bằng cách nào?\n- A. Dạy tiếng Anh cho bác sĩ.\n- B. Phân tích hình ảnh y học để chẩn đoán bệnh.\n- C. Thay thế bác sĩ tâm lí.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "039b31cc39d669e59a47e07887ccf6f933c4b48a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1239,
+      "length_token": 637,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1c28800c33db456180b0b83e637392036f7bc7ff",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Thay thế bác sĩ tâm lí.\n- D. Thiết kế phòng khám bệnh.\n- 1.8. Một công ty cổ phần sách và thiết bị giáo dục đã áp dụng AI để làm việc suốt ngày đêm, xử lí hàng nghìn đơn hàng mà không bị gián đoạn. Vì sao AI có thể giúp nâng cao hiệu quả công việc?\n- A. Vì AI không cần nghỉ ngơi.\n- B. Vì AI có cảm xúc.\n- C. Vì AI biết nói nhiều thứ tiếng.\n- D. Vì AI có thể tự viết sách.\n- 1.9. Hãy ghép mỗi nghề nghiệp ở cột A với một tác động của AI tương ứng ở cột B.\nA\n- a) Bác sĩ chẩn đoán\n- b) Nhân viên bán hàng\n- c) Giáo viên\n- d) Chuyên gia tài chính\n1. Gợi ý sản phẩm\n2. Phân tích hình ảnh chụp X-quang\n3. Dự đoán đầu tư\n4. Cá nhân hoá học tập\n9. 1.10. Chọn các từ/cụm từ ( tự động hoá, trí tuệ nhân tạo, sáng tạo, chẩn đoán bệnh ) thích hợp thay vào chỗ trống để hoàn thành đoạn văn bản sau:\nAI có thể hỗ trợ bác sĩ trong việc \\_\\_\\_\\_(1)\\_\\_\\_\\_. Trong nhiều công việc lặp đi lặp lại, AI giúp \\_\\_\\_\\_(2)\\_\\_\\_\\_ quy trình, tiết kiệm thời gian. Tuy nhiên, với những công việc cần đến tư duy và \\_\\_\\_(3)\\_\\_\\_\\_\\_, con người vẫn đóng vai trò chủ đạo. Hiện nay, nhiều ứng dụng trong đời sống đã sử dụng \\_\\_\\_\\_\\_(4)\\_\\_\\_ để hỗ trợ người dùng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "b6b4afc2c766b6c2cc5bc14e4823a2615bb3ce77",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1238,
+      "length_token": 584,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1c28800c33db456180b0b83e637392036f7bc7ff",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nAI có thể hỗ trợ bác sĩ trong việc \\_\\_\\_\\_(1)\\_\\_\\_\\_. Trong nhiều công việc lặp đi lặp lại, AI giúp \\_\\_\\_\\_(2)\\_\\_\\_\\_ quy trình, tiết kiệm thời gian. Tuy nhiên, với những công việc cần đến tư duy và \\_\\_\\_(3)\\_\\_\\_\\_\\_, con người vẫn đóng vai trò chủ đạo. Hiện nay, nhiều ứng dụng trong đời sống đã sử dụng \\_\\_\\_\\_\\_(4)\\_\\_\\_ để hỗ trợ người dùng.\n- 1.11. Trong buổi học về AI và tương lai nghề nghiệp , cô giáo chiếu một video ngắn về cách AI đang được sử dụng trong nhiều lĩnh vực như y tế, giáo dục, nghệ thuật và kinh doanh. Sau khi xem xong, các bạn học sinh bắt đầu bàn luận sôi nổi. Có bạn cho rằng AI sẽ thay hết mọi công việc của con người, có bạn lại nghĩ AI chỉ là công cụ hỗ trợ.\nMỗi phát biểu sau đây về tình huống trên là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------|--------|-------|\n| a) AI giúp phân tích dữ liệu nhanh hơn con người. | | |\n| b) Tất cả các nghề nghiệp sẽ bị AI thay thế. | | |\n| c) AI hỗ trợ cá nhân hoá học tập. | | |\n| d) Nghệ sĩ sáng tạo dễ bị thay bởi AI. | | |\nB\n- 1.12. Em hãy cho biết hai nghề nghiệp mà em nghĩ sẽ không bị AI thay thế. Giải thích lí do.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8398138dcfda8e8daf8f5574123df40c3e9194a2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 906,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a3477b706ea1dbdd402dad101608ef9d5b49384b",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1.1. Phân tích tình huống về ứng dụng AI và tác động của chúng tới nghề nghiệp\n- -tình huống:\nTại một bệnh viện, hệ thống AI được đưa vào sử dụng để phân tích hình ảnh chụp X-quang, MRI nhằm hỗ trợ bác sĩ phát hiện bệnh sớm hơn. Khi bệnh nhân đến khám, AI sẽ phân tích hình ảnh chụp X-quang của bệnh nhân trong vài giây và đưa ra nhận định ban đầu. Bác sĩ sẽ dựa trên kết quả đó để xem xét và đưa ra quyết định cuối cùng.\n- -yêu cầu:\n+ AI trong tình huống trên được dùng để làm gì?\n+ Em biết những sản phẩm AI nào trong đời sống? (kể 2 - 3 ví dụ)\n+ AI tác động thế nào đến công việc của bác sĩ?\nHướng dẫn:\nBước 1. Đọc tình huống và xác định vai trò của AI\n- Đọc kĩ tình huống được giao.\n- Trả lời các câu hỏi sau:\n+ AI đang được sử dụng để làm gì?\n+ Kết quả mà AI đưa ra có vai trò gì trong quá trình khám chữa bệnh?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c5e63a3b0e0dda82823d5d483c572e2c10cfc5e2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1118,
+      "length_token": 471,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a3477b706ea1dbdd402dad101608ef9d5b49384b",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n+ Kết quả mà AI đưa ra có vai trò gì trong quá trình khám chữa bệnh?\n+ Ai là người đưa ra quyết định cuối cùng?\nBước 2. Liên hệ với thực tế\n- Suy nghĩ và liệt kê những sản phẩm hoặc dịch vụ có sử dụng AI mà em đã biết. Ví dụ: Một số ví dụ minh hoạ sản phẩm AI trong đời sống:\n+ Điện thoại có tích hợp trợ lí ảo (google Assistant, Siri).\n+ Youtube, Tiktok đề xuất video theo sở thích.\n+ Cửa nhà có hệ thống nhận diện gương mặt để mở khoá.\n- Hoàn thiện bảng thông tin theo mẫu sau:\nBảng 1.1. Ứng dụng AI trong đời sống\n| Số thứ tự | Tên ứng dụng/ sản phẩm | Chức năng của AI | Em gặp ở đâu |\n|-------------|--------------------------|---------------------------------------------------------------|---------------------------------|\n| 1 | Youtube | Đề xuất video dựa trên lịch sử xem và sở thích của người dùng | Điện thoại thông minh/ Máy tính |\n| 2 | ... | ... | ... |\n| 3 | ... | ... | ... |\nBước 3. Phân tích tác động của AI đến nghề nghiệp cụ thể (ví dụ: nghề bác sĩ). Bảng sau cho thấy rõ được sự tác động của AI đến nghề nghiệp.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e4084c4653f98609582354830062be315fa6a0f0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1130,
+      "length_token": 538,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a3477b706ea1dbdd402dad101608ef9d5b49384b",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nBước 3. Phân tích tác động của AI đến nghề nghiệp cụ thể (ví dụ: nghề bác sĩ). Bảng sau cho thấy rõ được sự tác động của AI đến nghề nghiệp.\nBảng 1.2. Tác động của AI đến nghề bác sĩ\n| Khía cạnh | Trước khi có AI | Khi có AI hỗ trợ |\n|------------------------|---------------------------------------|--------------------------------------|\n| Tốc độ chẩn đoán bệnh | Chậm hơn, tốn thời gian | Nhanh, xử lí trong vài giây |\n| Mức độ chính xác | Phụ thuộc vào trình độ và kinh nghiệm | AI giúp phát hiện các chi tiết nhỏ |\n| Khối lượng công việc | Bác sĩ phải làm tất cả các bước | Giảm bớt nhờ AI hỗ trợ phân tích |\n| Trách nhiệm quyết định | Bác sĩ chịu hoàn toàn | Bác sĩ vẫn quyết định, AI chỉ hỗ trợ |\n- Trả lời các câu hỏi sau:\n+ AI có tác động thế nào đối với việc chẩn đoán bệnh?\n+ AI có thể thay thế hoàn toàn bác sĩ không? Vì sao?\nBước 4. Dự đoán và mở rộng\n- Chọn một nghề bất kì mà em quan tâm (ví dụ: giáo viên, kĩ sư, tài xế, đầu bếp,...)\n- Trả lời các câu hỏi sau:\n+ Nghề đó hiện nay có AI hỗ trợ không? Nếu có, AI làm những việc gì?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5823b1c9ddb0d2ddf7071bdaa1840273a21d065b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1070,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a3477b706ea1dbdd402dad101608ef9d5b49384b",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n+ Nghề đó hiện nay có AI hỗ trợ không? Nếu có, AI làm những việc gì?\n+ Lập bảng tác động của AI tới nghề đó.\n+ Nếu AI được sử dụng rộng rãi trong ngành nghề đó, công việc sẽ thay đổi như thế nào?\n+ AI hỗ trợ tạo bài giảng, chấm bài trắc nghiệm, đánh giá học lực, đề xuất bài học phù hợp cho học sinh.\n+ Lập bảng tác động của AI tới nghề giáo viên theo mẫu sau.\n+ Giáo viên sẽ dành nhiều thời gian hơn để hướng dẫn, tư vấn cá nhân cho học sinh.\nVí dụ: Nghề giáo viên\n| Khía cạnh | Trước khi có AI | Khi có AI hỗ trợ |\n|----------------------|---------------------|----------------------------|\n| Tốc độ tạo bài giảng | Tốn nhiều thời gian | Nhanh, xử lí trong phút 30 |\n| ... | ... | ... |\n| ... | ... | ... |\nNhiệm vụ 1.2. Chuẩn bị những kĩ năng cần thiết để thích nghi trong thời đại AI\nAI đang được ứng dụng rộng rãi trong nhiều lĩnh vực như giáo dục, y tế, thương mại, sản xuất,… Điều này khiến nhiều công việc thay đổi nhanh chóng. Những ai không bắt kịp sẽ dễ bị tụt lại phía sau.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "4f68ee7dcde90c4d1f80d450df2411ad008433fa",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1183,
+      "length_token": 547,
+      "source_file": "ttnt\\Lop9\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "a3477b706ea1dbdd402dad101608ef9d5b49384b",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nAI đang được ứng dụng rộng rãi trong nhiều lĩnh vực như giáo dục, y tế, thương mại, sản xuất,… Điều này khiến nhiều công việc thay đổi nhanh chóng. Những ai không bắt kịp sẽ dễ bị tụt lại phía sau.\nLà học sinh trong thời đại AI, em cần sớm chuẩn bị những kĩ năng thiết yếu nào mà máy móc khó thay thế?\nBước 1. Xác định kĩ năng quan trọng\nDựa vào bài học, em hãy liệt kê năm kĩ năng mà con người cần rèn luyện để thích nghi trong thời đại AI và giải thích ngắn gọn vì sao mỗi kĩ năng đó lại quan trọng theo bảng mẫu sau.\nBước 2. Lập kế hoạch rèn luyện kĩ năng còn yếu\n| STT | Kĩ năng | Giải thích tầm quan trọng trong thời đại AI |\n|-------|-----------|-----------------------------------------------|\n| 1 | ... | ... |\n| 2 | ... | ... |\n| 3 | ... | ... |\n| 4 | ... | ... |\n| 5 | ... | ... |\nChọn hai kĩ năng em đánh giá còn yếu để lập kế hoạch cải thiện trong thời gian tới theo mẫu sau.\n| Kĩ năng cần cải thiện | Lập kế hoạch |\n|-------------------------|----------------|\n| ... | ... |\n| ... | ... |\nVí dụ: Kĩ năng cần cải thiện: tư duy phản biện.\nLập kế hoạch: Viết nhật kí phản biện mỗi tuần 1 bài.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 1\"]"
+  }
+]

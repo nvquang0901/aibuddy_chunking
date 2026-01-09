@@ -1,0 +1,104 @@
+BÀI 2. TÌM HIỂU VỀ THUẬT TOÁN
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Nhận biết khái niệm thuật toán là một dãy các bước để giải quyết vấn đề.
+- Sử dụng các cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) để xây dựng thuật toán đơn giản.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Thuật toán là một dãy chỉ dẫn rõ ràng, có trình tự giúp người hoặc máy tính giải quyết vấn đề hoặc nhiệm vụ.
+- Cấu trúc tuần tự là cách viết chương trình mà các lệnh được thực hiện theo đúng thứ tự, từ trên xuống dưới. Lệnh nào viết trước thì máy tính thực hiện trước, lệnh nào viết sau thì thực hiện sau. Trong cấu trúc này, không có bước nào bị bỏ qua, không lặp lại và cũng không rẽ hướng sang việc khác.
+- Cấu trúc lặp là cách viết chương trình để một hoặc nhiều lệnh được thực hiện lặp lại nhiều lần. Máy tính sẽ lặp lại các lệnh đó cho đến khi đủ số lần hoặc khi một điều kiện nào đó xảy ra. Nhờ cấu trúc này, chương trình sẽ ngắn gọn hơn và dễ chỉnh sửa hơn.
+- Cấu trúc rẽ nhánh là cách viết chương trình để máy tính chọn thực hiện một trong nhiều lệnh, tùy theo điều kiện đúng hay sai. Giống như khi em quyết định mang áo mưa hay đội mũ tùy vào thời tiết, máy tính cũng kiểm tra điều kiện trước, rồi chọn đúng việc cần làm. Nhờ cấu trúc này, chương trình có thể xử lí các tình huống một cách linh hoạt.
+
+## Heading: Câu hỏi và bài tập
+
+- 2.1. Sáng thứ Hai, Nam thường thực hiện chuỗi hành động:
+<!-- formula-not-decoded -->
+Tình huống trên đây là ví dụ cho cấu trúc điều khiển nào trong thuật toán?
+- A. Rẽ nhánh.
+- B. Tuần tự.
+- C. Lặp.
+- D. Ngẫu nhiên.
+5. 2.2. Trong Scratch, Mai muốn nhân vật Mèo nói 'xin chào' 5 lần liên tiếp khi nhấn vào lá cờ xanh.
+Mai nên dùng cấu trúc nào sau đây để thực hiện điều này?
+- A. Tuần tự.
+- B. Rẽ nhánh.
+- C. Lặp.
+- D. Điều kiện.
+5. 2.3. Bình viết chương trình 'khi nhấn phím cách, nhân vật nhảy lên; nếu không nhấn thì nhân vật đứng yên.'
+Bình nên sử dụng cấu trúc điều khiển nào sau đây?
+- A. Tuần tự.
+- B. Lặp.
+- C. Rẽ nhánh.
+- D. Dữ liệu.
+5. 2.4. Trong một thử thách nấu ăn, nhóm học sinh thực hiện theo các bước:
+- (1) Cho mì khô vào tô;
+- (2) Đun sôi nước;
+- (3) Đổ nước nóng vào tô mì;
+- (4) Nêm gia vị.
+Nếu nhóm học sinh đổi thứ tự bước (1) và (2) thì mì sẽ không chín.
+Mô tả các bước trên là ví dụ minh hoạ cho tầm quan trọng của cấu trúc nào?
+- A. Tuần tự.
+- B. Lặp.
+- C. Rẽ nhánh.
+- D. Không phải thuật toán.
+- 2.5. Trong trò chơi 'vẽ hình tròn' bằng Scratch, bạn Linh tạo đoạn chương trình 'lặp 36 lần: đi 10 bước, quay phải 10° '. Kết quả là Linh vẽ ra một đường tròn.
+Bạn Linh đã sử dụng cấu trúc nào sau đây?
+- A. Tuần tự.
+- B. Rẽ nhánh.
+- C. Lặp.
+- D. Biến.
+5. 2.6. Khi lập trình trong Scratch, nếu em đảo thứ tự giữa lệnh nhấc bút và di chuyển 50 bước , nhân vật sẽ di chuyển mà không vẽ gì cả.
+Điều này nhấn mạnh tầm quan trọng của cấu trúc nào sau đây?
+- A. Tuần tự.
+- B. Lặp.
+- C. Rẽ nhánh.
+- D. Hàm.
+2.7. Em hãy ghép mỗi tình huống với một cấu trúc điều khiển phù hợp:
+| Tình huống                                                               |
+|--------------------------------------------------------------------------|
+| a) Nếu trời mưa thì mang ô, nếu trời không mưa thì đội mũ.               |
+| b) Nhảy tại chỗ 15 lần.                                                  |
+| c) Chuẩn bị cặp đi học: kiểm tra thời khoá biểu - lấy sách - bỏ vào cặp. |
+2.8. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                                        | Đúng   | Sai   |
+|------------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Trong thuật toán 'nấu mì', nếu em bỏ bước 'đun sôi nước' ra khỏi chuỗi tuần tự thì mì vẫn chín bình thường.   |        |       |
+| b) Cấu trúc rẽ nhánh cho phép chương trình chạy đi chạy lại cùng một nhóm lệnh đến khi điều kiện dừng xuất hiện. |        |       |
+| c) Trong cấu trúc tuần tự, thứ tự thực hiện lệnh là rất quan trọng vì máy tính làm đúng từng bước từ trên xuống. |        |       |
+| d) Cấu trúc lặp thường dùng khi muốn một hành động thực hiện nhiều lần, như vẽ hình tròn hoặc lặp lời chào.      |        |       |
+- 2.9. Em hãy kể một hoạt động hằng ngày (ví dụ: đánh răng, chuẩn bị cặp sách, gấp quần áo) và liệt kê ít nhất ba bước trong đúng thứ tự mà em thường làm.
+| Cấu trúc    |
+|-------------|
+| 1. Rẽ nhánh |
+| 2. Lặp      |
+| 3. Tuần tự  |
+
+## Heading: Thực hành
+
+Nhiệm vụ. Em hãy áp dụng kiến thức về thuật toán và cấu trúc điều khiển (tuần tự, lặp, rẽ nhánh) để tạo chương trình bằng phần mềm Scratch có các chức năng như sau:
+Nhấn phím số 1 → vẽ hình vuông.
+Nhấn phím số 2 → vẽ hình tròn.
+Nhấn phím số 3 → vẽ hình tam giác đều.
+Hướng dẫn
+( Phần hướng dẫn dưới đây sử dụng phần mềm lập trình trực quan Scratch. Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự. )
+Bước 1. Thay thế nhân vật Mèo ban đầu bằng nhân vật Bút chì (pencil) (hình 2.1).
+Hình 2.1. Chọn nhân vật Bút chì
+Bước 2. Vào phần nhóm lệnh mở rộng, lựa chọn Bút vẽ (hình 2.2).
+Hình 2.2. Thêm phần mở rộng Bút vẽ
+Bước  3. Đoạn  lệnh  sau  gồm  tuần  tự  các  lệnh: khi người dùng nháy chuột vào lá cờ xanh thì đặt kích thước nhân vật Bút chì thành 20%. Sau đó là lệnh Xóa tất cả các nét vẽ và nhấc bút . Tiếp đó, nhân vật Bút chì đi tới điểm chính giữa màn hình (x:0, y:0) (hình 2.3).
+Bước 4. Đoạn chương trình sau thực gồm các lệnh thực hiện: khi nhấn phím 1 thì thực hiện lệnh Xóa tất cả và đặt bút. Sau đó vẽ hình vuông bằng cách lặp lại 4 lần hành động di chuyển 100 bước và xoay 90 độ (hình 2.4).
+Hình 2.3. Khối lệnh cài đặt cho nhân vật Bút chì
+Hình 2.4. Khối lệnh vẽ hình vuông
+Bước 5. Khi nhấn phím 2, thực hiện các lệnh Xóa tất cả và đặt bút. Sau đó vẽ hình tròn bằng cách lặp lại 36 lần hành động di chuyển 10 bước và xoay 10 độ (hình 2.5).
+Hình 2.5. Khối lệnh vẽ hình tròn
+Bước 6. Khi nhấn phím 3, thực hiện các lệnh Xóa tất cả và đặt bút. Sau đó vẽ tam giác bằng cách lặp lại ba lần hành động di chuyển 100 bước và xoay 120 độ (hình 2.6).
+Hình 2.6. Khối lệnh vẽ hình tam giác
+Bước 7. Chạy thử chương trình. Em lần lượt nhấn các phím 1, 2 và 3 và quan sát kết quả (hình 2.7).
+Hình 2.7. Chạy chương trình và kết quả
+Em có thể trải nghiệm chương trình ở liên kết hoặc mã QR:
+https://scratch.mit.edu/projects/1200000831/fullscreen/

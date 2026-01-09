@@ -1,0 +1,380 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c5a04415a669fc2042cce6d3272d2e9c136a1968",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 335,
+      "length_token": 160,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Sử dụng AI tạo sinh để hỗ trợ lên ý tưởng và viết kịch bản cho một sản phẩm sáng tạo phù hợp với mục tiêu học tập.\n- Tạo được hình ảnh minh hoạ phù hợp cho câu chuyện hoặc sản phẩm học tập bằng công cụ AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "133a022d5b174e1e66cde3a0d35e6943a88a2a3f",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 387,
+      "length_token": 198,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- AI tạo sinh có thể giúp em phát triển ý tưởng như viết truyện, soạn bài truyền thông hoặc lập kế hoạch học tập. Để sử dụng hiệu quả, em cần xác định rõ mục tiêu, đặt câu hỏi cụ thể, chỉnh sửa nội dung cho phù hợp và kết hợp với tư duy cá nhân để tạo ra sản phẩm mang dấu ấn riêng."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2d4e794d69303bfd617b01c509773ae9da8fc35b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 909,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 12.1. Nhóm bạn Lan sử dụng AI để tạo ảnh bìa cho video của lớp. Nhóm Lan viết prompt: ' Vẽ lớp học có học sinh đang học nhóm, ánh sáng rõ, có dòng chữ 'lớp chúng em'. '. Tuy nhiên, kết quả nhận được thiếu các chi tiết thể hiện tinh thần học tập như sách vở, dụng cụ học tập. Nhóm nên làm gì để cải thiện kết quả?\n- A. Dùng ảnh vừa tạo để tiết kiệm thời gian.\n- B. Thêm thông tin về số lượng học sinh, bối cảnh lớp học và hoạt động học tập vào prompt.\n- C. Tăng độ phân giải ảnh bằng công cụ khác.\n- D. Sửa dòng chữ thành ' 10A1 - Vượt lên chính mình '.\n- 12.2. Khi viết kịch bản video về hành trình học tập, nhóm bạn An đã dùng AI hỗ trợ nhưng nội dung AI tạo ra còn chung chung, chưa phản ánh đúng tình hình lớp. Nhóm nên làm gì để có kịch bản phù hợp hơn?\n- A. Góp ý cho AI rồi dùng nguyên văn.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "aae961c143fe94c6c277a9371fff443c4b1433ce",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1198,
+      "length_token": 586,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- A. Góp ý cho AI rồi dùng nguyên văn.\n- B. Lấy đại ý, viết lại bằng lời văn của nhóm.\n- C. Bỏ qua AI, tự viết lại từ đầu.\n- D. Dùng đoạn mở đầu và kết thúc, bỏ phần giữa.\n- 12.3. Trong giờ thực hành Tin học, nhóm bạn Mai viết prompt: ' Tạo ảnh bìa có học sinh học nhóm, ánh sáng tốt '. Kết quả nhận được không rõ nội dung học tập của nhóm học sinh trong ảnh. Để tạo ảnh phù hợp hơn, nhóm nên bổ sung yếu tố nào vào prompt?\n- A. Phong cách ảnh mong muốn (hiện đại, gần gũi,...).\n- B. Cụ thể chủ đề học tập, số lượng học sinh, hành động rõ ràng.\n- C. Kích thước ảnh chính xác theo pixel.\n- D. Bối cảnh nền sử dụng biểu tượng trừu tượng như các khối hình học hoặc kí hiệu công nghệ.\n- 12.4. Trong dự án truyền thông của lớp, bạn Hưng đề xuất prompt: ' Tạo ảnh lớp học đẹp ' để làm hình nền cho trang mở đầu. Bạn Hoa đề nghị viết lại prompt thành: ' Vẽ cảnh một nhóm học sinh lớp 10A3 đang cùng nhau thảo luận tại lớp, ánh sáng tự nhiên, trang phục đồng phục, ảnh có dòng chữ 'lớp 10A3 - Quyết tâm học tốt', bố cục thoáng và hài hoà '. Prompt của bạn Hoa có ưu điểm nổi bật nào so với prompt của bạn Hưng?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "96d18f03488d1da8eeca9a264a5c298d60e0765c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1352,
+      "length_token": 656,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- 12.4. Trong dự án truyền thông của lớp, bạn Hưng đề xuất prompt: ' Tạo ảnh lớp học đẹp ' để làm hình nền cho trang mở đầu. Bạn Hoa đề nghị viết lại prompt thành: ' Vẽ cảnh một nhóm học sinh lớp 10A3 đang cùng nhau thảo luận tại lớp, ánh sáng tự nhiên, trang phục đồng phục, ảnh có dòng chữ 'lớp 10A3 - Quyết tâm học tốt', bố cục thoáng và hài hoà '. Prompt của bạn Hoa có ưu điểm nổi bật nào so với prompt của bạn Hưng?\n- A. Ngắn gọn hơn nên dễ nhập và tiết kiệm thời gian thao tác.\n- B. Nhấn mạnh vào phong cách trình bày trang trọng và màu sắc tươi sáng.\n- C. Cụ thể hơn về đối tượng, hoạt động, không gian và thông điệp cần truyền tải.\n- D. Hướng đến cảm xúc tích cực phù hợp với tinh thần bài truyền thông.\n- 12.5. Khi thiết kế ảnh truyền thông cho Ngày hội học sinh, nhóm bạn Nam sử dụng AI để tạo hình ảnh các học sinh lớp 10A5 mặc đồng phục trường. Tuy nhiên, ảnh tạo ra lại có nhiều người lớn xuất hiện và đồng phục trong ảnh có màu khác với thực tế. Để cải thiện kết quả, nhóm nên làm gì?\n- A. Tìm một ảnh tương tự trên mạng rồi dùng phần mềm chỉnh sửa để thay màu đồng phục.\n- B. Thêm mô tả về độ tuổi nhân vật, loại đồng phục và yêu cầu không có người lớn trong prompt.\n- C. Thử tạo ảnh bằng công cụ khác mà không cần thay đổi prompt hiện tại.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "56c772a6a7f53b8e51456bc67da3296ec9135e31",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 990,
+      "length_token": 483,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- C. Thử tạo ảnh bằng công cụ khác mà không cần thay đổi prompt hiện tại.\n- D. Giữ lại ảnh nhưng cắt phần có người lớn và chuyển sang tông đen trắng để giảm chú ý.\n- 12.6. Trong buổi thảo luận, bạn Bình phát biểu: ' Chỉ cần tạo một lần là được, AI hiểu hết '. Phát biểu này có gì cần xem xét?\n- A. Hoàn toàn đúng vì AI luôn hiểu ý người dùng.\n- B. Chưa chính xác vì cần kiểm tra, điều chỉnh kết quả nhiều lần.\n- C. Đúng trong mọi trường hợp khi tạo hình ảnh.\n- D. Chỉ đúng khi dùng bản AI trả phí.\n- 12.7. Sau khi tạo được ảnh bìa cho video bằng AI, nhóm bạn Linh có sử dụng phần mềm chỉnh sửa ảnh, sau đó sử dụng làm ảnh bìa cho video của nhóm mình. Theo em, nhóm cần ghi chú gì về hình ảnh do AI tạo ra đó?\n- A. Ghi rõ đây là sản phẩm nhóm tự thiết kế vì ý tưởng do nhóm tự nghĩ ra.\n- B. Ghi chú 'hình ảnh được tạo bởi AI' để thể hiện trách nhiệm và tính minh bạch.\n- C. Không cần ghi chú gì.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "d5a93690e8ab852b317b33d1081825a6b5549a0e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 957,
+      "length_token": 471,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- C. Không cần ghi chú gì.\n- D. Ghi tên phần mềm dùng để chỉnh sửa hình ảnh.\n- 12.8. Trong buổi chuẩn bị cho bài thuyết trình 'hành trình trưởng thành của lớp 10A5', nhóm bạn Nam dùng AI để tạo ảnh minh hoạ cho trang bìa bản trình chiếu. Prompt ban đầu là: ' Tạo ảnh đẹp về lớp học '. Tuy nhiên, hình ảnh tạo ra trông mờ nhạt, thiếu điểm nhấn và không thể hiện rõ tinh thần của buổi thuyết trình. Theo em, cách xử lí nào sau đây là hợp lí nhất để cải thiện kết quả AI tạo ra?\n- A. Giữ lại prompt cũ và đề nghị AI tạo ảnh với màu sắc đậm hơn, tập trung vào tông màu đỏ hoặc xanh để gây ấn tượng.\n- B. Viết lại prompt chi tiết hơn, bao gồm mô tả cụ thể về lớp học, hoạt động tiêu biểu của học sinh và dòng chữ chủ đề 'hành trình trưởng thành của lớp 10A5'.\n- C. Tìm một ảnh lớp học sẵn có trên mạng rồi thêm hiệu ứng bằng phần mềm chỉnh sửa ảnh để tạo sự bắt mắt.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "ce28d2478b6af9c10e778248f2c3cb453cfa6877",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1273,
+      "length_token": 615,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- C. Tìm một ảnh lớp học sẵn có trên mạng rồi thêm hiệu ứng bằng phần mềm chỉnh sửa ảnh để tạo sự bắt mắt.\n- D. Thử yêu cầu AI tạo hình ảnh theo phong cách hoạt hình với nội dung ngẫu nhiên, mong có thể tạo được sự thú vị và mới mẻ hơn.\n- 12.9. Trong dự án truyền thông cho Ngày hội sách, bạn Vy sử dụng AI để tạo hình ảnh minh hoạ với prompt: ' Học sinh đang đọc sách '. Tuy nhiên, hình ảnh hiển thị là một bạn học sinh ngồi đọc sách một mình trong thư viện tối, không đúng tinh thần sôi nổi mà nhóm mong muốn. Để cải thiện kết quả, Vy nên chọn cách làm nào sau đây?\n- A. Thay ảnh bằng biểu tượng sách cho dễ sử dụng.\n- B. Giữ lại ảnh vì vẫn đúng chủ đề đọc sách.\n- C. Viết lại prompt, bổ sung chi tiết về số lượng học sinh, ánh sáng và không khí của sự kiện.\n- D. Tăng độ tương phản màu sắc để ảnh trông nổi bật hơn.\n- 12.10. Nhóm bạn Minh sử dụng AI để viết đoạn mở đầu cho một câu chuyện ngắn với đề tài 'một ngày đáng nhớ'. AI gợi ý một tình huống bắt đầu bằng việc nhân vật bị lạc xe buýt trên đường đi học. Một số bạn trong nhóm cho rằng chi tiết này không liên quan đến ý tưởng ban đầu của nhóm là kể về buổi biểu diễn văn nghệ ở trường. Trong trường hợp này, nhóm nên:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "602a7570a15959c21989c40d9b57c71ae6887c12",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1291,
+      "length_token": 623,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- 12.10. Nhóm bạn Minh sử dụng AI để viết đoạn mở đầu cho một câu chuyện ngắn với đề tài 'một ngày đáng nhớ'. AI gợi ý một tình huống bắt đầu bằng việc nhân vật bị lạc xe buýt trên đường đi học. Một số bạn trong nhóm cho rằng chi tiết này không liên quan đến ý tưởng ban đầu của nhóm là kể về buổi biểu diễn văn nghệ ở trường. Trong trường hợp này, nhóm nên:\n- A. Giữ nguyên đoạn mở đầu do AI tạo vì khá thú vị.\n- B. Bỏ đoạn gợi ý của AI và viết lại toàn bộ từ đầu.\n- C. Dùng đoạn gợi ý của AI để phát triển thêm một hướng truyện mới.\n- D. Điều chỉnh lại phần mở đầu sao cho phù hợp với ý tưởng ban đầu của nhóm.\n- 12.11. Một nhóm học sinh dùng AI tạo ảnh và đang tranh luận nên ghi rõ tên công cụ AI hay chỉ ghi 'ảnh do AI tạo'. Theo em, giải pháp phù hợp nhất là:\n- A. Không cần ghi gì vì ai cũng biết.\n- B. Ghi tên công cụ mới là đúng.\n- C. Ghi rõ là sản phẩm tạo bởi AI là đủ.\n- D. Chỉ cần nói miệng khi giáo viên hỏi.\n- 12.12. Một nhóm học sinh viết prompt: ' Vẽ lớp học đang học nhóm, có bảng đen và sách mở '. Để thể hiện rõ chủ đề 'hành trình học tập tiến bộ', nhóm nên:\n- A. Thêm chi tiết về thành tích, chứng chỉ.\n- B. Bỏ chi tiết bảng đen vì quá cũ.\n- C. Thêm hình hoạt động thể thao.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "07f9b8c1cd75f935d1b3df40c144c3e4c28f9c91",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 913,
+      "length_token": 398,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "6418e42b552d960f3b9b5c91065f2a628ecb0495",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Câu hỏi và bài tập:\n...\n- C. Thêm hình hoạt động thể thao.\n- D. Giữ nguyên để tránh mất thời gian.\n- 12.13. Mỗi phát biểu sau là đúng hay sai?\n- 12.14. Khi sử dụng AI để tạo ảnh bìa cho video của lớp, em nhận thấy ảnh tạo ra không giống yêu cầu: sai màu sắc, thiếu nhân vật chính và dòng chữ không rõ. Hãy trình bày các bước em sẽ làm để cải thiện kết quả, bao gồm việc viết lại prompt, kiểm tra lại mục tiêu và trao đổi với nhóm.\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------|--------|-------|\n| a) Ảnh tạo từ AI được sử dụng mà không cần ghi nguồn. | | |\n| b) Prompt càng cụ thể, kết quả AI tạo ra càng phù hợp. | | |\n| c) Nên lặp lại và điều chỉnh prompt nhiều lần nếu chưa đạt yêu cầu. | | |\n| d) Có thể đưa ý tưởng của mình Choai, sau đó viết lại theo phong cách cá nhân. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a856a0a7f194baabe9772fc5dee340975be6f337",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 971,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\nNhiệm vụ 12.1. Xây dựng video cho buổi họp phụ huynh với sự hỗ trợ của AI tạo sinh\nĐể chuẩn bị cho buổi họp phụ huynh giữa kì, lớp em thực hiện một video ngắn chia sẻ hành trình học tập, ghi lại nỗ lực, tiến bộ và quyết tâm của cả lớp. Em được giao nhiệm vụ lên ý tưởng, viết kịch bản và đã dùng công cụ AI tạo sinh để gợi ý nội dung, sau đó điều chỉnh theo câu chuyện của lớp.\nEm hãy sử dụng công cụ AI tạo sinh để xây dựng ý tưởng, viết lại kịch bản và kế hoạch video theo phong cách riêng của lớp em. Kịch bản cần thể hiện được:\n- Quá trình học tập và rèn luyện trong học kì vừa qua;\n- Nỗ lực và sự tiến bộ của các bạn trong lớp;\n- Quyết tâm và mục tiêu hướng tới trong thời gian tới.\nHướng dẫn:\nBước 1. Xác định nội dung chính và thu thập dữ liệu.\nEm cùng nhóm xác định nội dung chính của video là 'hành trình học tập của lớp 10A3 trong học kì qua'. Sau đó thu thập các thông tin sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1c60da824ff4b1c53f4a3f5631694bc7c44f9022",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1283,
+      "length_token": 591,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\n...\n- Quyết tâm và mục tiêu hướng tới trong thời gian tới.\nHướng dẫn:\nBước 1. Xác định nội dung chính và thu thập dữ liệu.\nEm cùng nhóm xác định nội dung chính của video là 'hành trình học tập của lớp 10A3 trong học kì qua'. Sau đó thu thập các thông tin sau:\n- Số giờ học nhóm: 12 buổi.\n- Số bài kiểm tra lớn: 5 bài.\n- Số buổi sinh hoạt chuyên đề: 3 buổi.\n- Số lượt thuyết trình trước lớp: 10 lượt.\n- Nhân vật điểm nhấn. Ví dụ:\n+ Bạn Hân: Tiến bộ vượt bậc trong môn Tiếng Anh.\n+ Bạn Minh Triết: Đạt chứng chỉ MOS (microsoft Office Specialist) quốc tế - một chứng chỉ đánh giá kĩ năng sử dụng các phần mềm văn phòng như Word, Excel, Powerpoint ở mức thành thạo.\n+ Bạn Hoàng Quân: Từ học lực trung bình môn Toán nay đạt điểm khá.\n+ Bạn Mai: Luôn giữ ổn định top đầu trong môn Ngữ văn.\nEm có thể bổ sung thêm các thông tin khác phù hợp với tình hình của lớp.\nBước 2. Dựa vào kết quả AI cung cấp và phân vai cho phù hợp với lớp.\n| Công việc | Người phụ trách |\n|----------------------|-------------------|\n| Viết kịch bản | |\n| Lời dẫn mở đầu | |\n| Quay phim | |\n| Chụp hình | |\n| Ghi âm, lời thoại | |\n| Dựng video | |\n| Kiểm tra, hoàn thiện | Cả nhóm phối hợp |\nBước 3. Kiểm tra và chỉnh sửa kịch bản.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6d373ca3dc753061c3b56ca339e35c814907dd5e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1484,
+      "length_token": 695,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\n...\n+ Bạn Mai: Luôn giữ ổn định top đầu trong môn Ngữ văn. Em có thể bổ sung thêm các thông tin khác phù hợp với tình hình của lớp. Bước 2. Dựa vào kết quả AI cung cấp và phân vai cho phù hợp với lớp. | Công việc | Người phụ trách | |----------------------|-------------------| | Viết kịch bản | | | Lời dẫn mở đầu | | | Quay phim | | | Chụp hình | | | Ghi âm, lời thoại | | | Dựng video | | | Kiểm tra, hoàn thiện | Cả nhóm phối hợp | Bước 3. Kiểm tra và chỉnh sửa kịch bản.\n- Em cùng nhóm đọc lại toàn bộ kịch bản để kiểm tra:\n+ Nội dung có rõ ràng, phù hợp với lớp mình không?\n+ Cảnh quay có khả thi trong điều kiện thực tế không?\n+ Lời thoại có tự nhiên, đúng giọng nói học sinh không?\n- Nếu cần, em có thể dùng AI để đề xuất cách rút gọn lời dẫn, sắp xếp lại trình tự các cảnh hoặc làm cho ngôn ngữ mượt mà hơn. Sau đó, nhóm sẽ lựa chọn và điều chỉnh lại theo đúng tình hình thực tế.\nBước 4. Lên lịch quay và thực hiện quay video.\n- Nhóm quay video chia lịch quay theo tiết học trống hoặc giờ ra chơi, đảm bảo không làm gián đoạn hoạt động học tập chung của lớp.\n- Một số cảnh cần quay lại nhiều lần để có được góc quay rõ nét, âm thanh rõ ràng.\nBước 5. Dựng và hoàn thiện video.\n- Sau khi quay xong video, bạn phụ trách dựng phim sẽ ghép hình ảnh, âm thanh và lời thoại theo đúng kịch bản.\n- Nếu có hiệu ứng, nhạc nền hoặc phụ đề, nhóm cần chọn sao cho phù hợp với nội dung và không gây rối mắt.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "25a0037a142854a627d2850465ad3151a6ddd87d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1158,
+      "length_token": 555,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\n...\n- Nếu có hiệu ứng, nhạc nền hoặc phụ đề, nhóm cần chọn sao cho phù hợp với nội dung và không gây rối mắt.\n- Cả nhóm xem lại video một lần cuối, chỉnh sửa nếu cần trước khi nộp bản hoàn chỉnh cho giáo viên chủ nhiệm.\nBước 6. Chuẩn bị giới thiệu video trong buổi họp.\n- Lớp trưởng hoặc lớp phó học tập sẽ chuẩn bị một lời giới thiệu ngắn (khoảng 30 giây) để dẫn vào video trong buổi họp phụ huynh.\n- Video có thể được trình chiếu trên màn hình lớp hoặc gửi đường dẫn cho cha mẹ học sinh nếu họp trực tuyến.\nNhiệm vụ 12.2. Tạo ảnh bìa cho video bằng công cụ AI tạo sinh\nSau khi lớp em hoàn thành phần quay và dựng video cho buổi họp phụ huynh, nhóm thiết kế được giao nhiệm vụ tạo ảnh bìa cho video. Ảnh bìa cần truyền tải được chủ đề của video, thể hiện tinh thần học tập tích cực của lớp và có thể dùng để hiển thị trên màn hình hoặc gửi kèm trong thư mời điện tử. Em được giao sử dụng công cụ AI tạo sinh để thiết kế ảnh bìa sao cho phù hợp, rõ ràng và mang bản sắc riêng của lớp.\nYêu cầu:\nEm hãy sử dụng công cụ AI tạo sinh để tạo ảnh bìa cho video của lớp. Ảnh bìa cần:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "068cb3d6c7ae0018159be26858848987a36e3710",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1592,
+      "length_token": 766,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\n...\ncụ AI tạo sinh Sau khi lớp em hoàn thành phần quay và dựng video cho buổi họp phụ huynh, nhóm thiết kế được giao nhiệm vụ tạo ảnh bìa cho video. Ảnh bìa cần truyền tải được chủ đề của video, thể hiện tinh thần học tập tích cực của lớp và có thể dùng để hiển thị trên màn hình hoặc gửi kèm trong thư mời điện tử. Em được giao sử dụng công cụ AI tạo sinh để thiết kế ảnh bìa sao cho phù hợp, rõ ràng và mang bản sắc riêng của lớp. Yêu cầu: Em hãy sử dụng công cụ AI tạo sinh để tạo ảnh bìa cho video của lớp. Ảnh bìa cần:\n- Phù hợp với nội dung video (ví dụ: hành trình học tập, tinh thần vượt khó, sự tiến bộ).\n- Có thể hiện tiêu đề video, tên lớp hoặc thông điệp ngắn gọn.\n- Thể hiện được phong cách riêng của lớp (gần gũi, nghiêm túc, vui tươi,...)\n- Ghi rõ đây là sản phẩm được tạo ra bằng công cụ AI tạo sinh.\nHướng dẫn:\nBước 1. Xác định nội dung cần thể hiện.\nEm xác định các yếu tố cần thể hiện trên ảnh bìa:\n- Tiêu đề video: 'chặng đường học tập lớp 10A3'.\n- Hình ảnh gợi ý: lớp học, học sinh đang thuyết trình, học nhóm.\n- Số học sinh trong ảnh (ví dụ: 5 - 7 bạn).\n- Một số chi tiết đại diện cho sự tiến bộ: chứng chỉ, bảng điểm, sách vở,...\nBước 2. Viết prompt cho công cụ AI tạo sinh.\nVí dụ prompt: ' Thiết kế ảnh bìa cho video học sinh lớp 10, chủ đề 'hành trình học tập '. Có 6 học sinh đang học nhóm trong lớp, một bạn cầm chứng chỉ MOS. Phong cách hiện đại, nền sáng, có dòng chữ: 'chặng đường học tập lớp 10A3'. Đây là hình ảnh tạo bằng công cụ AI.'\nBước 3. Xem kết quả và điều chỉnh prompt.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "addf533c60c221806c1d45e6506a9d3a31e873d2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 972,
+      "length_token": 452,
+      "source_file": "ttnt\\Lop10\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8d5d41c1cd51ff75d30fe84604094fe1fbccbedd",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 12\"]\n### Thực hành:\n...\n- Một số chi tiết đại diện cho sự tiến bộ: chứng chỉ, bảng điểm, sách vở,... Bước 2. Viết prompt cho công cụ AI tạo sinh. Ví dụ prompt: ' Thiết kế ảnh bìa cho video học sinh lớp 10, chủ đề 'hành trình học tập '. Có 6 học sinh đang học nhóm trong lớp, một bạn cầm chứng chỉ MOS. Phong cách hiện đại, nền sáng, có dòng chữ: 'chặng đường học tập lớp 10A3'. Đây là hình ảnh tạo bằng công cụ AI.' Bước 3. Xem kết quả và điều chỉnh prompt.\n- Em kiểm tra kết quả, tự đánh giá:\n+ Có đủ người và bối cảnh không?\n+ Hình ảnh có rõ nội dung học tập không?\n- Em có thể lặp lại nhiều lần để điều chỉnh chi tiết hoặc thảo luận với bạn cùng nhóm để viết prompt rõ hơn.\nBước 4. Kiểm tra và hoàn thiện ảnh bìa.\n- Sau khi có ảnh phù hợp, em ghi chú rõ: 'ảnh được tạo bởi công cụ AI tạo sinh' ở góc dưới hoặc bên ngoài khung video.\n- Lưu ảnh để sử dụng trong phần mở đầu video hoặc trong tài liệu trình chiếu."
+  }
+]

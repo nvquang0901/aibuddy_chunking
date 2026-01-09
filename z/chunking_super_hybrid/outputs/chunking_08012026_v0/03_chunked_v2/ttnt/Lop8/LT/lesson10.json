@@ -1,0 +1,170 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "78c056fdf6fb177721930769d7ec19d1bcc37792",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 737,
+      "length_token": 352,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Mục tiêu:\n\n## Khởi động:\nNgười dùng đang trao đổi với một phần mềm AI.\nNgười dùng:\nTôi bị mất một vài dữ liệu quan trọng.\nAI:\nMình rất tiếc khi biết điều đó. Bạn chắc đang thấy khá buồn?\nNgười dùng:\nMột phần. Nhưng sao bạn lại nhận định như vậy?\nAI:\nMình phân tích giọng nói và cách bạn nói để đoán cảm xúc của bạn.\nNgười dùng: Nhưng nếu bạn đoán sai thì sao? Tại sao bạn lại đoán cảm xúc?\nAI: Mình có thể đoán sai vì phán đoán của mình dựa trên dữ liệu được hướng dẫn. Mình đoán để có thể đưa ra phản hồi phù hợp hơn với cảm xúc của bạn.\n1. AI có nên đưa ra phản hồi mang tính cảm xúc không?\n2. Người dùng có quyền được biết khi AI đang phân tích cảm xúc của mình không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "d202b18dbb497f33c94df5563d910d207114b15f",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 248,
+      "length_token": 127,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được AI cảm xúc có đặc điểm gì.\n- Nêu được lợi ích và tác hại của AI cảm xúc.\n- Lấy được ví dụ minh hoạ về AI cảm xúc và vấn đề đạo đức."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "33eed88e4afc3e84eafadc2369b8a3250c9ff7fe",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 949,
+      "length_token": 473,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Khám phá",
+      "parent_chunk_id": "7b26e4a04f0503fd1f8a17dfd7ed94a76a746ded",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Khám phá:\n1. Trí tuệ nhân tạo cảm xúc\na) Trí tuệ nhân tạo cảm xúc là gì?\nTrong hoạt động Khởi động, AI đã chủ động đưa ra phán đoán về cảm xúc của người dùng và nói rằng việc phán đoán này giúp đưa ra các phản hồi phù hợp hơn. Vậy nếu AI phán đoán sai hoặc người dùng không muốn điều đó thì sao?\nAI cảm xúc (affective AI) là lĩnh vực nghiên cứu và phát triển các hệ thống máy có khả năng phát hiện, phân tích và phản hồi cảm xúc của con người.\nVí dụ:\nAn ủi khi người dùng buồn;\nKhen ngợi khi người dùng đạt kết quả tốt;\nNhẹ nhàng hơn nếu người dùng đang tức giận.\nMáy có thể dùng nhiều cách để nhận ra cảm xúc của người dùng như:\n- Phân tích biểu cảm khuôn mặt (như cười, cau mày,...).\n- Nhận dạng giọng nói (như giọng nói cao hay thấp, nhanh hay chậm,...).\n- Quan sát hành vi hoặc ngôn ngữ của người dùng.\nSau khi 'hiểu' cảm xúc, máy có thể điều chỉnh cách phản hồi cho phù hợp.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "77174d6a2d195301c863bbe955e1febba15480c3",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1028,
+      "length_token": 509,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Khám phá",
+      "parent_chunk_id": "7b26e4a04f0503fd1f8a17dfd7ed94a76a746ded",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Khám phá:\n...\n- Quan sát hành vi hoặc ngôn ngữ của người dùng. Sau khi 'hiểu' cảm xúc, máy có thể điều chỉnh cách phản hồi cho phù hợp.\nb) Đặc điểm của trí tuệ nhân tạo cảm xúc\nAI cảm xúc sẽ:\n- -không có cảm xúc thật: Máy không 'cảm nhận' như con người, mà chỉ xử lí và bắt chước cách thể hiện cảm xúc dựa trên dữ liệu được huấn luyện.\n- -phản hồi theo kịch bản có sẵn: Các phản ứng của máy được lập trình hoặc học từ ví dụ, không phải do cảm xúc thật chi phối.\n- -phụ thuộc vào dữ liệu: AI cảm xúc hoạt động hiệu quả hay không phụ thuộc vào chất lượng hình ảnh, âm thanh và ngữ cảnh mà nó được huấn luyện.\n- -tạo cảm giác thân thiện: Khi sử dụng đúng cách, AI cảm xúc giúp máy trở nên dễ tiếp cận và khiến người dùng cảm thấy được quan tâm.\nAI cảm xúc có thể khiến cho máy giao tiếp giống con người nhưng cần hiểu rằng đây chỉ là sự mô phỏng, không phải cảm xúc thật. Việc hiểu rõ giới hạn này giúp con người sử dụng AI một cách thích hợp và có trách nhiệm hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "02d3c4163b44c98639f08acb637914f757965a81",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1805,
+      "length_token": 910,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Ghi nhớ:\n- AI cảm xúc (affective AI) phân tích biểu cảm, giọng nói và hành vi để nhận dạng cảm xúc của con người.\n- Máy không có cảm xúc thật, chỉ mô phỏng phản ứng dựa trên dữ liệu được lập trình hoặc huấn luyện.\n2. Lợi ích và tác hại của trí tuệ nhân tạo cảm xúc\na) Lợi ích\nTrong hoạt động Khởi động, nếu AI phán đoán đúng được cảm xúc của người dùng và đưa ra các phản hồi tích cực dựa trên cảm xúc đó thì sẽ giúp ích rất nhiều trong quá trình trò chuyện tiếp theo giữa phần mềm và người dùng.\nAI cảm xúc phán đoán tốt có thể mang đến:\n- -giao tiếp tự nhiên hơn: Nhận dạng cảm xúc và phản hồi phù hợp, giúp người dùng cảm thấy được lắng nghe.\n- -hỗ trợ tâm lí cơ bản: Có thể an ủi, động viên người dùng khi cần thiết.\n- -tăng hiệu quả tương tác: Phản hồi phù hợp với cảm xúc của người dùng, giúp giao tiếp trôi chảy.\nb) Tác hại\nTrong hoạt động Khởi động, nếu phán đoán là không chính xác hoặc người dùng không muốn điều đó, cảm thấy bị xâm phạm sự riêng tư thì việc đưa ra phán đoán này sẽ không có tác dụng, thậm chí còn gây ra các cảm xúc tiêu cực cho người sử dụng.\nAI cảm xúc cũng có thể mang đến tác hại khi:\n- -phán đoán sai cảm xúc: Dễ gây hiểu lầm nếu AI đoán nhầm trạng thái người dùng.\n- -xâm phạm quyền riêng tư: Cảm xúc là thông tin cá nhân, nếu thu thập không rõ ràng có thể bị lạm dụng.\n- -thao túng hành vi: AI có thể bị dùng để điều khiển cảm xúc người dùng, ví dụ hướng người dùng đến một quảng cáo đã được cài đặt trước.\nTừ những phân tích trên cho thấy AI cảm xúc có thể mang lại trải nghiệm tích cực nếu được sử dụng để hỗ trợ và tôn trọng người dùng. Tuy nhiên, nếu bị khai thác để thao túng cảm xúc mà không minh bạch hoặc chưa được sự cho phép, nó có thể xâm phạm quyền riêng tư và gây ra những tác động tiêu cực."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "d75a219712b412557ae4c9a0c9a5eaa208e733d7",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1493,
+      "length_token": 762,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Ghi nhớ:\nAI cảm xúc có thể nâng cao chất lượng tương tác nếu phản hồi phù hợp với cảm xúc người dùng. Tuy nhiên, phán đoán sai hoặc sử dụng không phù hợp có thể gây khó chịu và mất lòng tin.\n3. AI cảm xúc: lợi ích và rủi ro đạo đức\nCông nghệ AI có thể phân tích nét mặt, giọng nói để phán đoán cảm xúc của con người. Nếu sử dụng đúng cách, đây là công cụ hữu ích. Nhưng nếu dùng sai, nó có thể gây hại hoặc xâm phạm quyền riêng tư.\n- AI cảm xúc được sử dụng để hỗ trợ con người và cải thiện trải nghiệm học tập. Ví dụ, một ứng dụng học trực tuyến sử dụng AI để nhận dạng khi học sinh có vẻ căng thẳng hoặc mệt mỏi thông qua nét mặt và giọng nói. Khi đó, hệ thống sẽ tự điều chỉnh bài học chậm lại và gợi ý học sinh nghỉ ngơi. Điều này giúp việc\nhọc trở nên nhẹ nhàng và phù hợp với cảm xúc người học.\n- AI cảm xúc bị lợi dụng để thao túng hành vi tiêu dùng của người sử dụng, như vậy là không minh bạch và thiếu đạo đức.\nVí dụ, một trang web bán hàng âm thầm dùng AI để phân tích biểu cảm người dùng qua camera mà chưa xin phép. Khi nhận thấy người dùng có biểu hiện buồn, trang web chủ động hiện quảng cáo các sản phẩm an ủi như bánh ngọt hoặc đồ giảm giá. Người dùng có thể bị thúc đẩy mua sắm không cần thiết vì đang bị ảnh hưởng bởi cảm xúc.\nCùng một công nghệ nhưng cách sử dụng sẽ quyết định tác động tốt hay xấu. Vì thế, AI cảm xúc cần được kiểm soát chặt chẽ, đảm bảo tôn trọng cảm xúc và quyền riêng tư của người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "3f0be872eabe858e4e3d08778c0ef3d93b729f32",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 871,
+      "length_token": 457,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. AI cảm xúc là gì?\n- A. AI có khả năng tự học nâng cao.\n- B. AI có thể nhận dạng và phản hồi cảm xúc của con người.\n- C. AI sử dụng dữ liệu lớn để dự đoán xu hướng.\n- D. AI được lập trình để chơi trò chơi.\n2. Một tác hại tiềm ẩn của AI cảm xúc là gì?\n- A. Làm việc kém hiệu quả.\n- B. Gây nghiện trò chơi điện tử.\n- C. Xâm phạm quyền riêng tư và dữ liệu cá nhân.\n- D. Không thể phân tích dữ liệu lớn.\n3. AI cảm xúc có thể gây rủi ro đạo đức nếu\n- A. giúp học sinh học tập hiệu quả hơn.\n- B. hiển thị quảng cáo dựa trên cảm xúc mà không xin phép.\n- C. phân tích cảm xúc để hỗ trợ y tế.\n- D. điều chỉnh tốc độ bài học theo cảm xúc của học sinh.\n1. Em hãy nêu một lợi ích của AI cảm xúc trong đời sống hằng ngày.\n2. Em hãy nêu một tình huống AI cảm xúc có thể gây lo ngại về đạo đức."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "ac9dabbdfe100fdecc932f60011e4d03da71fe15",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 285,
+      "length_token": 143,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop8/LT/lesson10/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 10\"]\n### Ghi nhớ:\nAI cảm xúc giúp máy hiểu cảm xúc người dùng, nhưng cũng có thể bị lạm dụng để thao túng hành vi. Cần có quy định đạo đức rõ ràng trong việc phát triển và ứng dụng công nghệ này để bảo vệ quyền riêng tư cá nhân."
+  }
+]

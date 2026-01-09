@@ -1,0 +1,92 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Thực hành thu thập và xử lí dữ liệu đơn giản.
+- Nhận thức được tầm quan trọng của chất lượng và tính pháp lí của dữ liệu.
+
+## Heading: Khởi động
+
+Trong Bài 9, em đã được tìm hiểu các bước lập kế hoạch chi tiết dự án sử dụng ứng dụng AI nhận dạng đồ vật bằng camera và thông báo qua giọng nói để giải quyết tình huống của cô bạn Nam bị khiếm thị. Để AI nhận dạng đồ vật chính xác, cần thu thập các loại dữ liệu hình ảnh, âm thanh phù hợp, sau đó làm sạch dữ liệu, sắp xếp và gán nhãn đúng.
+Theo em, để triển khai thu thập và chuẩn bị dữ liệu, em cần làm những gì?
+
+## Heading: Khám phá
+
+1. Tổng quan hoá thu thập và chuẩn bị dữ liệu
+Trong các dự án AI, dữ liệu là yếu tố quan trọng nhất giúp mô hình AI học và hoạt động chính xác. Để AI có thể nhận dạng được hình ảnh, âm thanh hay văn bản đúng cách, cần thu thập và chuẩn bị dữ liệu theo quy trình cụ thể gồm 5 bước như sau:
+Bước 1. Xác định mục tiêu thu thập dữ liệu
+Xác định mục tiêu của việc thu thập dữ liệu là dùng dữ liệu để huấn luyện AI làm được gì (nhận dạng được đồ vật, phân biệt được âm thanh hay đọc chữ,...). Đồng thời, cần xác định loại dữ liệu phù hợp như hình ảnh, âm thanh, văn bản hoặc dữ liệu cảm biến.
+Bước 2. Thu thập dữ liệu
+Tiến hành thu thập dữ liệu từ các nguồn phù hợp. Có thể tự tạo dữ liệu bằng cách chụp ảnh, ghi âm, viết văn bản,… hoặc sử dụng dữ liệu có sẵn trên Internet (cần kiểm tra bản quyền). Dữ liệu cần đa dạng về góc chụp, điều kiện ánh sáng, giọng nói,... và phải đảm bảo đạo đức: không sử dụng hình ảnh cá nhân, thông tin riêng tư nếu chưa có sự đồng ý của người đó.
+Bước 3. Sắp xếp và phân loại dữ liệu
+Dữ liệu sau khi thu thập cần được sắp xếp rõ ràng để dễ sử dụng. Nên tạo các thư mục theo dữ liệu (ví dụ: ảnh cốc, ảnh điện thoại) và đặt tên tệp có ý nghĩa, thống nhất để dễ quản lí và huấn luyện AI.
+Bước 4. Chọn lọc dữ liệu
+Dữ liệu cần được kiểm tra và chọn lọc. Những tệp bị lỗi như hình mờ, âm thanh méo, nội dung sai hoặc bị trùng lặp nên được loại bỏ. Dữ liệu giữ lại phải rõ ràng, đủ thông tin và không bị nhiễu, đảm bảo chất lượng cho việc huấn luyện.
+Bước 5. Đánh giá và cải tiến dữ liệu
+Kiểm tra, đánh giá lại toàn bộ dữ liệu, xem xét đã đủ số lượng chưa, có đa dạng không hay chất lượng đã tốt chưa. Nếu dữ liệu còn thiếu hoặc chưa tốt, cần bổ sung thêm dữ liệu để mô hình AI học được đầy đủ và hoạt động chính xác hơn.
+Hình 10.1. Các bước thu thập và chuẩn bị dữ liệu
+
+## Heading: Ghi nhớ
+
+Để  chuẩn  bị  dữ  liệu  cho  AI  hiệu  quả,  cần  thực  hiện 5 bước: (1) Xác định mục tiêu → (2) Thu thập dữ liệu → (3) Sắp xếp và phân loại dữ liệu → (4) Chọn lọc dữ liệu → (5) Đánh giá và cải tiến dữ liệu.
+2. Tầm quan trọng của chất lượng và tính pháp lí của dữ liệu
+Dữ liệu có chất lượng tốt giúp AI học đúng và nhận dạng chính xác. Nếu dữ liệu mờ, sai hoặc quá ít, AI dễ bị nhầm lẫn và hoạt động kém hiệu quả. Ví dụ, nếu ảnh đồ vật bị tối hoặc không rõ, AI có thể không nhận ra được đồ vật. Dữ liệu càng tốt, AI càng học giỏi và dùng được trong thực tế.
+Để có dữ liệu hình ảnh chất lượng, cần chụp ảnh rõ nét, không bị mờ và đảm bảo đủ ánh sáng để dễ nhìn. Mỗi đồ vật nên được chụp từ nhiều góc độ khác nhau như từ trên xuống, từ bên cạnh và trong nhiều bối cảnh như trong phòng, gần cửa sổ, ngoài trời,… Việc này giúp AI nhận dạng tốt hơn trong các tình huống thực tế. Sau khi chụp, cần đặt đúng tên cho từng ảnh để tránh nhầm lẫn khi huấn luyện. Mỗi loại đồ vật nên thu thập khoảng 20 - 30 ảnh giúp mô hình có đủ dữ liệu để học và nhận dạng chính xác.
+Ngoài việc thu thập dữ liệu chất lượng, cần chú ý tôn trọng bản quyền. Tính pháp lí của dữ liệu là việc thu thập và sử dụng dữ liệu phải đúng luật. Các dữ liệu được tìm thấy trên mạng không thể dùng tự do, một số dữ liệu (như hình ảnh có khuôn mặt, giọng nói, thông tin cá nhân,…) cần có sự đồng ý của người liên quan mới được sử dụng. Chỉ nên dùng nội dung có giấy phép rõ ràng hoặc thuộc phạm vi công cộng. Nếu vi phạm bản quyền, có thể bị cảnh báo, yêu cầu gỡ bỏ nội dung hoặc bị xử phạt theo quy định của pháp luật.
+Khi làm dự án AI, cần đảm bảo dữ liệu thu thập là hợp pháp và có sự cho phép nếu cần. Không được xâm phạm quyền riêng tư của người khác và chỉ sử dụng dữ liệu đúng mục đích đã đề ra, chẳng hạn như dùng cho học tập chứ không chia sẻ công khai khi chưa được đồng ý. Việc tuân thủ pháp luật và đạo đức trong sử dụng dữ liệu sẽ giúp dự án được tin tưởng và phát triển bền vững hơn.
+
+## Heading: Ghi nhớ
+
+Dữ liệu chất lượng, hợp pháp và tôn trọng quyền riêng tư  là  nền  tảng  giúp  AI  học  hiệu  quả  và  dự  án  được tin tưởng, bền vững.
+3. Thực hành: Thu thập và xử lí dữ liệu cho dự án 'ứng dụng AI hỗ trợ người khiếm thị'
+
+## Heading: Thực hành
+
+Nhiệm vụ: Tiến hành triển khai thu thập và chuẩn bị dữ liệu tập huấn cho AI hỗ trợ người khiếm thị. Dự án cần dữ liệu hình ảnh của các đồ vật quen thuộc như: cái cốc, quyển sách, cái bút,...
+Hướng dẫn:
+Để AI có thể học và nhận dạng đúng các đồ vật, cần chuẩn bị một bộ dữ liệu hình ảnh có chất lượng tốt. Dữ liệu tốt sẽ giúp mô hình AI học chính xác, hoạt động hiệu quả hơn và tránh sai sót. Sau đây là các bước đơn giản giúp thu thập và xử lí dữ liệu hình ảnh một cách cẩn thận, khoa học và đảm bảo tính pháp lí.
+Bước 1. Xác định mục tiêu thu thập dữ liệu
+Xác định rõ mục tiêu thu thập dữ liệu trong dự án này là huấn luyện AI để nhận dạng một số đồ vật quen thuộc. Các thành viên thảo luận và thống nhất lựa chọn 3 - 5 loại đồ vật cụ thể, chẳng hạn như: cốc, sách, điều khiển ti vi, bút viết,... Sau đó, điền vào bảng kế hoạch tên các đồ vật và số lượng ảnh dự kiến sẽ thu thập.
+Lưu ý: Chọn đồ vật có hình dạng rõ ràng, dễ phân biệt để mô hình AI học tốt hơn.
+Bước 2. Thu thập dữ liệu hình ảnh
+Sau khi xác định đồ vật cần thu thập dữ liệu, chụp ảnh từng loại bằng camera điện thoại, máy tính bảng hoặc webcam. Mỗi đồ vật cần ít nhất từ 20 - 30 ảnh được chụp ở nhiều góc độ khác nhau và trong các điều kiện ánh sáng khác nhau (ví dụ: ánh sáng ban ngày, trong lớp học, có đèn,…). Ngoài ra, có thể sử dụng hình ảnh từ Internet, nhưng cần đảm bảo rõ nguồn gốc và quyền sử dụng.
+Lưu ý về đạo đức dữ liệu: Không chụp ảnh có khuôn mặt người khi chưa được đồng ý. Không dùng ảnh trên mạng nếu chưa đảm bảo về bản quyền.
+Bước 3. Phân loại và sắp xếp dữ liệu
+Khi đã thu thập đủ dữ liệu ảnh các đồ vật, cần sắp xếp chúng một cách có tổ chức. Tạo các thư mục tương ứng với từng loại đồ vật, ví dụ: Cups, Books, Pens,... Mỗi ảnh nên được đặt tên rõ ràng, dễ theo dõi, giúp thuận tiện hơn trong quá trình huấn luyện và xử lí dữ liệu sau này.
+Hình 10.2. Tạo các thư mục tương ứng với các đồ vật
+Bước 4. Chọn lọc dữ liệu
+Dữ liệu chất lượng là yếu tố rất quan trọng nên cần kiểm tra toàn bộ ảnh đã chụp. Nếu ảnh bị mờ, thiếu sáng hoặc chụp sai đồ vật thì nên xoá đi. Đồng thời, cần đảm bảo số lượng ảnh tương đối cân bằng giữa các đồ vật để tránh tình trạng mô hình học lệch, chỉ nhận dạng tốt một số đồ vật nhất định.
+Bước 5. Đánh giá và cải tiến dữ liệu
+Đánh giá lại bộ dữ liệu, kiểm tra xem các góc chụp đã đủ đa dạng chưa, có đồ vật nào khó phân biệt không và bổ sung thêm ảnh nếu cần thiết. Đây là bước giúp đảm bảo mô hình AI sau này có thể nhận dạng đồ vật chính xác và ổn định hơn.
+Trong Bài 9, khi lên kế hoạch, chúng ta đã có biểu mẫu: Thu thập và xử lí dữ liệu hình ảnh. Trải qua các bước chúng ta sẽ có biểu mẫu thu thập và xử lí dữ liệu hoàn chỉnh.
+Bảng 10.1. Chuẩn bị dữ liệu hình ảnh
+| Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh                                                       | Thu thập dữ liệu hình ảnh                 | Thu thập dữ liệu hình ảnh                |
+|-----------------------------|-----------------------------|-----------------------------|---------------------------------------------------------------------------------|-------------------------------------------|------------------------------------------|
+| Nhóm dữ liệu                | Tên dữ liệu                 | Số lượng hình ảnh           | Mô tả                                                                           | Dữ liệu đã được đặt tên đúng và phân loại | Đánh giá chất lượng hình ảnh             |
+| Cups                        | cup                         | 30                          | Loại cốc sử dụng có thể có quai hoặc không có quai, hình dáng, màu sắc đa dạng. | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:   | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:  |
+| TV remotes                  | TV remote                   | 30                          | Điều khiển ti vi có nhiều hình dáng và màu sắc đa dạng.                         | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:   | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:  |
+| Pens                        | Pen                         | 30                          | Loại bút sử dụng có thể là bút mực, bút bi, có hình dáng và màu sắc đa dạng.    | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:   | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:  |
+| Books                                                      | Book                                                       | 30                                                         | Sách có nhiều hình dáng và màu sắc đa dạng.                | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:                    | Đạt yêu cầu:  Làm lại hoặc chỉnh sửa:                    |
+|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|
+| Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. | Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. | Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. | Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. | Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. | Tương tự như vậy có thể thu thập hình ảnh các đồ vật khác. |
+
+## Heading: Luyện tập
+
+1. Vì  sao cần loại bỏ dữ liệu bị mờ, méo tiếng hoặc sai nội dung khi chuẩn bị dữ liệu cho AI?
+- A. Để tiết kiệm dung lượng bộ nhớ.
+- B. Vì dữ liệu lỗi sẽ làm AI học sai và nhận dạng thiếu chính xác.
+- C. Vì dữ liệu này không hợp pháp.
+- D. Để dữ liệu trông đẹp mắt hơn.
+2. Hành vi nào sau đây là vi phạm nguyên tắc đạo đức khi thu thập dữ liệu?
+- A. Chụp nhiều góc độ khác nhau của đồ vật.
+- B. Đặt tên ảnh theo đúng loại đồ vật.
+- C. Sử dụng ảnh có khuôn mặt người mà chưa được sự đồng ý của người đó.
+- D. Lưu trữ dữ liệu trong thư mục riêng biệt.
+3. Tại sao cần kiểm tra bản quyền khi sử dụng dữ liệu có sẵn trên Internet?
+- A. Để tiết kiệm thời gian xử lí.
+- B. Vì nếu vi phạm bản quyền có thể bị xử phạt hoặc phải gỡ nội dung.
+- C. Để làm cho dữ liệu phong phú hơn.
+- D. Vì dữ liệu trên mạng luôn sai.
+
+## Heading: Vận dụng
+
+Sau khi học xong Bài 9, em đã chọn một vấn đề cộng đồng cụ thể và lập kế hoạch chi tiết cho dự án AI. Dựa vào kiến thức Bài 10, em đã nắm rõ các bước thu thập dữ liệu, em hãy thu thập và chuẩn bị dữ liệu cho AI để giải quyết vấn đề cộng đồng mà em chọn.

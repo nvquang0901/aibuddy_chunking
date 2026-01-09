@@ -1,0 +1,116 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ec591cf770b459940461923536b8708d3b9bd76c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 743,
+      "length_token": 346,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được những việc máy thông minh có thể giúp em trong học tập, sinh hoạt.\n- Trình bày được một hoạt động của máy thông minh dựa trên trải nghiệm thực tế cùng AI Buddy .\n- Sử dụng công cụ AI Buddy để đặt câu hỏi, ghi âm và đánh giá khả năng trả lời của máy.\n- Máy thông minh có thể giúp con người một số việc trong sinh hoạt hằng ngày.\n- Một số máy thông minh có thể giúp em trong học tập.\n1. Máy thông minh nào dưới đây giúp em học tập?\n- A. Đèn thông minh bật sáng khi em bước vào nhà.\n- B. Rô-bốt thông minh có thể nói chuyện và giúp em học chữ cái.\n- C. Điều hoà thông minh tự điều chỉnh nhiệt độ phù hợp.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d4886eae1644d7726508b1badf5087d389ba58d2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1162,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập"
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Máy lọc không khí sẽ trả lời thế nào khi Dương hỏi: 'bây giờ, không khí trong phòng có sạch không?'?\n- A. Mình tắt đây.\n- B. Tăng tốc.\n- C. Chất lượng không khí: Tốt.\n3. Ghép mỗi loại máy thông minh với việc máy làm được.\n4. Chọn từ thích hợp ( sinh hoạt , thông minh) thay cho chỗ trống trong câu sau: Máy \\_\\_(1)\\_\\_ có thể giúp con người một số việc trong \\_\\_(2)\\_\\_ hằng ngày.\n5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu sau:\n6. Tưởng tượng em có một bạn rô-bốt. Nói 2 - 3 câu kể về những việc em muốn rô-bốt giúp mình mỗi ngày.\n| Máy thông minh | Việc máy làm được |\n|---------------------------|---------------------------------|\n| 1. Đèn thông minh | a) Giúp em học toán |\n| 2. Rô-bốt dạy học | b) Tự dọn sàn nhà |\n| 3. Máy hút bụi thông minh | c) Tự bật sáng khi có người vào |\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------|--------|-------|\n| a) Máy thông minh cần con người điều khiển bằng tay. | | |\n| b) Một số máy thông minh có thể giúp em học bài. | | |\n| c) Máy thông minh không thể nói chuyện với con người. | | |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7efa0904151aa63a94ae2267b850f6f37fccc23e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 871,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Học tiếng Anh cùng AI Buddy\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 13 thực hành để kích hoạt chế độ thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm , nói: Từ quả táo trong tiếng Anh là gì? và quan sát kết quả máy phản hồi.\nHình 1. Kết quả AI Buddy trả lời\nBước 4: Nhấn nút Ghi âm , nói: Bạn đọc từ bàn bằng tiếng Anh được không? và quan sát kết quả máy phản hồi.\nNhiệm vụ 2: Đặt yêu cầu cho máy\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm, nói: Lớp 1 bài 13 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 2.\nBước 3: Nghĩ về một công việc em cần máy làm giúp. Nhấn nút Ghi âm và nói yêu cầu đó với AI Buddy .\nVí dụ: Sắp xếp các số theo thứ tự từ nhỏ đến lớn: 8, 1, 3, 5.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d10d99916615e64922df42680b46eccaa2ab3c47",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1115,
+      "length_token": 566,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nVí dụ: Sắp xếp các số theo thứ tự từ nhỏ đến lớn: 8, 1, 3, 5.\nHình 2. Kết quả AI Buddy trả lời\nBước 4: Quan sát kết quả và đánh giá: Máy có làm được không? Máy cần học thêm điều gì?\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: NGUYỄN Thị THANH Loan - LÊ Hoài THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: NGUYỄN Thị THANH Loan - LÊ Hoài THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam. Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "2f6d25298df08a60e4a28d0807f932c92abdc689",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 748,
+      "length_token": 356,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nNhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty CP Công nghệ Giáo dục AI Việt Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 1\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  }
+]

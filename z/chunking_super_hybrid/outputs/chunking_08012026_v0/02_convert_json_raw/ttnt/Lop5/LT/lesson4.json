@@ -1,0 +1,122 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "9c3b0cef6c8e15b144d5964ca741c4c735cf1fa0",
+      "heading": "Mục tiêu",
+      "length": 204,
+      "length_token": 109
+    },
+    "page_content": "BÀI 4. CÔNG BẰNG VÀ KHÔNG CÔNG BẰNG\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được sự công bằng và không công bằng trong một số tình huống đơn giản.\n- Hiểu rằng AI đưa ra quyết định cần đảm bảo sự công bằng."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2ef10ca5f9b7b275aca4e9a8b36923319b28c5a2",
+      "heading": "Khởi động",
+      "length": 412,
+      "length_token": 197
+    },
+    "page_content": "Trong giờ ra chơi, lớp tổ chức một trận bóng đá và nhờ AI chọn cầu thủ cho hai đội. AI chỉ chọn các bạn nam, còn các bạn nữ dù cũng đá bóng rất giỏi nhưng lại không được chọn. Các bạn nữ cảm thấy buồn vì điều đó thật không công bằng.\nHình 1. AI chỉ chọn các bạn nam vào đội bóng.\n\n## Câu hỏi:\n\n- Theo em, AI chọn như vậy có công bằng không? Vì sao?\n- Nếu muốn công bằng hơn, AI cần chọn cầu thủ dựa trên điều gì?"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "5d35ce86336cd8e96868698f2131173fccd500c8",
+      "heading": "Khám phá",
+      "length": 802,
+      "length_token": 410
+    },
+    "page_content": "1. Máy cần phải có sự công bằng, không phân biệt đối xử\nỞ sân bay có trang bị các rô-bốt thông minh để hỗ trợ trả lời các câu hỏi của hành khách. Các rô-bốt thông minh này có thể giao tiếp bằng nhiều thứ tiếng và trả lời câu hỏi của tất cả mọi người.\nHình 2. Rô bốt thông minh hoạt động tại sân bay.\n1. Chọn Đúng/ Sai với mỗi câu dưới đây:\n- A. Rô-bốt trả lời câu hỏi của tất cả người dùng.\n- B. Rô-bốt không trả lời câu hỏi của trẻ em.\n- C. Rô-bốt không phân biệt giới tính vì trả lời câu hỏi của cả nam và nữ.\n2. Cô giáo cho lớp làm một bài tập trực tuyến, AI sẽ chấm điểm. Các bạn viết chữ rõ ràng thì AI chấm chính xác. Nhưng có bạn chữ hơi xấu, dù làm đúng, AI lại chấm sai.\n- A. Theo các em, AI chấm như vậy có công bằng không? Vì sao?\n- B. Nếu để công bằng, AI cần thay đổi điều gì?\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "b8bc459f18aca29029feac0e9d3d3e2741da5cc9",
+      "heading": "Ghi nhớ",
+      "length": 1006,
+      "length_token": 469
+    },
+    "page_content": "AI cần phải công bằng với tất cả người dùng, không phân biệt độ tuổi, giới tính, nghề nghiệp hay điều kiện sống.\n2. Chia đều có chắc là công bằng?\nĐọc tình huống sau đây và trả lời câu hỏi:\nGiáo viên muốn chia lớp thành hai nhóm để chơi kéo co. AI hỗ trợ giảng dạy đã đề xuất cách chia lớp thành hai nhóm có số lượng bằng nhau. Tuy nhiên, một nhóm gồm toàn các bạn nữ, một nhóm gồm toàn các bạn nam.\n- Theo em đề xuất đó của AI có công bằng hay không? Vì sao?\nSau đó, Ai đề xuất 2 cách chia khác như sau:\n- Cách 1: AI chia lớp thành hai nhóm có số lượng bằng nhau. Số bạn nam, số bạn nữ ở hai nhóm bằng nhau.\n- Cách 2: AI chọn hai bạn học sinh làm tổ trưởng và yêu cầu hai bạn lần lượt chọn thành viên cho đội của mình.\n- -em thấy cách hai cách chia trên có công bằng không? Em thích cách nào hơn?\nHình 3. AI chia đội kéo co theo Cách 1.\nCông bằng có thể hiểu một cách đơn giản là phân chia đồng đều và không phân biệt đối xử. Tuy vậy, có nhiều tình huống cần phải suy xét kĩ để lựa chọn phương án phù hợp."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "20534926d03c3247e6ee6bcbf4868c64606e44ae",
+      "heading": "Thực hành",
+      "length": 311,
+      "length_token": 152
+    },
+    "page_content": "Nhiệm vụ : Hoạt động thảo luận nhóm.\nChia nhóm và thảo luận theo các câu hỏi sau:\n- -nếu em thiết kế AI để chọn bạn tham gia trò chơi, em sẽ dạy AI thế nào để công bằng?\n- -làm sao để AI không bỏ sót bạn nào?\nAI cần học từ dữ liệu đa dạng, đúng đắn. Con người phải lập trình và kiểm tra AI để đảm bảo công bằng."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "d69fcf28ffa77987f523248a66115ca9d329711a",
+      "heading": "Ghi nhớ",
+      "length": 195,
+      "length_token": 99
+    },
+    "page_content": "Trong nhiều trường hợp, việc chia đều chưa chắc đem đến sự công bằng, hài lòng.\nAI cũng cần được dạy, thu thập dữ liệu nhiều hơn để đưa ra quyết định công bằng, giúp mọi người đều được tôn trọng."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "5f23fff6dfd9018b0b78146ecec797f6712e2064",
+      "heading": "Luyện tập",
+      "length": 652,
+      "length_token": 307
+    },
+    "page_content": "1. Trong tiết học thể dục, AI hỗ trợ giảng dạy yêu cầu các bạn học sinh trong lớp chạy hai vòng quanh sân trường. Tuy nhiên, khi bạn Huy thông báo mình bị mệt, AI đã để bạn nghỉ ngơi mà không chạy tiếp.\nTheo em, quyết định của AI như vậy có công bằng không?\n2. Một nhóm bạn nữ tranh luận với một nhóm bạn nam về việc nhóm nào sẽ được dành quyền sử dụng sân bóng. Hai nhóm nhờ AI hỗ trợ giảng dạy giúp đỡ. AI phân xử như sau: 'sân bóng là nơi dành cho đá bóng. Mà môn đá bóng chỉ thích hợp cho các bạn nam nên nhóm bạn nam được quyền sử dụng sân đá bóng'.\nTheo em, quyết định của AI như vậy có công bằng hay không? Nếu không hãy đề xuất quyết định khác."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "fa2720fad86d6b137e883c67c6e74af03c981f46",
+      "heading": "Vận dụng",
+      "length": 628,
+      "length_token": 327
+    },
+    "page_content": "1. Trò chơi đóng vai: 'AI ra quyết định công bằng'.\nCách chơi:\nMột bạn đóng vai 'máy', các bạn còn lại đóng vai 'người'.\nBước 1: Bạn 'người' nêu ra nhiệm vụ phân chia rõ ràng cho bạn \"máy\".\nBước 2: Bạn 'máy' đề xuất cách phân chia.\nBước 3: Bạn 'người' cùng cả lớp thảo luận xem cách phân chia đã công bằng hay chưa.\nVí dụ:\n- Bạn 'người' yêu cầu AI chia 20 cái bánh cho các bạn tổ 1.\n- Bạn 'máy' chạy tới hỏi nhu cầu của các bạn tổ 1. Sau đó đưa ra đề xuất: 'tổ 1 có 5 người, các bạn đều thích ăn kẹo nên chia đều mỗi bạn 4 cái kẹo!'\n2. Em hãy tìm hiểu và nêu một tình huống mà AI đưa ra quyết định không công bằng trong thực tế."
+  }
+]

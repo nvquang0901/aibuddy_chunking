@@ -1,0 +1,223 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a8571cb0bc3705f13457cf34dca0afa6cfba9fdb",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 950,
+      "length_token": 448,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Mục tiêu:\n\n## Khởi động:\nSau khi học tiết học về an toàn giao thông, nhóm bạn An, Bình, Hoa và Lan có ý tưởng làm một dự án: thiết kế chiếc máy thông minh có thể nhận biết và phân loại các biển báo giao thông. Máy sẽ giúp các bạn học sinh ghi nhớ và phân biệt được các loại biển báo giao thông dễ dàng hơn.\nAn và các bạn nhờ thầy giáo dạy môn Tin học giúp hướng dẫn thực hiện dự án. Thầy khen ý tưởng thú vị của các bạn và sẵn sàng giúp đỡ.\nHình 1. Thầy giáo hướng dẫn các bạn thực hiện dự án.\nThầy nói:\n- Thầy sẽ hướng dẫn các em thiết kế chiếc máy thông minh nhận biết và phân loại các biển báo giao thông thành 3 nhóm chính: biển báo cấm, biển báo hiệu lệnh và biển báo nguy hiểm.\nBước đầu tiên, thầy hướng dẫn các bạn thu thập dữ liệu (là hình ảnh các loại biển báo giao thông).\n\n## Câu hỏi:\n\nTheo em, những đặc điểm nào của từng loại biển báo giúp máy nhận ra và phân loại chúng?"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e9cfbd1873a754c5743d0a4f527962284d116b8c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 221,
+      "length_token": 121,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Mục tiêu:\nBÀI 8. VẤN ĐỀ VÀ Ý TƯỞNG\n\n\n\nSau bài học này, em sẽ:\n- Thu thập được hình ảnh (vẽ hoặc chụp) để dạy máy.\n- Nhập được dữ liệu vào phần mềm học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2de3d7e3fd0565230ecfa5277f46962c09e8c708",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 478,
+      "length_token": 231,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "05c04d52c0cf7a1c22ad5a5abb57d5bc3b1a1e54",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Khám phá:\n1. Thu thập dữ liệu\nCác biển báo giao thông được thiết kế với màu sắc và hình dạng đặc trưng để người tham gia giao thông dễ dàng nhận biết và hiểu nhanh ý nghĩa của chúng. Có 3 nhóm biển báo giao thông chính:\n- Biển báo cấm: hình tròn, viền màu đỏ hoặc nền đỏ, dùng để báo hiệu điều không được phép làm.\n- Biển báo hiệu lệnh: hình tròn, nền màu xanh, dùng để báo hiệu điều bắt buộc phải thực hiện.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d2294a9d56f93c349cb8cf7b8e2751c996fa4006",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1749,
+      "length_token": 731,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "05c04d52c0cf7a1c22ad5a5abb57d5bc3b1a1e54",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Khám phá:\n...\n- Biển báo hiệu lệnh: hình tròn, nền màu xanh, dùng để báo hiệu điều bắt buộc phải thực hiện.\n- Biển báo nguy hiểm:\nhình tam giác, viền màu đỏ, dùng để cảnh báo nguy hiểm hoặc các tình huống cần chú ý phía trước.\nCác bước thu thập dữ liệu:\nĐể thu thập dữ liệu, các em thực hiện 4 bước theo sơ đồ sau:\nHình 2.\nSơ đồ 4 bước thu thập dữ liệu\n| Buroc 1 | Buroc 2 | Buoc3 | Buoc 4 |\n|-----------------------------|--------------------------|----------------------------|----------------|\n| Xacdinhnoidung muon day may | Timhoactao hinhanhphuhop | Sáp xép, phan loai du lieu | Kiemtraduplieu |\nỞ mỗi bước, em trả lời các câu hỏi gợi ý để thu thập được dữ liệu đầy đủ và chính xác.\nDưới đây là các bước thu thập dữ liệu cho ý tưởng máy thông minh nhận dạng biển báo:\n| Các bước thực hiện | Câu hỏi gợi ý | Câu trả lời |\n|----------------------------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|\n| Bước 1.\nXác định nội dung muốn dạy máy | Em muốn dạy máy học về điều gì?\n| Dạy máy phân loại 3 loại biển báo giao thông.\n|\n| Bước 2.\nTìm hoặc tạo hình ảnh phù hợp | - Em sẽ tìm hình ảnh ở đâu hoặc tạo ra như thế nào?\n- Em cần bao nhiêu ảnh mỗi loại?\n| - Tìm ảnh ở sách báo, Internet, chụp ảnh biển báo trong thực tế hoặc tự vẽ.\n- Mỗi loại biển báo cần từ 5 hình ảnh trở lên.\n|\n| Bước 3.\nSắp xếp, phân loại dữ liệu | Em sẽ sắp xếp hình ảnh và lưu trữ như thế nào?\n| Sắp xếp, phân loại hình ảnh thành 3 nhóm:\nbiển báo cấm, biển báo nguy hiểm, biển báo hiệu lệnh.\nEm lưu vào từng thư mục riêng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "86972f037c939b8d8742e63a246e332b76eaea2e",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 727,
+      "length_token": 362,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "05c04d52c0cf7a1c22ad5a5abb57d5bc3b1a1e54",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Khám phá:\n...\n- Mỗi loại biển báo cần từ 5 hình ảnh trở lên.\n|\n| Bước 3.\nSắp xếp, phân loại dữ liệu | Em sẽ sắp xếp hình ảnh và lưu trữ như thế nào?\n| Sắp xếp, phân loại hình ảnh thành 3 nhóm:\nbiển báo cấm, biển báo nguy hiểm, biển báo hiệu lệnh.\nEm lưu vào từng thư mục riêng.\n|\n| Bước 4.\nKiểm tra lại dữ liệu | Dữ liệu của em đã chính xác và rõ ràng chưa?\nCó cần sửa hay bổ sung gì không?\n| Kiểm tra xem hình ảnh có bị mờ, sai nhóm hay thiếu loại nào không để bổ sung.\n|\nBảng kết quả thực hiện 4 bước thu thập dữ liệu để dạy máy học:\nHình 3.\nMột số hình ảnh thu thập được ở bước 3\nEm hãy vẽ thêm mỗi loại biển báo từ 3 - 5 hình để dạy cho máy học.\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dd50b634be54cffcd1376aab4e7944367a312514",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 239,
+      "length_token": 111,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Ghi nhớ:\nĐể dạy máy học, việc đầu tiên em cần làm là chuẩn bị dữ liệu. Việc chuẩn bị dữ liệu gồm có 4 bước.\n2. Thực hành: Nhập dữ liệu đã thu thập được vào Teachable Machine"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d97e59bacd845b31faaa887fe3b1b56be0a57c9f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 517,
+      "length_token": 219,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Thực hành:\nNhiệm vụ 1: Tạo mô hình dạy máy học phân loại biển báo trong Teachable Machine .\nHướng dẫn:\nBước 1: Truy cập Teachable Machine theo link https://teachablemachine.withgoogle.com và nháy chuột vào Get Started (bắt đầu)\nHình 4. Nháy chuột vào Get Started để bắt đầu.\nBước 2: Chọn mô hình\nChọn mục Image Project (dự án hình ảnh) như Hình 5.\nNháy chuột vào Standard Image Model (mô hình hình ảnh tiêu chuẩn) như Hình 6.\nHình 5. Mục Image Project"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a28c73338bb0f87ab7a7db3dba2f2af3bc71c55a",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1030,
+      "length_token": 485,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Thực hành:\n\n## Luyện tập:\n1. Ghép mỗi bước thu thập dữ liệu ở cột A với việc em cần làm ở cột B sao cho phù hợp:\n2. Em có thể cung cấp dữ liệu cho mô hình học bằng cách nào?\n- A. Viết chương trình phức tạp.\n- B. Đưa hình ảnh trước Webcam hoặc tải file ảnh lên.\n- C. Dán ảnh vào giấy rồi scan.\n- D. Đọc to tên dữ liệu vào mi-crô.\n3. Vì sao nên đưa nhiều ảnh vào mỗi lớp dữ liệu khi dạy máy học?\n- A. Để tiết kiệm bộ nhớ máy.\n- B. Để máy học nhanh hơn.\n- C. Để mô hình đoán chính xác hơn.\n- D. Để hình ảnh đẹp hơn.\n| A Bước thu thập dữ liệu | B Việc em cần làm |\n|---------------------------|------------------------------------------------------------|\n| 1. Xác định nội dung | A. Kiểm tra lại dữ liệu đã rõ ràng, đúng lớp dữ liệu chưa. |\n| 2. Tìm hoặc tạo dữ liệu | B. Chia dữ liệu thành từng lớp dữ liệu theo đặc điểm. |\n| 3. Sắp xếp, phân loại | C. Chọn nội dung muốn dạy máy học. |\n| 4. Kiểm tra dữ liệu | D. Tìm hoặc tạo dữ liệu phù hợp với nội dung đã chọn. |"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0c4c576ce746ea89b89132bde0b0c6a2884e66ae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 975,
+      "length_token": 471,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Thực hành:\nNew lmage Project\nHình 6. Standard Image Model\nNhiệm vụ 2: Nhập các dữ liệu thu thập được vào Teachable Machine .\nHướng dẫn:\nBước 1: Tạo lớp (class) dữ liệu\n- Nháy chuột vào ô Class 1 , đặt tên cho lớp dữ liệu, ví dụ: Biển báo cấm .\n- Nháy chuột vào Upload (tải lên), chọn hình ảnh đã lưu trên máy tính để tải ảnh lên lớp dữ liệu.\nHình 7. Đặt tên lớp dữ liệu và tải ảnh lên\nLưu ý: Có thể nháy chuột vào Webcam để nhập dữ liệu vào bằng cách chụp ảnh trực tiếp.\nBước 2: Lặp lại bước này cho mỗi lớp dữ liệu khác nhau, ảnh khác nhau (ví dụ: biển chỉ dẫn, biển báo cấm,...).\nKhi cần thêm thêm lớp mới, chọn Add a class (thêm lớp) (hình 8).\nHình 8. Các lớp đã tạo và thêm lớp mới\nBước 3: Lưu mô hình về máy\n- Chọn Download project as file (lưu file về máy) để tải mô hình về máy (hình 9).\n- Đổi tên file đã lưu thành: Phân loại biển báo.tm\nHình 9. Lưu mô hình về máy\nHình 10. Đổi tên file đã lưu về máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0b6f706342952dc03091935528ae81d67ca7a0c1",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 467,
+      "length_token": 238,
+      "source_file": "ttnt\\Lop5\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/LT/lesson8/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 5 Bài 8\"]\n### Vận dụng:\nLàm việc theo nhóm\nNhiệm vụ: Em hãy cùng các bạn trong nhóm thực hiện hoạt động sau:\n1. Chọn một chủ đề mà nhóm muốn dạy cho máy học (ví dụ: rau củ, con vật, cảm xúc, đồ vật...).\n2. Thực hiện đủ 4 bước thu thập dữ liệu theo hướng dẫn đã học.\n3. Ghi lại kết quả vào bảng thu thập dữ liệu của nhóm.\n4. Chuẩn bị chia sẻ với lớp:\n- Nhóm em đã chọn chủ đề gì?\n- Nhóm đã làm từng bước như thế nào?"
+  }
+]

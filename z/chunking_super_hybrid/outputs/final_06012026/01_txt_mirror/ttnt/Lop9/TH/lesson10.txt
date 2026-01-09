@@ -1,0 +1,161 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thực hành thu thập và xử lí dữ liệu đơn giản.
+- Nêu được tầm quan trọng của chất lượng và tính pháp lí của dữ liệu.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Để chuẩn bị dữ liệu cho AI hiệu quả, cần thực hiện 5 bước: (1) Xác định mục tiêu → (2) Thu thập dữ liệu → (3) Sắp xếp và phân loại dữ liệu → (4) Chọn lọc dữ liệu → (5) Đánh giá và cải tiến dữ liệu.
+- Dữ liệu chất lượng, hợp pháp và tôn trọng quyền riêng tư là nền tảng giúp AI học hiệu quả và dự án được tin tưởng, bền vững.
+- 10.1. Một nhóm học sinh muốn huấn luyện AI nhận dạng các loại quả: táo, chuối, cam. Bước đầu tiên nhóm cần thực hiện là gì?
+- A. Thu thập hình ảnh các loại quả.
+- B. Đánh giá lại độ chính xác của AI.
+- C. Xác định mục tiêu thu thập dữ liệu.
+- D. Huấn luyện mô hình AI.
+
+## Heading: Câu hỏi và bài tập
+
+- 10.2. Khi thu thập hình ảnh bánh mì cho dự án AI về thực phẩm, Lan chụp nhiều ảnh nhưng ảnh bị mờ, thiếu ánh sáng. Việc Lan cần làm để đảm bảo chất lượng dữ liệu là gì?
+- A. Giữ lại tất cả ảnh để có dữ liệu phong phú.
+- B. Dùng phần mềm làm rõ ảnh.
+- C. Xoá những ảnh không rõ nét.
+- D. Bỏ qua vì AI sẽ tự điều chỉnh.
+- 10.3. Minh tìm kiếm hình ảnh trên Internet và dùng để huấn luyện AI. Minh cần kiểm tra điều gì trước khi sử dụng các ảnh đó?
+- A. Tên tệp ảnh.
+- B. Số lượng ảnh.
+- C. Nguồn và bản quyền ảnh.
+- D. Kích thước ảnh.
+- 10.4. Một nhóm học sinh di chuyển các tệp ảnh đồ vật vào các thư mục khác nhau như: cốc, sách, điều khiển ti vi,... Nhóm đang thực hiện bước nào trong quy trình chuẩn bị dữ liệu?
+- A. Chọn lọc dữ liệu.
+- B. Đánh giá dữ liệu.
+- C. Sắp xếp và phân loại dữ liệu.
+- D. Thu thập dữ liệu.
+- 10.5. Trong dự án nhận dạng giọng nói, có một số dữ liệu âm thanh thu được
+- bị rè và không rõ tiếng. Tại sao cần loại bỏ những dữ liệu này?
+- A. Vì làm xấu bộ dữ liệu.
+- B. Vì ảnh hưởng đến chất lượng mô hình AI.
+- C. Vì tốn dung lượng lưu trữ.
+- D. Vì không đúng yêu cầu bài tập.
+- 10.6. Dự án của nhóm bạn Nam có dữ liệu hình ảnh chủ yếu chụp vào ban ngày. Nhóm bạn Nam nên làm gì để dữ liệu đa dạng hơn?
+- A. Tăng số lượng ảnh chụp vào ban ngày.
+- B. Chụp thêm ảnh buổi tối, nhiều điều kiện ánh sáng.
+- C. Giảm bớt số ảnh.
+- D. Không cần bổ sung gì.
+- 10.7. Nếu dùng ảnh khuôn mặt của các bạn trong lớp để huấn luyện AI mà chưa xin phép thì vi phạm yếu tố nào sau đây?
+- A. Chất lượng dữ liệu.
+- B. Quy trình huấn luyện.
+- C. Quyền riêng tư.
+- D. Tính minh bạch.
+- 10.8. Sau khi chuẩn bị dữ liệu cho dự án, Minh kiểm tra và thấy dữ liệu vẫn chưa đủ ảnh cho một nhóm đối tượng. Minh nên làm gì tiếp theo?
+- A. Bắt đầu huấn luyện luôn.
+- B. Loại bỏ nhóm đối tượng đó.
+- C. Bổ sung thêm dữ liệu cho nhóm còn thiếu.
+- D. Giảm số ảnh của các nhóm khác.
+- 10.9. Hãy ghép mỗi bước trong quá trình chuẩn bị dữ liệu ở Cột A với mô tả tương ứng ở Cột B.
+- 10.10. Nhóm bạn Mai đang chuẩn bị dữ liệu để huấn luyện AI nhận dạng các đồ vật trong lớp học. Nhóm chọn thu thập hình ảnh của bút, sách, thước và hộp bút. Sau vài ngày, nhóm đã chụp được hơn 100 bức ảnh. Tuy nhiên, một số ảnh bị mờ hoặc quá tối, và có rất ít ảnh của thước. Nhóm bắt đầu sắp xếp ảnh vào từng thư mục riêng và đặt tên tệp như: 'but1.jpg', 'thuoctot2.jpg', 'sach3.jpg'.
+| Cột A                           | Cột B                                                         |
+|---------------------------------|---------------------------------------------------------------|
+| a) Chọn lọc dữ liệu             | 1. Kiểm tra xem dữ liệu đã đa dạng và đầy đủ chưa.            |
+| b) Sắp xếp và phân loại dữ liệu | 2. Xoá các ảnh bị mờ, bị tối hoặc chụp sai đồ vật.            |
+| c) Đánh giá và cải tiến dữ liệu | 3. Tạo thư mục 'bút', 'sách', 'thước' và đặt tên ảnh rõ ràng. |
+Mỗi phát biểu sau đây về tình huống trên là đúng hay sai?
+| Phát biểu                                                                                                                           | Đúng   | Sai   |
+|-------------------------------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Nhóm nên giữ lại tất cả các ảnh, kể cả ảnh mờ và tối, để có dữ liệu đa dạng hơn.                                                 |        |       |
+| b) Việc phân chia các tệp ảnh vào các thư mục riêng và đặt tên rõ ràng giúp dễ quản lí và huấn luyện AI hiệu quả.                   |        |       |
+| c) Nếu nhóm sử dụng ảnh trên Internet không rõ nguồn gốc bản quyền thì vẫn được coi là hợp pháp vì mục đích là phục vụ cho học tập. |        |       |
+| d) Nếu một loại đồ vật có số lượng ảnh quá ít so với các loại khác, AI có thể nhận dạng sai lệch, kém chính xác.                    |        |       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 10.1. Thu thập và xử lí dữ liệu đơn giản
+- -tiến hành triển khai thu thập và chuẩn bị dữ liệu tập huấn cho AI hỗ trợ học đếm cho trẻ mầm non. Dự án cần dữ liệu hình ảnh số lượng các ngón tay như: một ngón tay, hai ngón tay, ba ngón tay,...
+- -thực hành các bước thu thập dữ liệu.
+Hướng dẫn:
+Bước 1. Xác định mục tiêu thu thập dữ liệu
+Trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:
+- -em muốn AI làm được việc gì trong dự án học đếm bằng AI?
+- -AI sẽ cần loại dữ liệu gì để thực hiện được điều này?
+Gợi ý trả lời câu hỏi:
+- -muốn AI nhận dạng được số ngón tay mà trẻ mầm non giơ (từ 1 đến 5), sau đó phát âm tương ứng để hỗ trợ trẻ học đếm.
+- -dữ liệu hình ảnh bàn tay giơ số lượng từ 1 đến 5 ngón, mỗi ảnh đại diện cho một số.
+Bước 2. Thu thập dữ liệu
+Trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:
+- -em sẽ lấy ảnh từ đâu để huấn luyện AI?
+- -mỗi số cần bao nhiêu ảnh? Cần chụp như thế nào?
+- -em cần lưu ý gì khi chụp ảnh?
+Gợi ý trả lời câu hỏi:
+- -em có thể tự chụp ảnh tay của mình hoặc bạn bè, người thân. Ngoài ra, em có thể tìm ảnh trên Internet.
+- -ứng với mỗi số từ 1 đến 5 cần khoảng 20 - 30 ảnh. Nên chụp ở nhiều góc độ (chính diện, nghiêng, từ trên xuống,…) và trong các điều kiện ánh sáng khác nhau.
+Lưu ý: Không chụp ảnh có khuôn mặt người; không sử dụng ảnh từ Internet nếu không rõ bản quyền; ảnh cần rõ ràng, đủ ánh sáng và thấy rõ số ngón tay giơ ra.
+Bước 3. Sắp xếp và phân loại dữ liệu
+Trả lời các câu hỏi sau:
+- -làm sao để AI biết ảnh nào là một ngón tay, ảnh nào là hai ngón tay,...?
+- -vì sao việc đặt tên và phân loại ảnh lại quan trọng?
+Gợi ý trả lời câu hỏi:
+- -tạo các thư mục riêng tên '1', '2', '3', '4', '5' và đưa ảnh tương ứng vào. Đặt tên tệp ảnh rõ ràng như: 1\_01.jpg, 3\_05.jpg.
+- -giúp AI không bị nhầm lẫn khi học và giúp dễ quản lí, sửa lỗi, kiểm tra kết quả huấn luyện sau này.
+Hình 10.1. Tạo các thư mục tương ứng với số ngón tay
+Bước 4. Chọn lọc dữ liệu
+Trả lời các câu hỏi sau trong 1 đến 2 ý ngắn:
+- -em cần làm gì để đảm bảo chất lượng dữ liệu?
+- -nếu có quá nhiều ảnh số 1 và quá ít ảnh số 5 thì điều gì sẽ xảy ra?
+Gợi ý trả lời câu hỏi:
+- -em sẽ kiểm tra toàn bộ ảnh, xoá các ảnh bị mờ, thiếu ánh sáng, sai số lượng ngón tay hoặc ảnh trùng nhau. Mỗi nhóm cần có số lượng ảnh tương đương.
+- -số lượng ảnh giữa các nhóm không đồng đều thì AI sẽ học lệch, dễ nhận dạng đúng số 1 hơn số 5, dẫn đến kết quả sai khi sử dụng thật.
+Bước 5. Đánh giá và cải tiến dữ liệu
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -làm sao để biết dữ liệu mình thu thập có hiệu quả không?
+- -nếu AI nhận dạng chưa chính xác, em sẽ làm gì để cải thiện?
+Sau khi chuẩn bị hết dữ liệu, lập bảng theo mẫu sau:
+Bảng 10.1. Chuẩn bị dữ liệu hình ảnh
+| Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh   | Thu thập dữ liệu hình ảnh                         | Thu thập dữ liệu hình ảnh                 | Thu thập dữ liệu hình ảnh            |
+|-----------------------------|-----------------------------|-----------------------------|---------------------------------------------------|-------------------------------------------|--------------------------------------|
+| Nhóm dữ liệu                | Tên dữ liệu                 | Số lượng hình ảnh           | Mô tả                                             | Dữ liệu đã được đặt tên đúng và phân loại | Đánh giá chất lượng hình ảnh         |
+| Một ngón                    | Một                         | 30                          | Chụp một ngón ở cả mặt trước lẫn mặt sau bàn tay. | Hoàn thành: Chưa hoàn thành:              | Đạt yêu cầu: Làm lại hoặc chỉnh sửa: |
+| Hai ngón                    | Hai                         | 30                          | Chụp hai ngón ở cả mặt trước lẫn mặt sau bàn tay. | Hoàn thành: Chưa hoàn thành:              | Đạt yêu cầu: Làm lại hoặc chỉnh sửa: |
+| Ba ngón                     | Ba                          | 30                          | Chụp ba ngón ở cả mặt trước lẫn mặt sau bàn tay.  | Hoàn thành: Chưa hoàn thành:              | Đạt yêu cầu: Làm lại hoặc chỉnh sửa: |
+| Bốn ngón                    | Bốn                         | 30                          | Chụp bốn ngón ở cả mặt trước lẫn mặt sau bàn tay. | Hoàn thành: Chưa hoàn thành:              | Đạt yêu cầu: Làm lại hoặc chỉnh sửa: |
+| Năm ngón                    | Năm                         | 30                          | Chụp năm ngón ở cả mặt trước lẫn mặt sau bàn tay. | Hoàn thành: Chưa hoàn thành:              | Đạt yêu cầu: Làm lại hoặc chỉnh sửa: |
+Gợi ý trả lời câu hỏi:
+- -em có thể dùng một số ảnh mới, khác với các ảnh dùng huấn luyện để kiểm tra xem AI có nhận đúng không. Nếu nhận đúng đa số thì dữ liệu tốt.
+- -để cải thiện mức độ nhận dạng:
++ Kiểm tra lại ảnh đã phân loại đúng chưa.
++ Bổ sung thêm ảnh với góc chụp, ánh sáng đa dạng hơn.
++ Cân bằng số lượng ảnh giữa các lớp.
+Nhiệm vụ 10.2. Tầm quan trọng của chất lượng và tính pháp lí của dữ liệu
+- -tình huống: Giả sử em đang xây dựng một ứng dụng AI giúp trẻ mầm non học đếm bằng cách nhận dạng số ngón tay giơ ra. Sau khi thu thập dữ liệu hình ảnh, em nhận thấy có một số ảnh mờ, thiếu sáng và một số ảnh được tải từ Internet nhưng không rõ nguồn gốc.
+- -yêu cầu:
++ Có nên giữ lại những ảnh này để huấn luyện AI không?
++ Nếu sử dụng, có ảnh hưởng gì tới hiệu quả và tính minh bạch của dự án không?
+Hướng dẫn:
+Bước 1. Ảnh hưởng của chất lượng dữ liệu đến việc học của AI
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -vì sao cần đảm bảo chất lượng ảnh khi dùng để huấn luyện AI?
+- -ảnh như thế nào được coi là chất lượng tốt để huấn luyện?
+- -điều gì xảy ra nếu dùng dữ liệu không đảm bảo chất lượng?
+Gợi ý trả lời câu hỏi:
+- -ảnh rõ ràng, đủ ánh sáng giúp AI nhận dạng chính xác hơn. Nếu dùng ảnh mờ, sai hoặc kém chất lượng, AI sẽ dễ bị nhầm và học không hiệu quả.
+- -ảnh cần rõ nét, đủ ánh sáng, không bị che khuất bàn tay, chụp đúng số ngón tay và được chụp từ nhiều góc độ, bối cảnh khác nhau.
+- -AI sẽ học sai, dẫn đến kết quả nhận dạng không chính xác. Ứng dụng có thể hoạt động sai hoặc không tin cậy khi sử dụng trong thực tế.
+Bước 2. Tính pháp lí và quyền riêng tư trong sử dụng dữ liệu
+Trả lời các câu hỏi sau trong 1 đến 2 ý:
+- -dữ liệu 'hợp pháp' trong AI là gì?
+- -có nên dùng ảnh trên mạng mà không rõ nguồn không?
+- -em có thể dùng ảnh có khuôn mặt người khác nếu chưa xin phép không?
+- -điều gì sẽ xảy ra nếu dự án AI sử dụng dữ liệu không hợp pháp hoặc vi phạm quyền riêng tư?
+Gợi ý trả lời câu hỏi:
+- -là dữ liệu do chính em tạo ra hoặc được sử dụng có sự cho phép rõ ràng (ví dụ từ trang web có giấy phép 'free for use'). Không nên dùng dữ liệu khi chưa xin phép, đảm bảo về bản quyền.
+- -không nên sử dụng hình ảnh không rõ nguồn gốc. Nếu không chắc ảnh đó được phép sử dụng, tốt nhất không nên dùng. Vi phạm bản quyền có thể khiến dự án bị gỡ bỏ hoặc xử phạt.
+- -không nên chụp ảnh có mặt người khác nếu chưa xin phép. Đó là vi phạm quyền riêng tư. Khi thu thập dữ liệu có yếu tố cá nhân (khuôn mặt, giọng nói...) cần xin phép người được chụp hoặc ghi âm.
+- -dự án AI sử dụng dữ liệu không hợp pháp hoặc vi phạm riêng tư:
++ Dễ mất lòng tin từ người dùng.
++ Có thể bị buộc gỡ bỏ, chỉnh sửa, hoặc xử lí pháp lí.
++ Gây ảnh hưởng tiêu cực đến uy tín và khả năng mở rộng dự án.
+Bước 3. Chia sẻ và phản biện
+- -trình bày ý kiến trước tập thể.
+- -trả lời các câu hỏi phản biện theo các gợi ý sau:
++ Một bạn trong nhóm nói rằng: 'dùng ảnh trên mạng cho nhanh, phục vụ việc học mà, chắc không sao đâu!'. Em đồng ý hay không đồng ý với điều đó? Giải thích lí do.
++ Nếu người khác dùng ảnh tay của em để huấn luyện AI mà không hỏi trước, em cảm thấy thế nào?

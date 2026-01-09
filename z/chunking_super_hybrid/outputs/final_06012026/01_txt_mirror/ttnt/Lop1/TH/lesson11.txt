@@ -1,0 +1,83 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Dạy được cho máy trả lời các câu hỏi đơn giản theo một kịch bản định sẵn.
+- Sử dụng công cụ AI Buddy để tạo các đoạn hội thoại theo tình huống.
+
+## Heading: Tóm tắt kiến thức
+
+Máy cần được dạy bằng những câu mẫu thì mới biết cách trả lời câu hỏi của em.
+
+## Heading: Câu hỏi và bài tập
+
+1. Chọn câu trả lời phù hợp để đáp lại lời chào: "chào buổi sáng!".
+- A. Bạn ăn sáng chưa?
+- B. Chào bạn. Chúc buổi sáng vui vẻ!
+- C. Tạm biệt nhé!
+2. Muốn máy trả lời: "tôi tên là Máy học nhỏ!", em dùng câu hỏi gì?
+- A. Bạn tên là gì?
+- B. Nhà bạn ở đâu?
+- C. Bạn có vui không?
+3. Máy sẽ trả lời: "chúc bạn ngủ ngon!" khi em nói câu nào sau đây?
+- A. Mình đi học về rồi!
+- B. Chào buổi sáng!
+- C. Mình đi ngủ đây!
+4. Sắp xếp các câu dưới đây thành đoạn hội thoại hợp lí để dạy cho máy.
+- A. Chào buổi sáng!
+- B. Bạn đang đi đâu đấy?
+- C. Chúc bạn học tốt nhé!
+- D. Chào bạn!
+- E. Mình đang đi học!
+- G. Cảm ơn bạn!
+5. Chọn từ ngữ thích hợp ( câu mẫu , trả lời, dạy) thay cho chỗ trống để hoàn thành câu sau:
+Máy cần được \_\_(1)\_\_ bằng những \_\_(2)\_\_ thì mới biết cách \_\_(3)\_\_ câu hỏi của em.
+6. Ghép câu hỏi với câu trả lời đúng để dạy cho máy.
+7. Em dạy máy trả lời như thế nào khi nghe mỗi câu dưới đây?
+- a) Chào buổi sáng!
+- b) Tạm biệt!
+- c) Chúc ngủ ngon!
+8. Em hãy tự tạo một đoạn hỏi - đáp đơn giản với máy trong 3 câu.
+| Câu hỏi              |
+|----------------------|
+| 1. Bạn có vui không? |
+| 2. Bạn mấy tuổi rồi? |
+| 3. Bạn thích màu gì? |
+| Câu trả lời             |
+|-------------------------|
+| a) Mình 6 tuổi.         |
+| b) Mình thích màu vàng. |
+| c) Mình rất vui.        |
+Ví dụ:
+-  Bạn học lớp mấy?
+-  Mình học lớp 1. Còn bạn?
+-  Mình cũng học lớp 1.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Tạo kịch bản hội thoại với AI Buddy
+Hướng dẫn:
+Bước 1: Truy cập vào đường link https://aibuddy.vn/.
+Bước 2: Nhấn Ghi âm , nói: Lớp 1 bài 11 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .
+Bước 3: Nhấn nút Ghi âm .
+Nói và dạy máy lần lượt từng câu sau:
+: Mai tớ đi thi rồi.
+: Ồ vậy sao?
+Để máy biết cách cổ vũ, em dạy máy:
+: Khi nghe: 'mai tớ đi thi rồi', hãy nói: 'chúc bạn làm bài tốt nhé!'.
+AI Buddy đã học xong và đáp:
+: Đã rõ.
+0.0
+0.0
+Kiểm tra bằng cách lặp lại câu nói 'mai tớ đi thi rồi' và quan sát xem AI Buddy có trả lời là 'chúc bạn làm bài tốt nhé!' hay không (hình 1).
+Hình 1. Kết quả AI Buddy trả lời
+Nhiệm vụ 2: Dạy máy hiểu các cách nói khác nhau
+Hướng dẫn:
+Bước 1: Truy cập vào đường link https://aibuddy.vn/ .
+Bước 2: Nhấn Ghi âm , nói: Lớp 1 bài 11 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .
+Bước 3: Nhấn nút Ghi âm .  Em nói lần lượt từng câu sau và quan sát xem AI Buddy trả lời có đúng không. Nếu không đúng, hãy dạy lại máy.
+| Câu em nói                | AI Buddy trả lời đúng     | Cách dạy lại khi AI Buddy trả lời sai                                        |
+|---------------------------|---------------------------|------------------------------------------------------------------------------|
+| Ngày mai, tớ thi rồi.     | Chúc bạn làm bài tốt nhé! | Khi nghe: 'ngày mai, tớ thi rồi.', hãy nói: 'chúc bạn làm bài tốt nhé!'.     |
+| Sáng mai, tớ phải đi thi. | Chúc bạn làm bài tốt nhé! | Khi nghe: 'sáng mai, tớ phải đi thi.', hãy nói: 'chúc bạn làm bài tốt nhé!'. |
+| Tớ thi vào ngày mai.      | Chúc bạn làm bài tốt nhé! | Khi nghe: 'tớ thi vào ngày mai.', hãy nói: 'chúc bạn làm bài tốt nhé!'.      |
+Kết quả phần trả lời đúng của AI Buddy được hiển thị như Hình 1.

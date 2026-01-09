@@ -1,0 +1,220 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "571f746157aeccc847d1d5780af82bad525a538d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 536,
+      "length_token": 268,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Mục tiêu:\n\n## Khởi động:\nEm đã bao giờ sử dụng một ứng dụng mà thấy khó chịu vì không biết bấm vào đâu hoặc không hiểu các biểu tượng trên màn hình nghĩa là gì chưa? Cũng có khi em thấy một ứng dụng thật dễ sử dụng vì mọi thứ rõ ràng, dễ tìm và dễ hiểu. Giao diện và trải nghiệm người dùng chính là những yếu tố ảnh hưởng tới cảm nhận đó của em.\n1. Theo em, giao diện người dùng là gì? Trải nghiệm người dùng là gì?\n2. Tại sao chúng lại quan trọng trong các hệ thống AI?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f2eb1f43888ec9a790216eedc47e1a9e46eca521",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 469,
+      "length_token": 245,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Mục tiêu:\nBÀI 2. GIAO DIỆN NGƯỜI DÙNG VÀ TRẢI NGHIỆM NGƯỜI DÙNG TRÍ TUỆ NHÂN TẠO\n\n\n\nSau bài học này, em sẽ:\n- Giải thích được vai trò của giao diện người dùng trong tương tác.\n- Nêu được yếu tố giúp người dùng thấy dễ chịu, dễ hiểu khi sử dụng trải nghiệm người dùng.\n- Vẽ được giao diện đơn giản cho một ứng dụng AI.\n- Tạo được nút bấm và hộp hiển thị trong phần mềm lập trình trực quan để mô phỏng UI."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5c3c2a9623555329106788ae635a2ebb95d98ca4",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 992,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "dd0ce26e79ea447bb6a91966d2a92c6c54537340",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Khám phá:\n1. Giao diện người dùng\nGiao diện người dùng là phần mà con người nhìn thấy và tương tác khi sử dụng một thiết bị hay ứng dụng. Đó có thể là các nút bấm, hộp thoại, biểu tượng, màu sắc,... Một giao diện tốt giúp người dùng dễ dàng biết mình cần làm gì, bấm vào đâu và đọc được thông tin rõ ràng.\nTrong hệ thống AI, giao diện là cầu nối giúp con người nhập dữ liệu vào và nhận kết quả ra. Ví dụ, chatbot có ô để nhập yêu cầu và khung hiển thị câu trả lời. Để thiết kế giao diện người dùng, cần lưu ý:\n- Xác định chức năng chính của hệ thống\nLàm rõ hệ thống cần người dùng tương tác để làm gì, ví dụ: nhập thông tin, yêu cầu xử lí, nhận kết quả,…\n- Chọn thành phần giao diện phù hợp với chức năng\n+ Dùng nút bấm cho các thao tác như gửi lệnh, bắt đầu hoặc kết thúc một hành động.\n+ Dùng hộp văn bản để nhập dữ liệu hoặc hiển thị thông tin.\n+ Dùng hình ảnh hoặc biểu tượng để giúp người dùng dễ nhận biết chức năng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a5bc317e25f558a34fd732e75c24581f2c26177c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 664,
+      "length_token": 327,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "dd0ce26e79ea447bb6a91966d2a92c6c54537340",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Khám phá:\n...\n+ Dùng hình ảnh hoặc biểu tượng để giúp người dùng dễ nhận biết chức năng.\n- Sắp xếp các thành phần rõ ràng, dễ sử dụng\n+ Đặt các thành phần quan trọng ở vị trí dễ nhìn và dễ thao tác.\n+ Sắp xếp hợp lí để người dùng biết nên làm gì trước, làm gì sau.\n+ Tránh đặt quá nhiều thành phần cùng lúc gây rối mắt.\n- Sử dụng ngôn ngữ và hình ảnh dễ hiểu\n+ Dùng từ ngắn gọn, rõ ràng cho nhãn nút và hướng dẫn.\n+ Biểu tượng nên quen thuộc và thể hiện đúng chức năng.\nBan: Lam tho tang me nhan ngay 8/3 Al: Day la mot bai tho danh tang me ban...\nHình 2.1. Một ví dụ bố cục đơn giản cho chatbot AI"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c951cf87e194a6d6f486f13d6555b70660af3b9d",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1826,
+      "length_token": 892,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Ghi nhớ:\nGiao diện người dùng (user Interface - UI) là phần hiển thị và điều khiển giúp con người tương tác với hệ thống, bao gồm các nút, biểu tượng, văn bản, màu sắc,...\n2. Trải nghiệm người dùng\nTrải nghiệm người dùng là cảm nhận của người dùng khi sử dụng một ứng dụng theo các tiêu chí: dễ hiểu, tiện lợi, không bị nhầm lẫn,... Nếu một ứng dụng AI dễ dùng, hướng dẫn rõ ràng, phản hồi nhanh thì người dùng sẽ thấy thoải mái và muốn sử dụng tiếp. Ví dụ, nếu chatbot trả lời chính xác nhưng giao diện khó sử dụng thì người dùng có thể vẫn cảm thấy khó chịu.\nEm hãy quan sát hình dưới đây để cảm nhận sự khác biệt giữa giao diện của hai ứng dụng và biểu cảm của người dùng.\nHình 2.2. Trải nghiệm của người dùng trên hai giao diện đối lập\nMột trải nghiệm người dùng tốt sẽ giúp việc sử dụng hệ thống AI trở nên dễ dàng và thoải mái hơn. Vậy làm thế nào để thiết kế được một giao diện và tương tác để có được trải nghiệm người dùng như vậy?\nĐể người dùng cảm thấy thoải mái và dễ hiểu khi sử dụng hệ thống AI, em có thể chú ý một số điều sau:\n- Đơn giản và dễ hiểu\n+ Không nên có quá nhiều chi tiết trên màn hình cùng lúc.\n+ Chỉ hiển thị những gì thật sự cần thiết.\n- Phản hồi rõ ràng khi người dùng thao tác\n+ Khi người dùng bấm nút hoặc nhập lệnh, hệ thống có phản hồi ngay (ví dụ: đổi màu, hiện dòng thông báo,…).\n+ Tránh làm cho người dùng không biết thao tác đã thành công hay chưa.\n- Dùng từ và biểu tượng thân thiện\n+ Sử dụng từ ngữ quen thuộc, dễ hiểu với học sinh hoặc người mới sử dụng.\n+ Dùng biểu tượng quen thuộc (ví dụ: biểu tượng chiếc loa cho âm thanh, biểu tượng hình bàn tay cho nút bấm,…).\n- Phản hồi nhanh, không gây sốt ruột\nHệ thống nên xử lí nhanh hoặc hiển thị trạng thái chờ (ví dụ: \"đang xử lí…\") để người dùng không bị mất kiên nhẫn."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "2a1d60f51f1d44bbe9292d0d1def96b43f6a92c4",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 311,
+      "length_token": 145,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Ghi nhớ:\nTrải nghiệm người dùng (user Experience - UX) là cảm nhận tổng thể khi sử dụng một sản phẩm hoặc hệ thống, bao gồm mức độ hài lòng, dễ hiểu, dễ thao tác.\n3. Thực hành: Thiết kế giao diện AI mô phỏng giao diện đơn giản của một chatbot AI"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fae8ab3635001ee78ee568be97c43a05aaa0cf95",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 356,
+      "length_token": 183,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Thực hành:\nNhiệm vụ 1: Phác thảo giao diện AI trên giấy.\nHướng dẫn:\nBước 1. Vẽ khung màn hình của ứng dụng trên giấy.\nBước 2. Thêm các thành phần cơ bản như: ô nhập văn bản, nút gửi, vùng hiển thị câu trả lời.\nBước 3. Viết chú thích cho từng thành phần và giải thích tại sao chọn bố cục đó."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b773d1ed2dbfbc483b0ee8240e4a9cd01d76fdda",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1070,
+      "length_token": 540,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Thực hành:\n\n## Luyện tập:\n1. Giao diện người dùng gồm những thành phần nào sau đây?\n- A. Cảm xúc người dùng, tốc độ xử lí.\n- B. Màu sắc, nút bấm, biểu tượng, văn bản.\n- C. Cách người dùng đánh giá ứng dụng.\n- D. Mức độ thông minh của AI.\n2. Em hãy xác định từng yếu tố thuộc về giao diện người dùng (UI) hay trải nghiệm người dùng (UX) bằng cách điền từ thích hợp (UI/UX) vào chỗ trống trong các câu sau:\n- a) Màu sắc của nút bấm: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n- b) Dễ hiểu khi lần đầu sử dụng: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n- c) Vị trí đặt các nút chức năng: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n- d) Cảm giác hài lòng sau khi dùng: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n3. Quan sát giao diện ở Hình 2.7 và cho biết giao diện này đã thân thiện với người dùng chưa. Vì sao?\nGợi ý:\nCó thấy dễ hiểu không?\nCác nút bấm có rõ chức năng không?\nMàu sắc có dễ nhìn không?\n4. Em hãy phác thảo trên giấy giao diện đơn giản cho một chatbot giúp học sinh tra cứu thời khoá biểu. Trong bản phác thảo cần có nút bắt đầu/tra cứu, ô nhập tên lớp, khung hiển thị kết quả."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "db29e8a17392c66bf6edfeb53f96a487049d890f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1064,
+      "length_token": 540,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Thực hành:\nNhiệm vụ 2: Dựng giao diện bằng phần mềm lập trình trực quan.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.) để bắt đầu\nBước 1. Truy cập trang web scratch.mit.edu. Nháy chuột nút Khởi tạo một dự án mới.\nHình 2.3. Khởi tạo một dự án trong phần mềm lập trình trực quan\nBước 2. Chọn nhân vật.\nGiữ lại nhân vật mèo hoặc chọn một nhân vật khác làm \"chatbot\" (ví dụ: robot, người máy, Mặt Trời,...).\nHình 2.4. Cách chọn một nhân vật\nBước 3. Viết lệnh hiển thị lời chào.\nNháy chuột chọn nhân vật. Vào thẻ Code (mã lệnh).\nKéo thả lệnh sau:\nKhi bấm vào\nnói \"xin chào!\" trong 2 giây\nHình 2.5. Sử dụng lệnh Khi bấm vào hình lá cờ\nBước 4. Viết lệnh trả lời khi người dùng nháy chuột vào nhân vật. Vẫn chọn nhân vật và thêm đoạn lệnh sau:\nKhi bấm vào nhân vật này\nnói \"chúc bạn ngày mới vui vẻ!\" trong 2 giây Bước 5. Chạy thử.\nNháy chuột vào lá cờ xanh để thấy chatbot chào.\nNháy chuột vào nhân vật để thấy chatbot nói chuyện.\nHình 2.6. Chạy thử chương trình"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7733b69812504adeec9444b16d7f4813671be8f8",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 435,
+      "length_token": 215,
+      "source_file": "ttnt\\Lop8\\LT\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson2/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 2\"]\n### Vận dụng:\nEm hãy quan sát một ứng dụng có sử dụng AI (google Dịch, Zalo AI Chat, trợ lí ảo trên điện thoại,...) và trả lời các câu hỏi sau:\n- a) Ứng dụng đó có giao diện như thế nào?\n- b) Theo em, trải nghiệm người dùng có dễ chịu không? Vì sao?\n- c) Nếu được cải tiến thì em sẽ thay đổi giao diện như thế nào để thân thiện hơn với người dùng?\nHình 2.7. Mô tả giao diện"
+  }
+]

@@ -1,0 +1,142 @@
+BÀI 5. XÂY DỰNG HỘI THOẠI LINH HOẠT D𞼊 TRÊN LUỒNG VÀ TRẠNG THÁI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Giải thích được khái niệm trạng thái và luồng hội thoại qua một số ví dụ.
+- Trình bày được vai trò của việc thiết kế luồng hội thoại và các biến trạng thái cho chatbot.
+- Lập trình điều khiển được chatbot phản hồi theo trạng thái và ý định của người dùng.
+
+## Heading: Khởi động
+
+Lan đang trò chuyện với một chatbot:
+Lan:
+Bạn có thể giới thiệu một vài môn thể thao không?
+Chatbot:
+Có rất nhiều môn thể thao như bóng đá, bóng rổ, cầu lông,...
+Lan:
+Tớ thích cầu lông.
+Chatbot:
+Bạn có thể chọn một môn thể thao mà bạn yêu thích.
+Em có nhận xét gì về cuộc trò chuyện? Điều gì đã xảy ra với chatbot khiến nó trò chuyện như thế?
+
+## Heading: Khám phá
+
+1. Trạng thái và luồng hội thoại
+a) Trạng thái
+Dù Lan vừa nhắc đến 'cầu lông', chatbot vẫn không hiểu rằng Lan đang tiếp tục hỏi về môn thể thao đó. Lí do là chatbot không ghi nhớ được thông tin 'cầu lông' đã được nói tới trước đó. Nói cách khác, chatbot không lưu được trạng thái để biết người dùng đang quan tâm đến điều gì trong cuộc trò chuyện.
+Nếu dùng biến để lưu trạng thái (state), chatbot sẽ ghi nhớ được nội dung trước đó và trả lời chính xác hơn.
+Ví dụ:
+Tạo biến trang\_thai = 'cầu lông'
+Tạo biến y\_dinh = 'nói cách chơi'
+Khi kết hợp hai biến trên, chatbot có thể hiểu ý định của Lan là hỏi về cách chơi môn cầu lông. Đây là cách để chatbot lưu trạng thái cuộc hội thoại và tiếp tục hội thoại theo đúng nội dung đã trao đổi trước đó.
+
+## Heading: Ghi nhớ
+
+-   Trạng thái (state) giúp chatbot ghi nhớ hội thoại ở phần nào và tiếp tục cuộc hội thoại theo mong muốn.
+-   Trạng thái được lưu vào biến trạng thái (state variables) và sử dụng ở phần tiếp theo của hội thoại, có thể thay đổi trạng thái tuỳ theo lập trình của chatbot.
+b) Luồng hội thoại
+Trong tình huống ở phần Khởi động, chatbot không trả lời sai nhưng lại không đáp ứng mong đợi của người dùng. Dù Lan đã nói rõ mình thích cầu lông, chatbot vẫn không tiếp nối mà quay lại hỏi về môn thể thao yêu thích. Điều này khiến cuộc hội thoại thiếu tự nhiên vì chatbot không nhận ra người dùng muốn tiếp tục nói về môn cầu lông.
+Nguyên nhân là chatbot chưa được lập trình theo một luồng hội thoại rõ ràng. Nếu có thiết kế sẵn các tình huống có thể xảy ra và chuẩn bị phản hồi phù hợp, chatbot sẽ dễ dàng hiểu tiến trình trò chuyện và trả lời chính xác hơn.
+Trong tình huống chatbot trò chuyện với Lan, luồng hội thoại có thể như sau:
+Nhận câu hỏi về thể thao → gợi ý một môn thể thao → nhận câu trả lời về môn thể thao → hướng dẫn cách chơi → tiếp tục nhận và trả lời câu hỏi của người dùng .
+Trong giao tiếp hằng ngày, con người thường ghi nhớ những gì vừa trao đổi để phản hồi phù hợp. Chatbot cũng vậy, cần được thiết kế để ghi nhớ luồng hội thoại và trạng thái thông qua các biến, từ đó đưa ra câu trả lời đúng ngữ cảnh và làm cho cuộc trò chuyện tự nhiên hơn.
+
+## Heading: Ghi nhớ
+
+- Luồng hội thoại (conversation flow) là trình tự các bước mà chatbot thực hiện khi trò chuyện với người dùng.
+- Ở mỗi bước, chatbot sẽ dựa vào điều kiện cụ thể (trạng thái và từ khoá) để chọn ra phản hồi phù hợp.
+2. Thiết kế luồng hội thoại
+Các bước thiết kế luồng hội thoại cơ bản gồm:
+Bước 1. Xác định mục tiêu của chatbot.
+Ví dụ: Gợi ý môn thể thao phù hợp với sở thích của người dùng và cung cấp thêm thông tin nếu cần.
+Bước 2. Xác định các tình huống tương tác cơ bản.
+Ví dụ:
+- Người dùng muốn tìm một môn thể thao để chơi.
+- Người dùng thích hoạt động ngoài trời hoặc trong nhà.
+- Người dùng thích vận động mạnh hoặc nhẹ nhàng.
+- Người dùng chưa biết nên chọn môn thể thao nào.
+Bước 3. Xác định thông tin cần ghi nhớ (trạng thái hội thoại).
+Ví dụ:
+- Địa điểm yêu thích: trong nhà/ngoài trời.
+- Mức độ vận động mong muốn: vận động mạnh/vận động nhẹ.
+- Môn thể thao đã gợi ý: để tránh lặp lại.
+Bước 4. Vẽ sơ đồ luồng hội thoại.
+Ví dụ: Sơ đồ luồng hội thoại như Hình 5.1.
+Hình 5.1. Mô tả luồng hội thoại
+d
+i
+a
+\_
+e
+m
+Bước 5. Viết kịch bản đối thoại cho từng nhánh trong luồng.
+Ví dụ: Kịch bản đối thoại cho gợi ý môn thể thao (hình 5.2).
+Người dùng:
+Vận động mạnh.
+Chatbot ghi nhớ biến trạng thái: muc\_van\_dong = "vận động mạnh".
+Chatbot kiểm tra biến trạng thái: dia\_diem = "trong nhà".
+Chatbot:
+Bạn có thể thử bóng chuyền hoặc cầu lông. Bạn muốn tìm hiểu thêm về
+môn nào?
+Chatbot kiểm tra biến trạng thái: dia\_diem = "ngoài trời".
+Chatbot:
+Bạn có thể thử bóng đá hoặc tennis. Bạn muốn tìm hiểu thêm về môn nào?
+d
+i
+a
+\_
+e
+m
+Hình 5.2. Mô tả kịch bản đối thoại
+Bước 6. Kiểm tra và điều chỉnh.
+- Kiểm tra chatbot có phản hồi phù hợp khi người dùng thay đổi lựa chọn không.
+- Đảm bảo trạng thái được cập nhật đúng để tránh lặp lại gợi ý cũ.
+- Kiểm tra lời thoại thân thiện và rõ ràng chưa.
+Qua ví dụ trên, ta thấy cách sử dụng trạng thái hội thoại giúp chatbot hiểu rõ sở thích của người dùng và phản hồi theo ngữ cảnh. Việc có gợi ý linh hoạt cũng giúp chatbot thân thiện và hỗ trợ tốt hơn trong cuộc trò chuyện.
+
+## Heading: Ghi nhớ
+
+Các bước thiết kế luồng hội thoại cơ bản:
+Bước 1 . Xác định mục tiêu: Chatbot sẽ giúp gì cho người dùng?
+Bước 2. Xác định tình huống: Người dùng có thể hỏi hoặc cần gì?
+Bước 3. Xác định thông tin cần ghi nhớ (trạng thái): Ví dụ sở thích, lựa chọn trước đó.
+Bước 4. Vẽ sơ đồ luồng: Thể hiện trình tự các bước trò chuyện.
+Bước 5. Viết kịch bản đối thoại: Soạn lời thoại và phản hồi cho từng nhánh.
+Bước 6. Kiểm tra và điều chỉnh.
+3. Thực hành: Xây dựng chatbot đơn giản gợi ý và hướng dẫn cách chơi môn thể thao yêu thích
+
+## Heading: Thực hành
+
+Nhiệm vụ: Tạo  một  chatbot  có  thể  trò  chuyện  theo  đúng  trình  tự:  hỏi  ghi nhớ - trả lời bằng cách sử dụng biến trạng thái để theo dõi vị trí hiện tại trong hội thoại.
+Chatbot  bắt  đầu  với  trang\_thai  =  0  và  mon\_the\_thao  =  'chưa  xác  định' (hình 5.3).
+Hình 5.3. Khởi tạo hai biến
+-  Với trang\_thai = 0, chatbot hỏi người dùng thích môn thể thao nào, lưu câu trả lời vào mon\_the\_thao, rồi chuyển trang\_thai sang 1 (hình 5.4).
+Hình 5.4. Xử lí tình huống khi biến trang\_thai = 0
+-  Với trang\_thai = 1, chatbot dùng giá trị trong mon\_the\_thao để hỏi người dùng có muốn biết cách chơi hay không. Nếu người dùng đồng ý, trang\_thai đổi thành 2 (hình 5.5).
+-  Tiếp theo, với trang\_thai = 2, chatbot dựa vào mon\_the\_thao để giải thích cách chơi tương ứng (hình 5.6).
+Hình 5.5. Xử lí tình huống khi biến trang\_thai = 1
+Hình 5.6. Xử lí tình huống khi biến trang\_thai = 2
+Ghép các khối lệnh trong các Hình 5.3, 5.4, 5.5, 5.6 theo thứ tự em được chương trình hoàn chỉnh. Như vậy, nhờ các biến trang\_thai và mon\_the\_thao, chatbot biết đang ở bước nào và nội dung cần nói tiếp theo, giúp hội thoại mạch lạc và liên tục.
+
+## Heading: Luyện tập
+
+1. Phương án nào sau đây là vai trò của "trạng thái" trong hội thoại với chatbot?
+- A. Lưu trữ thông tin người dùng nhập vào.
+- B. Lưu lại cảm xúc của người dùng.
+- C. Giúp chatbot ghi nhớ ngữ cảnh và điều chỉnh phản hồi phù hợp.
+- D. Thêm hiệu ứng hình ảnh cho chatbot.
+2. Thiết kế trước luồng hội thoại khi lập trình chatbot nhằm mục đích nào sau đây?
+- A. Để làm chatbot phản hồi nhanh hơn.
+- B. Để chatbot có thể chạy mà không cần lệnh.
+- C. Để chatbot trò chuyện hợp lí và không bị rối.
+- D. Để chatbot nói chuyện hài hước hơn.
+3. Muốn chatbot phản hồi khác nhau theo từng trạng thái cần làm điều gì sau đây?
+- A. Dùng hình nền khác nhau.
+- B. Tạo biến lưu trạng thái và kiểm tra trước khi phản hồi.
+- C. Tăng tốc độ trả lời của chatbot.
+- D. Thêm nhiều nhân vật phụ.
+1. Em hãy đề xuất một tình huống cần lập trình chatbot phản hồi linh hoạt theo trạng thái.
+2. Theo  em,  điều  gì  sẽ  xảy  ra  nếu  không  thiết  kế  trước  luồng  hội  thoại  cho chatbot? Hãy ghi ra hai đáp án.
+
+## Heading: Vận dụng

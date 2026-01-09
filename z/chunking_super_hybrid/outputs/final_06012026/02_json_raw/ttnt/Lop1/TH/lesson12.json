@@ -1,0 +1,50 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a9cb0321ffa6212243a5cbd582549b785507017f",
+      "heading": "Mục tiêu",
+      "length": 650,
+      "length_token": 359,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt"
+    },
+    "page_content": "Bài 12. Dạy máy Trò Chuyện\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Dạy cho máy học bằng các câu hỏi - đáp.\n- Thực hiện kịch bản gồm một vài câu hỏi và câu trả lời khi trò chuyện với máy.\n- Máy học trò chuyện bằng câu hỏi và câu trả lời mẫu.\n- Em cần nói ngắn gọn, dễ hiểu, lặp lại nhiều lần để máy hiểu và học câu mới.\n1. Em dạy cho máy học bằng cách nào?\n- A. Để máy tự nghĩ ra câu trả lời.\n- B. Dạy bằng những câu hỏi - đáp.\n- C. Để máy tự đọc suy nghĩ của em.\n2. Khi dạy máy, để máy hiểu được, em phải nói các câu lệnh như thế nào?\n- A. Nói nhanh và chỉ nói một lần.\n- B. Nói thật to và nhanh.\n- C. Nói rõ ràng và lặp lại nhiều lần."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d399916d5ff253b0301ae75e586e61b44f4271fb",
+      "heading": "Câu hỏi và bài tập",
+      "length": 983,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt"
+    },
+    "page_content": "3. Ghép câu hỏi với câu trả lời phù hợp để nói chuyện với máy.\n4. Để máy trả lời: 'con vịt kêu quạc quạc', khi trò chuyện với máy, em cần làm gì?\n- A. Kể một câu chuyện về con vịt.\n- B. Ghi âm bài hát 'một con vịt'.\n- C. Đặt cho máy câu hỏi: 'con vịt kêu thế nào?'.\n5. Sắp xếp các câu sau theo đúng thứ tự một cuộc trò chuyện.\n- A. Mình tên là Minh.\n- B. Mình cũng vậy.\n- C. Bạn tên là gì?\n- D. Rất vui được gặp bạn!\n6. Để dạy máy trả lời câu hỏi: 'quả dâu tây chín có màu gì?', em cần làm gì?\n- A. Nói với máy: 'khi nghe: Quả dâu tây chín có màu gì? , hãy trả lời: Màu đỏ. '.\n- B. Đưa hình ảnh quả dâu cho máy.\n- C. Vẽ hình quả dâu.\n| Câu hỏi | Câu trả lời |\n|---------------------------------------------------------------|---------------------------------------|\n| 1. Bạn tên là gì? | a) Mình cũng vậy! |\n| 2. Mình là Mai. Từ giờ, mình gọi bạn là 'máy thông minh' nhé? | b) Mình là AI Buddy. Còn bạn? |\n| 3. Rất vui được làm quen với bạn! | c) Được thôi. Mình rất thích tên này. |"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c126774b62fdb8d0e690f8d1ffb514b0d5497614",
+      "heading": "Thực hành",
+      "length": 2278,
+      "length_token": 1156,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Dạy\nAI Buddy giới thiệu bản thân\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm, nói: Lớp 1 bài 12 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm . Hỏi và dạy máy lần lượt từng câu sau:\n: Mình tên là An. Bạn tên là gì?\n: Mình không biết.\n: Khi có người hỏi: \"bạn tên là gì?\", hãy trả lời: \"mình tên là AI Buddy \".\n: Đã rõ.\nHình 1. Kết quả AI Buddy trả lời\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn tên là gì?' và quan sát xem AI Buddy có trả lời 'mình tên là AI Buddy. ' không.\nNhiệm vụ 2: Dạy AI Buddy trò chuyện để làm quen\nHướng dẫn :\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 12 thực hành để bắt đầu. Nhấn Nhiệm vụ 2.\nBước 3: Nhấn nút Ghi âm . Dạy máy lần lượt từng câu sau:\n: Khi có người nói: 'chào bạn!', hãy trả lời: 'xin chào!'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu nói: 'chào bạn!' và quan sát xem AI Buddy có trả lời là 'xin chào!' không.\nHình 2. Kết quả AI Buddy trả lời\n: Khi có người hỏi: 'bạn tên là gì?', hãy trả lời: 'mình là AI Buddy. '.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn tên là gì?' và quan sát xem AI Buddy có trả lời là 'mình là AI Buddy .' không.\n: Khi có người hỏi: 'bạn có khoẻ không?', hãy trả lời: 'mình khoẻ, còn bạn?'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn có khoẻ không?' và quan sát xem AI Buddy có trả lời là 'mình khoẻ, còn bạn?' không.\n: Khi có người nói: 'tạm biệt!', hãy trả lời: 'hẹn gặp lại!'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu nói: 'tạm biệt!' và quan sát xem AI Buddy có trả lời là 'hẹn gặp lại!' không.\nNhiệm vụ 3: Tạo tình huống AI Buddy chưa trả lời được\nHướng dẫn :\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 12 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 3.\nBước 3: Nhấn nút Ghi âm . Hỏi và dạy máy lần lượt từng câu sau:\n- Em hỏi: 'mình thích bài hát nào?'. AI Buddy chưa biết bài hát yêu thích của em. Em hãy trả lời máy. Ví dụ: 'mình thích bài Cả nhà thương nhau. '.\n- Sau đó, em hỏi lại máy: 'mình thích bài hát nào?' và quan sát xem AI Buddy trả lời có đúng không.\nHình 3. Kết quả AI Buddy trả lời"
+  }
+]

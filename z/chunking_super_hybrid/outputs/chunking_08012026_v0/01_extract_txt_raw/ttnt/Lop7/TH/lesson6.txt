@@ -1,0 +1,173 @@
+BÀI 6.   HUẤN LUYỆN VÀ KIỂM THỬ MÔ HÌNH PHÂN LOẠI
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được lí do cần lấy dữ liệu từ nhiều nguồn khác nhau.
+- Nhận biết được khi nào dữ liệu bị lệch, thiếu công bằng.
+- Làm được ví dụ đơn giản với dữ liệu lệch và rút ra kết quả.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Máy tính học bằng cách ghi nhớ đặc điểm từ dữ liệu đã được gán nhãn.
+- Dữ liệu ít hoặc thiếu đa dạng sẽ khiến máy dễ nhận sai.
+- Muốn  mô  hình  hoạt  động  tốt,  cần  huấn  luyện  với  dữ  liệu  đầy  đủ  và phong phú.
+- Kiểm thử mô hình giúp đánh giá xem máy học có chính xác với dữ liệu mới hay không.
+- Cần tách biệt rõ dữ liệu huấn luyện và dữ liệu kiểm thử để tránh đánh giá sai.
+- Kết quả kiểm thử cho biết mô hình đã học tốt chưa và có cần cải thiện thêm không.
+
+## Heading: Câu hỏi và bài tập
+
+- 6.1. Một nhóm bạn thu thập hình ảnh để huấn luyện mô hình nhận dạng học sinh nam và nữ trong lớp. Tuy nhiên, phần lớn ảnh là của học sinh nữ, còn ảnh của học sinh nam thì rất ít. Sau khi huấn luyện xong, mô hình thường nhận sai học sinh nam thành học sinh nữ. Nguyên nhân nào sau đây là hợp lí nhất?
+- A. Mô hình chưa được kiểm thử đủ số lần.
+- B. Mô hình không cần phân biệt học sinh nam và học sinh nữ.
+- C. Một số ảnh bị mất trong quá trình lưu trữ dữ liệu huấn luyện.
+- D. Dữ liệu huấn luyện không cân bằng giữa hai nhóm học sinh nam và nữ.
+- 6.2. Mục tiêu của việc kiểm thử mô hình Học máy là gì?
+- A. Giúp mô hình xử lí nhanh hơn.
+- B. Đánh giá cách mô hình hoạt động với dữ liệu chưa từng gặp.
+- C. Xoá bỏ dữ liệu cũ trong quá trình huấn luyện.
+- D. Viết lại thuật toán cho mô hình.
+- 6.3. Điều gì có thể xảy ra nếu mô hình được huấn luyện bằng dữ liệu không chính xác hoặc sai lệch?
+- A. Mô hình sẽ học nhanh hơn.
+- B. Mô hình có thể tự phát hiện và sửa lỗi.
+- C. Mô hình có khả năng đưa ra kết quả dự đoán sai.
+- D. Mô hình vẫn hoạt động bình thường, không bị ảnh hưởng.
+- 6.4. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                                                                               | Đúng   | Sai   |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Việc gán nhãn đúng cho dữ liệu giúp mô hình học tập hiệu quả hơn.                                                                                    |        |       |
+| b) Nếu không kiểm thử mô hình với dữ liệu mới, ta có thể đánh giá sai khả năng hoạt động thực tế của mô hình.                                           |        |       |
+| c) Dữ liệu huấn luyện càng đa dạng về nội dung, góc chụp và bối cảnh thì mô hình càng có khả năng nhận dạng chính xác trong nhiều tình huống khác nhau. |        |       |
+| d) Kiểm thử càng nhiều thì máy càng học được nhiều.                                                                                                     |        |       |
+- 6.5. Máy tính học bằng cách nào sau đây?
+- A. Tự suy nghĩ như con người.
+- B. Ghi nhớ đặc điểm từ dữ liệu đã được gán nhãn.
+- C. Phán đoán theo cảm tính.
+- D. Đưa ra câu trả lời một cách ngẫu nhiên.
+- 6.6. Bước đầu tiên cần thực hiện để huấn luyện mô hình phân biệt các ảnh váy, áo thun và quần dài là gì?
+- A. Thu thập ảnh mà không cần quan tâm đến nội dung trong ảnh.
+- B. Tạo các nhóm phân loại và gán nhãn chính xác cho từng ảnh.
+- C. Viết mã lệnh để mô hình tự học từ các ảnh chưa được gán nhãn.
+- D. Loại bỏ các ảnh không rõ nét hoặc bị mờ.
+- 6.7. Chọn cụm từ thích hợp ( kiểm thử, huấn luyện, kiểm tra ) thay vào chỗ trống trong câu sau:
+Tập dữ liệu \_\_\_\_\_\_\_ gồm các dữ liệu đã được gán nhãn để dạy máy học.
+6.8. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                              | Đúng   | Sai   |
+|----------------------------------------------------------------------------------------|--------|-------|
+| a) Gán nhãn không cần thiết nếu có nhiều ảnh.                                          |        |       |
+| b) Máy học có thể dự đoán sai khi gặp ảnh có điều kiện khác so với dữ liệu huấn luyện. |        |       |
+| c) Dữ liệu kiểm thử phải được tách riêng, không trùng với dữ liệu huấn luyện.          |        |       |
+| d) Mô hình có thể học đúng từ dữ liệu thiên vị.                                        |        |       |
+- 6.9. Phương án nào sau đây là đặc điểm của một tập dữ liệu huấn luyện tốt?
+- A. Ảnh rõ nét và có nhiều màu sắc.
+- B. Các ảnh không được gán nhãn.
+- C. Ảnh được thu thập từ nhiều nguồn và bối cảnh khác nhau.
+- D. Tất cả ảnh đều được chụp từ một vị trí cố định.
+- 6.10. Kiểm thử mô hình có tác dụng gì?
+- A. Giúp đánh giá xem mô hình đã học tốt hay chưa.
+- B. Giúp xác định mô hình có cần được cải thiện thêm không.
+- C. Dùng để gán nhãn lại dữ liệu cũ.
+- D. Làm cho mô hình xử lí nhanh hơn.
+- 6.11. Nếu dữ liệu huấn luyện chỉ thu thập từ một người và trong một bối cảnh duy nhất thì mô hình có thể gặp vấn đề gì?
+- A. Mô hình học nhanh hơn.
+- B. Mô hình dễ bị thiên vị và có thể nhận sai khi gặp dữ liệu mới.
+- C. Mô hình sẽ hoạt động chính xác hơn.
+- D. Mô hình không cần kiểm thử.
+- 6.12. Tại sao cần tách biệt dữ liệu huấn luyện và dữ liệu kiểm thử?
+- A. Giúp mô hình chạy nhanh hơn.
+- B. Tránh để máy học bị nhầm lẫn giữa dữ liệu huấn luyện và kiểm thử.
+- C. Để giảm số lượng dữ liệu dùng để huấn luyện.
+- D. Giúp đánh giá mô hình với dữ liệu mới mà nó chưa từng học.
+- 6.13. Chọn cụm từ thích hợp ( thiếu sáng, gán nhãn, thiên vị ) thay vào chỗ trống trong câu sau:
+Dữ liệu bị \_\_\_\_\_\_\_\_ sẽ khiến mô hình Học máy phản hồi sai lệch.
+6.14. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                | Đúng   | Sai   |
+|--------------------------------------------------------------------------|--------|-------|
+| a) Tập huấn luyện trong Học có giám sát là tập chứa dữ liệu có gán nhãn. |        |       |
+| b) Trong Học có giám sát, máy tính có thể học từ dữ liệu không gán nhãn. |        |       |
+| c) Dữ liệu chỉ lấy từ một nguồn sẽ giúp máy học tốt hơn.                 |        |       |
+| d) Dữ liệu huấn luyện và dữ liệu kiểm thử có thể trùng nhau.             |        |       |
+- 6.15. Dữ liệu huấn luyện cần đảm bảo điều kiện nào sau đây để giúp mô hình học hiệu quả?
+- A. Được thu thập một cách ngẫu nhiên, không cần chọn lọc.
+- B. Chỉ lấy từ một nguồn và một kiểu chụp duy nhất.
+- C. Phong phú, đa dạng và được gán nhãn chính xác.
+- D. Không cần kiểm tra chất lượng trước khi sử dụng.
+- 6.16. Mô hình Học máy có khả năng nhận dạng chính xác trong trường hợp nào sau đây?
+- A. Khi dữ liệu huấn luyện thiếu đa dạng.
+- B. Khi dữ liệu được gán nhãn không chính xác.
+- C. Khi ảnh được thu thập từ nhiều nguồn và bối cảnh khác nhau.
+- D. Khi mô hình không được kiểm thử sau huấn luyện.
+- 6.17. Chọn cụm từ thích hợp ( công bằng, chính xác, nhãn ) thay vào chỗ trống trong câu sau:
+Nếu không kiểm thử mô hình, kết quả dự đoán có thể thiếu \_\_\_\_\_\_\_ khi gặp dữ liệu mới.
+6.18. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                         | Đúng   | Sai   |
+|-------------------------------------------------------------------|--------|-------|
+| a) Dữ liệu càng đa dạng thì mô hình học càng chính xác.           |        |       |
+| b) Mô hình Học máy không cần kiểm thử nếu dữ liệu huấn luyện tốt. |        |       |
+| c) Kiểm thử giúp đánh giá mô hình trên dữ liệu mới.               |        |       |
+| d) Tập kiểm thử là tập chứa dữ liệu máy đã học trước đó.          |        |       |
+- 6.19. Điều gì sẽ xảy ra nếu chỉ sử dụng dữ liệu huấn luyện từ một góc chụp duy nhất?
+- A. Mô hình sẽ học nhanh hơn.
+- B. Mô hình khó nhận dạng đúng khi gặp ảnh có góc chụp khác.
+- C. Mô hình có thể hoạt động tốt với mọi ảnh.
+- D. Mô hình không cần kiểm thử nữa.
+- 6.20. Phương án nào sau đây là cách giúp cải thiện kết quả nhận dạng của mô hình Học máy?
+- A. Chỉ dùng lại dữ liệu cũ đã có.
+- B. Tăng cường kiểm thử bằng dữ liệu đa dạng hơn.
+- C. Bỏ qua bước gán nhãn để tiết kiệm thời gian.
+- D. Xoá các ảnh sai để giảm tải cho máy.
+
+## Heading: Thực hành
+
+Nhiệm vụ 6.1. Xây dựng mô hình với dữ liệu từ nhiều nguồn
+Bạn Mai sử dụng hình ảnh của ba loài hoa phổ biến là hoa hồng, hoa hướng dương và hoa cúc để huấn luyện một mô hình nhận dạng loài hoa. Tuy nhiên, sau khi huấn luyện, mô hình hoạt động không ổn định, có lúc đoán sai, có lúc chỉ đoán đúng một loài hoa. Bạn Mai nhờ em kiểm tra để tìm những nguyên nhân có thể làm mô hình hoạt động chưa tốt.
+Em hãy xây dựng hai mô hình học máy gồm một mô hình được huấn luyện bằng ảnh từ một người duy nhất (ảnh chụp cùng góc độ, cùng bối cảnh, cùng thiết bị) và một mô hình được huấn luyện bằng ảnh được thu thập từ nhiều nguồn khác nhau (ảnh nhiều góc chụp, nhiều thiết bị, đa dạng về ánh sáng và bối cảnh). Sau đó, kiểm tra độ chính xác của hai mô hình với cùng một bộ ảnh kiểm thử và rút ra nhận xét về ảnh hưởng của nguồn dữ liệu đến chất lượng mô hình.
+Hướng dẫn:
+( Hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google
+Bước 1. Mở phần mềm Teachable Machine.
+-  Truy cập phần mềm Teachable Machine tại trang web:
+https://teachablemachine.withgoogle.com.
+Chọn Get Started → Image Project (hình 6.1) để hiển thị các bước dạy máy nhận dạng hình ảnh.
+Hình 6.1. Truy cập phần dạy máy nhận dạng hình ảnh
+.)
+Bước 2. Chuẩn bị dữ liệu và tạo hai mô hình.
+-  Mô hình A:
++  Sử dụng ảnh do một người duy nhất chụp.
++  Mỗi loài hoa dùng 10 ảnh, gồm: hoa hồng, hoa cúc, hoa hướng dương.
+-  Mô hình B:
++  Sử dụng ảnh từ nhiều nguồn, có thể tìm từ Internet.
++  Mỗi loài hoa cũng sử dụng 10 ảnh, đảm bảo đa dạng về góc chụp, ánh sáng, bối cảnh.
+Bước 3. Tạo các lớp phân loại.
+-  Lớp 1: 'hoa hồng'.
+-  Lớp 2: 'hoa cúc'.
+-  Lớp 3: 'hoa hướng dương'.
+Gán ảnh tương ứng vào từng lớp theo từng mô hình.
+Bước 4. Huấn luyện hai mô hình.
+-  Để nhập hình ảnh có sẵn vào mô hình, chọn Upload → Chọn Choose Images from your files, or drag &amp; drop here → Chọn ảnh trong thư mục máy tính.
+-  Sau khi nhập đủ dữ liệu cho các đối tượng, nháy chuột vào nút Training để dạy máy học cách phân loại đối tượng qua hình ảnh từ dữ liệu.
+Bước 5. Chuẩn bị dữ liệu thử nghiệm.
+Tìm, chụp hoặc hỏi bạn bè từ ba hình ảnh mới cho mỗi loài hoa với: phông nền, ánh sáng hoặc màu sắc khác hình ảnh máy đã được học.
+Bước 6. Thực hiện thử nghiệm. Đưa hình ảnh thử nghiệm vào mô hình và điền kết quả vào bảng nghiệm thu theo mẫu sau:
+|   STT | Tên ảnh kiểm thử   | Loài hoa thật   | Mô hình A dự đoán   | Mô hình B dự đoán   | Mô hình nào đúng?   | Nhận xét                                |
+|-------|--------------------|-----------------|---------------------|---------------------|---------------------|-----------------------------------------|
+|     1 | (anh_ hong_1.jpg)  | (hoa hồng)      | (hoa cúc)           | (hoa hồng)          | (mô hình B)         | (mô hình A sai do chỉ học ảnh Mai chụp) |
+|     2 | ...                | ...             | ...                 | ...                 | ...                 | ...                                     |
+Nhiệm vụ 6.2. Phân tích tình huống dữ liệu huấn luyện bị thiên vị
+Em hãy kiểm tra xem việc huấn luyện với số ảnh không đều nhau giữa các loài hoa có làm mô hình đoán sai nhiều hơn với các loài hoa có ít ảnh hay không.
+Hướng dẫn:
+- Bước 1. Trong Teachable Machine, tạo một mô hình mới với ba lớp: 'hoa hồng', 'hoa cúc', 'hoa hướng dương'.
+Bước 2. Chuẩn bị dữ liệu huấn luyện mất cân bằng.
+-  Chuẩn bị các lớp 'hoa hồng': 20 ảnh, 'hoa cúc': 6 ảnh, 'hoa hướng dương': 4 ảnh.
+-  Upload ảnh đúng vào từng lớp.
+- Bước 3. Huấn luyện mô hình bằng cách chọn Training .
+- Bước 4. Chuẩn bị bộ thử nghiệm cân bằng (3 hình ảnh mới cho mỗi loài hoa).
+- Bước 5. Thử nghiệm từng ảnh và ghi lại kết quả đúng/sai theo từng lớp.
+-  Dùng bảng nghiệm thu để phân tích mô hình có thiên vị hay không theo mẫu sau:
+- Có thể tính Tỉ lệ chính xác (%) = Số ảnh đoán Đúng/số ảnh kiểm thử × 100%.
+- -nhận xét là liên hệ giữa số lượng ảnh và khả năng nhận dạng.
+| Loài hoa   | Số ảnh huấn luyện   | Số ảnh kiểm thử   | Số ảnh đoán đúng   | Số ảnh đoán sai   | Tỉ lệ chính xác (%)   | Nhận xét                                             |
+|------------|---------------------|-------------------|--------------------|-------------------|-----------------------|------------------------------------------------------|
+| Hoa hồng   | (VD: 20 ảnh)        | (VD: 3 ảnh)       | (VD: 3)            | (VD: 0)           | (100%)                | (máy đoán đúng hoàn toàn do có nhiều ảnh huấn luyện) |
+| Hoa cúc    | (VD: 6 ảnh)         | (VD: 3 ảnh)       | (VD: 1)            | (VD: 2)           | (33%)                 | (số ảnh ít→ máy học chưa đủ, dễ đoán sai)            |

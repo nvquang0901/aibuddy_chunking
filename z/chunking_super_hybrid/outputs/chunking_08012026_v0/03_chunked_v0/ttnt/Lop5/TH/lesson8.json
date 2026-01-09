@@ -1,0 +1,206 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7ca60c1da456844bbff2113beb9bebecb454eb03",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 783,
+      "length_token": 353,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Huấn luyện được mô hình AI dựa trên dữ liệu nhập vào.\n- Thực hành phân loại dữ liệu sau khi máy học.\n1. Trong phần mềm Teachable Machine , sau khi đã nhập đủ dữ liệu, em cần thực hiện thao tác nào để máy bắt đầu quá trình học?\n- A. Nháy chuột vào nút lệnh Upload (tải lên).\n- B. Nháy chuột vào nút lệnh Train Model (huấn luyện mô hình).\n- C. Nháy chuột vào nút lệnh Get Started (bắt đầu).\n- D. Nháy chuột vào nút lệnh Add a class (thêm lớp).\n2. Khi quá trình huấn luyện kết thúc, phần nào sẽ hiển thị để em có thể kiểm tra kết quả của máy?\n- A. Phần Preview (xem trước).\n- B. Phần Class (lớp).\n- C. Phần Get Started (bắt đầu).\n- D. Phần Download (tải về)."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "062bf07e1c181b940ac85bda05f8ba6cb8ffe530",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 909,
+      "length_token": 448,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4afb2b28faa3e483e6d27055f2b0ed0d730fc457",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Câu hỏi và bài tập:\n3. Mục đích chính của việc huấn luyện mô hình (train Model) là gì?\n- A. Để xoá tất cả dữ liệu đã nhập vào.\n- B. Để máy ghi nhớ, nhận biết các dữ liệu đã cho, từ đó nhận dạng được những hình ảnh mới.\n- C. Để thêm các lớp (class) dữ liệu mới vào chương trình.\n- D. Để lưu dự án về máy tính.\n4. Trong phần Preview (xem trước), có hai cách chính để đưa hình ảnh vào thử nghiệm mô hình. Đó là hai cách nào?\n- A. (1) Đưa hình ảnh ra trước Webcam và (2) Đổi tên ảnh có sẵn trên máy tính .\n- B. (1) Tải ảnh có sẵn trên máy tính và (2) Đưa hình ảnh ra trước Webcam .\n- C. (1) Vẽ trực tiếp và (2) Sao chép ảnh có sẵn trên máy tính .\n- D. (1) Đổi tên ảnh có sẵn trên máy tính và (1) Tải ảnh có sẵn trong máy tính .\n5. An huấn luyện máy xong, nhưng khi thử nghiệm, máy nhận dạng sai một hình ảnh. Theo em, vì sao máy nhận dạng sai?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0ded5f7a5e79d196b3ca3600b5dc255b4e6a71a6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1042,
+      "length_token": 508,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4afb2b28faa3e483e6d27055f2b0ed0d730fc457",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Câu hỏi và bài tập:\n...\nAn huấn luyện máy xong, nhưng khi thử nghiệm, máy nhận dạng sai một hình ảnh. Theo em, vì sao máy nhận dạng sai?\n- A. An đã nhấn nút Train Model quá nhanh.\n- B. Dữ liệu dùng để dạy máy chưa đủ đa dạng hoặc có ảnh bị mờ, bị xếp nhầm lớp.\n- C. Máy tính của An không có Webcam.\n- D. An đã quên lưu dự án về máy.\n6. Ghép mỗi nút lệnh hoặc tùy chọn ở cột A với chức năng phù hợp ở cột B.\nA\nNút lệnh / Tùy chọn\n- (1) Nút Train Model\n- (2) Tùy chọn File (trong mục Input)\n- (3) Tùy chọn Webcam (trong mục Input )\n- (4) Nút Open an existing project from a file\nB Chức năng\n- (a) Cách để kiểm tra máy bằng hình ảnh trực tiếp.\n- (b) Bắt đầu quá trình dạy cho máy học từ các dữ liệu đã nhập.\n- (c) Để mở một file mô hình đã lưu trên máy tính.\n- (d) Cách để kiểm tra máy bằng một tệp ảnh có sẵn trong máy tính.\n7. Sắp xếp các bước sau theo đúng trình tự của quy trình dạy và kiểm tra máy học.\n- a) Nhấn nút Train Model và chờ cho quá trình huấn luyện hoàn tất.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "025bcd65acc42d5d8f067ca9d411dc673858111e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 976,
+      "length_token": 456,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4afb2b28faa3e483e6d27055f2b0ed0d730fc457",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Câu hỏi và bài tập:\n...\nSắp xếp các bước sau theo đúng trình tự của quy trình dạy và kiểm tra máy học. - a) Nhấn nút Train Model và chờ cho quá trình huấn luyện hoàn tất.\n- b) Mở dự án và kiểm tra xem các lớp dữ liệu đã được nhập đầy đủ chưa.\n- c) Dùng Webcam hoặc File để đưa một hình ảnh mới vào và kiểm tra kết quả máy dự đoán.\n- d) Chuyển mục Input sang chế độ ON.\n8. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu sau:\n9. Chọn các từ ngữ: Webcam, huấn luyện, Preview, dự án để điền vào chỗ trống phù hợp.\n10. Bình đã huấn luyện xong mô hình phân biệt \"chó\" và \"mèo\". Khi thử nghiệm bằng Webcam, máy nhận đúng hình ảnh chó, nhưng khi đưa hình mèo vào thì máy vẫn phân biệt là \"chó\". Theo em, Bình nên kiểm tra lại điều gì trong dự án của mình để khắc phục lỗi này?\n11. Em hãy hướng dẫn một người bạn cách kiểm tra mô hình sau khi đã huấn luyện xong, bằng cách sử dụng một tệp ảnh có sẵn trong máy tính.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "88a8e83ce575006277d75dfbd287486d32c9d7a3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1309,
+      "length_token": 566,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4afb2b28faa3e483e6d27055f2b0ed0d730fc457",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Câu hỏi và bài tập:\n...\n11. Em hãy hướng dẫn một người bạn cách kiểm tra mô hình sau khi đã huấn luyện xong, bằng cách sử dụng một tệp ảnh có sẵn trong máy tính.\n12. Em hãy giải thích tại sao một chiếc máy (sau khi được huấn luyện) có thể nhận ra một bức ảnh về \"biển báo cấm\" mà nó chưa từng được học trước đây.\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Sau khi được huấn luyện, máy chỉ nhận ra được chính xác những ảnh đã được dùng để dạy máy. | | |\n| b) Quá trình huấn luyện (training) diễn ra ngay lập tức, không tốn thời gian. | | |\n| c) Nếu muốn huấn luyện thêm dữ liệu bổ sung vào một lớp, phải nháy chuột vào Train Model lại để máy học thêm. | | |\n| d) Phần Preview (xem trước) dùng để kiểm tra kết quả sau khi máy đã học xong. | | |\nĐể bắt đầu dạy máy học, em cần mở một \\_\\_\\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_\\_ đã được chuẩn bị sẵn. Sau đó, em nháy chuột vào nút Train Model để \\_\\_\\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_\\_ cho máy học các dữ liệu. Khi máy học xong, phần \\_\\_\\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_\\_ sẽ hiện ra để em kiểm tra kết quả. Em có thể bật \\_\\_\\_\\_\\_\\_\\_(4)\\_\\_\\_\\_\\_\\_ lên để kiểm tra xem máy có nhận ra một hình ảnh hay không."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cc3afe8e4f1b8e1a38c02759e6369420c1e0e009",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1025,
+      "length_token": 481,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4e0c8c3d616363b847c0b7a422ae6c52f515e635",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Thực hành:\nNhiệm vụ 1: Thực hành huấn luyện mô hình AI dựa trên dữ liệu Hướng dẫn:\nSau khi đã nhập các dữ liệu thu thập được vào phần mềm học máy, chúng ta cần tiến hành dạy máy học để máy có thể ghi nhớ và nhận biết các loại dữ liệu đó.\nBước 1: Mở mô hình đã lưu trên máy.\nTrên màn hình của Teachable Machine , nháy chuột vào nút Get Started (bắt đầu) như Hình 1.\nHình 1. Nút lệnh Get Started\n- Nháy chuột vào nút Open an existing project from a file (mở một dự án hiện có từ tập tin) để mở file mô hình đã lưu trên máy tính (hình 2).\n- Tìm và chọn file Phân loại đồ ăn.tm đã lưu trong máy tính (ở bài thực hành 7), nháy chuột vào nút Open để mở mô hình.\nHình 2. Mở dự án đã lưu trên phần mềm học máy\nBước 2: Dạy máy học.\n- Nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học (hình 3a), nút lệnh Train Model chuyển thành Training … (đang huấn luyện) thể hiện quá trình học của máy (hình 3b).\nHình 3. Dạy máy học\nBước 3: Thử nghiệm mô hình.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c2ac5c84abcf01181845a5d88e5d51e882866af3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 762,
+      "length_token": 387,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4e0c8c3d616363b847c0b7a422ae6c52f515e635",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Thực hành:\n...\nHình 3. Dạy máy học\nBước 3: Thử nghiệm mô hình.\n- Khi quá trình học kết thúc, phần mềm sẽ hiển thị phần Preview (xem trước). Em có thể thử nghiệm kết quả mô hình đã được huấn luyện theo các thao tác sau:\n- 1) Chuyển Input (nhập vào) từ OFF sang ON.\n- 2) Nháy chuột vào nút lệnh File (tải ảnh có sẵn).\nHình 4. Chọn ảnh để thử nghiệm mô hình\n- Nháy chuột vào nút lệnh như trong Hình 5 để tải hình ảnh có sẵn từ máy tính.\n- Quan sát kết quả máy nhận dạng ảnh ở Hình 6a, em thấy máy nhận dạng đúng loại đồ ăn không tốt cho sức khoẻ (hình 6b).\n- a) Ảnh thử nghiệm mô hình\nHình 5. Tải ảnh có sẵn từ máy tính lên mô hình để thử nghiệm\nDoan totcho\nsurc khoe\nDoan totcho\nkhong surc\nkhoe\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cfb1def885c590ed87dc5bafbffe9b37d30d35bc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1075,
+      "length_token": 539,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4e0c8c3d616363b847c0b7a422ae6c52f515e635",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Thực hành:\n...\n- a) Ảnh thử nghiệm mô hình\nHình 5. Tải ảnh có sẵn từ máy tính lên mô hình để thử nghiệm\nDoan totcho\nsurc khoe\nDoan totcho\nkhong surc\nkhoe\nb) Kết quả máy phân loại\nHình 6. Kết quả máy phân loại đồ ăn vặt\nNhiệm vụ 2: Thực hành phân loại dữ liệu sau khi máy học\nSử dụng mô hình đã được huấn luyện trên phần mềm học máy để kiểm tra xem máy có thể học và nhận dạng được đồ ăn không.\nHướng dẫn: Sau khi thử nghiệm mô hình ở mục 1, em thao tác trên phần Preview để kiểm tra kết quả phân loại của máy theo 2 cách: sử dụng hình ảnh có sẵn trong máy tính và hình ảnh chụp qua Webcam.\n25%\n75%\nBước 1: Phân loại dữ liệu với hình ảnh có sẵn trong máy tính.\nThực hiện các thao tác như hướng dẫn ở Bước 3, Nhiệm vụ 1 với hình ảnh để kiểm tra (hình 7a), mô hình sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 7b).\n- a) Ảnh dùng để kiểm tra\nb) Kết quả máy phân loại\nHình 7. Kết quả máy phân loại đồ ăn vặt ngô chiên giòn\nBước 2: Phân loại dữ liệu với hình ảnh qua Webcam.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "cd1c0ac690a1c51a81f89f886e651150ce6446f4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 678,
+      "length_token": 325,
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4e0c8c3d616363b847c0b7a422ae6c52f515e635",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 8\"]\n### Thực hành:\n...\n- a) Ảnh dùng để kiểm tra\nb) Kết quả máy phân loại\nHình 7. Kết quả máy phân loại đồ ăn vặt ngô chiên giòn\nBước 2: Phân loại dữ liệu với hình ảnh qua Webcam.\n- Chuyển Input từ OFF thành ON, nháy chuột vào Webcam (hình 8).\n- Đưa hình ảnh ra trước Webcam (hình 9a).\nHình 8. Nháy chuột vào Webcam\n- Máy sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 9b).\n- a) Ảnh dùng để kiểm tra\nB)kết quả máy phân loại\nHình 9. Kết quả máy phân loại quả thanh long\nEm có thể sử dụng thêm một số hình ảnh đồ ăn khác để kiểm tra xem máy có nhận dạng và phân loại được đồ ăn đó không."
+  }
+]

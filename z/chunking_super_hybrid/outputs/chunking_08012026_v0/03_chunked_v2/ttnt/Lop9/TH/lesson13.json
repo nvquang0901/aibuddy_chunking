@@ -1,0 +1,252 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9585ef7a113990ec05f8c4c63d4a59c559128682",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 925,
+      "length_token": 445,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được toàn bộ quá trình và kết quả của dự án.\n- Giải thích được ý nghĩa và tác động của sản phẩm đến cộng đồng.\n- 13.1. Nhóm của An sử dụng Teachable Machine để huấn luyện AI nhận dạng 5 loại đồ vật và muốn biết hiệu quả của mô hình. Dữ liệu nào sau đây không nên dùng để kiểm thử sản phẩm?\n- A. Hình ảnh mới, chưa từng huấn luyện.\n- B. Ảnh giống hoàn toàn với ảnh đã dùng để huấn luyện.\n- C. Ảnh đồ vật trong điều kiện ánh sáng khác.\n- D. Ảnh được chụp từ các góc độ khác.\n- 13.2. An đang kiểm thử mô hình AI nhận dạng sách, bút, cốc, điều khiển ti vi. Để ghi lại kết quả kiểm thử, An nên\n- A. ghi số lần AI đoán sai để bỏ qua.\n- B. ghi lại mô tả sản phẩm thay vì tên đối tượng.\n- C. ghi lại tên đồ vật thử nghiệm, kết quả nhận dạng và độ chính xác.\n- D. ghi lại cảm xúc khi AI nhận sai."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "4c44db1e315cdcf9915c418a12b00ad56c86251c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 970,
+      "length_token": 448,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Câu hỏi và bài tập",
+      "parent_chunk_id": "9a30de487f4869da48393044d84e6b432fa819db",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Câu hỏi và bài tập:\n- 13.3. Sau khi kiểm thử, nhóm bạn thấy AI nhận sai nhiều hình ảnh. Việc nào sau đây không phải là bước hoàn thiện và cải tiến sản phẩm?\n- A. Phân tích lỗi và nguyên nhân.\n- B. Huấn luyện lại mô hình.\n- C. Thiết kế poster quảng bá sản phẩm.\n- D. Bổ sung dữ liệu mới.\n- 13.4. Sau khi hoàn thành sản phẩm AI nhận dạng đồ vật, nhóm của An chuẩn bị báo cáo kết quả dự án. Mục tiêu chính của việc viết báo cáo dự án là gì?\n- A. Tạo ấn tượng với giáo viên.\n- B. Trình bày quá trình, kết quả và ý nghĩa của sản phẩm.\n- C. Ghi điểm cao hơn trong bài kiểm tra.\n- D. Trang trí cho bài thuyết trình.\n- 13.5. Trong phần báo cáo dự án, nhóm học sinh cần trình bày kết quả kiểm thử sản phẩm AI. Nội dung nào sau đây nên có trong phần trình bày kết quả kiểm thử?\n- A. Mô tả sở thích của các thành viên nhóm.\n- B. Số trang của báo cáo viết tay.\n- C. Tỉ lệ nhận dạng đúng và ví dụ minh hoạ cụ thể.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "588dd36b16dca5d450d1c36039f6dd7b8b99a615",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1024,
+      "length_token": 488,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Câu hỏi và bài tập",
+      "parent_chunk_id": "9a30de487f4869da48393044d84e6b432fa819db",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- C. Tỉ lệ nhận dạng đúng và ví dụ minh hoạ cụ thể.\n- D. Hình ảnh minh hoạ sản phẩm dán thủ công.\n- 13.6. Sau khi phát hành dự án, nhóm của An thấy có nhiều phản hồi về giao diện khó sử dụng. Nhóm nên làm gì để cải tiến sản phẩm?\n- A. Không cần thay đổi vì sản phẩm đã hoàn tất.\n- B. Bỏ qua phản hồi vì không quan trọng.\n- C. Thu thập phản hồi, điều chỉnh giao diện và thử nghiệm lại.\n- D. Chuyển sang làm sản phẩm mới.\n- 13.7. Trong một dự án AI hỗ trợ người khiếm thị, hệ thống đôi khi không đọc được tên đồ vật. Lỗi này có thể do nguyên nhân nào?\n- A. Giao diện đẹp nhưng thiếu chức năng.\n- B. Không có dữ liệu huấn luyện cho đồ vật đó.\n- C. Hình ảnh chụp đồ vật rõ nét.\n- D. Dữ liệu kiểm thử được chọn kĩ.\n- 13.8. Khi trình bày sản phẩm, nhóm của An nêu rõ số lượng ảnh đã thu thập, công cụ đã dùng và kết quả kiểm thử. Năng lực trình bày dự án tốt được thể hiện ở điểm nào?\n- A. Trả lời ngắn gọn 'tôi không nhớ' khi được hỏi.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "c508dbb7d1bcb7ccc08d2b957110f4372a786d88",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 891,
+      "length_token": 410,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Câu hỏi và bài tập",
+      "parent_chunk_id": "9a30de487f4869da48393044d84e6b432fa819db",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- A. Trả lời ngắn gọn 'tôi không nhớ' khi được hỏi.\n- B. Tự tin, nêu rõ quá trình, sẵn sàng trả lời câu hỏi.\n- C. Dựng clip hoạt hình thay vì thuyết trình.\n- D. Đọc lại toàn bộ nội dung trong sách.\n- 13.9. Hãy ghép một giai đoạn thực hiện dự án ở cột A với mỗi hoạt động tương ứng ở cột B.\n- 13.10. Em hãy nêu một lí do vì sao nên ghi lại kết quả kiểm thử trong bảng thống kê khi đánh giá sản phẩm AI.\n| Cột A | Cột B |\n|-----------------------|------------------------------------------------------|\n| a) Huấn luyện mô hình | 1. Tải ảnh vào từng lớp trong Teachable Machine. |\n| b) Tích hợp mô hình | 2. So sánh kết quả dự đoán với kết quả đúng. |\n| c) Kiểm thử sản phẩm | 3. Kết nối mô hình AI vào ứng dụng RAISE Playground. |\n| d) Cải tiến mô hình | 4. Bổ sung dữ liệu huấn luyện, huấn luyện lại. |"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "228bbc0ce51723bc81563eaac8e33ff3682edca2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 866,
+      "length_token": 437,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\nNhiệm vụ 13.1. Trình bày toàn bộ quá trình và kết quả dự án bằng sơ đồ tư duy\nSau khi hoàn thành sản phẩm AI, em cần biết cách trình bày rõ ràng quá trình và kết quả dự án mà nhóm đã thực hiện. Em hãy sử dụng sơ đồ tư duy để thể hiện toàn bộ các bước từ lập kế hoạch, huấn luyện mô hình, kiểm thử đến cải tiến sản phẩm.\nHướng dẫn:\nBước 1. Xác định chủ đề chính của sản phẩm\nTrả lời các câu hỏi sau:\n- -tên sản phẩm AI mà nhóm em thực hiện là gì?\n- -sản phẩm này giúp ích cho đối tượng nào trong cộng đồng?\nGợi ý trả lời câu hỏi:\n- -tên sản phẩm: AI học đếm bằng nhận dạng ngón tay.\n- -mục tiêu: Giúp trẻ mầm non học đếm dễ hơn bằng cách sử dụng AI nhận dạng số ngón tay và phát âm số tương ứng.\nBước 2. Vẽ các nhánh lớn, mỗi nhánh là một bước chính trong dự án\nTrả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "4e5c23cc0d56ba5689ec9efd2222a8f8432f84d8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1034,
+      "length_token": 520,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\nVẽ các nhánh lớn, mỗi nhánh là một bước chính trong dự án Trả lời các câu hỏi sau:\n- -nhóm em đã thực hiện dự án qua những giai đoạn nào?\n- -mỗi giai đoạn gồm những công việc chính nào?\nGợi ý trả lời câu hỏi:\nCác nhánh chính gồm:\n1. Lập kế hoạch.\n2. Thu thập dữ liệu.\n3. Huấn luyện mô hình AI.\n4. Tích hợp mô hình vào ứng dụng.\n5. Kiểm thử sản phẩm.\n6. Cải tiến và hoàn thiện sản phẩm.\nBước 3. Thêm ý nhỏ mô tả công việc ở từng nhánh\nTrả lời các câu hỏi sau:\n- -Ở mỗi bước, nhóm em đã thực hiện những công việc gì?\n- -nhóm đã sử dụng công cụ, phần mềm nào?\nGợi ý trả lời câu hỏi:\n- -thu thập dữ liệu: Chụp 30 ảnh bàn tay với các số ngón tay từ 1 đến 5, ở nhiều góc độ, ánh sáng khác nhau.\n- -huấn luyện mô hình: Dùng Teachable Machine để phân loại ảnh theo từng số lượng ngón tay.\n- -lập trình: Dùng RAISE Playground kết nối mô hình, viết chương trình để nhận dạng và phát âm số.\nBước 4. Thể hiện kết quả kiểm thử mô hình AI\nTrả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "8ccc7508efae176f77ee56075e1284d86f6f7d37",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1099,
+      "length_token": 559,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\nThể hiện kết quả kiểm thử mô hình AI Trả lời các câu hỏi sau:\n- -sản phẩm của em nhận dạng đúng bao nhiêu trường hợp khi kiểm thử?\n- -kết quả mô hình có ổn định không?\nGợi ý trả lời câu hỏi:\n- -ví dụ kiểm thử với 10 ảnh mới thì nhận dạng đúng 9 ảnh, tỉ lệ chính xác là 90%.\n- -khi camera thấy bàn tay giơ 3 ngón, mô hình AI phát âm rõ ràng 'three'.\nBước 5. Chia sẻ sơ đồ tư duy và thảo luận\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi thảo luận:\n+ Trong các nhiệm vụ thực hiện dự án, nhiệm vụ nào em thấy khó khăn nhất? Vì sao?\n+ Sản phẩm AI của nhóm em đã đạt được mục tiêu ban đầu chưa? Có gì vượt mong đợi hoặc chưa đạt?\nNhiệm vụ 13.2. Ý nghĩa của dự án\nSau khi hoàn thành sản phẩm AI, bên cạnh việc kiểm tra xem sản phẩm hoạt động thế nào, em còn phải hiểu rõ ý nghĩa và giá trị mà sản phẩm mang lại cho cộng đồng.\nEm hãy làm rõ với sản phẩm AI học đếm bằng nhận dạng ngón tay, chỉ ra ý nghĩa của sản phẩm.\nHướng dẫn:\nBước 1. Xác định đối tượng được hưởng lợi từ sản phẩm\nTrả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "7700f313efe27b8cda0d8430888bed080cce2173",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 971,
+      "length_token": 490,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\nXác định đối tượng được hưởng lợi từ sản phẩm Trả lời các câu hỏi sau:\n- -sản phẩm của em giúp ai trong cộng đồng?\n- -đối tượng đó gặp khó khăn gì trước khi có sản phẩm?\nGợi ý trả lời câu hỏi:\n- -trẻ em mầm non không có điều kiện học thêm ở nhà.\n- -không nhớ cách đếm, thiếu sự hỗ trợ từ người lớn; khó luyện tập nhận biết số lượng.\nBước 2. Mô tả rõ sản phẩm đã giúp gì cho cộng đồng\nTrả lời các câu hỏi sau:\n- -sản phẩm của em hỗ trợ như thế nào?\n- -người dùng sử dụng ra sao? Có thuận tiện không?\nGợi ý trả lời câu hỏi:\n- -giúp trẻ em học đếm số chủ động hơn mà ít cần sự hỗ trợ của người lớn, có thể luyện tập đếm ở nhà như đang chơi trò chơi.\n- -giảm áp lực,căng thẳng cho phụ huynh, giáo viên khi dạy.\nBước 3. Phân tích tác động tích cực nếu sản phẩm được áp dụng rộng rãi\nTrả lời các câu hỏi sau:\n- -nếu triển khai rộng rãi thì sản phẩm mang lại lợi ích gì?\nGợi ý trả lời câu hỏi:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "ea48bb3db5a706b7b08fb91ede31dd137019cbf0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1031,
+      "length_token": 514,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\n- -nếu triển khai rộng rãi thì sản phẩm mang lại lợi ích gì? Gợi ý trả lời câu hỏi:\n- -trường mầm non có thể sử dụng như công cụ học thông minh.\n- -người khiếm thị cũng có thể áp dụng nguyên lí tương tự để định vị đồ vật.\nBước 4. Đề xuất cải tiến để tăng giá trị cộng đồng\nTrả lời các câu hỏi sau:\n- -nếu muốn sản phẩm tốt hơn nữa, em nên làm gì và sẽ bổ sung gì?\n- -làm thế nào để nhiều người có thể tiếp cận và sử dụng sản phẩm?\nGợi ý trả lời câu hỏi:\n- -để hoàn thiện và mở rộng sản phẩm AI, có thể thu thập phản hồi từ người dùng để cải tiến tính năng và giao diện, đồng thời bổ sung thêm dữ liệu huấn luyện để tăng độ chính xác.\n- -thêm ngôn ngữ tiếng Việt để phát âm số rõ hơn cho trẻ nhỏ. Chia sẻ trên Youtube hoặc website giáo dục miễn phí.\nBước 5. Chia sẻ sơ đồ tư duy và thảo luận\n- -trình bày ý kiến trước tập thể.\n- -trả lời các câu hỏi thảo luận:\n+ Nếu sản phẩm được triển khai rộng rãi thì em nghĩ sẽ có những tác động tích cực nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "4e581ec9f5af42e7533c5ffe947829b50743d90b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1458,
+      "length_token": 737,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\n- -trả lời các câu hỏi thảo luận: + Nếu sản phẩm được triển khai rộng rãi thì em nghĩ sẽ có những tác động tích cực nào?\n+ Có cách nào để làm cho sản phẩm dễ tiếp cận hơn với nhiều người hơn nữa không?\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung:\nĐỖ CHÂU GIANG - NGUYỄN VĂN NGUYÊN Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ:\nĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in:\nĐỖ CHÂU GIANG - NGUYỄN VĂN NGUYÊN\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 9\nMã số:\n...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 7,
+      "chunk_id": "aab592d52adf8a27e73e1820d7bd827de02647fd",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 246,
+      "length_token": 115,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/TH/lesson13/Thực hành",
+      "parent_chunk_id": "69475e2904bd8c97692d398085091a39f3baf518",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 9 Bài 13\"]\n### Thực hành:\n...\nCơ sở in:…………………………………………… Số ĐKXB:\n.../CXBIPH/.../GD\nSố QĐXB:\n.../…………… ngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN:\n978-604-0-..."
+  }
+]

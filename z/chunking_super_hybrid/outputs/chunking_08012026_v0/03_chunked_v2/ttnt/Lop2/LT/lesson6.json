@@ -1,0 +1,124 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "091038913c1918dcdb1d00e5b29797091334e5cc",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 797,
+      "length_token": 376,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Mục tiêu:\n\n## Khởi động:\nCô giáo lớp em có một chiếc máy thông minh đã được dạy để phân loại ba loại quả: cam, táo, chuối, tên là 'máy phân loại quả'.\nTruy cập link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/m6ytezsvk/\nCô giáo có hình ảnh quả táo (hình 1).\nCô giáo đưa hình ảnh quả táo cho máy phân loại. Kết quả máy phân loại (hình 2).\nHình 1. Hình ảnh quả táo\nHình 2. Kết quả máy phân loại quả táo\nKhi cô đưa hình ảnh quả chuối cho máy phân loại (hình 3). Máy đưa ra kết quả phân loại (hình 4).\nHình 3. Hình ảnh quả chuối\n\n## Câu hỏi:\n\nHình 4. Kết quả máy phân loại quả chuối\n- Theo em, máy đã dựa trên đặc điểm gì của quả táo, quả chuối để phân loại đúng?\n- Em thấy máy phân loại có giống mình không? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e2495479e462edb7889949701854abb429e18e56",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 372,
+      "length_token": 185,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Mục tiêu:\nBÀI 6. MÁY PHÂN LOẠI GIỐNG CON NGƯỜI\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được máy có thể phân loại hình ảnh giống như con người.\n- Trình bày được một số đặc điểm mà máy dùng để phân loại (như màu sắc, hình dạng, kích thước).\n- Chỉ ra được kết quả máy phân loại (đúng hoặc sai) sau khi quan sát."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "104a4dda85d3880049606914a4a2dde5b679ff11",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 782,
+      "length_token": 376,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Khám phá"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Khám phá:\n1. Máy có thể phân loại hình ảnh giống con người\nChúng ta dựa vào đặc điểm như màu sắc, hình dạng, kích thước,... để phân loại các sự vật. Cũng giống con người, \"máy phân loại quả\" dựa trên hình dạng để phân loại được quả táo, quả chuối.\nHình dạng quả chuối khác hẳn quả cam và quả táo nên máy phân loại quả chuối rất chắc chắn (hình 4).\nQuả cam và quả táo cùng có dạng hình tròn. Kết quả máy phân loại đúng là quả cam giống như con người, nhưng mức độ chắc chắn không bằng khi nhận dạng quả chuối (hình 6).\nHình 5. Hình ảnh quả cam\nHình 6. Kết quả máy phân loại quả cam\n\n## Câu hỏi:\n\n- Quan sát Hình 5, máy đã nhìn vào đặc điểm nào để nhận ra quả trong ảnh?\n- Cách máy phân loại có giống cách em làm không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "bd11ba7fac74ba516c5f7207b85688ff54ee3de9",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 778,
+      "length_token": 388,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Ghi nhớ:\nMáy có thể phân loại hình ảnh giống như con người.\n2. Máy phân loại đúng hay sai phụ thuộc vào hình ảnh được học\nThế giới tự nhiên rất phong phú. Máy sẽ phân loại thế nào nếu hình ảnh các loại quả khác so với những gì máy được học?\nVới hình ảnh quả táo bị hỏng, máy phân loại sai quả táo thành quả cam.\nHình 7. Hình ảnh quả táo bị hỏng\nQuả lê có đặc điểm của tất cả các loại quả mà máy đã được học: hình tròn, màu vàng (hình 9). Kết quả máy phân loại (hình 10).\nHình 8. Máy phân loại sai quả táo bị hỏng là quả cam.\nHình 9. Hình ảnh quả lê\nHình 10. Máy phân loại quả lê bị sai, nhầm lẫn sang quả cam và quả táo.\n\n## Câu hỏi:\n\n- Vì sao máy phân loại sai quả táo bị hỏng?\n- Vì sao máy phân loại sai quả lê?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "9fa27c9bbf7499e6059c0febc2350f3437fd42e3",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 392,
+      "length_token": 191,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Ghi nhớ:\nMáy phân loại dựa trên đặc điểm của sự vật, có lúc máy phân loại đúng, có lúc máy phân loại sai.\n\n## Luyện tập:\n1. Quan sát kết quả máy phân loại trong Hình 11. Trong mỗi trường hợp, máy phân loại đúng hay sai? Vì sao?\n2. Trong Hình 11 c, máy đã dựa vào đặc điểm nào để phân loại?\nHình 11. Kết quả máy phân loại sự vật"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "95d731fa537ae6c3b6844c46948dcf3b8d2c1de7",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 192,
+      "length_token": 102,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop2/LT/lesson6/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 6\"]\n### Vận dụng:\nHãy tưởng tượng, nếu có một chiếc máy giúp bác nông dân phân loại trái cây, em sẽ dạy máy những đặc điểm nào? Vì sao?"
+  }
+]

@@ -1,0 +1,151 @@
+BÀI 6. KHAI THÁC THƯ VIỆN NGUỒN MỞ LLM
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+-   Giải thích được sự khác biệt, khả năng bổ trợ giữa Langchain và Llamaindex trong xây dựng ứng dụng AI và trình bày được cách thức hoạt động của AI Agent khi kết hợp hai thư viện này.
+-      Vận  dụng được kiến thức về Langchain và Llamaindex để hình thành giải pháp cho các tình huống thực tế và xác định các thành phần chính của một AI Agent cơ bản.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+-   Langchain và Llamaindex là hai thư viện nguồn mở bổ trợ nhau khi xây dựng ứng dụng LLM.
+-  Llamaindex chuyên về quản lí và truy xuất dữ liệu (tải, lập chỉ mục, truy xuất) cho LLM, đặc biệt hiệu quả cho RAG.
+-  Langchain tập trung vào logic và luồng ứng dụng, điều phối LLM và kết nối với các công cụ.
+-   Kết hợp cả hai giúp tận dụng tối đa sức mạnh của mỗi thư viện, xây dựng ứng dụng AI phức tạp và hiệu quả.
+
+## Heading: Câu hỏi và bài tập
+
+- 6.1. Trong  việc  xây  dựng  một  hệ  thống  hỏi  đáp  dựa  trên  tài  liệu  riêng, Llamaindex có vai trò chính là gì?
+- A. Điều phối các bước suy luận của LLM.
+- B. Quản lí lịch sử hội thoại của trợ lí ảo.
+- C. Lập chỉ mục và truy xuất dữ liệu từ kho kiến thức riêng.
+- D. Tạo ra giao diện người dùng cho ứng dụng.
+- 6.2. Để một Agent trong Langchain có thể truy cập và sử dụng thông tin từ một kho dữ liệu do Llamaindex quản lí, Llamaindex thường được tích hợp vào Langchain dưới dạng thành phần nào?
+- A. Prompt Template.
+- B. Chain.
+- C. Tool (công cụ).
+- D. Memory (bộ nhớ).
+- 6.3. Phát  biểu  nào  sau  đây không đúng khi  nói  về  khả  năng  bổ  trợ  giữa Langchain và Llamaindex?
+- A. Llamaindex chuyên về quản lí và truy xuất dữ liệu, Langchain chuyên về điều phối logic ứng dụng.
+- B. Langchain chỉ có thể hoạt động nếu không có Llamaindex.
+- C. Llamaindex có thể cung cấp thông tin đáng tin cậy cho Langchain để LLM trong Langchain đưa ra câu trả lời.
+- D. Langchain giúp LLM trong Llamaindex có khả năng "ghi nhớ" hội thoại.
+- 6.4. Hoạt động nào sau đây không phải là bước điển hình do Llamaindex đảm nhiệm khi xây dựng một Agent có khả năng truy xuất dữ liệu?
+- A. Đọc dữ liệu từ các tệp văn bản hoặc CSV.
+- B. Tạo các đoạn (chunks) từ tài liệu.
+- C. Quyết định khi nào cần sử dụng một công cụ cụ thể.
+- D. Xây dựng chỉ mục (index) cho dữ liệu đã được biểu diễn vector.
+6.5. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                                | Đúng   | Sai   |
+|----------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Langchain chịu trách nhiệm chính trong việc xây dựng chỉ mục cho dữ liệu trong các hệ thống RAG.      |        |       |
+| b) Llamaindex có thể được sử dụng để tạo một công cụmà Langchain Agent có thể gọi.                       |        |       |
+| c) Mục đích chính của việc tích hợp Langchain và Llamaindex là giúp LLM tạo ra câu trả lời ngắn gọn hơn. |        |       |
+| d) Khi một Langchain Agent cần thông tin từ kho dữ liệu riêng, nó sẽ yêu cầu Llamaindex cung cấp.        |        |       |
+- 6.6. Chọn cụm từ thích hợp ( Langchain, Llamaindex, Data Embedding, Prompt Template ) thay vào chỗ trống trong câu sau:
+Trong một ứng dụng AI phức tạp, \_\_\_\_\_\_(1)\_\_\_\_\_ được dùng để tổ chức và truy xuất dữ liệu từ kho kiến thức riêng, trong khi \_\_\_\_\_\_(2)\_\_\_\_\_\_ điều phối luồng logic và cho phép AI sử dụng các công cụ.
+- 6.7. Giải thích vì sao Langchain và Llamaindex được xem là bổ trợ cho nhau, mà không phải là đối thủ.
+- 6.8. Trong một hệ thống RAG, nếu Llamaindex cung cấp thông tin không liên quan hoặc sai lệch, điều gì sẽ xảy ra với câu trả lời của Langchain Agent?
+- 6.9. Một công ty muốn xây dựng một chatbot hỗ trợ khách hàng. Chatbot này cần: (1) Trả lời các câu hỏi về sản phẩm dựa trên một bộ hướng dẫn sử dụng và FAQ của công ty (có sẵn dưới dạng PDF); (2) Ghi nhớ lịch sử trò chuyện với từng khách hàng để cung cấp hỗ trợ cá nhân hoá.
+- a) Em sẽ sử dụng thư viện nào (langchain hay Llamaindex) để giải quyết yêu cầu (1)? Tại sao?
+- b) Em sẽ sử dụng thư viện nào để giải quyết yêu cầu (2)? Tại sao?
+- c) Để xây dựng chatbot hoàn chỉnh, em có cần cả hai thư viện không? Giải thích.
+4. 6.10. Em hãy đề xuất một ý tưởng ứng dụng AI trong thực tế mà cần sự kết hợp của cả Langchain và Llamaindex. Giải thích ngắn gọn vai trò của mỗi thư viện trong ứng dụng đó.
+5. -chuẩn bị: Máy tính cá nhân có kết nối Internet và tài khoản Google (để sử dụng Google Colab) và Key API của LLM.
+6. -trong phần này, các em sẽ thực hành tích hợp Langchain và Llamaindex để xây dựng một trợ lí ảo hỗ trợ học tập môn Lịch sử. Trợ lí ảo này có thể truy vấn thông tin từ một kho kiến thức. Em sẽ sử dụng các mô hình LLM từ Groq để có tốc độ xử lí nhanh hơn.
+
+## Heading: Thực hành
+
+Các bước cơ bản để bắt đầu trên Google Colab:
+- 1) Truy cập địa chỉ: https://colab.research.google.com/.
+- 2) Tạo Sổ tay mới.
+- 3) Đổi tên sổ tay thành Bai\_th6.
+Lưu ý quan trọng: Cần lấy Groq API Key:
+- 1) Truy cập trang web của Groq tại địa chỉ: https://console.groq.com/.
+- 2) Đăng kí tài khoản (nếu chưa có) hoặc đăng nhập.
+- 3) Vào phần API Keys và tạo một API Key mới. Lưu trữ khoá này cẩn thận, vì em sẽ cần sử dụng trong các bước tiếp theo.
+Nhiệm vụ 6.1. Xây dựng kho kiến thức về Lịch sử với Llamaindex
+- -tình huống: Em có một đoạn văn bản tóm tắt về Chiến dịch Điện Biên Phủ và muốn tổ chức dữ liệu sử dụng Llamaindex để có thể tìm kiếm nhanh.
+- -yêu cầu:
++ Tạo tệp văn bản chien\_dich\_dien\_bien\_phu.txt chứa dữ liệu lịch sử.
++  Cài  đặt  các  thư  viện  cần  thiết  (llama-index,  llama-index-llms-groq, llama-index-embeddings-huggingface).
++ Cấu hình Llamaindex để sử dụng LLM từ Groq và Embedding Model từ Huggingface.
++ Tạo chỉ mục vector từ dữ liệu đã chuẩn bị.
++ Kiểm tra khả năng truy vấn trực tiếp của chỉ mục bằng cách thực hiện một số câu hỏi.
+Hướng dẫn: (thực hiện các bước dưới đây trong Google Colab và chạy để kiểm tra kết quả.)
+Bước 1. Cài đặt thư viện Llamaindex và Embedding từ Huggingface.
+Cài đặt các thư viện cần thiết để sử dụng Llamaindex, mô hình ngôn ngữ từ Groq và thư viện chuyển văn bản thành vector từ Huggingface.
+Hugging Face là một nền tảng nổi tiếng chuyên cung cấp các mô hình AI mã nguồn mở. Tại đây, người dùng có thể dễ dàng tìm kiếm, tải về và sử dụng các mô hình ngôn ngữ, thị giác máy tính, xử lí âm thanh,...
+Em nhập đoạn mã sau vào ô viết mã trong sổ tay Bai\_th6 vừa mới tạo ở trên và nháy chuột vào nút Chạy .
+```
+!pip install llama-index llama-index-llms-groq
+```
+llama-index-embeddings-huggingface
+Ở Bài 5, em đã biết cách tạo các ô viết mã mới và cách Chạy ô viết mã, kiểm tra tệp được tạo. Ở bài này các em cũng thực hành các bước tương tự với các nội dung mã lệnh được viết trong mỗi khung chứa mã lệnh.
+Bước 2. Chuẩn bị dữ liệu.
+Trong bước này, em tạo một tệp chien\_dich\_dien\_bien\_phu.txt đơn giản chứa nội dung về chiến dịch Điện Biên Phủ. Đây là dữ liệu đầu vào mà mô hình sẽ sử dụng để trả lời câu hỏi.
+Tạo tệp dữ liệu về chiến dịch Điện Biên Phủ with open('chien\_dich\_dien\_bien\_phu.txt', 'w', encoding='utf-8') as f: F.write('''chiến dịch Điện Biên Phủ diễn ra từ ngày 13 tháng 3 đến ngày 7 tháng 5 năm 1954 tại Điện Biên Phủ, Việt Nam. Đây là trận đánh quyết định trong Chiến tranh Đông Dương lần thứ nhất giữa Quân đội Nhân dân Việt Nam và Quân đội Pháp. Tổng chỉ huy chiến dịch của Việt Nam là Đại tướng Võ Nguyên Giáp. Kết thúc chiến dịch, quân Pháp bị đánh bại hoàn toàn, buộc phải kí Hiệp định Genève, chấm dứt chế độ thực dân Pháp ở Việt Nam.''') print('  Đã tạo tệp chien\_dich\_dien\_bien\_phu.txt thành công.')
+Bước 3. Tạo chỉ mục tìm kiếm.
+Trong bước này, em nạp dữ liệu từ tệp .txt, thiết lập mô hình LLM và embedding, sau đó xây dựng chỉ mục vector - giúp mô hình truy xuất thông tin nhanh và chính xác.
+Lưu ý: Em cần thay YOUR\_GROQ\_API\_KEY bằng khoá API\_KEY thật từ Groq để sử dụng LLM.
+```
+from llama_index.core import Simpledirectoryreader, Vectorstoreindex from llama_index.llms.groq import Groq from llama_index.embeddings.huggingface import Huggingfaceembedding # Thiết lập LLM và Embedding llm = Groq(model='llama3-8b-8192', Api_key='your_groq_ API_KEY') embed_model = Huggingfaceembedding(model_name='sentencetransformers/all-minilm-l6-v2') # Tạo chỉ mục từ tệp văn bản documents = Simpledirectoryreader(input_files=['chien_ dich_dien_bien_phu.txt']).load_data()
+```
+```
+index = Vectorstoreindex.from_documents(documents, llm=llm, embed_model=embed_model) print('  Đã tạo chỉ mục Vector Index thành công.')
+```
+Bước 4. Tạo công cụ hỏi đáp và chạy truy vấn (không dùng Langchain).
+Bây giờ, em dùng query\_engine để gửi câu hỏi và nhận câu trả lời dựa trên dữ liệu đã tạo. Mô hình sẽ xử lí, tìm thông tin liên quan và trả lời.
+Kết quả: Em sẽ nhận được câu trả lời tương tự như sau:
+Hình 6.1. Kết quả trả lời của mô hình
+Nhiệm vụ 6.2. Thiết lập và vận hành Langchain Agent sử dụng Llamaindex Tool
+- -tình huống: Em muốn xây dựng một Agent thông minh sử dụng Langchain, có khả năng tự động tra cứu thông tin lịch sử từ Llamaindex Index đã được tạo ở Nhiệm vụ 6.1. Agent này không chỉ đơn thuần trả lời mà còn tư duy có bước trung gian, sử dụng công cụ tìm kiếm khi cần thiết.
+-yêu cầu:
++ Kết nối Llamaindex Query Engine với Langchain qua Tool.
++ Tạo một Agent kiểu React biết sử dụng công cụ để suy luận và trả lời.
++ Hỏi - đáp qua nhiều lượt với luồng: Suy nghĩ → Hành động → Quan sát.
+Bước 1. Cài đặt thư viện cần thiết.
+Cài đặt tất cả thư viện liên quan: Langchain, Langgraph, Llamaindex, Groq LLM và Embedding.
+```
+!pip install -U langgraph langchain-tavily langgraph-checkpoint-sqlite llama-index
+```
+Bước 2. Tạo chỉ mục truy vấn từ dữ liệu bằng Llamaindex.
+```
+llama-index-llms-groq llama-index-embeddings-huggingface
+```
+Đọc  dữ  liệu  từ  tệp,  chuyển  đổi  sang  vector  và  xây  dựng  hệ  thống  truy  vấn thông minh.
+```
+from llama_index.core import Simpledirectoryreader, Vectorstoreindex from llama_index.llms.groq import Groq from llama_index.embeddings.huggingface import Huggingfaceembedding # Khởi tạo LLM và embedding llm = Groq(model='llama3-8b-8192', Api_key='your_groq_ API_KEY')  # Thay bằng khoá Groq thật embed_model = Huggingfaceembedding(model_name=
+```
+```
+'sentence-transformers/all-minilm-l6-v2')
+```
+```
+Đọc và xử lí dữ liệu documents = Simpledirectoryreader(input_files=['chien_ dich_dien_bien_phu.txt']).load_data() index = Vectorstoreindex.from_documents(documents, embed_ model=embed_model) # Tạo Queryengine từ index + LLM query_engine = index.as_query_engine(llm=llm)
+```
+Bước 3. Tạo công cụ truy vấn lịch sử từ Llamaindex dưới dạng Tool cho Agent. Biến Queryengine thành một công cụ mà Agent có thể sử dụng để trả lời câu hỏi.
+```
+from langchain_core.tools import tool cấu trúc @tool def tra_cuu_lich_su(question: str) -> str: dịch Điện Biên Phủ bằng Tiếng Việt""" return str(query_engine.query(question))
+```
+Bước 4. Khởi tạo Agent có bộ nhớ.
+```
+Tạo tool bằng decorator @tool để Langchain hiểu được """truy vấn thông tin lịch sử từ dữ liệu về Chiến tools = [tra_cuu_lich_su]
+```
+Khởi tạo mô hình LLM có bộ nhớ.
+```
+from langchain.chat_models import init_chat_model from langgraph.prebuilt import create_react_agent
+```
+```
+from langgraph.checkpoint.memory import Memorysaver
+```
+```
+Bộ nhớ hội thoại memory = Memorysaver() # Mô hình ngôn ngữ (LLM) dùng trong agent (có thể đổi sang openai/groq/xai) model = init_chat_model("groq:llama3-8b-8192", api_key=" YOUR_GROQ_API_KEY ")  # phải cài API key trước hoặc dùng biến môi trường # Tạo Agent kết hợp model + tools + memory agent_executor = create_react_agent( model=model, tools=tools, checkpointer=memory)
+```
+Bước 5. Gửi câu hỏi và nhận câu trả lời từ Agent.
+Gửi một hoặc nhiều câu hỏi đến trợ lí và xem cách agent sử dụng công cụ để trả lời.
+```
+config = {"configurable": {"thread_id": "lich_su_demo"}} # Lượt hỏi 1 input_message = {"role": "user", "content": "chiến dịch Điện Biên Phủ diễn ra khi nào và ở đâu?"} for step in agent_executor.stream({"messages": [input_ message]}, config, stream_mode="values"): step["messages"][-1].pretty_print() # Lượt hỏi 2 input_message2 = {"role": "user", "content": "ai là tổng chỉ huy chiến dịch đó?"} for step in agent_executor.stream({"messages": [input_ message2]}, config, stream_mode="values"): step["messages"][-1].pretty_print()
+```
+Kết quả:
+Hình 6.2. Kết quả trả lời của Agent

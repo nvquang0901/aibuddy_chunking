@@ -1,0 +1,62 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2bd883f12b6ff1e39b11dc247648c17f619fa876",
+      "heading": "Mục tiêu",
+      "length": 296,
+      "length_token": 133
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được lí do máy phân loại sai khi thiếu hình ảnh.\n- Nêu được ví dụ cho thấy kết quả phân loại của máy khác nhau khi có ít và nhiều hình ảnh mẫu.\n- Làm quen với cách máy phân loại hình ảnh qua các bước vẽ tay trên công cụ Autodraw của Google."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "7a670a634a39ee55eeedbf23d689defac19281aa",
+      "heading": "Tóm tắt kiến thức",
+      "length": 344,
+      "length_token": 183
+    },
+    "page_content": "tóm Tắt Kiến Thức\n- Máy sẽ phân loại sai nếu gặp hình ảnh chưa từng được học hoặc hình ảnh quá tối, mờ và không nhìn rõ mặt.\n- Khi được học thêm nhiều ảnh khác nhau của cùng một sự vật, máy sẽ phân loại đúng.\n1. Máy phân loại sai khi nào?\n- A. Khi học nhiều hình ảnh mẫu.\n- B. Khi gặp hình ảnh chưa từng học.\n- C. Khi học những hình ảnh rất rõ."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "055639ed66b03b04eb3218671ccbcb3a9028ae80",
+      "heading": "Câu hỏi và bài tập",
+      "length": 1681,
+      "length_token": 790
+    },
+    "page_content": "2. Bạn Nam dạy máy một hình ảnh rất rõ ràng của con thỏ. Bạn Hoa dạy máy một hình ảnh bị mờ và tối của con thỏ. Máy sẽ học tốt hơn từ hình nào?\n- A. Hình của bạn Nam.\n- B. Hình của bạn Hoa.\n- C. Cả hai hình như nhau.\n3. Bạn An dạy máy một hình con mèo màu trắng cụp tai đang nằm. Sau đó, máy xem hình con mèo màu đen đang chạy, và máy không nhận ra. Vì sao máy không nhận ra con mèo đen đó?\n- A. Vì mèo chạy quá nhanh.\n- B. Vì máy chưa học đủ các hình con mèo.\n- C. Vì máy chỉ nhận dạng được màu trắng.\n4. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Chọn từ thích hợp ( mờ, học, sai ) thay cho chỗ trống trong mỗi câu sau.\n6. Hãy sắp xếp các bước dưới đây theo đúng thứ tự để dạy máy nhận dạng con chó.\n- A. Kiểm tra kết quả nhận dạng của máy sau lần học đầu tiên.\n- B. Cho máy học từ một hình ảnh đầu tiên về con chó.\n- C. Nếu máy nhận dạng sai thì cho máy học thêm nhiều hình con chó khác nhau.\n- D. Kiểm tra lại kết quả nhận dạng của máy sau khi đã cho máy học thêm.\n7. Hãy kể một tình huống máy phân loại sai vì chưa được học đủ hình ảnh. Em sẽ làm gì để máy phân loại đúng hơn?\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------|--------|-------|\n| a) Máy luôn luôn phân loại đúng mọi hình ảnh. | | |\n| b) Nếu hình ảnh không nhìn rõ mặt, máy có thể phân loại sai. | | |\n| c) Máy cần học nhiều hình ảnh của cùng một sự vật để phân loại đúng hơn. | | |\n- Máy có thể phân loại \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ khi gặp hình ảnh chưa từng được học.\n- Khi xem hình ảnh con gấu quá tối hoặc quá \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_, máy có thể phân loại sai.\n- Không nên chọn hình ảnh con mèo không rõ mặt để cho máy \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "2b6bb07b0d7c670cf2ff6e376b13f7227836fcae",
+      "heading": "Thực hành",
+      "length": 2195,
+      "length_token": 1164
+    },
+    "page_content": "Nhiệm vụ 1: Vẽ và nhận diện con vật trên công cụ Autodraw\nVẽ một con mèo trên công cụ Autodraw của Google theo từng bước (hình cơ bản; thêm chi tiết tai, mắt, râu,…) cho đến khi máy đoán ra.\nHướng dẫn:\nHình 2. Màn hình để thực hiện thao tác vẽ\nBước 2: Chọn bút vẽ thông minh và vẽ một vòng tròn thể hiện đầu con mèo (hình 3). #+\nHình 3. Vẽ một vòng tròn\nBước 3: Quan sát có hình con mèo trong dãy các hình gợi ý phía trên không (hình 4).\nO（○\nHình 4. Dãy các hình gợi ý của máy\nBước 4: Nếu máy chưa đoán được:\n- Vẽ thêm hai cái tai trên vòng tròn và quan sát dãy các hình gợi ý ở phía trên (hình 5a).\n- Vẽ thêm hai con mắt, cái mũi và quan sát dãy các hình gợi ý ở phía trên (hình 5b).\n- Vẽ thêm râu mèo và quan sát dãy các hình gợi ý ở phía trên (hình 5c).\nHình 5. Hình con mèo mà em chọn\nHình 5b. Vẽ thêm mắt, mũi\nHình 5c. Vẽ thêm râu mèo\nMỗi lần vẽ thêm, dãy hình gợi ý của máy thay đổi để đoán đúng hơn.\nBước 5: Tổng kết.\nTrả lời câu hỏi: Khi máy đoán sai hoặc chưa đoán được hình con mèo, em cần làm gì?\nNhiệm vụ 2: Vẽ và nhận diện phương tiện giao thông trên công cụ Autodraw\nVẽ một ô tô tải trên công cụ Autodraw của Google theo từng bước (hình chữ nhật; thêm bánh xe, ca-bin, thùng xe,…) cho đến khi máy đoán ra.\nHướng dẫn:\nBước 1: Thực hiện tương tự như Bước 1 - Nhiệm vụ 1 để thực hiện thao tác vẽ.\n- Bước 2: Chọn bút vẽ thông minh và vẽ một hình chữ nhật dài thể hiện thân xe tải (hình 6).\nHình 6. Vẽ một hình chữ nhật dài thể hiện thân xe tải\nBước 3: Quan sát có hình ô tô tải trong dãy các hình gợi ý phía trên không (hình 7)\nHình 7. Dãy các hình gợi ý của máy\nBước 4: Nếu máy chưa đoán được:\n- Vẽ thêm 2 - 3 bánh xe tròn ở dưới hình chữ nhật và quan sát dãy các hình gợi ý ở phía trên (hình 8a).\nHình 8a. Vẽ thêm bánh xe\n- Vẽ thêm 1 hình vuông nhỏ ở đầu xe làm ca-bin và quan sát dãy các hình gợi ý ở phía trên (hình 8b).\n- Vẽ thêm 1 hình chữ nhật ở phía sau làm thùng hàng và quan sát dãy các hình gợi ý ở phía trên (hình 8c).\nHình 8b. Vẽ thêm ca-bin\nHình 8c. Vẽ thêm thùng hàng\nMỗi lần vẽ thêm, hãy quan sát dãy hình gợi ý của máy để xem máy đã đoán ra ô tô tải hay chưa.\nBước 5: Tổng kết.\nEm hãy trả lời câu hỏi:\nKhi máy đoán sai hoặc chưa đoán được hình ô tô tải, em cần làm gì?"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e20eab62d489119926dacfe5b0a88ed2d33c1926",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 420,
+      "length_token": 191,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Phân tích và áp dụng được các nguyên tắc phát triển AI có trách nhiệm vào tình huống thực tế.\n- Xác định được những khó khăn khi triển khai các nguyên tắc đạo đức trong ứng dụng AI cụ thể.\n- Tự đánh giá được vai trò của việc học tập liên tục để thích nghi với sự phát triển của công nghệ AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5c5499b1c55684410eb42e01025d690f0fad04e9",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 601,
+      "length_token": 315,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Các nguyên tắc phát triển AI có trách nhiệm gồm nguyên tắc kĩ thuật (an toàn, minh bạch, bảo mật,...) và nguyên tắc đạo đức - xã hội (công bằng, trách nhiệm, giám sát con người). Đây là nền tảng để AI phục vụ con người một cách tích cực.\n- Tuy nhiên, việc áp dụng gặp nhiều khó khăn như: nguyên tắc còn mơ hồ, dễ mâu thuẫn, khó xác định trách nhiệm và công nghệ thay đổi quá nhanh.\n- Do đó, học tập liên tục là cần thiết để thích ứng với AI và sử dụng nó một cách có trách nhiệm trong tương lai."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6aec67ae6e54fb28e13d1ff537711813cee0c912",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 927,
+      "length_token": 480,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "c5a9801577f6e45133566e604b3a15b8507c50ba",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Câu hỏi và bài tập:\n- 9.1. Nguyên tắc nào của phát triển AI có trách nhiệm giúp đảm bảo AI không đưa ra quyết định ưu tiên một nhóm người cụ thể?\n- A. Minh bạch.\n- B. Công bằng.\n- C. An toàn.\n- D. Bảo vệ riêng tư.\n- 9.2. Khi một ứng dụng AI tự động từ chối đơn xin việc của một người mà không có lời giải thích rõ ràng, nguyên tắc đạo đức nào đang bị vi phạm nghiêm trọng nhất?\n- A. Bảo mật.\n- B. Công bằng.\n- C. Minh bạch và giải trình được.\n- D. Có sự giám sát của con người.\n- 9.3. Việc AI tái tạo thiên vị (bias) từ dữ liệu huấn luyện (ví dụ: một hệ thống nhận diện khuôn mặt kém chính xác hơn với người da màu) thuộc vấn đề đạo đức nào?\n- A. An toàn và mạnh mẽ.\n- B. Bảo vệ quyền riêng tư.\n- C. Công bằng.\n- D. Minh bạch.\n- 9.4. Thách thức nào sau đây liên quan đến việc xác định ai chịu trách nhiệm khi một hệ thống AI gây ra hậu quả không mong muốn?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "561d58e3f1aa8d506379990154e2fdcc7bc125dd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1505,
+      "length_token": 641,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "c5a9801577f6e45133566e604b3a15b8507c50ba",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Câu hỏi và bài tập:\n...\n- 9.4. Thách thức nào sau đây liên quan đến việc xác định ai chịu trách nhiệm khi một hệ thống AI gây ra hậu quả không mong muốn?\n- A. Định lượng sự công bằng.\n- B. Bảo vệ quyền riêng tư.\n- C. Vấn đề trách nhiệm giải trình.\n- D. Cân bằng giữa minh bạch và bảo mật.\n- 9.5. Tại sao việc học tập liên tục lại quan trọng đối với các em khi AI đang phát triển nhanh chóng?\n- A. Để trở thành người lập trình AI giỏi nhất.\n- B. Để có thể hiểu được mọi thuật toán của AI.\n- C. Để thích nghi với sự thay đổi của công nghệ và các vấn đề đạo đức mới phát sinh.\n- D. Để AI không thể thay thế công việc của mình.\n9.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Việc tăng cường tính minh bạch của AI (tiết lộ cách hoạt động) luôn dễ dàng và không bao giờ xung đột với nguyên tắc bảo mật thông tin. | | |\n| b) Nguyên tắc \"có sự giám sát của con người\" trong AI có trách nhiệm nghĩa là con người phải hoàn toàn kiểm soát AI và không bao giờ để AI tự đưa ra quyết định. | | |\n| c) Nếu một hệ thống AI đưa ra quyết định dựa trên dữ liệu cũ, lỗi thời, nó có thể vi phạm nguyên tắc an toàn và mạnh mẽ. | | |\n| d) Trách nhiệm giải trình trong AI chỉ áp dụng cho nhà phát triển AI, không liên quan đến người sử dụng. | | |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "1e7013ee404e974fd0fbd7256eda46e8290f77a3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 461,
+      "length_token": 218,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "c5a9801577f6e45133566e604b3a15b8507c50ba",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Câu hỏi và bài tập:\n...\n| | |\n| d) Trách nhiệm giải trình trong AI chỉ áp dụng cho nhà phát triển AI, không liên quan đến người sử dụng. | | |\n- 9.7. Nêu và giải thích một trong những khó khăn chính khi đưa các nguyên tắc phát triển AI có trách nhiệm vào ứng dụng thực tế.\n- 9.8. Giải thích tại sao việc bảo vệ quyền riêng tư lại là một nguyên tắc quan trọng trong phát triển AI có trách nhiệm."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "de58e3876549ead91580ff19afcab7ab281a2bba",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 960,
+      "length_token": 463,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\nNhiệm vụ 9.1. Phân tích một vấn đề đạo đức của hệ thống AI trong tuyển dụng\n- Tình huống: Một công ty sử dụng hệ thống AI để sàng lọc hồ sơ ứng viên. Sau một thời gian, họ phát hiện rằng hệ thống có xu hướng loại hồ sơ của ứng viên nữ cho vị trí quản lí cấp cao, dù họ có năng lực tương đương hoặc vượt trội so với nam giới được chọn.\n- Yêu cầu: Hãy phân tích vấn đề đạo đức trong hệ thống AI nêu trên. Xác định nguyên tắc đạo đức nào bị vi phạm, nguyên nhân dẫn đến sự vi phạm và đề xuất giải pháp cải thiện.\nHướng dẫn:\nBước 1. Chuẩn bị.\n- Thiết bị có kết nối Internet (máy tính hoặc điện thoại).\n- Tài khoản để tìm kiếm thông tin (google, Chatgpt, Gemini,…).\n- Công cụ ghi chép (vở hoặc phần mềm soạn thảo văn bản).\nBước 2. Phân tích tình huống. Trả lời các câu hỏi sau để làm rõ vấn đề đạo đức nảy sinh trong tình huống (nếu cần có thể tìm kiếm thêm thông tin trên Internet):\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "dd9bae65482ed8fc2c0bdec63858c4ce2c2dab86",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1086,
+      "length_token": 547,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\nPhân tích tình huống. Trả lời các câu hỏi sau để làm rõ vấn đề đạo đức nảy sinh trong tình huống (nếu cần có thể tìm kiếm thêm thông tin trên Internet):\n- 1) Nguyên tắc đạo đức nào của AI đã bị vi phạm? (nêu tên nguyên tắc và giải thích vì sao tình huống vi phạm nguyên tắc đó.)\n- 2) Nguyên nhân nào có thể dẫn đến sự vi phạm này? (ví dụ: dữ liệu huấn luyện thiên lệch, thiếu kiểm tra,...)\n- 3) Đề xuất ít nhất hai cách để cải thiện hệ thống AI nhằm đảm bảo công bằng hơn. (ví dụ: làm sạch dữ liệu huấn luyện, kiểm định kết quả theo giới tính,…)\nBước 3. Ghi chép kết quả phân tích. Kết quả phân tích cần được chính xác hoá và ghi chép thành dạng văn bản.\n- 1) Nguyên tắc bị vi phạm: [tên nguyên tắc] - [giải thích cụ thể].\n- 2) Nguyên nhân dẫn đến vấn đề: [giải thích].\n- 3) Cách cải thiện: [liệt kê các giải pháp].\nBước 4. Kết luận.\n- Chia sẻ ngắn gọn về bài học rút ra từ tình huống.\n- Nêu rõ vai trò của cá nhân, nhà phát triển và cộng đồng trong việc đảm bảo AI hoạt động một cách có trách nhiệm.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "29ab9c2af7a0bf68856e884ee8bc7308e5a6126d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1122,
+      "length_token": 546,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\n- Chia sẻ ngắn gọn về bài học rút ra từ tình huống. - Nêu rõ vai trò của cá nhân, nhà phát triển và cộng đồng trong việc đảm bảo AI hoạt động một cách có trách nhiệm.\n- Nhấn mạnh tầm quan trọng của việc học tập và cập nhật liên tục trong bối cảnh AI đang thay đổi nhanh chóng.\nNhiệm vụ 9.2. Phân tích và đề xuất vai trò thúc đẩy AI có trách nhiệm\n- Tình huống: Một hệ thống AI trong trường học gán nhãn học sinh yếu và cá nhân hoá nội dung học tập dựa trên dữ liệu không đầy đủ, khiến học sinh bị đánh giá sai và mất động lực học.\n- Yêu cầu:\n+ Hãy phân tích vấn đề đạo đức và nguyên tắc AI bị vi phạm.\n+ Xác định vai trò và hành động của cá nhân, nhà phát triển AI và cộng đồng\n- để thúc đẩy AI có trách nhiệm.\nHướng dẫn:\nBước 1. Chuẩn bị điều kiện thực hành.\n- -tìm hiểu ví dụ đã cho (tình huống trên) hoặc một tình huống tương tự em từng thấy.\n- Tra cứu thêm các khái niệm: đạo đức AI, thiên vị dữ liệu, AI cá nhân hoá giáo dục qua công cụ tìm kiếm hoặc AI tạo sinh.\nBước 2. Phân tích nguyên nhân bằng cách trả lời một số câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "e21775c997dfb23722864937240d095adc14f445",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 956,
+      "length_token": 483,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\nBước 2. Phân tích nguyên nhân bằng cách trả lời một số câu hỏi sau:\n- 1) Vì sao hệ thống AI lại đưa ra đánh giá sai?\n- 2) Dữ liệu nào được sử dụng? Có đầy đủ và khách quan không?\n- 3) Học sinh có quyền gì trong quá trình học với AI? AI có tôn trọng quyền đó không?\nBước 3. Dựa trên những phân tích ở Bước 2, hãy xác định trách nhiệm mỗi bên bằng cách trả lời các câu hỏi sau:\n- 1) Cá nhân (em hoặc học sinh khác) có thể làm gì để bảo vệ mình trước đánh giá của AI?\n- 2) Nhà phát triển AI cần làm gì để hệ thống công bằng và minh bạch hơn?\n- 3) Cộng đồng hoặc nhà trường có trách nhiệm gì trong việc kiểm soát và giám sát việc sử dụng AI?\nBước 4. Ghi kết quả thành văn bản.\nGhi chép câu trả lời theo mẫu. Trao đổi với bạn bè, thầy cô giáo để chỉnh sửa nếu cần.\nVai trò trong phát triển AI có trách nhiệm:\n1. Ví dụ thực tế về vấn đề đạo đức AI:\n- Tóm tắt ví dụ: [tóm tắt].\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "da37c8a78d05c22e057e7cb66a484e56095b63d7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1223,
+      "length_token": 604,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\nVai trò trong phát triển AI có trách nhiệm:\n1. Ví dụ thực tế về vấn đề đạo đức AI:\n- Tóm tắt ví dụ: [tóm tắt].\n- Nguyên tắc đạo đức bị vi phạm: [nêu rõ].\n2. Vai trò của các bên liên quan:\n- Cá nhân (người dùng/học sinh): [vai trò và hành động cụ thể].\n- Nhà phát triển AI: [vai trò và hành động cụ thể].\n- Cộng Đồng/xã hội: [vai trò và hành động cụ thể].\nBước 5. Kết luận và phản biện.\n- Thuyết trình theo chủ đề: Vì sao cần AI có trách nhiệm?\n- Câu hỏi thảo luận:\n- 1) AI có nên được toàn quyền quyết định nội dung học cho học sinh không? Nếu không, ai nên kiểm soát?\n- 2) Nếu em là người bị AI đánh giá sai, em sẽ phản ứng thế nào?\n- -gợi ý mở rộng: Có thể trình bày kết quả dưới dạng bản viết tay, trình chiếu ngắn hoặc video 1 phút.\nNhiệm vụ 9.3. Tự đánh giá vai trò của học tập liên tục trong kỉ nguyên AI\n- -tình huống: Lan, một học sinh lớp 12, thấy nhiều ngành nghề đang thay đổi vì sự phát triển nhanh chóng của AI. Một số công việc truyền thống bị thay thế, trong khi những kĩ năng mới như lập trình, tư duy phản biện, làm việc với AI lại được yêu cầu cao. Lan tự hỏi: Liệu mình đã sẵn sàng chưa? Mình cần làm gì để thích nghi?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "26f373ce95ebbf5fbf604c7fb0366ced6d454ea4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1065,
+      "length_token": 511,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\nLan tự hỏi: Liệu mình đã sẵn sàng chưa? Mình cần làm gì để thích nghi?\n- -yêu cầu: Dựa vào tình huống trên, em hãy liên hệ với điều kiện cụ thể của bản thân, trả lời các câu hỏi, ghi lại kế hoạch hành động cụ thể và chia sẻ để điều chỉnh.\nHướng dẫn:\nBước 1. Chuẩn bị điều kiện thực hành.\n- Máy tính cá nhân hoặc điện thoại thông minh có kết nối Internet.\n- Tài khoản để tìm kiếm thông tin trên Internet (ví dụ: Google Search) hoặc truy cập AI tạo sinh (chatgpt, Gemini,…).\n- Công cụ soạn thảo văn bản hoặc vở ghi. Máy tính có kết nối Internet.\nBước 2. Phân tích và liên hệ bản thân. Trả lời các câu hỏi sau để làm rõ vai trò của học tập liên tục trong kỉ nguyên AI.\n- 1) Học tập liên tục và thích ứng với cái mới có ý nghĩa gì với em khi chuẩn bị bước vào thị trường lao động có AI? (ví dụ: em cho rằng nếu không tích cực học tập, em có thể bị lạc hậu trong nghề nghiệp.)\n- 2) Em tự đánh giá và mong được bổ sung những kiến thức và kĩ năng nào ngoài những điều được học trên lớp?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "5b1211cfb720b70dbae8da8ec86b2ec4924ffbe9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1034,
+      "length_token": 519,
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "caf81684e8188a68af422e93fe8657f28804430b",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 9\"]\n### Thực hành:\n...\nem khi chuẩn bị bước vào thị trường lao động có AI? (ví dụ: em cho rằng nếu không tích cực học tập, em có thể bị lạc hậu trong nghề nghiệp.) - 2) Em tự đánh giá và mong được bổ sung những kiến thức và kĩ năng nào ngoài những điều được học trên lớp?\n- 3) Em sẽ làm gì để rèn luyện tinh thần học tập liên tục và thích ứng với thay đổi công nghệ? (nêu ít nhất ba hành động cụ thể, ví dụ: tự học qua mạng, tham gia khoá học online, theo dõi xu hướng công nghệ, luyện tư duy mở,...)\nBước 3. Ghi lại kết quả phân tích theo mẫu sau:\nÝ nghĩa của học tập liên tục và thích nghi:\n- Ý nghĩa đối với bản thân: [trình bày ngắn gọn ý nghĩa em rút ra].\n- Kế hoạch rèn luyện: [liệt kê ít nhất ba hành động cụ thể].\nBước 4. Chia sẻ, phản biện và hoàn thiện.\n- Trao đổi với ít nhất một bạn học hoặc thầy cô giáo để lắng nghe góp ý.\n- -điều chỉnh phần ghi chép nếu thấy cần thiết.\n- Trình bày lại bản hoàn chỉnh (có thể viết tay, đánh máy hoặc quay video ngắn trình bày)."
+  }
+]

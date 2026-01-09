@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ff65d3bacbafd5a843a72b8f91e166b0058205fd",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 284,
+      "length_token": 127,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Mô tả được một số thiết bị AI trong tương lai.\n- Trình bày được ý kiến của mình về việc nên hay không nên sử dụng một thiết bị AI trong một tình huống cụ thể.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dc24cb1179c1008aca23b9218ccd78900a894c5b",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 399,
+      "length_token": 189,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Các chuyên gia dự đoán, trong tương lai, AI có thể trở thành trợ lí thông minh, hỗ trợ con người ở nhiều lĩnh vực.\n- Những ý tưởng và dự đoán về AI trong tương lai có thể trở thành sự thật nhờ trí tuệ và sự sáng tạo của con người.\n- Sử dụng AI như một công cụ hỗ trợ học tập và làm việc hiệu quả.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c4477691e8b8c6f7b1dac6bbb05c23b79879a479",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 853,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "04fec424c6e9cd94d4ce56a1bf326ac7090e188a",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCâu Hỏi VÀ Bài Tập\n1. Trong tương lai, một rô-bốt có thể được tạo ra để hỗ trợ em việc chăm sóc ông bà.\n2. Theo em, việc làm nào sau đây của rô-bốt thể hiện sự hỗ trợ hữu ích?\n- A. Nhắc nhở ông bà uống thuốc đúng giờ và đo huyết áp hằng ngày.\n- B. Tự quyết định ông bà nên xem chương trình truyền hình nào.\n- C. Làm thay ông bà mọi việc cá nhân mà ông bà vẫn tự làm được.\n- D. Tự quyết định đưa ông bà đi dạo ở nơi mà rô-bốt cho là phù hợp.\n2. Trong tương lai, có thể những người lính cứu hoả sẽ có rô-bốt AI hỗ trợ. Theo em, cách sử dụng rô-bốt AI nào dưới đây là hiệu quả và tốt nhất?\n- A. Rô-bốt tự phun nước dập tắt đám cháy, những người lính cứu hoả chỉ đứng ngoài xem.\n- B. Rô-bốt tự quyết định có phá cửa một ngôi nhà hay không mà không cần lệnh của chỉ huy.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0cb701efe3cc52cb71bd39ae1edaeff12ba913b1",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1000,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "04fec424c6e9cd94d4ce56a1bf326ac7090e188a",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- B. Rô-bốt tự quyết định có phá cửa một ngôi nhà hay không mà không cần lệnh của chỉ huy.\n- C. Rô-bốt bay vào khu vực nguy hiểm, xác định vị trí của những người cần giải cứu và thông báo cho đội cứu hoả.\n- D. Rô-bốt bật còi báo động thật to để mọi người biết có cháy.\n3. Trong tương lai, nếu quá phụ thuộc vào AI, chúng ta có thể gặp phải những vấn đề gì?\n- A. Có nhiều thời gian rảnh hơn để nghỉ ngơi.\n- B. Trở nên lười suy nghĩ và không muốn tự mình làm việc.\n- C. Mất đi những kĩ năng cơ bản trong cuộc sống.\n- D. Không biết cách giải quyết vấn đề khi không có AI bên cạnh.\n4. Ghép mỗi thiết bị AI trong tương lai với công dụng phù hợp.\nThiết bị AI tương lai\n- (1) Một chiếc vòng tay theo dõi sức khoẻ\n- (2) Một rô-bốt dọn dẹp đại dương\n- (3) Một cây cọ vẽ thông minh\n- (4) Một xe đẩy hàng thông minh\nCông dụng\n- (a) Dùng ca-mê-ra để nhận biết, chỉ thu gom rác thải nhựa, tránh xa các loài sinh vật biển.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "05cca356bb2b040f5020bbb837697c1d978de180",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 990,
+      "length_token": 494,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "04fec424c6e9cd94d4ce56a1bf326ac7090e188a",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- (a) Dùng ca-mê-ra để nhận biết, chỉ thu gom rác thải nhựa, tránh xa các loài sinh vật biển.\n- (b) Gợi ý cách pha trộn màu sắc để tạo ra một bảng màu mới theo yêu cầu của người vẽ.\n- (c) Nhận biết các món đồ trong giỏ và gợi ý một thực đơn bữa tối đầy đủ dinh dưỡng.\n- (d) Phát hiện dấu hiệu bất thường (như sốt cao) và gửi cảnh báo đến cho bác sĩ.\n5. Phân loại các tình huống sau vào nhóm phù hợp trong bảng:\n- a) Một trợ lí AI giúp em sắp xếp thời gian biểu, nhắc nhở thời gian học và thời gian nghỉ ngơi.\n- b) Một cánh tay rô-bốt chọn và mặc quần áo cho em mỗi sáng, em không cần tự làm.\n- c) Một chiếc bình nước thông minh báo cho em biết khi nào cơ thể cần uống thêm nước.\n- d) Một cây đàn pi-a-nô AI tự động chơi các bản nhạc, em chỉ cần ngồi nghe và nói rằng đó là do mình chơi.\n- e) Một trợ lí học tập AI tạo ra các câu đố vui dựa trên những bài tập em hay làm sai, giúp em ôn tập tốt hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "9bb2b056cffe8d974b4acbf9010a006e61bf0e7c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1166,
+      "length_token": 545,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "04fec424c6e9cd94d4ce56a1bf326ac7090e188a",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- e) Một trợ lí học tập AI tạo ra các câu đố vui dựa trên những bài tập em hay làm sai, giúp em ôn tập tốt hơn.\n- g) Một ứng dụng AI tự động trả lời tin nhắn của bạn bè và người thân giúp em.\n6. Hoàn thành các câu dưới đây để thể hiện cách em sử dụng AI một cách hợp lí: giúp ích cho công việc hoặc học tập, nhưng vẫn rèn luyện được kĩ năng của bản thân.\n- a) Trong tương lai, em có một rô-bốt AI giúp dọn dẹp phòng. Để sử dụng rô-bốt này một cách hiệu quả, em sẽ \\_\\_\\_\\_(?)\\_\\_\\_\\_\\_\n| Cách dùng AI hiệu quả (nên) | Cách dùng AI không hiệu quả (không nên) |\n|-------------------------------|-------------------------------------------|\n| ? | ? |\n)\n(gợi ý: Phân chia công việc giữa em và rô-bốt hay để rô-bốt làm hết công việc?\n- b) Trong tương lai, em có một trợ lí học tập AI. Để không bị phụ thuộc vào trợ lí này, em sẽ chỉ nhờ AI \\_\\_\\_\\_(?)\\_\\_\\_\\_\\_\n(gợi ý: Nhờ AI làm những việc gì để hỗ trợ, thay vì làm hộ?\n- )\n- c) Trong tương lai, một cây đàn ghi-ta thông minh có thể giúp em học nhạc. Để thực sự học được cách chơi đàn, em sẽ sử dụng AI để \\_\\_\\_\\_(?)\\_\\_\\_\\_\\_\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "7487db0b416648151967044518992e4978dcb798",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 850,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "04fec424c6e9cd94d4ce56a1bf326ac7090e188a",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- c) Trong tương lai, một cây đàn ghi-ta thông minh có thể giúp em học nhạc. Để thực sự học được cách chơi đàn, em sẽ sử dụng AI để \\_\\_\\_\\_(?)\\_\\_\\_\\_\\_\n(gợi ý: Em sẽ để cây đàn tự chơi hay nhờ AI chỉ ra lỗi sai khi em tập? )\n7. Đọc câu chuyện sau rồi trả lời câu hỏi.\nAn và Toàn có trợ lí AI là rô-bốt nấu ăn.\nKhi chuẩn bị nấu ăn, An tự mình chọn món, sau đó nhờ rô-bốt hướng dẫn từng bước và phụ giúp thái rau củ, chuẩn bị bát đĩa, lau dọn bếp,... An tự tay nấu, tự nêm nếm gia vị và hoàn thành món ăn của mình. Ngược lại, bạn Toàn chỉ cần ra lệnh: 'nấu cho tôi món gà rán!', rô-bốt sẽ tự động nấu món Toàn yêu cầu. Toàn chỉ cần ngồi chờ để ăn.\n- Theo em, bạn nào đang sử dụng rô-bốt một cách hiệu quả hơn để học hỏi và rèn luyện kĩ năng của bản thân? Vì sao?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "49073f95be07357c17b2e4ef00ee6eee65e21261",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 940,
+      "length_token": 486,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "687054a25923e16f4925079e6d960d0ae7a8ad52",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Thiết kế một thiết bị AI hữu ích\nEm sẽ mô tả được một thiết bị AI mình mong muốn để hỗ trợ công việc.\nHướng dẫn:\nBước 1: Xác định vấn đề.\nQuan sát cuộc sống xung quanh em: trong gia đình, ở trường học, hoặc với chính bản thân em và xác định một vấn đề hoặc một công việc lặp đi lặp lại mà em muốn cải thiện bằng một thiết bị AI.\nVí dụ: Tìm đồ vật bị thất lạc, chăm sóc cây cối, hoặc ghi nhớ các từ mới tiếng Anh.\nHình 1. Suy nghĩ về một vấn đề, một công việc muốn AI hỗ trợ.\nBước 2: Trình bày ý tưởng.\nEm trình bày ý tưởng của mình bằng cách hoàn thành các mục sau:\n- Tên thiết bị. (hãy đặt cho thiết bị một cái tên thể hiện được chức năng của nó).\n- Công dụng chính. (thiết bị sẽ giải quyết vấn đề đã xác định ở Bước 1 như thế nào?).\n- Cách nhận biết vấn đề. (ví dụ: Thiết bị dùng ca-mê-ra để \"nhìn\", mi-crô để \"nghe\", hoặc cảm biến để \"cảm nhận\").\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7621475c4df3faeb29f487379e525a010be4da79",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1006,
+      "length_token": 523,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "687054a25923e16f4925079e6d960d0ae7a8ad52",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\n- Cách nhận biết vấn đề. (ví dụ: Thiết bị dùng ca-mê-ra để \"nhìn\", mi-crô để \"nghe\", hoặc cảm biến để \"cảm nhận\").\nBước 3: Vẽ và mô tả thiết bị.\n- Em vẽ hình dáng của thiết bị AI mà em đã tưởng tượng ra.\n- Ghi chú các bộ phận quan trọng của thiết bị (ví dụ: ca-mê-ra, bánh xe, cánh tay rô-bốt, màn hình,...).\nNhiệm vụ 2: Phân tích cách sử dụng thiết bị AI\nDựa trên thiết bị AI đã thiết kế, em sẽ phân tích được cách sử dụng AI hiệu quả và cách sử dụng gây ra sự phụ thuộc.\nHướng dẫn:\nBước 1: Mô tả cách sử dụng hiệu quả.\nHãy suy nghĩ và mô tả cách em sẽ sử dụng thiết bị AI của mình như một công cụ hỗ trợ.\nVí dụ: Nếu em tạo ra rô-bốt chăm sóc cây, em sẽ nhờ nó báo khi đất khô, và em sẽ là người tự tay tưới nước.\nHình 2. Rô-bốt hỗ trợ chăm sóc cây, em chủ động tưới nước.\nBước 2: Mô tả cách sử dụng không hiệu quả.\nCũng với thiết bị đó, em mô tả cách sử dụng sẽ khiến em trở nên phụ thuộc và không rèn luyện được kĩ năng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d042db776574ed38cae669672d9260341d167f00",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 514,
+      "length_token": 259,
+      "source_file": "ttnt\\Lop5\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "687054a25923e16f4925079e6d960d0ae7a8ad52",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nCũng với thiết bị đó, em mô tả cách sử dụng sẽ khiến em trở nên phụ thuộc và không rèn luyện được kĩ năng.\nVí dụ: Em sẽ để rô-bốt chăm sóc cây tự động làm mọi việc. Em không cần quan tâm đến khu vườn nữa.\nHình 3. Rô-bốt chăm cây mỗi ngày, em không cần quan tâm vườn cây.\nBước 3: Rút ra kết luận.\nQua việc phân tích hai cách sử dụng trên, em hãy rút ra kết luận: Chúng ta cần làm gì để AI chỉ là công cụ hỗ trợ, không làm thay mọi việc?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 4]"
+  }
+]

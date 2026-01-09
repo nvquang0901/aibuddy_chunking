@@ -1,0 +1,112 @@
+BÀI 7. KHI NÀO MÁY PHÂN LOẠI SAI?
+?
+O
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nêu được lí do máy phân loại sai khi thiếu hình ảnh.
+-   Nêu được ví dụ cho thấy kết quả phân loại của máy khác nhau khi có ít và nhiều hình ảnh mẫu.
+- Nêu được lí do máy phân loại sai khi thiếu hình ảnh.
+
+## Heading: Khởi động
+
+Cô giáo em có một chiếc máy thông minh đã được dạy để phân loại hai loài thú cưng: chó và mèo, tên là 'máy phân loại thú cưng'. Truy cập link hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/hh4fd89qb/
+Khi cô giáo đưa hình ảnh con chó, con mèo cho máy phân loại, kết quả như sau (hình 1, Hình 2):
+a) Cô giáo có ảnh con chó.
+b) Kết quả máy phân loại con chó
+
+## Heading: Câu hỏi
+
+Hình 1. Máy nhận dạng đúng con chó.
+Output
+Con cho
+Con meo
+99%
+Hình 2. Máy nhận dạng đúng con mèo. a) Cô giáo có ảnh con mèo. b) Kết quả máy phân loại con mèo
+Vì sao máy có thể nhận dạng đúng từng con vật?
+
+## Heading: Khám phá
+
+1. Máy có thể phân loại sai nếu học thiếu hình ảnh
+Máy có thể phân loại đúng hình ảnh các con vật dựa trên các đặc điểm về hình dáng, kích thước và màu sắc của chúng.
+Sau khi máy nhận ra đúng hình ảnh con chó và con mèo, cô giáo đưa cho máy xem thêm một bức ảnh con mèo, xung quanh con mèo này có nhiều đồ vật khác (hình 3 a).
+Kết quả: Máy nhận dạng đó là con chó (hình 3 b) - máy đã phân loại sai.
+a) Cô giáo có ảnh con mèo.
+b) Kết quả máy phân loại
+Hình 3. Máy nhận dạng con mèo là con chó.
+Tiếp theo, máy được yêu cầu phân loại hình ảnh con mèo nằm ngửa, ảnh mờ và không rõ mặt (hình 4 a). Máy cho ra kết quả phân loại không chắc chắn con vật trong ảnh là chó hay mèo (hình 4 b).
+a) Cô giáo có ảnh con mèo nằm ngửa, ảnh mờ, không rõ mặt.
+b) Kết quả máy phân loại
+Hình 4. Máy không nhận dạng chắc chắn con vật trong ảnh là chó hay mèo.
+
+## Heading: Câu hỏi
+
+Theo em, vì sao trong Hình 4 b, máy không chắc chắn con vật trong ảnh là chó hay mèo?
+
+## Heading: Ghi nhớ
+
+Máy sẽ phân loại sai nếu gặp hình ảnh chưa từng được học hoặc hình ảnh quá tối, mờ và không nhìn rõ mặt.
+2. Máy phân loại đúng hơn nếu được học thêm nhiều hình ảnh
+Máy được học thêm các hình ảnh mới của con mèo:
+Hình 5. Các hình ảnh khác của con mèo mà máy được học thêm.
+Sau khi máy được học thêm nhiều hình ảnh mới của con mèo, cô giáo cho máy thực hiện lại việc phân loại hình ảnh con mèo nằm ngửa. Kết quả, máy phân loại đúng (hình 6).
+
+## Heading: Câu hỏi
+
+Theo  em,  vì  sao  lần  này  máy  phân  loại đúng con mèo?
+
+## Heading: Ghi nhớ
+
+Khi được học thêm nhiều ảnh khác nhau của cùng một sự vật, máy sẽ phân loại đúng.
+Hình 6. Máy phân loại đúng con mèo.
+3. Máy phân loại có thể bị nhầm lẫn
+Hình 7. Ảnh con vật bị mờ.
+Khi quan sát ảnh bị mờ (hình 7), em vẫn có thể đoán đúng con vật trong ảnh là con chó, dựa vào kinh nghiệm và trí nhớ của em.
+Nhưng máy thì sao?
+Cô giáo sử dụng 'máy phân loại động vật' để cho máy xem ảnh con vật ở Hình 7.
+Truy cập link hoặc quét mã QR:
+https://teachablemachine.withgoogle.com/models/vml-b0zro/
+Kết quả phân loại như sau:
+Hình 8. Máy phân loại không đúng.
+Kết  quả  cho  thấy,  máy  phân  loại  sai,  hình  con  chó nhưng máy lại phân loại thành con mèo (hình 8).
+
+## Heading: Ghi nhớ
+
+Khi gặp hình ảnh mới lạ hoặc không rõ ràng, con người vẫn nhận ra được sự vật, nhưng máy thì dễ bị nhầm lẫn.
+
+## Heading: Câu hỏi
+
+Quan sát Hình 7, hãy cho biết:
+-  Đó là ảnh con vật nào?
+-  Nếu đưa ảnh này cho máy phân loại, em đoán máy có thể nhận ra được con vật không? Vì sao?
+4. Kết quả phân loại của máy khi đưa thêm hình ảnh mới
+Chiếc máy chưa nhận ra con chó trong ảnh (hình 7) vì ảnh bị mờ. Để máy phân loại đúng, chúng ta phải cho máy học thêm nhiều hình ảnh về con chó.
+Hình 9. Các hình ảnh để cho máy học thêm về con chó.
+Sau khi dạy cho máy học thêm bằng nhiều hình ảnh  khác  nhau  của  con  chó  (hình  9),  chúng  ta cho máy phân loại lại với hình ảnh con chó bị mờ (hình 7). Kết quả máy đã phân loại đúng (hình 10).
+
+## Heading: Ghi nhớ
+
+Muốn máy phân loại đúng, cần dạy máy bằng nhiều hình ảnh khác nhau của sự vật.
+Hình 10. Máy phân loại đúng là 'chó' sau khi học thêm hình ảnh về con chó.
+
+## Heading: Luyện tập
+
+1. Quan sát kết quả máy phân loại trong Hình 11. Trong mỗi trường hợp, máy phân loại đúng hay sai? Vì sao?
+2. Trong Hình 12 có các hình ảnh con chó dùng để dạy máy phân loại.
+Hình 11. Máy phân loại động vật
+Hình 12. Các hình ảnh con chó máy được học.
+Sau khi dạy máy xong, theo em, hình ảnh nào dưới đây sẽ được máy phân loại đúng? Vì sao?
+Hình 13. Các hình ảnh cần phân loại.
+3. Chọn đáp án đúng: Vì sao máy có thể phân loại sai?
+- A. Vì máy không thông minh bằng con người.
+- B. Vì máy chưa từng được học hình ảnh đó.
+- C. Vì máy không nhớ được các hình ảnh đã học.
+
+## Heading: Vận dụng
+
+Chọn một con vật mà em thích (ví dụ: con chó, con gà, con mèo,...) và thực hiện yêu cầu:
+1. Tìm hoặc vẽ ít nhất 3 hình ảnh khác nhau về con vật đó (ví dụ: khác về màu sắc, tư thế, góc chụp,...).
+2. Với 3 hình ảnh em vừa tìm hoặc vẽ, nếu chỉ đưa 1 hình ảnh cho máy học, theo em, máy có nhận dạng được con vật không? Vì sao?
+3. Nếu đưa cả 3 hình ảnh đó cho máy học, theo em, máy có phân loại đúng hơn không? Vì sao?

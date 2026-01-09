@@ -1,0 +1,2450 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f5a6835b682488b0ba73c1843b8eea4ecd4d5181",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 654,
+      "length_token": 312,
+      "global_order": 1
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong một lớp có 30 học sinh, giáo viên cần viết chương trình máy tính để quản lí dữ liệu về học sinh. Giáo viên quyết định lưu trữ tên các bạn bằng 30 biến khác nhau, đặt tên là hs1, hs2, hs3, ..., hs30, trong đó mỗi biến lưu tên một học sinh.\nGiả sử, để kiểm tra xem trong lớp có bạn nào tên là Minh hay không, giáo viên phải thực hiện tuần tự tối đa 30 bước so sánh. Công việc này vừa tốn nhiều thời gian, vừa dễ bỏ sót hoặc nhầm lẫn nếu số lượng học sinh nhiều hơn nữa.\nCó cách nào khác gọn gàng và thuận tiện hơn để lưu trữ và tìm kiếm tên học sinh hay không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9b82b7e72e36e5886804ef8e1b77971d574cf5c3",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 377,
+      "length_token": 176,
+      "global_order": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Giải thích được khái niệm danh sách (list) trong lưu trữ, quản lí dữ liệu trong phần mềm lập trình trực quan.\n- Mô tả được ý tưởng của thuật toán tìm kiếm tuần tự và một thuật toán sắp xếp đơn giản.\n- Nhận biết được vai trò của tìm kiếm và sắp xếp trong Trí tuệ nhân tạo (AI)."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b22438e781a510e9a41ccd3faa88de38cb8d0882",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1046,
+      "length_token": 446,
+      "global_order": 3
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Khám phá:\n1. Khái niệm danh sách\nTrong cuộc sống và tin học, danh sách là tập hợp các phần tử có thứ tự, như danh sách lớp hay video trên Youtube. Trong lập trình, danh sách là kiểu dữ liệu lưu nhiều giá trị trong một biến, mỗi giá trị có chỉ số riêng. Nhờ đó, ta dễ dàng thêm, xoá, tìm kiếm, sắp xếp dữ liệu bằng cấu trúc lặp, giúp chương trình ngắn gọn và dễ theo dõi hơn.\nVí dụ: Danh sách tên học sinh trong lớp: [hùng, Mai, Minh, An, Khoa]. Tên từng bạn có thể được truy cập thông qua chỉ số trong danh sách.\nTrong Scratch, em có thể tạo một danh sách bằng cách nháy chuột vào nút Tạo một danh sách để đặt tên cho một danh sách mới. Hình 1.1 minh hoạ danh sách học sinh có 5 phần tử.\nHình 1.1. Tạo danh sách trong Scratch\nSau khi tạo danh sách, em có thể nháy chuột vào danh sách hiển thị trên màn hình để nhập dữ liệu. Trong ngôn ngữ lập trình trực quan còn có những thao tác khác trên danh sách như mô tả trong Hình 1.2.\nHình 1.2. Một số thao tác trên danh sách trong Scratch"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a7742a813ebf6462bd9864fde04f5ffc247da0c2",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1188,
+      "length_token": 532,
+      "global_order": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Ghi nhớ:\nDanh sách là cách lưu trữ nhiều giá trị cùng loại trong một cấu trúc duy nhất, mang cùng một tên và được truy cập theo chỉ số.\n2. Bài toán tìm kiếm\nKhi đã có danh sách, đôi khi ta muốn biết một phần tử nào đó có xuất hiện trong danh sách hay không. Ví dụ, giáo viên muốn kiểm tra xem tên Minh có trong danh sách lớp hay không. Đây chính là bài toán tìm kiếm trong danh sách .\nYêu cầu: Cho một danh sách các phần tử (ví dụ: tên học sinh), hãy kiểm tra xem một phần tử cụ thể (ví dụ: Minh) có nằm trong danh sách không.\nĐể giải bài toán này, ta có thể thực hiện cách tìm kiếm tuần tự: kiểm tra lần lượt từng phần tử từ đầu đến cuối danh sách cho đến khi tìm thấy hoặc hết danh sách mà vẫn không tìm thấy phần tử đó.\nVí dụ: Với danh sách [hùng, Mai, Minh, An, Khoa], nếu cần tìm Minh, ta sẽ so sánh lần lượt Hùng → Mai → Minh. Khi gặp Minh, ta dừng lại và kết luận tìm thấy.\nTrong Scratch, việc tìm kiếm được cho sẵn như đã được mô tả trong Hình 1.2. Ví dụ với dữ liệu đã cho trong Hình 1.1, khối kiểm tra học sinh chứa phần tử \"minh\" cho kết quả đúng (true) và số thứ tự của \"minh\" trong học sinh cho kết quả bằng 3."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e4f9b53dddf0252330300d08e54996da813f025e",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 695,
+      "length_token": 331,
+      "global_order": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Thực hiện thuật toán tìm kiếm tuần tự, cho biết số 9 xuất hiện ở vị trí thứ mấy trong danh sách [ 3 , 1, 4 , 1, 5, 9, 2 , 8 ].\n2. Thực hiện thuật toán nổi bọt để sắp xếp danh sách [ 3 , 1, 4 , 2 , 5].\n3. Em hãy thực hiện phân loại thư điện tử theo quy tắc trong ví dụ của mục 4 với bộ dữ liệu sau:\n| Thư điện tử | Đặc điểm |\n|---------------|--------------------------------------|\n| Thư điện tử 1 | Gửi từ giáo viên, có từ bài kiểm tra |\n| Thư điện tử 2 | Gửi từ bố, nhắc lịch học |\n| Thư điện tử 3 | Quảng cáo giảm giá |\n| Thư điện tử 4 | Báo cáo nhóm học tập |\n| Thư điện tử 5 | Khuyến mãi mua hàng |"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "6dd9756a51e789a9ada85c2575c5e7113b8a61ff",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 361,
+      "length_token": 185,
+      "global_order": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Vận dụng:\n1. Trình bày thuật toán tìm kiếm tuần tự và sắp xếp nổi bọt bằng sơ đồ khối.\n2. Thuật toán sắp xếp chìm dần (sinking sort) được xem là một cách mô tả khác của thuật toán sắp xếp nổi bọt. Em hãy tìm hiểu thuật toán chìm dần và nêu điểm khác biệt của nó so với thuật toán sắp xếp nổi bọt."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "421bcc4590a98f5cec022980d2f938735c772e1a",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1457,
+      "length_token": 719,
+      "global_order": 7
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Ghi nhớ:\n- Bài toán tìm kiếm: Cho một danh sách các phần tử, hãy kiểm tra xem một phần tử cụ thể có xuất hiện trong danh sách đó hay không.\n- Tìm kiếm tuần tự thực hiện tìm lần lượt từ đầu danh sách cho đến khi thấy phần tử cần tìm hoặc hết danh sách mà vẫn không tìm thấy.\n3. Bài toán sắp xếp\nTrong nhiều trường hợp, chỉ lưu danh sách chưa đủ, mà ta cần sắp xếp chúng theo một trật tự để tìm kiếm được nhanh hơn. Ví dụ, danh sách tên học sinh cần được sắp xếp theo bảng chữ cái từ A đến Z để tiện điểm danh. Đây là bài toán sắp xếp trong danh sách .\nYêu cầu: Cho một danh sách các phần tử, hãy sắp xếp chúng theo thứ tự nhất định như từ nhỏ đến lớn (tăng dần) hoặc từ lớn đến nhỏ (giảm dần). Ví dụ: Với danh sách [ 3 , 5, 4 , 1, 2 ], sau khi sắp xếp theo thứ tự tăng dần, ta thu được [1, 2 , 3 , 4 , 5].\nCó nhiều cách để máy tính thực hiện sắp xếp danh sách một cách tự động. Những thuật toán đơn giản nhất để sắp xếp là sắp xếp nổi bọt (bubble sort), sắp xếp chọn (selection sort) và sắp xếp chèn (insertion sort).\nChẳng hạn, thuật toán nổi bọt hoạt động bằng cách so sánh từng cặp phần tử liền kề, nếu chúng sai thứ tự thì đổi chỗ cho nhau. Sau nhiều lượt, các phần tử sẽ dần được sắp xếp đúng vị trí.\na) Sắp xếp nổi bọt\nSap xep chon\n２84\nb) Sắp xếp chọn\nHình 1.3. Mô phỏng thuật toán sắp xếp\nEm có thể xem chương trình mô phỏng các thuật toán sắp xếp tại các đường liên kết hoặc mã QR sau:"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "76927f2bf703ca42efd81176929cdb44bcfb8171",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1845,
+      "length_token": 923,
+      "global_order": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Ghi nhớ:\nBài toán sắp xếp: Cho một danh sách các phần tử, hãy sắp xếp chúng theo một trật tự nhất định (tăng dần hoặc giảm dần).\nMáy tính có thể sắp xếp danh sách một cách tự động bằng nhiều thuật toán khác nhau. Trong số đó, các thuật toán đơn giản nhất là sắp xếp nổi bọt, sắp xếp chọn và sắp xếp chèn.\nK》\n4. Vai trò của tìm kiếm và sắp xếp trong AI\nTrong xử lí thông tin hằng ngày, tìm kiếm giúp chúng ta tìm ra thông tin cần thiết, còn sắp xếp giúp đưa những thông tin quan trọng hoặc thú vị nhất lên trước. Ví dụ, Youtube hay Tiktok không chỉ tìm video phù hợp mà còn sắp xếp video nào nên hiển thị đầu tiên. Như vậy, trong AI, tìm kiếm và sắp xếp có vai trò như thế nào?\nVí dụ: AI phân loại thư điện tử.\n- -giả sử AI được giao nhiệm vụ phân loại thư điện tử thành 'quan trọng', 'không quan trọng' và hiển thị những thư điện tử 'quan trọng' trước những thư điện tử khác. Hệ thống dùng một số quy tắc:\n+ Nếu thư điện tử có từ bài kiểm tra, lịch học, báo cáo thì cộng 3 điểm.\n+ Nếu thư điện tử được gửi từ giáo viên hoặc bố mẹ thì cộng 5 điểm.\n+ Nếu thư điện tử quảng cáo, khuyến mãi thì cộng 1 điểm.\n- -khi đó, AI có thể thực hiện theo các bước sau: 1) tìm kiếm các từ khoá trong mỗi thư điện tử và tính điểm cho chúng; 2) sắp xếp thư điện tử theo điểm số từ cao xuống thấp; 3) đánh dấu những thư điện tử đạt từ 5 điểm trở lên là quan trọng, còn lại là không quan trọng.\nQua ví dụ trên, ta thấy: tìm kiếm giúp AI phát hiện đặc điểm dữ liệu (như từ khoá trong thư điện tử), còn sắp xếp giúp AI chọn dữ liệu ưu tiên. Ngoài phân loại theo quy tắc (rule-based), nhiều kĩ thuật AI khác cũng cần tìm kiếm và sắp xếp, như lọc cộng tác (gợi ý phim, nhạc, trò chơi dựa trên những người có sở thích giống nhau) và lọc theo nội dung (gợi ý nội dung tương tự dựa trên đặc điểm của chúng)."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 1,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "9ff0c1a74304b8db5db02603dc2fc6a167b7fb92",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 249,
+      "length_token": 120,
+      "global_order": 9
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 1\"]\n### Ghi nhớ:\nTìm kiếm và sắp xếp là hai thuật toán cơ bản nhưng rất quan trọng trong AI. Chúng giúp AI xử lí dữ liệu khổng lồ hiệu quả hơn và đưa ra quyết định phù hợp để hỗ trợ con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "bf2024c1d436ed0f8e149236543feb1319340d2f",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 681,
+      "length_token": 331,
+      "global_order": 10
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong Câu lạc bộ Tin học, giáo viên giao nhiệm vụ dùng Teachable Machine để dạy máy tính phân biệt hình ảnh con chó và con mèo. Minh chọn nhiều ảnh mèo nhưng ít ảnh chó, chủ yếu là chó lông trắng. Linh chọn số ảnh chó và mèo gần bằng nhau, đa dạng về màu lông, kích cỡ và góc chụp. Kết quả: mô hình của Linh nhận dạng đúng nhiều ảnh mới, còn mô hình của Minh hay nhầm chó thành mèo, nhất là hình chó không có màu lông trắng.\n1. Vì sao mô hình của Linh cho kết quả chính xác hơn mô hình của Minh?\n2. Em rút ra điều gì về vai trò số lượng và chất lượng của dữ liệu trong việc dạy máy tính học?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e93a6a7ff135e5f3c7484ad207ea73aafebd8bce",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 280,
+      "length_token": 124,
+      "global_order": 11
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được chất lượng của dữ liệu trong học máy.\n- Thực hành đánh giá chất lượng dữ liệu.\n- Giải thích được thiên vị dữ liệu và trình bày được cách giảm giảm thiên vị dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c2983f7ec20627b7b0c75991b405080d38141017",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 276,
+      "length_token": 135,
+      "global_order": 12
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Ghi nhớ:\nCác tiêu chí đánh giá chất lượng dữ liệu trong Học máy gồm: tính chính xác, tính rõ ràng, tính đầy đủ, tính phù hợp, tính đa dạng, tính tin cậy và tính cập nhật.\n2. Thực hành đánh giá chất lượng dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a220a9332d8d0c34299db61a53990c3f5940e102",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1262,
+      "length_token": 622,
+      "global_order": 13
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Dữ liệu trong trường hợp nào sau đây chưa tốt để huấn luyện máy tính học?\n- A. Hình ảnh rõ nét, có ghi nhãn đúng và chụp từ nhiều góc.\n- B. Văn bản được viết đúng ngữ pháp, rõ nghĩa.\n- C. Các hình ảnh chụp mờ, sai nhãn hoặc chỉ có một kiểu mẫu duy nhất.\n- D. Âm thanh được thu rõ ràng, không có tạp âm.\n2. Một nhóm học sinh muốn dạy máy tính phân biệt hình ảnh quả chuối và hình ảnh quả táo. Tuy nhiên, nhóm chỉ đưa vào dữ liệu gồm 30 hình ảnh quả táo màu đỏ, chụp cùng một góc, trong môi trường có chất lượng ánh sáng tốt.\n- a) Theo em, dữ liệu trên có là dữ liệu tốt để dạy máy tính học không? Vì sao?\n- b) Em hãy đề xuất giải pháp để cải thiện chất lượng của dữ liệu trên.\n3. Thiên vị dữ liệu xảy ra khi nào?\n- A. Khi dữ liệu được cập nhật liên tục.\n- B. Khi máy tính học từ dữ liệu phản ánh đầy đủ thực tế.\n- C. Khi dữ liệu huấn luyện chỉ phản ánh một phần thực tế hoặc nghiêng về một nhóm.\n- D. Khi mô hình Học máy có tốc độ xử lí nhanh.\n4. Giải pháp nào sau đây giúp giảm thiên vị dữ liệu?\n- A. Chọn dữ liệu từ một nhóm duy nhất.\n- B. Chỉ dùng dữ liệu đã qua chỉnh sửa.\n- C. Bổ sung dữ liệu từ nhiều nhóm khác nhau.\n- D. Không cần kiểm tra phản hồi sau huấn luyện."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "4545367c00dfe6e980a1463057170fcfc832cc65",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 795,
+      "length_token": 380,
+      "global_order": 14
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Vận dụng:\nMột nhóm học sinh phát triển ứng dụng AI đề xuất video học tập dựa trên hành vi xem của các bạn có lực học cao. Kết quả là hệ thống ưu tiên gợi ý những video nâng cao, dẫn đến việc một số bạn có lực học thấp hơn gặp khó khăn, không theo kịp nội dung.\n1. Theo em, điểm nào trong cách thu thập dữ liệu (chỉ dựa vào những bạn có lực học cao) đã khiến hệ thống chưa thực sự hiệu quả với đa dạng lực học trong lớp?\n2. Nếu em đảm nhận vai trò thu thập dữ liệu, em sẽ bổ sung thêm những nhóm video nào để hệ thống có thể đề xuất phù hợp với các bạn có lực học ở những mức độ khác nhau?\n3. Hãy trình bày các bước chính để xây dựng bộ dữ liệu huấn luyện vừa đa dạng vừa công bằng, giúp giảm thiên vị dữ liệu trong trường hợp này."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "900d9dcf697653604b02f1a963aa2e2d7575ca2b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1096,
+      "length_token": 506,
+      "parent_chunk_id": "abe06bb413d03771463aa191ecf2eb4a5eaeda34",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 15
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Khám phá:\n1. Chất lượng dữ liệu\nMáy có thể 'học' từ ví dụ để nhận biết hình ảnh mới mà không cần lập trình từng bước. Cách học này gọi là Học máy (machine Learning) - một lĩnh vực của AI, giúp máy rút ra quy luật từ dữ liệu. Teachable Machine là ví dụ đơn giản của Học máy.\nTrong tình huống Khởi động, mô hình của Linh hoạt động tốt hơn Minh vì được huấn luyện bằng dữ liệu đa dạng. Ngược lại, dữ liệu ít và mất cân bằng khiến\nmô hình của Minh dễ nhầm lẫn. Điều này cho thấy chất lượng dữ liệu quyết định độ chính xác của mô hình, dù thuật toán có hiện đại đến đâu.\nTrong Học máy, dữ liệu là nền tảng để tạo mô hình nhận biết, phân loại hay dự đoán. Máy học từ ví dụ cụ thể, tìm ra quy luật để đưa ra kết luận. Dữ liệu được chia thành:\n- -dữ liệu huấn luyện (training): giúp máy học đặc điểm, quy luật.\n- -dữ liệu xác thực (validation): điều chỉnh mô hình trong khi học.\n- -dữ liệu kiểm tra (testing): đánh giá kết quả sau khi huấn luyện.\nMuốn mô hình chính xác, công bằng và đáng tin cậy, dữ liệu cần phải đảm bảo các yêu cầu:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "305b402fa60cee53f8fe1ebb165126b786384ab4",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 412,
+      "length_token": 219,
+      "parent_chunk_id": "90c7f4b0b7b45cb3922ed30fb68fd06a644de48f",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 16
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Thực hành:\nNhiệm vụ: Dựa vào tình huống Khởi động, em hãy sử dụng mô hình Học máy để thực hiện theo yêu cầu sau:\n- a) Dạy máy tính phân loại hình ảnh hai con vật chó và mèo:\n- Lần 1: Gửi 10 hình ảnh con mèo và 2 hình ảnh con chó màu trắng.\n- Lần 2: Gửi số lượng hình ảnh chó và mèo gần bằng nhau, với đủ màu sắc, tư thế, góc độ chụp khác nhau.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "212f2c61f2aeb7e911cef70e64decc8fe45a3668",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 325,
+      "length_token": 158,
+      "global_order": 17
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Ghi nhớ:\nThiên vị dữ liệu xảy ra khi dữ liệu huấn luyện không đầy đủ hoặc mất cân bằng, khiến hệ thống học sai và phản hồi thiếu chính xác, thiếu công bằng. Để giảm thiên vị, cần thu thập dữ liệu đa dạng, cân bằng và thường xuyên kiểm tra, điều chỉnh phản hồi."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "0a6ebf63c36e3ecc8ddf0ecb23497acdd45e15fb",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 968,
+      "length_token": 472,
+      "parent_chunk_id": "abe06bb413d03771463aa191ecf2eb4a5eaeda34",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 18
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Khám phá:\n...\n- -dữ liệu kiểm tra (testing): đánh giá kết quả sau khi huấn luyện. Muốn mô hình chính xác, công bằng và đáng tin cậy, dữ liệu cần phải đảm bảo các yêu cầu:\n- -C hính xác: Dữ liệu phản ánh đúng sự vật, sự việc trong thực tế, không bị sai lệch thông tin.\n- -rõ ràng: Dữ liệu dễ hiểu, dễ nhìn, không mờ, sai chính tả hay bị nhiễu.\n- -đầy đủ: Dữ liệu bao quát đầy các khía cạnh quan trọng, không bị thiếu phần cần thiết.\n- -phù hợp: Dữ liệu liên quan trực tiếp đến vấn đề máy tính cần học.\n- -đa dạng: Dữ liệu thể hiện nhiều tình huống, góc nhìn, trạng thái khác nhau.\n- -tin cậy: Dữ liệu được lấy từ nguồn chính thống, đã được kiểm chứng.\n- -cập nhật: Dữ liệu phản ánh tình hình mới nhất, không bị lỗi thời.\nNếu dữ liệu sai, thiếu, mờ nhạt hoặc không liên quan, máy tính sẽ học sai và phản hồi kém chính xác. Ngược lại, dữ liệu tốt giúp hệ thống Học máy học đúng và cho kết quả đáng tin cậy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "a6f826bd24f6cdbecfa661004cd722826f35e59f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1638,
+      "length_token": 736,
+      "parent_chunk_id": "90c7f4b0b7b45cb3922ed30fb68fd06a644de48f",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 19
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Thực hành:\n...\n- Lần 1: Gửi 10 hình ảnh con mèo và 2 hình ảnh con chó màu trắng. - Lần 2: Gửi số lượng hình ảnh chó và mèo gần bằng nhau, với đủ màu sắc, tư thế, góc độ chụp khác nhau.\n- b) Sau khi huấn luyện mô hình Học máy, em hãy kiểm tra, so sánh kết quả của hai lần huấn luyện và ghi thông tin vào bảng như sau:\nBảng 2.1. Nghiệm thu kết quả huấn luyện mô hình Học máy\n| STT | Số lần kiểm tra | Tên con vật | Kết quả máy tính đoán | Kết luận (đúng/sai) |\n|-------|-------------------|---------------|-------------------------|-----------------------|\n| 1 | 1 | Kitty | 75% đúng | Đúng |\n| 2 | 2 | | | |\n| 3 | | | | |\nHướng dẫn: (hình ảnh và hướng dẫn sau đây sử dụng Teachable Machine của Google.)\nBước 1. Truy cập phần mềm Teachable Machine tại trang web https://teachablemachine. withgoogle.com/. Chọn Get Start → Image Project → Embeded Image Model để hiển thị các bước dạy máy tính học nhận dạng hình ảnh (hình 2.1).\nHình 2.1. Ba bước dạy máy tính học nhận dạng hình ảnh\nBước 2. Đặt tên cho đối tượng (ví dụ: Hình ảnh con chó) và chọn cách nhập hình ảnh bằng Webcam hoặc Upload (hình 2.2).\nHình 2.2. Giao diện đặt tên và hai cách nhập hình ảnh của đối tượng\nBước 3. Sau khi nhập đủ dữ liệu theo yêu cầu cho các đối tượng, chọn Training để bắt đầu dạy máy tính học cách phân loại đối tượng qua hình ảnh của đối tượng.\nBước 4. Sau khi máy tính học xong, chọn Preview để kiểm tra khả năng phân loại hình ảnh của máy tính. Chọn thiết bị vào (webcam, tệp hay thiết bị khác), chọn Input để chuyển từ chế độ OFF thành ON (hình 2.3).\nHình 2.3. Chọn thiết bị để kiểm tra\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "6d2b83347f7e820fdeea72d889e933fb39fd2ef7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1018,
+      "length_token": 501,
+      "parent_chunk_id": "90c7f4b0b7b45cb3922ed30fb68fd06a644de48f",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 20
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Thực hành:\n...\nHình 2.3. Chọn thiết bị để kiểm tra\n3. Thiên vị dữ liệu và giải pháp làm giảm thiên vị dữ liệu\nDữ liệu không đầy đủ hoặc thiếu tính đa dạng là nguyên nhân chính dẫn đến thiên vị dữ liệu (bias) trong Học máy. Khi dữ liệu huấn luyện mất cân bằng, mô hình sẽ học lệch, tạo ra phản hồi thiếu chính xác hoặc thiếu công bằng.\nNguyên nhân thường do dữ liệu do con người thu thập và lựa chọn vốn đã thiên lệch. Ví dụ: nếu người dùng chỉ xem video trò chơi, hệ thống có thể hiểu sai đó là sở thích chính và liên tục gợi ý nội dung tương tự.\nTừ đây, thiên vị dữ liệu gây ra nhiều hậu quả như:\n- -hạn chế góc nhìn: Hệ thống chỉ gợi ý một kiểu nội dung, người dùng dễ rơi vào 'bong bóng thông tin'. Ví dụ: chỉ xem video trò chơi thì chỉ được gợi ý thêm video trò chơi.\n- -sai lệch thông tin: Máy học từ dữ liệu có định kiến nên phản ánh định kiến đó. Ví dụ: dữ liệu gắn nghề kĩ thuật với nam, nghề chăm sóc với nữ thì hệ thống cũng gợi ý như vậy.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "eea35c295cbf1f411c99d9afdc41c723a7d264b2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1200,
+      "length_token": 595,
+      "parent_chunk_id": "90c7f4b0b7b45cb3922ed30fb68fd06a644de48f",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 21
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Thực hành:\n...\n- -sai lệch thông tin: Máy học từ dữ liệu có định kiến nên phản ánh định kiến đó. Ví dụ: dữ liệu gắn nghề kĩ thuật với nam, nghề chăm sóc với nữ thì hệ thống cũng gợi ý như vậy.\n- -thiếu công bằng: Kết quả phù hợp với một nhóm, nhưng không phù hợp nhóm khác. Ví dụ: dữ liệu chủ yếu từ người trẻ ở thành phố nên phản hồi cho người lớn tuổi ở nông thôn kém chính xác.\nHình 3.1. Hậu quả của thiên vị dữ liệu\nGiải pháp giảm thiên vị dữ liệu:\nTrong Học máy, dữ liệu thiên lệch có thể làm hệ thống học sai, đưa ra phản hồi thiếu chính xác và không công bằng. Nếu không xử lí, AI dễ tạo ra sai lệch thông tin, gây bất lợi cho nhiều nhóm người dùng. Vì vậy, cần có những giải pháp cụ thể để giảm thiểu thiên lệch dữ liệu, tiêu biểu là năm giải pháp sau:\n- -thu thập dữ liệu đa dạng: Dữ liệu cần phản ánh nhiều vùng miền, độ tuổi, giới tính, hoàn cảnh khác nhau. Ví dụ: phần mềm nhận dạng giọng nói thu âm từ người Việt cả ba miền Bắc, Trung, Nam.\n- -cân bằng dữ liệu: Đảm bảo số lượng dữ liệu giữa các nhóm tương đối đồng đều để tránh học lệch. Ví dụ: thêm ảnh mèo khi số ảnh chó quá nhiều trong hệ thống phân loại hình ảnh.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "48391e436884e5d96d5c50ef3cb4520f2e1cf3bb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 782,
+      "length_token": 377,
+      "parent_chunk_id": "90c7f4b0b7b45cb3922ed30fb68fd06a644de48f",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 22
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 2\"]\n### Thực hành:\n...\n- -cân bằng dữ liệu: Đảm bảo số lượng dữ liệu giữa các nhóm tương đối đồng đều để tránh học lệch. Ví dụ: thêm ảnh mèo khi số ảnh chó quá nhiều trong hệ thống phân loại hình ảnh.\n- -loại bỏ định kiến: Sàng lọc dữ liệu mang thiên vị trước khi đưa vào huấn luyện. Ví dụ: bỏ nhãn nghề kĩ thuật cho nam, nghề chăm sóc cho nữ trong chatbot tư vấn.\n- -kiểm tra phản hồi đầu ra: Theo dõi kết quả mô hình, phát hiện lệch và bổ sung dữ liệu để điều chỉnh. Ví dụ: khi hệ thống chỉ gợi ý mĩ phẩm cho nữ, cần thêm dữ liệu nhu cầu của nam.\n- -tăng vai trò người dùng: Khuyến khích người dùng đa dạng hoá lựa chọn và phản hồi khi kết quả sai. Ví dụ: chọn 'không quan tâm' để hệ thống gợi ý phong phú và chính xác hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f4c53a516a00d4336cc35a329dba12622811081f",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1283,
+      "length_token": 607,
+      "global_order": 23
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong giờ Tin học, nhóm bạn Mai được giao tìm hiểu cách máy tính học bằng phần mềm huấn luyện. Nhóm đã chụp hình ảnh một số chai sữa, nước cam và trà xanh, sau đó ghi rõ tên từng loại đồ uống cho mỗi hình ảnh đã chụp. Dựa vào hình dạng, màu sắc và nhãn chai trên các hình ảnh đã ghi rõ tên đó, phần mềm học cách gọi đúng tên từng loại đồ uống.\nTiếp theo, nhóm bạn Mai thử cho phần mềm học lại nhưng từ các hình ảnh cũ không được ghi tên từng loại đồ uống cho mỗi hình ảnh. Kết quả là phần mềm không thể nhận biết được hình ảnh nào là chai sữa hay chai nước cam hay chai trà xanh, nhưng nó vẫn cố gắng tự nhóm các hình ảnh giống nhau vào cùng một loại.\nSau khi phần mềm học phân biệt đồ uống, nhóm bạn Mai thử cho phần mềm dự đoán hạn sử dụng của mỗi loại đồ uống đó.\n1. Vì sao phần mềm không thể nhận biết được hình ảnh nào là chai sữa, chai nước cam hay chai trà xanh nếu nhóm Mai không gán nhãn ghi rõ tên từng loại đồ uống cho mỗi hình ảnh?\n2. Việc máy tính phân biệt loại đồ uống khác với việc dự đoán hạn sử dụng của một sản phẩm ở điểm nào?\n3. Nếu là một thành viên trong nhóm bạn Mai, em sẽ bắt đầu huấn luyện phần mềm như thế nào để phần mềm đó có thể nhận dạng đúng từng loại đồ uống?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f0456383a20e659a83c754a69ddd135f4e3b0181",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 333,
+      "length_token": 168,
+      "global_order": 24
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Mục tiêu:\nBÀI 3. GIỚI THIỆU HỌC CÓ GIÁM SÁT\n\n\n\nSau bài học này, em sẽ:\n- Nêu được ví dụ về Học có giám sát và Học không giám sát.\n- Phân biệt được hai dạng bài toán trong học máy: phân loại và dự đoán.\n- Thực hiện được huấn luyện mô hình đơn giản với phần mềm học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9573f2821286d833696902fa9764beb436725e60",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1136,
+      "length_token": 540,
+      "global_order": 25
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Khám phá:\n1. Ví dụ về Học có giám sát và Học không giám sát\nTrong tình huống Khởi động, nhóm bạn Mai sử dụng phần mềm huấn luyện để dạy máy tính nhận dạng các loại đồ uống. Nhóm đã chụp ảnh và ghi rõ tên đồ uống cho mỗi hình ảnh ví dụ: 'sữa', 'nước cam', 'trà xanh'. Việc ghi tên đó chính là gán nhãn cho từng hình ảnh nói riêng hay gán nhãn cho dữ liệu nói chung. Phần mềm đã học từ những dữ liệu đã có nhãn này để nhận biết từng loại đồ uống dựa trên đặc điểm như màu sắc, hình dáng và nhãn chai. Đây là một ví dụ về Học có giám sát - hình thức học mà máy tính được cung cấp dữ liệu có gán nhãn đúng để luyện tập.\nKhi nhóm bạn thử cho phần mềm học lại với các hình ảnh không gán nhãn, phần mềm vẫn cố gắng tự nhóm những ảnh có đặc điểm tương đồng vào cùng một nhóm. Ví dụ, các chai có màu cam được đưa vào một nhóm, các chai có màu trắng được đưa vào nhóm khác. Tuy nhiên, phần mềm không biết chính xác tên của từng loại đồ uống. Đây là một ví dụ về Học không giám sát - hình thức học mà máy tính phải tự tìm cách nhóm dữ liệu vì không được cung cấp nhãn đúng từ trước."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "6f2c56b68c4954894e47995861ee8f2486c4b5b1",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2449,
+      "length_token": 1029,
+      "global_order": 26
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Ghi nhớ:\n- Học có giám sát là hình thức máy tính học bằng dữ liệu đã được gán nhãn đúng.\n- Học không giám sát là cách máy tính học từ dữ liệu chưa gán nhãn và tự tìm ra cách phân nhóm dựa trên các đặc điểm giống nhau trong dữ liệu.\n2. Hai bài toán trong Học có giám sát\nTrở lại tình huống trong phần Khởi động, nhóm bạn Mai đã cho máy tính học nhận dạng hình ảnh các loại đồ uống và sau đó thử để máy tính dự đoán hạn sử dụng của loại đồ uống đó. Cả hai việc này đều thuộc lĩnh vực Học máy, nhưng thực chất đó là hai dạng bài toán khác nhau.\na) Bài toán phân loại (classification)\nPhân loại là một dạng bài toán trong Học máy, trong đó máy tính được huấn luyện để xác định một đối tượng thuộc về nhóm nào trong số các nhóm đã có sẵn. Kết quả của bài toán phân loại luôn là một nhãn hoặc danh mục cụ thể. Máy tính sẽ học từ các ví dụ có gán nhãn và dần dần nhận biết được các đặc điểm để phân biệt các nhóm.\nVí dụ:\n- Phân biệt hình ảnh là 'mèo' hay 'chó';\n- Xác định thư điện tử là 'thư rác' hay 'thư thường';\n- Nhận dạng biểu cảm gương mặt: 'vui', 'buồn', 'ngạc nhiên';...\nBài toán phân loại thường dùng trong các hệ thống nhận dạng hình ảnh, phân tích văn bản và nhiều ứng dụng trí tuệ nhân tạo khác.\nb) Bài toán dự đoán (prediction/regression)\nDự đoán là một dạng bài toán trong đó máy tính không phân loại đối tượng vào các nhóm, mà ước lượng một giá trị số cụ thể dựa trên dữ liệu đầu vào. Kết quả của bài toán dự đoán không phải là tên nhóm mà là một giá trị số gần đúng được tính toán từ các thông tin liên quan đã được học trước đó.\nVí dụ:\n- Dự đoán chiều cao của học sinh theo tuổi;\n- Ước lượng nhiệt độ hôm nay dựa vào dữ liệu thời tiết hôm qua;\n- Dự đoán điểm kiểm tra dựa trên số giờ học;...\nBài toán dự đoán thường dùng trong các hệ thống dự báo thời tiết, quản lí học tập, tài chính và y tế.\n| Cách học | Dữ liệu có gán nhãn hay không? | Bài toán phổ biến | Ví dụ đơn giản |\n|--------------------|----------------------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------------|\n| Học có giám sát | Có | - Phân loại (classification); - Dự đoán (prediction/ Regression). | - Dạy máy phân biệt sữa - trà (phân loại); - Dự đoán lượng tiêu thụ (dự đoán). |\n| Học không giám sát | Không | Phân cụm (clustering). | Máy tự chia các ảnh đồ uống thành nhóm mà không biết tên. |"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "d01285ad237be456049643e85f2bbb4c9015e5ed",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 522,
+      "length_token": 260,
+      "global_order": 27
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Thực hành:\n\n## Luyện tập:\n1. Bài toán nào dưới đây là thuộc dạng bài toán phân loại?\n- A. Dự đoán điểm thi học kì.\n- B. Nhận dạng biểu cảm gương mặt: vui hay buồn.\n- C. Ước lượng chiều cao học sinh theo tuổi.\n- D. Tính số giờ học cần thiết để đạt điểm 9.\n2. Em hãy nêu một ví dụ trong thực tế về Học có giám sát và một ví dụ là Học không giám sát.\n3. Hãy trình bày sự khác nhau giữa bài toán phân loại và bài toán dự đoán. Đưa ra ví dụ cụ thể cho từng loại."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "805c2b7faf50747e834800cd749f6bfd8044f221",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 492,
+      "length_token": 243,
+      "global_order": 28
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Vận dụng:\nMột nhóm học sinh lớp 7 muốn tạo một trò chơi về ôn tập môn học. Khi người chơi giơ tay trái, trò chơi hiểu là chọn đáp án A; giơ tay phải là chọn đáp án B. Trò chơi cần máy tính nhận dạng đúng từng tư thế tay để phản hồi chính xác.\n1. Theo em, hệ thống này sử dụng Học có giám sát hay Học không giám sát? Giải thích lí do.\n2. Bài toán trong tình huống trên thuộc dạng bài toán phân loại hay bài toán dự đoán? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0d09d201ebfe33e6f20b6a820b126bebd66aa587",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1071,
+      "length_token": 507,
+      "parent_chunk_id": "a2c82324455ee8e31f76dbfcb0aa5c3f72a8806b",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 29
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Thực hành:\nNhiệm vụ: Trong ứng dụng trực tuyến phần mềm dạy máy học, ghi âm mẫu giọng nói và huấn luyện cho máy phân loại các âm thanh. Kiểm tra xem máy phân loại đối tượng có đúng hay không.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)\nBước 1. Truy cập phần mềm Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/ .\nChọn Get Started (hình 3.1a) → Audio Project (hình 3.1b) để hiển thị các bước dạy máy nhận dạng âm thanh (hình 3.2).\na)\nb)\nHình 3.1. Hướng dẫn truy cập phần dạy máy nhận dạng âm thanh\nBước 2. Huấn luyện máy tạo các lớp âm thanh.\nHình 3.2. Ba bước huấn luyện máy nhận dạng âm thanh\n- -background Noise (tiếng ồn nền): Đây là lớp đặc biệt để huấn luyện máy nhận ra khi không có âm thanh chính (âm thanh mà mô hình cần nhận dạng). Yêu cầu ít nhất 20 bản ghi tiếng ồn nền: như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,... Chọn Mic (hình 3.3a) → Record 20 Seconds , sau đó chọn Extract Sample (hình 3.3b).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "dc6822a9d64d2f7a739f573e4f7f6eaa55b9a3de",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1546,
+      "length_token": 758,
+      "global_order": 30
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Ghi nhớ:\nHai bài toán của Học có giám sát là:\n- Bài toán phân loại: Xác định đối tượng thuộc nhóm nào cho kết quả là một nhãn hoặc nhóm.\n- Bài toán dự đoán: Giúp máy tính ước lượng một giá trị bằng số dựa trên dữ liệu đầu vào cho kết quả là một giá trị số gần đúng.\n3. Huấn luyện máy học từ dữ liệu\na) Các bước huấn luyện máy học từ dữ liệu\nTrong tình huống Khởi động, để máy tính nhận dạng đúng từng loại đồ uống như sữa, nước cam hay trà xanh, nhóm Mai cần thu thập dữ liệu đầu vào rõ ràng và chính xác. Cụ thể, các bạn đã chụp ảnh từng loại chai đồ uống và gán nhãn đúng cho mỗi hình ảnh. Sau đó, sử dụng phần mềm Học máy để huấn luyện mô hình. Nhờ quá trình này, máy tính sẽ học được đặc điểm của từng loại và có thể phân biệt chính xác khi gặp ảnh mới. Đây là ví dụ điển hình của Học có giám sát, trong đó máy tính học từ dữ liệu đã gán nhãn đúng.\nSau đây là các bước huấn luyện máy học từ dữ liệu theo máy Học có giám sát:\nBước 1. Thu thập dữ liệu và gán nhãn rõ ràng.\nVí dụ: Hình ảnh mèo, hình ảnh chó, tiếng vỗ tay, tiếng nói,... Mỗi mẫu phải gán nhãn bằng cách ghi rõ thuộc nhóm nào. Cần có nhiều mẫu khác nhau trong cùng một nhóm để giúp máy học tốt hơn.\nBước 2. Huấn luyện mô hình.\nMáy học bằng cách so sánh các mẫu trong cùng một nhóm để tìm ra đặc điểm chung và ghi nhớ chúng.\nBước 3. Kiểm tra mô hình.\nSau khi huấn luyện, thử đưa vào dữ liệu mới để xem máy có phân loại đúng không. Nếu kết quả đúng, mô hình đã học hiệu quả.\nb) Thực hành huấn luyện máy học từ dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "02c5de4641534e8e0587fbeef4e3dadcc253da5d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 960,
+      "length_token": 477,
+      "parent_chunk_id": "a2c82324455ee8e31f76dbfcb0aa5c3f72a8806b",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 31
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 3\"]\n### Thực hành:\n...\nYêu cầu ít nhất 20 bản ghi tiếng ồn nền: như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,... Chọn Mic (hình 3.3a) → Record 20 Seconds , sau đó chọn Extract Sample (hình 3.3b).\n- -class 2: Đây là lớp chứa âm thanh chính cần nhận dạng, có thể đổi tên 'class 2' thành một tên khác. Làm tương tự như thao tác về Background Noise (hình 3.4).\nHình 3.3. Ba bước huấn luyện máy nhận dạng tiếng ồn nền\nHình 3.4. Ba bước huấn luyện máy nhận dạng âm thanh chính\nBước 3. Huấn luyện máy. Sau khi nhập đủ dữ liệu, chọn Train Model (hình 3.5) để huấn luyện máy.\nHình 3.5. Hướng dẫn máy học phân loại âm thanh\nBước 4. Sau khi máy học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy bằng cách bật nút Input từ OFF thành ON (hình 3.6).\nBước 5. Quan sát tỉ lệ cho biết khả năng máy nhận dạng âm thanh (hình 3.7).\nHình 3.6. Bật nút Input\nHình 3.7. Máy nhận dạng âm thanh"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "adf6f5eebffa56e75e8ce6e3c36849df6285f612",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1082,
+      "length_token": 533,
+      "global_order": 32
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong giờ Tin học, nhóm bạn Minh được giao tìm hiểu cách máy tính học bằng phần mềm Học máy. Các bạn chụp ảnh ba loại đồ uống quen thuộc: sữa, nước cam và trà chanh. Mỗi bạn phụ trách một loại, chụp ảnh từ nhiều góc khác nhau, trong nhiều điều kiện ánh sáng. Sau đó, cả nhóm gán nhãn tên cho từng ảnh và dùng phần mềm để huấn luyện mô hình phân loại.\nKhi kiểm tra, nhóm phát hiện ảnh chụp trong lớp thường được mô hình nhận dạng đúng, nhưng ảnh chụp ngoài trời có bóng sáng hoặc nền lạ thì mô hình thường nhận dạng sai. Vấn đề này liên quan đến việc chuẩn bị dữ liệu và độ chính xác của mô hình.\n1. Nhóm bạn Minh đã làm gì để chuẩn bị tập dữ liệu hình ảnh cho mô hình phân loại đồ uống? Theo em, còn cần bổ sung điều gì để dữ liệu đa dạng và phù hợp hơn?\n2. Phần mềm Học máy hoạt động như thế nào để tạo ra mô hình phân loại hình ảnh?\n3. Dựa vào đâu để biết mô hình nhận dạng đã hoạt động chưa chính xác?\n4. Nhóm bạn Minh cần làm gì để mô hình hoạt động chính xác hơn với ảnh chụp ngoài trời?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "bc6b7bf06257867d186d4c2b1a199d92a0faafea",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 328,
+      "length_token": 154,
+      "global_order": 33
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Chuẩn bị được tập dữ liệu đơn giản gồm các hình ảnh đã phân loại.\n- Thực hiện được việc huấn luyện mô hình phân loại hình ảnh với phần mềm Học máy.\n- Nhận biết được khi nào máy đoán sai.\n- Trình bày được cách cải thiện dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "49c22fe07f881bbe4b7673cbdb878b953606228e",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 642,
+      "length_token": 314,
+      "global_order": 34
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Ghi nhớ:\nTrước khi huấn luyện mô hình phân loại hình ảnh, cần lập kế hoạch rõ ràng:\n- Xác định các lớp (class) cần phân loại hình ảnh.\n- Ước lượng số lượng hình ảnh cho mỗi lớp và đảm bảo tính đa dạng.\n- Tổ chức lưu trữ và gán nhãn hình ảnh chính xác, khoa học.\n2. Thực hành huấn luyện mô hình phân loại hình ảnh\nTrong tình huống Khởi động, nhóm bạn Minh sử dụng phần mềm Học máy để huấn luyện mô hình máy tính phân biệt các loại đồ uống. Phần mềm này không tự biết đâu là sữa, nước cam hay trà chanh mà phải được huấn luyện từ dữ liệu đầu vào là các hình ảnh đã được gán nhãn."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5351315c313285f9d6739e8adb5d5d20f7605133",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 924,
+      "length_token": 479,
+      "global_order": 35
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Dữ liệu hình ảnh để huấn luyện máy học phân loại cần có đặc điểm nào sau đây?\n- A. Chụp cùng một góc và nền giống nhau để đồng nhất.\n- B. Chụp hình ảnh càng to càng tốt, không cần gán nhãn.\n- C. Gồm nhiều hình ảnh rõ nét, đa dạng và đã gán nhãn chính xác.\n- D. Gộp tất cả hình ảnh vào một lớp để dễ quản lí.\n2. Dấu hiệu nào cho thấy mô hình phân loại hình ảnh đang phân loại sai?\n- A. Mô hình hiện tên lớp chính xác với độ tin cậy cao.\n- B. Máy không trả về kết quả.\n- C. Hình ảnh được dự đoán sai nhãn hoặc nhãn đúng nhưng độ tin cậy thấp.\n- D. Máy phát ra âm thanh cảnh báo.\n3. Giả sử có mô hình phân loại hình ảnh ba loại đồ vật: giày, cặp sách, mũ. Trong đó, lớp Giày có 50 hình ảnh, lớp Cặp sách có 10 hình ảnh, lớp Mũ có 30 hình ảnh. Em hãy đề xuất hai cách để cải thiện bộ dữ liệu này sao cho mô hình hoạt động chính xác hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "08563a8854213d395a5d60abee13a37bc570cbba",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1359,
+      "length_token": 670,
+      "parent_chunk_id": "c4f217c7bdcbc138c1afbab4cdae2fc96c6122ab",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 36
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Khám phá:\n1.\nLên kế hoạch và thu thập dữ liệu huấn luyện mô hình phân loại hình ảnh\nDữ liệu huấn luyện là tập hợp các hình ảnh đã được gán nhãn sẵn, cung cấp thông tin nền tảng để mô hình máy học nhận biết và phân biệt các đối tượng.\nKhi dữ liệu đa dạng và chất lượng cao, mô hình sẽ học sâu hơn và đưa ra kết quả chính xác hơn.\nTrong phần Khởi động, để chuẩn bị được tập dữ liệu hình ảnh phù hợp, nhóm bạn Minh cần lên kế hoạch rõ ràng trước khi thu thập ảnh.\nCác bạn phải xác định rõ sẽ phân loại những loại đồ uống nào, mỗi loại cần bao nhiêu ảnh và chụp trong những điều kiện ánh sáng, phông nền ra sao để đảm bảo sự đa dạng.\nSau đó, từng ảnh cần được gán nhãn chính xác theo tên đồ uống.\nViệc chuẩn bị kĩ lưỡng này chính là bước đầu tiên trong quá trình lên kế hoạch và thu thập dữ liệu huấn luyện - một phần quan trọng trong Học máy.\nKế hoạch càng rõ ràng, tập dữ liệu càng chính xác và mô hình sẽ học hiệu quả hơn.\nLên kế hoạch và thu thập dữ liệu huấn luyện mô hình phân loại hình ảnh:\nBước 1.\nXác định các lớp phân loại hình ảnh.\nTrước tiên, cần xác định rõ các loại đồ uống mà mô hình sẽ phân biệt, ví dụ các lớp 'sữa', 'nước cam', 'trà chanh'.\nMỗi lớp là một loại có đặc điểm riêng trong phần mềm.\nViệc xác định lớp giúp định hướng cho toàn bộ quá trình thu thập dữ liệu.\nBước 2.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "74780c8e25e64347d83201f4c2652702be28ac02",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 444,
+      "parent_chunk_id": "c4490ca5d90d001f848fcf7103742a5db09c6701",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 37
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Thực hành:\nNhiệm vụ: Từ dữ liệu đã chuẩn bị, phần mềm sẽ phân tích các đặc điểm đặc trưng của từng lớp hình ảnh để tạo ra một mô hình có khả năng phân loại. Sau khi đã tạo xong các lớp và đưa ảnh vào hệ thống, người dùng sẽ huấn luyện mô hình phân loại hình ảnh.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)\nBước 1. Truy cập phần mềm Teachable Machine của Google tại trang web https:// teachablemachine.withgoogle.com/ . Chọn Get Started (hình 4.1a) → Image Project (hình 4.1b) → Standard image model để hiển thị các bước dạy máy nhận dạng hình ảnh.\nHình 4.1. Hướng dẫn truy cập phần mềm dạy máy nhận dạng hình ảnh\nBước 2. Huấn luyện máy tạo các lớp hình ảnh (hình 4.2).\n- Trước tiên, đổi tên cho Class 1 và Class 2 bằng các tên tương ứng.\n- Tiếp theo, chọn Webcam để lấy mẫu hình dạng.\n- Sau khi lấy mẫu đồ vật xong, chọn Training để dạy máy học.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "039b6f92945e00a9bd4044ce5e5b80407480de33",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 337,
+      "length_token": 166,
+      "global_order": 38
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Ghi nhớ:\nKhi mô hình phân loại hình ảnh hoạt động chưa chính xác, cần tập trung cải thiện dữ liệu bằng cách bổ sung hình ảnh, tăng tính đa dạng, loại bỏ hình ảnh lỗi và cân bằng giữa các nhóm. Chất lượng dữ liệu chính là yếu tố quyết định độ chính xác của mô hình Học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "bf98bd97898daf25755dbe261fe5183ed01899ed",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 771,
+      "length_token": 393,
+      "parent_chunk_id": "c4f217c7bdcbc138c1afbab4cdae2fc96c6122ab",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 39
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Khám phá:\n...\nViệc xác định lớp giúp định hướng cho toàn bộ quá trình thu thập dữ liệu. Bước 2.\nƯớc lượng số lượng và tính đa dạng của hình ảnh.\nMỗi lớp nên có từ 30 đến 50 ảnh để đảm bảo đủ dữ liệu cho mô hình học.\nẢnh cần được chụp trong nhiều điều kiện khác nhau như sáng - tối, trong nhà - ngoài trời, nền đơn sắc - nền phức tạp.\nSự đa dạng giúp mô hình phân loại chính xác hơn trong thực tế.\nBước 3.\nPhân công và tổ chức lưu trữ hình ảnh.\nCần phân chia nhiệm vụ rõ ràng của từng người (ai chụp hình ảnh gì, vào thời điểm nào, ảnh được lưu ở đâu?,...).\nMỗi hình ảnh cần được đặt tên gợi nhớ hoặc lưu vào thư mục tương ứng với lớp phân loại.\nTập dữ liệu càng gọn gàng, mô hình càng dễ học và ít mắc lỗi."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "f5c8b713ba2bf1169e582c463db45a9757ee2915",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1504,
+      "length_token": 719,
+      "parent_chunk_id": "c4490ca5d90d001f848fcf7103742a5db09c6701",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 40
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Thực hành:\n...\n- Tiếp theo, chọn Webcam để lấy mẫu hình dạng. - Sau khi lấy mẫu đồ vật xong, chọn Training để dạy máy học.\n- Chọn Preview để kiểm tra kết quả máy học.\nHình 4.2. Ba bước huấn luyện máy nhận dạng hình ảnh\n3. Cách cải thiện dữ liệu Học máy\nTrong tình huống Khởi động, nhóm bạn Minh nhận thấy mô hình chỉ nhận dạng đúng ảnh các loại nước trên nền trắng, nhưng đoán sai với ảnh ngoài trời. Điều này cho thấy mô hình chưa chính xác và cần xem lại dữ liệu huấn luyện hoặc cách dạy máy tính học.\nSau đây là một số dấu hiệu thường gặp cho thấy mô hình chưa hoạt động hiệu quả:\n- -dự đoán sai hoàn toàn: Ví dụ, hình ảnh viên phấn lại bị nhận dạng là viên pin tiểu.\n- -dự đoán không chắc chắn: Mô hình đưa ra các kết quả với xác suất gần như ngang nhau giữa các nhóm phân loại, khiến máy không rõ nên chọn nhóm nào.\n- -chỉ nhận dạng đúng trong điều kiện nhất định: Ví dụ, máy chỉ nhận ra cốc nếu ảnh được chụp trên nền trắng, nhưng lại nhận sai nếu ảnh chụp ngoài trời hoặc trong điều kiện ánh sáng yếu.\nĐể kiểm tra nguyên nhân của lỗi, cần so sánh ảnh thử nghiệm với các ảnh trong tập huấn luyện. Nếu ảnh mới có quá nhiều khác biệt về góc chụp, độ sáng, phông nền, độ nét,... thì khả năng nhận sai là rất cao. Ngoài ra, cần kiểm tra lại dữ liệu huấn luyện xem có bị thiếu hụt số lượng ảnh, mất cân bằng giữa các lớp hoặc gán nhãn sai hay không.\nKhi đã phát hiện lỗi, người dùng có thể điều chỉnh lại mô hình bằng một số cách sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "b3620261e609d2ca6cd6d3d41a901101a578b06e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1195,
+      "length_token": 599,
+      "parent_chunk_id": "c4490ca5d90d001f848fcf7103742a5db09c6701",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 41
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Thực hành:\n...\nNgoài ra, cần kiểm tra lại dữ liệu huấn luyện xem có bị thiếu hụt số lượng ảnh, mất cân bằng giữa các lớp hoặc gán nhãn sai hay không. Khi đã phát hiện lỗi, người dùng có thể điều chỉnh lại mô hình bằng một số cách sau:\n- -bổ sung thêm hình ảnh cho mỗi lớp (class): Đặc biệt chú ý đến các lớp có số lượng hình ảnh ít hoặc thường xuyên bị nhận sai. Việc này giúp mô hình có thêm cơ hội học hỏi các đặc điểm đa dạng của từng loại đồ vật.\n- -đa dạng hoá hình ảnh trong từng lớp: Thay đổi góc chụp (nghiêng, chính diện, từ trên xuống), điều kiện ánh sáng (ban ngày, ánh đèn), phông nền (trắng, nền gỗ, ngoài trời), và các biến thể của cùng một loại đồ vật (ví dụ: cốc nhựa, cốc thuỷ tinh; sách bìa mềm, sách bìa cứng).\n- -xoá bỏ các ảnh lỗi: Loại bỏ các hình ảnh bị mờ, nhoè, gán nhãn sai, trùng lặp, hoặc chất lượng kém, vì những hình ảnh này có thể gây nhầm lẫn cho mô hình trong quá trình mô hình học.\n- -cân bằng số lượng ảnh giữa các nhóm: Tránh để một nhóm có quá nhiều hình ảnh còn nhóm khác lại quá ít. Dữ liệu mất cân bằng sẽ khiến mô hình học lệch và ưu tiên nhận dạng tốt hơn ở nhóm có nhiều dữ liệu hơn.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "fb4f373a278544e2da249d9407d5e6ccdc8eff38",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 805,
+      "length_token": 401,
+      "parent_chunk_id": "c4490ca5d90d001f848fcf7103742a5db09c6701",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 42
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Thực hành:\n...\n- -cân bằng số lượng ảnh giữa các nhóm: Tránh để một nhóm có quá nhiều hình ảnh còn nhóm khác lại quá ít. Dữ liệu mất cân bằng sẽ khiến mô hình học lệch và ưu tiên nhận dạng tốt hơn ở nhóm có nhiều dữ liệu hơn.\n- -tăng cường dữ liệu bằng kĩ thuật biến đổi ảnh (data augmentation): Có thể tạo thêm ảnh mới bằng cách xoay, lật, cắt, đổi kích thước hoặc thay đổi màu sắc từ các hình ảnh gốc. Đây là cách hiệu quả để mở rộng dữ liệu mà không cần chụp thêm hình ảnh mới.\nLưu ý: Việc cải thiện dữ liệu là quá trình lặp lại nhiều lần. Mỗi lần mô hình được thử nghiệm - phát hiện lỗi - chỉnh sửa - huấn luyện lại, là một bước giúp mô hình tiến gần hơn tới độ chính xác cao hơn và hoạt động ổn định hơn trong nhiều tình huống thực tế."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "9ef97150d7513dfbb86f3e7a4daae489c33cca6d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1160,
+      "length_token": 609,
+      "global_order": 43
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 4\"]\n### Thực hành:\nNhiệm vụ: Thực hiện dự án huấn luyện mô hình phân loại ba nhóm đồ dùng học tập.\nHướng dẫn:\nBước 1. Lên kế hoạch. Chọn ba lớp đồ dùng khác nhau mà em có thể chụp hình ảnh (gợi ý: thước kẻ, tẩy, hộp bút). Vẽ sơ đồ hoặc bảng kế hoạch gồm: tên lớp, số hình ảnh dự kiến, cách chụp hình ảnh.\nBước 2. Thu thập dữ liệu. Chụp hình ảnh theo từng lớp. Đảm bảo hình ảnh đa dạng (góc chụp, ánh sáng, bối cảnh khác nhau). Mỗi lớp ít nhất 20 hình ảnh.\nBước 3. Huấn luyện mô hình. Sử dụng một phần mềm Học máy để tạo mô hình phân loại. Gán nhãn chính xác. Huấn luyện và kiểm tra mô hình.\nBước 4. Đánh giá và cải thiện. Kiểm tra xem mô hình có phản hồi sai không. Nếu có, xác định nguyên nhân và thêm hình ảnh, sửa dữ liệu nếu cần. Ghi lại quá trình cải thiện.\nBước 5. Trình bày sản phẩm. Viết báo cáo ngắn hoặc quay video mô tả toàn bộ quá trình làm việc. Ghi rõ kết quả mô hình đoán đúng/sai, cách điều chỉnh, đúc rút kinh nghiệm.\nLưu ý: Dự án này có thể làm theo nhóm từ 2 đến 3 học sinh. Sản phẩm được chấm dựa trên tính sáng tạo, sự rõ ràng trong trình bày và khả năng đánh giá, cải tiến mô hình."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ca12355807a857f2aa53d2060ff49fc4eba7a5bf",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 849,
+      "length_token": 407,
+      "global_order": 44
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Mục tiêu:\n\n## Khởi động:\nBạn Mai tham gia một cuộc thi khoa học cấp trường với ý tưởng 'dạy máy tính phân biệt các loại quần áo như áo thun, áo sơ mi, váy và quần dài'. Mai sử dụng phần mềm Học máy và chụp ảnh các món đồ từ tủ quần áo của chính mình để huấn luyện mô hình.\nMô hình hoạt động khá tốt trong giai đoạn thử nghiệm, khi nhận dạng các hình ảnh trong phòng của Mai. Nhưng khi bạn bè gửi hình ảnh quần áo của họ (với màu sắc và phông nền khác), mô hình nhận nhầm váy thành áo thun hoặc thậm chí không nhận dạng được.\n1. Tại sao máy chỉ nhận dạng tốt với hình ảnh do Mai chuẩn bị mà sai khi dùng hình ảnh của người khác?\n2. Em có nhận xét gì về cách Mai đã chuẩn bị dữ liệu để huấn luyện mô hình?\n3. Nếu em muốn cải thiện kết quả nhận dạng, em sẽ bổ sung thêm loại dữ liệu nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7ec337e4a4cc7cde4706cd1e04c3bcbc45fcc3a8",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 335,
+      "length_token": 177,
+      "global_order": 45
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Mục tiêu:\nBÀI 5. HUẤN LUYỆN VÀ KIỂM THỬ MÔ HÌNH PHÂN LOẠI\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được lí do cần lấy dữ liệu từ nhiều nguồn khác nhau.\n- Nhận biết được khi nào dữ liệu bị lệch, thiếu công bằng.\n- Làm được ví dụ đơn giản với dữ liệu lệch và rút ra kết quả."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9aed4d842384223f47ee118a1e96033b952efca1",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1646,
+      "length_token": 789,
+      "global_order": 46
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Ghi nhớ:\n- Máy tính học bằng cách ghi nhớ đặc điểm từ dữ liệu đã được gán nhãn.\n- Dữ liệu ít hoặc thiếu đa dạng sẽ khiến máy dễ nhận sai.\n- Muốn mô hình hoạt động tốt, cần huấn luyện với dữ liệu đầy đủ và phong phú.\n2. Chuẩn bị và thực hiện kiểm thử\nQua tình huống Khởi động cho chúng ta thấy một vấn đề quan trọng trong Học máy, đó là khi dữ liệu huấn luyện chỉ đến từ một nhóm người hoặc môi trường cụ thể, mô hình dễ học thiên vị và đưa ra kết quả thiếu chính xác với những trường hợp khác. Ví dụ, nếu chỉ dùng hình ảnh váy sáng màu để huấn luyện, mô hình có thể nhầm váy tối màu là áo thun vì chưa từng học kiểu váy đó. Đây là biểu hiện của thiên vị dữ liệu, khi dữ liệu không đủ đa dạng dẫn đến sự thiên vị trong quá trình học.\nThiên vị dữ liệu có thể khiến mô hình phản hồi sai lệch và thiếu công bằng trong thực tế. Vì vậy, để đánh giá mô hình một cách chính xác, không thể chỉ dựa vào kết quả trên dữ liệu huấn luyện. Cần kiểm thử mô hình bằng dữ liệu mới, chưa từng thấy trước đó, nhằm kiểm tra khả năng nhận dạng và áp dụng hiệu quả trong nhiều tình huống khác nhau.\nKiểm thử mô hình là bước dùng dữ liệu mới để đánh giá xem mô hình Học máy có hoạt động chính xác không. Để kiểm thử hiệu quả, cần chuẩn bị hai tập dữ liệu riêng biệt:\n- -tập dữ liệu huấn luyện: Gồm các dữ liệu đã được gán nhãn, dùng để dạy máy học.\n- -tập dữ liệu kiểm thử: Gồm những dữ liệu mới, chưa từng được máy học trước đó.\nViệc tách biệt rõ ràng hai tập dữ liệu giúp kiểm tra xem máy có thể áp dụng kiến thức đã học vào tình huống mới hay không, tức là đánh giá khả năng tổng quát hoá của mô hình."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5bb0b01ac9903a057618e055835d236cbadeefc3",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 783,
+      "length_token": 383,
+      "global_order": 47
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Thực hành:\n\n## Luyện tập:\n1. Máy học sẽ hoạt động hiệu quả hơn nếu dữ liệu huấn luyện được lấy từ\n- A. một người dùng duy nhất, trong một hoàn cảnh cố định.\n- B. các nguồn khác nhau, với nhiều tình huống và đối tượng khác nhau.\n- C. những dữ liệu máy tự tạo ra, không cần người gán nhãn.\n- D. hình ảnh có màu sắc giống nhau để dễ nhận dạng.\n2. Dữ liệu huấn luyện được xem là thiên vị khi nào?\n- A. Khi được thu thập từ nhiều lớp học khác nhau.\n- B. Khi chỉ tập trung vào một nhóm người hoặc một tình huống nhất định.\n- C. Khi có nhiều ảnh hơn bình thường.\n- D. Khi máy nhận dạng chính xác hầu hết ảnh kiểm thử.\n3. Dựa trên kết quả kiểm thử trong hoạt động thực hành, em hãy nêu một số lỗi phổ biến mà mô hình mắc phải?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "76b698624e95e4f0ee0b05a5cf2061c97216bc68",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 208,
+      "length_token": 103,
+      "global_order": 48
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Vận dụng:\nHãy huấn luyện mô hình Học máy phân loại âm thanh và cho biết một số lỗi phổ biến mà mô hình này mắc phải.\nHình 5.5. Kết quả kiểm thử"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "69e93060bdb4ecc9ae6886d0f7c8da29e233b41b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 951,
+      "length_token": 460,
+      "parent_chunk_id": "4c4af56044e0941f7f9963deb317c2b92d290496",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 49
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Khám phá:\n1. Huấn luyện mô hình\nTrong tình huống Khởi động, mô hình chỉ nhận dạng tốt hình ảnh của Mai vì toàn bộ dữ liệu huấn luyện đều là hình ảnh quần áo của bạn ấy, chụp trong cùng điều kiện. Khi gặp hình ảnh từ người khác hoặc bối cảnh khác, mô hình dự đoán sai hoặc không dự đoán được do nó chưa từng học từ dữ liệu trong những trường hợp đó. Điều này cho thấy máy tính không hiểu khái niệm như con người, mà chỉ ghi nhớ từ các ví dụ cụ thể đã được gán nhãn. Vì vậy, cần huấn luyện mô hình với dữ liệu đa dạng và rõ ràng. Đây là hình thức học có giám sát - máy học từ dữ liệu có nhãn do con người cung cấp. Muốn dạy máy tính phân biệt các loại quần áo qua hình ảnh, chúng ta cần:\n- Chụp ảnh nhiều món đồ khác nhau, như áo thun, váy, quần dài,...\n- Gán nhãn đúng cho từng hình ảnh, như: 'váy', 'áo thun', 'quần dài';...\n- Đưa toàn bộ dữ liệu vào phần mềm Học máy để huấn luyện.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c4de7c050efa0b48fd68efa9b0f012d4c5423996",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1272,
+      "length_token": 622,
+      "parent_chunk_id": "09e8933ce5a50b0df0accc9decb2253f1d05db6c",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 50
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Thực hành:\nNhiệm vụ: Em hãy đóng vai là người thực hiện huấn luyện và kiểm thử mô hình Học máy về phân loại đồ vật bằng hình ảnh, thực hiện theo các bước sau:\nBước 1. Chuẩn bị dữ liệu huấn luyện.\n- Chọn ba loại đồ vật dễ nhận dạng trong lớp học hoặc ở nhà (ví dụ: bút, thước, tẩy).\n- Chụp hoặc sưu tầm 6 - 10 hình ảnh cho mỗi loại, đảm bảo cùng một phông nền và góc chụp.\n- Gán nhãn cho từng loại (ví dụ: 'cái bút', 'cái thước', 'cái tẩy').\n- Dùng phần mềm Học máy để huấn luyện mô hình phân loại.\nBước 2. Chuẩn bị dữ liệu kiểm thử.\nChụp hoặc sưu tầm một số hình ảnh khác tương tự vào để kiểm tra mô hình.\nBước 3. Thực hiện kiểm thử.\n- Nhập các ảnh kiểm thử vào mô hình đã huấn luyện.\n- Ghi lại kết quả nhận dạng theo mẫu như Bảng 5.1 (hình ảnh nào được mô hình phân loại đúng, hình ảnh nào bị phân loại sai,...).\nBảng 5.1. Bảng nghiệm thu kết quả huấn luyện mô hình Học máy\n| STT | Tên hình ảnh kiểm thử | Loại đồ vật (nhãn) | Kết quả mô hình đoán | Kết luận (đúng/sai) |\n|-------|-------------------------|----------------------|------------------------|-----------------------|\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)\nBước 1. Chuẩn bị dữ liệu huấn luyện.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "b84ee915e97f4628c310a95e74cc3c1e2bfc83cd",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 367,
+      "length_token": 168,
+      "global_order": 51
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Ghi nhớ:\n- Kiểm thử mô hình giúp đánh giá xem máy học có chính xác với dữ liệu mới hay không.\n- Cần tách biệt rõ dữ liệu huấn luyện và dữ liệu kiểm thử để tránh đánh giá sai.\n- Kết quả kiểm thử cho biết mô hình đã học tốt chưa và có cần cải thiện thêm không.\n3. Thực hành chuẩn bị và thực hiện kiểm thử"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "894325ec6388a09c86940f0bead2f10b7b0ef0eb",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1135,
+      "length_token": 559,
+      "parent_chunk_id": "4c4af56044e0941f7f9963deb317c2b92d290496",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 52
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Khám phá:\n...\n- Gán nhãn đúng cho từng hình ảnh, như: 'váy', 'áo thun', 'quần dài';... - Đưa toàn bộ dữ liệu vào phần mềm Học máy để huấn luyện.\n- Khi có đủ số lượng hình ảnh và nhãn đúng, máy sẽ tìm ra những điểm giống nhau trong từng nhóm ảnh (gọi là mẫu đặc trưng) và sử dụng những điểm này để phân loại ảnh mới.\nVí dụ: Bạn Mai sử dụng phần mềm Học máy để huấn luyện mô hình phân loại ba loại quần áo: Class 1: Áo thun - 20 hình ảnh; Class 2: Váy - 20 hình ảnh; Class 3: Quần dài - 20 hình ảnh.\nSau khi nhập hình ảnh và hoàn tất quá trình huấn luyện, Mai thử đưa vào một số hình ảnh mới để kiểm tra mô hình. Nếu hình ảnh mới giống về kiểu dáng và điều kiện chụp, mô hình có thể nhận dạng đúng. Nhưng nếu hình ảnh mới được chụp ở nơi khác, với màu sắc và góc chụp khác, mô hình có thể đoán sai hoặc thậm chí không đoán được.\nĐiều này cho thấy, chất lượng và sự đa dạng của dữ liệu ban đầu ảnh hưởng trực tiếp đến hiệu quả của mô hình. Nếu dữ liệu quá ít hoặc chỉ đến từ một nguồn, máy sẽ học lệch và dễ đưa ra kết quả không chính xác khi gặp dữ liệu mới trong thực tế."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "9bfecba01ae99217cff4363d9f28b7019c13599b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1413,
+      "length_token": 639,
+      "parent_chunk_id": "09e8933ce5a50b0df0accc9decb2253f1d05db6c",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 53
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 5\"]\n### Thực hành:\n...\nBước 1. Chuẩn bị dữ liệu huấn luyện.\n- Truy cập phần mềm Teachable Machine của Google tại trang web https:// teachablemachine.withgoogle.com/ . Chọn Get Started → Image Project → Embedded image model để hiển thị các bước huấn luyện máy nhận dạng hình ảnh (hình 5.1).\nHình 5.1. Ba bước huấn luyện máy nhận dạng hình ảnh\n- Đặt tên cho đối tượng và chọn một cách nhập hình ảnh (hình 5.2).\nHình 5.2. Nhập tên và một số hình ảnh của đối tượng\nVí dụ, để nhập hình ảnh có sẵn vào mô hình chọn Upload (hình 5.2) → Choose Images from your files, or drag &amp; drop here → Chọn ảnh trong thư mục máy tính (hình 5.3).\nHình 5.3. Hướng dẫn tải ảnh có sẵn từ máy tính\n- Sau khi nhập đủ dữ liệu cho các đối tượng, nháy chuột vào nút Training để dạy máy học cách phân loại đối tượng qua hình ảnh của chúng.\n- Sau khi máy học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy bằng cách chọn thiết bị vào (webcam, tệp hay thiết bị khác) và bật nút Input từ OFF thành ON (hình 5.4). Kết quả kiểm tra như Hình 5.5.\nHình 5.4. Chọn thiết bị để kiểm tra\nBước 2. Chuẩn bị dữ liệu kiểm thử.\nTìm, chụp hoặc hỏi bạn bè từ 3 đến 5 hình ảnh mới cho mỗi loại đồ vật với: phông nền, ánh sáng hoặc màu sắc khác hình ảnh đã được máy học.\nBước 3. Thực hiện kiểm thử.\nĐưa hình ảnh kiểm thử vào mô hình và điền kết quả vào bảng nghiệm thu (bảng 5.1)."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "30cda512f9aa216890187367419954526751fa94",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 847,
+      "length_token": 394,
+      "global_order": 54
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong buổi học STEM cuối tuần, một nhóm học sinh tham gia hoạt động trải nghiệm phân loại các loại quả bằng máy tính. Mỗi nhóm sử dụng điện thoại để chụp ảnh các quả táo và chuối đã được chuẩn bị sẵn, mỗi hình ảnh chỉ chụp một loại quả, sau đó gán nhãn 'táo' hoặc 'chuối' cho từng hình ảnh. Nhờ dữ liệu đã được gán nhãn, máy tính học được đặc điểm của từng loại quả và phân loại đúng hình ảnh quả táo và hình ảnh quả chuối khi kiểm thử với hình ảnh mới.\n1. Em hãy nêu một tình huống trong đời sống đặt ra yêu cầu phân loại tương tự việc phân loại các loại quả trong tình huống trên.\n2. Vì sao trong tình huống trên, máy tính cần biết trước hình ảnh nào là quả táo, hình ảnh nào là quả chuối mới phân loại được loại quả trong hình ảnh mới thuộc loại quả nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "bc5d0fefe57d72a2a9a7a981ec9c127b6ab0459e",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 297,
+      "length_token": 141,
+      "global_order": 55
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Kể tên được ít nhất hai việc trong đời sống có đặc điểm của Bài toán phân loại.\n- Nói được vai trò của Học có giám sát trong các ứng dụng đó.\n- Làm được mô hình đơn giản minh hoạ ứng dụng Học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "313f8a9a61a44dcd57a229fdc405f150f4ccf5a8",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1746,
+      "length_token": 812,
+      "global_order": 56
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Ghi nhớ:\nBài toán phân loại là một trong hai bài toán chính của Học có giám sát trong Học máy. Bài toán phân loại xuất hiện rộng rãi trong các ứng dụng thực tế, từ những ứng dụng thông thường trong đời sống như nhận dạng khuôn mặt, phân loại sản phẩm,... đến những ứng dụng trong khoa học như chẩn đoán bệnh,...\n2. Vai trò của Học có giám sát trong các ứng dụng đời sống\nTrong tình huống Khởi động, máy tính học cách phân biệt giữa 'táo' và 'chuối' nhờ vào các tệp hình ảnh đã được gán nhãn từ trước. Khi gặp hình ảnh mới, máy tính có thể tự động phân loại chính xác. Đây là một ví dụ đơn giản cho thấy vai trò quan trọng của Học có giám sát trong Bài toán phân loại.\nTrong các Bài toán phân loại, Học có giám sát giúp máy tính nhận dạng, phân nhóm và xử lí thông tin nhanh chóng, chính xác. Nhờ được huấn luyện bằng dữ liệu đã gán nhãn đúng, máy tính có thể thay con người thực hiện những công việc lặp lại với số lượng lớn, như phân loại hình ảnh, giọng nói, văn bản, sản phẩm,... Điều này giúp tiết kiệm thời gian, giảm sai sót và nâng cao hiệu quả trong nhiều lĩnh vực như giáo dục, y tế, thư viện hay sản xuất.\nBên cạnh phân loại, Học có giám sát còn đóng vai trò quan trọng trong các bài toán dự đoán. Máy tính có thể học từ dữ liệu cũ để đưa ra giá trị ước lượng cho dữ liệu mới. Ví dụ, một hệ thống có thể dự đoán giá bán của một sản phẩm dựa trên loại hàng, chất liệu, kích thước và giá đã bán trước đó. Nhờ đó, con người có thêm cơ sở để điều chỉnh giá phù hợp, cạnh tranh và hiệu quả hơn trong hoạt động kinh doanh.\nHọc có giám sát không chỉ giúp máy tính 'nhận ra' mà còn giúp 'dự đoán', trở thành nền tảng quan trọng trong nhiều ứng dụng AI phục vụ cuộc sống hiện đại."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a2e494ff4946c21ff082cb2f92d27d5cad77e07d",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 897,
+      "length_token": 447,
+      "global_order": 57
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Thực hành:\n\n## Luyện tập:\n1. Trong Bài toán phân loại, phát biểu nào sau đây là đúng?\n- A. Mỗi dữ liệu đầu vào được gán vào một nhóm cụ thể đã xác định.\n- B. Máy tính phải tự tạo ra nhãn cho dữ liệu đầu vào.\n- C. Dữ liệu đầu vào luôn có dạng số nguyên.\n- D. Kết quả đầu ra là một giá trị liên tục như chiều cao, cân nặng.\n2. Học có giám sát khác Học không giám sát ở điểm nào sau đây?\n- A. Không cần máy tính.\n- B. Sử dụng dữ liệu đã được gán nhãn để huấn luyện.\n- C. Chỉ áp dụng cho bài toán về hình ảnh.\n- D. Máy tính tự tìm nhóm mà không cần ví dụ trước đó.\n3. Vì sao cần gán nhãn chính xác cho ảnh khi huấn luyện mô hình phân loại?\n- A. Để làm đẹp giao diện phần mềm.\n- B. Để giảm thời gian xử lí ảnh.\n- C. Để máy tính học đúng đặc điểm của từng nhóm và phân loại chính xác hơn.\n- D. Để máy tính không yêu cầu quá nhiều ảnh mới."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ec0c95ff6a016156305d314e737d4fdac141923c",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 175,
+      "length_token": 88,
+      "global_order": 58
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Vận dụng:\nHãy tạo một mô hình Học máy để phân biệt hình ảnh ba loại phương tiện: 'xe đạp', 'xe máy' và 'ô tô'."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b2fee863def8b5af946dc41844481eff210a6d7f",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1058,
+      "length_token": 499,
+      "parent_chunk_id": "069d999f9d8c3d6953fe495cfd2f8a913df4fae3",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 59
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Khám phá:\n1. Bài toán phân loại trong đời sống\nTrong tình huống Khởi động, nhóm học sinh đã chụp ảnh táo và chuối, sau đó gán nhãn cho từng hình ảnh và đưa vào phần mềm để máy tính học cách phân loại. Khi thử với hình ảnh mới, máy tính nhận dạng đúng loại quả có trong hình ảnh mới đó. Đây là ví dụ của Bài toán phân loại - một dạng của Học có giám sát, trong đó máy tính học từ dữ liệu đã gán nhãn đúng để phân loại dữ liệu mới.\nTrong cuộc sống, nhiều tình huống cần áp dụng Bài toán phân loại. Chẳng hạn, trong y tế, hệ thống Học máy có thể hỗ trợ chẩn đoán bệnh viêm phổi bằng cách phân tích hình ảnh X-quang phổi. Máy được huấn luyện từ các ảnh đã gán nhãn 'bình thường' hoặc 'viêm phổi'. Khi gặp ảnh mới, máy sẽ xếp vào một trong hai nhóm. Đây là Bài toán phân loại vì hệ thống được huấn luyện bằng dữ liệu đã gán nhãn và khi gặp dữ liệu mới, nó sẽ phân loại dữ liệu đó vào một trong các nhóm đã học.\nBài toán phân loại được ứng dụng rộng rãi trong nhiều lĩnh vực của đời sống. Ví dụ:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0bbffb863b0cd4a6a223e9df6a9ae604f1ed6c30",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 975,
+      "length_token": 444,
+      "parent_chunk_id": "9c18038acf3255c45ec3c084805c6e10eaa47ba9",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 60
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Thực hành:\nNhiệm vụ: Dựa trên hoạt động ở phần Khởi động, tạo mô hình phân loại đơn giản giúp máy tính nhận dạng quả táo và quả chuối.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)\nBước 1.\nTruy cập phần mềm Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/ .\nChọn Get Started → Image Project → Standard image model để hiển thị các bước dạy máy nhận dạng hình ảnh (hình 6.1).\nHình 6.1.\nBa bước dạy máy nhận dạng hình ảnh\nBước 2.\nĐặt tên cho từng lớp bằng cách đổi tên Class 1, Class 2 và chọn cách nhập hình ảnh (hình 6.2).\nVí dụ chọn Upload để nhập hình ảnh có sẵn, tiếp theo chọn Choose Images from your files, or drag &amp; drop here (hình 6.3), sau đó chọn tệp hình ảnh gán nhãn đúng cho lớp trong thư mục máy tính.\nHình 6.2.\nĐặt tên lớp và các cách nhập hình ảnh\nHình 6.3.\nNhập hình ảnh từ tệp ảnh trong thư mục máy tính\nBước 3.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "d87dee2540ab7b2e4058b30bc3108223ff2d817c",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 323,
+      "length_token": 165,
+      "global_order": 61
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Ghi nhớ:\nHọc có giám sát giúp máy tính phân loại hoặc dự đoán dựa trên dữ liệu đã gán nhãn. Đây là nền tảng của nhiều ứng dụng AI thực tế như nhận dạng hình ảnh, chẩn đoán bệnh, lọc thư điện tử, dự đoán giá cả,...\n3. Thực hành: Tạo mô hình phân loại đơn giản"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "28ad41a2a772e655c91cee3da050fc38ee837fb7",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 811,
+      "length_token": 372,
+      "parent_chunk_id": "069d999f9d8c3d6953fe495cfd2f8a913df4fae3",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 62
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Khám phá:\n...\nBài toán phân loại được ứng dụng rộng rãi trong nhiều lĩnh vực của đời sống. Ví dụ:\n- Trong lĩnh vực công nghiệp , các nhà máy có thể dùng camera kết hợp với hệ thống Học máy để kiểm tra chất lượng sản phẩm, phân loại sản phẩm là 'đạt' hay 'lỗi' dựa trên hình dáng, màu sắc hoặc vết xước,...;\n- Trong lĩnh vực nông nghiệp , camera kết hợp với hệ thống Học máy có thể giúp nhận biết trái cây đã chín để thu hoạch được hay chưa;\n- Trong lĩnh vực giao thông , camera thông minh phân biệt các loại phương tiện;\n- Trong lĩnh vực an ninh , hệ thống nhận dạng khuôn mặt giúp phân biệt người quen với người lạ.\nNhờ khả năng xử lí dữ liệu nhanh và chính xác, Bài toán phân loại trở thành nền tảng của nhiều ứng dụng thông minh trong thực tế."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "89acaf37323c3e37aedff2d609afc039800771bf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1032,
+      "length_token": 476,
+      "parent_chunk_id": "9c18038acf3255c45ec3c084805c6e10eaa47ba9",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 63
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Thực hành:\n...\nNhập hình ảnh từ tệp ảnh trong thư mục máy tính Bước 3.\nVới mỗi lớp, chọn khoảng 20 hình ảnh đã gán nhãn đúng về lớp đó, với các phông nền, góc chụp khác nhau.\nVí dụ, Hình 6.3 hướng dẫn cách nhập hình ảnh gán nhãn đúng cho lớp quả táo , làm tương tự với lớp quả chuối .\nSau khi nhập đủ dữ liệu có nhãn đúng cho các lớp, chọn nút Train Model trong phần Training để dạy máy tính học cách nhận dạng hình ảnh.\nBước 4.\nSau khi máy tính học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy.\nChọn thiết bị vào (input) là Webcam , tệp hay thiết bị khác và bật nút Input từ chế độ OFF thành ON (hình 6.4).\nSau khi nhập vào một hình ảnh mới, máy tính cho kết quả kiểm tra như Hình 6.5.\nHình 6.4.\nChọn thiết bị để kiểm tra\nHình 6.5.\nKết quả kiểm tra đối với một hình ảnh mới\nBước 5.\nXuất mô hình.\nChọn Export Model (hình 6.6a), xuất hiện các tuỳ chọn Upload (shareable link) → Upload my model → Copy (hình 6.6b) để sao chép đường liên kết.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "5303068e0b2352163a9ae833dc6f3a45f476a9ed",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 456,
+      "length_token": 209,
+      "parent_chunk_id": "9c18038acf3255c45ec3c084805c6e10eaa47ba9",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 64
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 6\"]\n### Thực hành:\n...\nXuất mô hình. Chọn Export Model (hình 6.6a), xuất hiện các tuỳ chọn Upload (shareable link) → Upload my model → Copy (hình 6.6b) để sao chép đường liên kết.\nTuỳ vào mục đích, em có thể lưu lại mô hình đã được huấn luyện và sẵn sàng sử dụng trong các ứng dụng thực tế, như nhúng vào các trang web, phần mềm hoặc kết nối với các môi trường lập trình khác.\nHình 6.6.\nXuất mô hình"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "64dd6cce0de5cd5ac6fd2b73ff14424e36488791",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1029,
+      "length_token": 468,
+      "global_order": 65
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong một buổi thực hành khoa học, các nhóm học sinh được giao nhiệm vụ theo dõi sự phát triển chiều cao của cây. Tất cả cây đều được gieo từ cùng một loại hạt giống và trồng trong điều kiện giống nhau, chỉ khác về số giờ nhận ánh nắng mỗi ngày. Sau 7 ngày, mỗi nhóm ghi lại mức tăng chiều cao của cây mình quan sát. Dữ liệu thu thập được như sau:\nBảng 7.1. Số giờ được nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày\n| Số giờ cây được nhận ánh nắng mỗi ngày (giờ) | Chiều cao tăng thêm của cây sau 7 ngày (cm) |\n|------------------------------------------------|-----------------------------------------------|\n| 3 | 6,5 |\n| 4,5 | 9 |\n| 5 | 10,1 |\n| 6,5 | 12,6 |\n| 7 | 13,8 |\nDựa vào bảng dữ liệu trên, em hãy trả lời các câu hỏi sau:\n1. Nếu cây được nhận 5,5 giờ ánh nắng mỗi ngày, em dự đoán cây sẽ cao thêm bao nhiêu centimét sau 7 ngày? Vì sao?\n2. Em hãy kể một ví dụ trong đời sống mà em từng dự đoán dựa trên dữ liệu có sẵn."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a68b94f8eed2d4766fcea751ea8b9af27eb2863c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 372,
+      "length_token": 181,
+      "global_order": 66
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Giải thích được: Bài toán dự đoán là bài toán đưa ra ước lượng giá trị của một đại lượng chưa biết dựa trên dữ liệu đã biết.\n- Phân biệt được dự đoán dựa trên dữ liệu (có cơ sở) với dự đoán không dựa trên dữ liệu.\n- Nêu được các ví dụ về dự đoán trong đời sống hằng ngày."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "35db3adba57d3877280c1b3a31c83277ca1c29aa",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2036,
+      "length_token": 987,
+      "global_order": 67
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Ghi nhớ:\n- Bài toán dự đoán là bài toán ước lượng giá trị của một đại lượng chưa biết, dựa vào dữ liệu và quy luật đã có từ trước.\n- Bài toán dự đoán xuất hiện rất nhiều trong cuộc sống hằng ngày. Nhờ biết dự đoán, chúng ta có thể chuẩn bị tốt hơn cho những việc sắp xảy ra.\n2. Dự đoán dựa trên dữ liệu\nKhông phải mọi dự đoán đều dựa trên dữ liệu đã có. Trong tình huống Khởi động, nếu một bạn nói: 'em đoán cây sẽ cao thêm khoảng 7 cm vì em nghĩ cây nhỏ thì lớn chậm hơn', thì đây là một ví dụ về dự đoán không dựa trên dữ liệu. Bạn đó không xét đến số giờ nhận ánh nắng hay xu hướng trong bảng mà chỉ suy nghĩ theo cảm tính.\nTừ tình huống trên, ta có thể thấy: nếu không dựa vào dữ liệu mà chỉ đoán theo suy nghĩ riêng, dự đoán đó sẽ dễ sai và không thuyết phục. Những suy đoán kiểu này thường thiếu căn cứ, vì không xem xét thông tin đã có. Muốn dự đoán đúng, chúng ta cần phân tích dữ liệu để nhận ra quy luật giữa các yếu tố như số giờ nắng và chiều cao cây. Dữ liệu giúp ta dự đoán chính xác hơn và đưa ra quyết định hợp lí.\nDữ liệu không nhất thiết chỉ trình bày bằng con số trong bảng như Bảng 7.1. Khi được thể hiện dưới dạng hình ảnh, như biểu đồ, dữ liệu trở nên trực quan và dễ quan sát. Nhờ đó, ta có thể nhanh chóng nhận ra xu hướng hoặc mối liên hệ giữa các đại lượng, giúp việc dự đoán chính xác hơn.\nDưới đây là ví dụ sử dụng biểu đồ để thể hiện mối quan hệ giữa số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày:\nHình 7.1. Biểu đồ số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày\nTrong biểu đồ trên thể hiện mối quan hệ giữa số giờ nhận ánh nắng mỗi ngày (trục ngang) và chiều cao tăng thêm của cây sau 7 ngày (trục dọc). Mỗi điểm trên biểu đồ tương ứng với một cặp số liệu đã được ghi lại từ quan sát thực tế. Quan sát biểu đồ cho thấy khi số giờ nhận ánh nắng tăng thì chiều cao tăng thêm của cây cũng tăng theo. Nhờ biểu đồ, ta dễ dàng quan sát và dự đoán chiều cao tăng thêm của cây khi số giờ được nhận ánh nắng thay đổi."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "733335cca049bfe915a33a73747cf0c7890e620a",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 596,
+      "length_token": 292,
+      "global_order": 68
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Bài toán dự đoán là gì?\n- A. Là đưa ra ý kiến cá nhân không cần căn cứ.\n- B. Là ghi lại dữ liệu sau khi quan sát.\n- C. Là đưa ra ước lượng giá trị chưa biết dựa trên dữ liệu đã có.\n- D. Là chọn một con số bất kì để làm kết quả.\n2. Dự đoán dựa trên dữ liệu có đặc điểm nào sau đây?\n- A. Dựa vào cảm giác hoặc ý kiến riêng để đưa ra kết quả.\n- B. Chọn ngẫu nhiên một con số gần với dữ liệu đã có.\n- C. Dựa vào quy luật và xu hướng quan sát được từ dữ liệu.\n- D. Dự đoán kết quả thấp nhất để tránh sai lệch."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "191d9d5b676746af75e38be86691b9e82808d870",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 238,
+      "length_token": 120,
+      "global_order": 69
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Vận dụng:\nHãy nêu một ví dụ trong đời sống mà em (hoặc người khác) đã dự đoán một giá trị mới dựa trên các dữ liệu đã quan sát. Em hãy giải thích vì sao dự đoán đó có cơ sở."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c7324d74259a9f603380bcc72efcb8be285c1ef8",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1307,
+      "length_token": 659,
+      "parent_chunk_id": "33f532989f60065f52fca0b05c073e86df7d39b9",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 70
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Khám phá:\n1.\nBài toán dự đoán\nNếu cây được nhận 5,5 giờ ánh nắng mỗi ngày, em dự đoán cây sẽ cao thêm khoảng 11 cm, vì chiều cao của cây tăng dần theo số giờ nhận ánh nắng.\nSố 5,5 nằm giữa 5 và 6,5 nên chiều cao tăng thêm cũng sẽ nằm giữa 10,1 cm và 12,6 cm.\nDự đoán này dựa vào dữ liệu đã có và xu hướng quan sát được, chứ không phải đoán ngẫu nhiên.\nĐây là cách đưa ra phán đoán có cơ sở từ thông tin quá khứ.\nTrong Học máy, bài toán dự đoán là một dạng của Học có giám sát.\nMáy được cung cấp dữ liệu đầu vào đã gắn nhãn (ví dụ:\nsố giờ nhận ánh nắng và chiều cao tăng thêm) để học mối quan hệ giữa chúng.\nTừ đó, khi gặp dữ liệu mới, máy có thể ước lượng giá trị đầu ra phù hợp dựa trên quy luật đã học.\nBài toán dự đoán giúp con người ước lượng trước những điều chưa biết, từ đó đưa ra quyết định phù hợp và giảm thiểu rủi ro.\nTrong cuộc sống hằng ngày, việc dự đoán dựa trên dữ liệu giúp chúng ta chủ động hơn trong học tập, công việc và sinh hoạt.\nNhờ biết phân tích xu hướng, con người có thể lựa chọn phương án tối ưu ngay cả khi chưa có kết quả thực tế.\nVí dụ 1:\nDự báo thời tiết sử dụng dữ liệu khí tượng từ những ngày trước đó để ước lượng khả năng mưa, từ đó giúp người dân mang theo áo mưa hoặc sắp xếp lại lịch trình.\nVí dụ 2:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "f43850e03673c4a77e4d496686c5b882858d2f1d",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 258,
+      "length_token": 118,
+      "global_order": 71
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Ghi nhớ:\nDự đoán dựa trên dữ liệu thường chính xác hơn vì sử dụng thông tin quan sát được để nhận ra quy luật. Ngược lại, dự đoán không có dữ liệu dễ mang tính cảm tính và thiếu căn cứ rõ ràng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "68edfa684474b470aa3f1c93bf614cfcbb3cf868",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 383,
+      "length_token": 184,
+      "parent_chunk_id": "33f532989f60065f52fca0b05c073e86df7d39b9",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 72
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 7\"]\n### Khám phá:\n...\nDự báo thời tiết sử dụng dữ liệu khí tượng từ những ngày trước đó để ước lượng khả năng mưa, từ đó giúp người dân mang theo áo mưa hoặc sắp xếp lại lịch trình. Ví dụ 2:\nHọc sinh theo dõi điểm kiểm tra các môn trong học kì để dự đoán điểm trung bình cuối kì, từ đó điều chỉnh kế hoạch học tập cho phù hợp."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7cbe3c1e4f53434c7cc89a09bf2d09b95e0984da",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1309,
+      "length_token": 609,
+      "global_order": 73
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong Bài 7, em đã cùng các bạn tìm hiểu cách dự đoán chiều cao tăng thêm của cây sau 7 ngày dựa trên số giờ được nhận ánh nắng mỗi ngày. Từ đó, em đã rút ra rằng: khi có dữ liệu từ những lần quan sát trước, ta có thể dự đoán giá trị mới bằng cách tìm ra quy luật giữa các đại lượng.\nCũng trong Bài 7, chúng ta đã dùng bảng dữ liệu sau:\nBảng 8.1. Số giờ được nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày\n| Số giờ nhận ánh nắng mỗi ngày (giờ) | Chiều cao tăng thêm của cây sau 7 ngày (cm) |\n|---------------------------------------|-----------------------------------------------|\n| 3 | 6,5 |\n| 4,5 | 9 |\n| 5 | 10,1 |\n| 6,5 | 12,6 |\n| 7 | 13,8 |\nDựa vào bảng này, ta đã ước lượng chiều cao tăng thêm của cây sau 7 ngày nếu nhận được 5,5 giờ nắng mỗi ngày là khoảng bao nhiêu, dựa vào mối liên hệ giữa các con số. Tuy nhiên, nhìn bảng số liệu đôi khi không giúp em thấy rõ xu hướng tăng/giảm.\n1. Em hãy vẽ biểu đồ thể hiện mối quan hệ giữa số giờ được nhận ánh nắng mỗi ngày và chiều cao tăng thêm của cây sau 7 ngày.\n2. So với bảng số liệu, em có thấy biểu đồ dễ quan sát và nhận ra xu hướng hơn không?\n3. Dựa vào biểu đồ, em thấy chiều cao cây thay đổi ra sao khi số giờ được nhận ánh nắng mỗi ngày tăng dần?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "30bc6e577f06a2fe2590ebf5cb142df4b9e747c8",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 367,
+      "length_token": 184,
+      "global_order": 74
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Mục tiêu:\nBÀI 8. TÌM QUY LUẬT BẰNG Trực QUAN HOÁ DỮ LIỆU\n\n\n\nSau bài học này, em sẽ:\n- Vẽ được biểu đồ Scatter trong phần mềm bảng tính với hai đại lượng.\n- Giải thích được biểu đồ giúp dễ dàng nhận ra quy luật hoặc xu hướng trong dữ liệu.\n- Quan sát và nhận xét được về xu hướng tăng/giảm trên biểu đồ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "77b2adb926a5f1d5903f9494388de821432762b6",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 146,
+      "length_token": 61,
+      "global_order": 75
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Khám phá:\n1. Thực hành vẽ biểu đồ Scatter trong Google Trang tính (google Sheets)"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8a961a642a56f856714dbfa254643d6485465827",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 570,
+      "length_token": 263,
+      "global_order": 76
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Ghi nhớ:\nBiểu đồ giúp thể hiện trực quan mối liên hệ giữa hai đại lượng. Khi các điểm có xu hướng đi lên hoặc đi xuống, ta có thể dự đoán giá trị chưa biết dựa vào xu hướng đó.\n3. Nhận xét và dự đoán từ xu hướng\nSau khi hoàn thành biểu đồ, các điểm trên biểu đồ đều nằm gần một đường hướng lên trên, từ trái sang phải. Đường đó gọi là đường xu hướng (trendline) . Đường này (đường màu đỏ trong Hình 8.5) thể hiện quy luật chung của dữ liệu.\nHình 8.5. Tạo đường xu hướng trong Google Trang tính cho dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "29538703068ce948e4a281655a785e965d7147f7",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1227,
+      "length_token": 579,
+      "global_order": 77
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Sau khi vẽ biểu đồ Scatter từ bảng dữ liệu về số giờ được nhận ánh nắng mỗi ngày và chiều cao tăng thêm của cây, em quan sát thấy các điểm tạo thành một xu hướng tăng đều từ trái sang phải. Nhận định nào dưới đây là đúng?\n- A. Cây nào cũng cao bằng nhau vì cùng một loại.\n- B. Số giờ nhận ánh nắng không ảnh hưởng đến chiều cao của cây.\n- C. Cây được nhận nhiều ánh nắng hơn có xu hướng cao hơn.\n- D. Chiều cao cây tăng hoàn toàn ngẫu nhiên, không liên quan gì đến ánh nắng.\n2. Cho bảng dữ liệu:\n| Số giờ xem video hướng dẫn tâng bóng | Số lần tâng bóng liên tiếp |\n|----------------------------------------|------------------------------|\n| 1 | 6 |\n| 2 | 10 |\n| 3 | 14 |\n| 4 | 17 |\n| 5 | 21 |\n- a) Vẽ biểu đồ Scatter cho bảng dữ liệu trên bằng phần mềm bảng tính.\n- b) Quan sát biểu đồ và cho biết xu hướng tăng/giảm của dữ liệu.\n1. Em hãy ghi lại thời gian luyện tập kĩ năng (đọc sách, đá bóng, đánh đàn,…) và kết quả đạt được trong 1 tuần.\n2. Vẽ biểu đồ Scatter cho dữ liệu em thu thập được, quan sát và trả lời các câu hỏi sau:\n- a) Việc luyện tập có giúp kết quả cải thiện không?\n- b) Có mối liên hệ rõ ràng giữa hai yếu tố không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "82cee4ffe11db77cc2c5512c60341413818bcf94",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1439,
+      "length_token": 673,
+      "parent_chunk_id": "72d061c8a0f198aff961027a5c07fed423aeb9f1",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 78
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Thực hành:\nNhiệm vụ: Dựa vào Bảng 8.1 trong phần Khởi động, vẽ biểu đồ thể hiện mối quan hệ giữa số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Google Trang tính.)\nBước 1. Nhập dữ liệu vào hai cột trong Google Trang tính như Hình 8.1.\nBước 2. Chọn vùng dữ liệu từ A1 đến B6 (hình 8.2).\n| A | B |\n|-------------------------------------|---------------------------------------------|\n| S6 gio nhgn anh nang mdi ngay (gio) | Chieu cao tang them cia cay sau 7 ngay (cm) |\n| 2 3 | 6,5 |\n| 3 4,5 | 6 |\n| 4 5 | 10,1 |\n| 5 6,5 | 12,6 |\n| 6 7 | 13,8 |\nHình 8.1. Nhập dữ liệu trong Google Trang tính\nHình 8.2. Chọn vùng dữ liệu\n| | A | B |\n|----|-------------------------------------|---------------------------------------------|\n| | S6 gio nhan anh nang moi ngay (gio) | Chieu cao tang them cua cay sau 7 ngay (cm) |\n| 2 | 3 4,5 | 6,5 |\n| 3 | | 9 |\n| 4 | 5 | 10,1 |\n| 5 | 6,5 | 12,6 |\n| 6 | 7 | 13,8 |\nBước 3. Chọn Chèn → Biểu đồ (hình 8.3a). Trong thẻ Thiết lập của Trình chỉnh sửa biểu đồ , chọn loại biểu đồ là Biểu đồ tán xạ (scatter chart) (hình 8.3b).\nHình 8.3. Các bước tạo biểu đồ Scatter\nBước 4. Đặt tiêu đề cho biểu đồ là Số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày. Điều chỉnh trục X là Số giờ (h), trục Y là Chiều cao (cm) được kết quả như Hình 8.4.\nHình 8.4. Biểu đồ Scatter\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "851a68b85c0063ba2e4869bc56d8ce6e39d6d2a7",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 235,
+      "length_token": 112,
+      "global_order": 79
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Ghi nhớ:\nKhi dữ liệu có xu hướng rõ ràng, ta có thể dùng biểu đồ để ước đoán giá trị chưa biết. Đường xu hướng là đường thể hiện quy luật tổng quát mà dữ liệu đang mô tả."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "25e08eeef8b85159f42944121b420b5beb4c353d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 852,
+      "length_token": 425,
+      "parent_chunk_id": "72d061c8a0f198aff961027a5c07fed423aeb9f1",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 80
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 8\"]\n### Thực hành:\n...\nHình 8.4. Biểu đồ Scatter\n2. Biểu đồ giúp ta thấy rõ xu hướng hơn\nTừ Bảng 8.1 ở phần Khởi động, một số học sinh đưa ra dự đoán về chiều cao tăng thêm của cây sẽ cao hơn nếu được nhận nhiều nắng hơn mỗi ngày. Tuy nhiên, khi chỉ có các con số rời rạc trong bảng, không phải ai cũng dễ nhận ra được quy luật tăng trưởng chiều cao của cây theo số giờ nhận ánh nắng. Để quan sát xu hướng rõ ràng hơn, giáo viên đề nghị cả lớp vẽ biểu đồ.\nGiáo viên hướng dẫn lớp vẽ biểu đồ như sau:\n- Trục X: Số giờ nhận ánh nắng mỗi ngày;\n- Trục Y: Chiều cao tăng thêm của cây sau 7 ngày (cm);\n- Mỗi cặp giá trị là một điểm trên biểu đồ.\nQuan sát biểu đồ (hình 8.4), em có thể thấy mối quan hệ giữa hai đại lượng: Số giờ được nhận ánh nắng càng nhiều thì chiều cao tăng thêm của cây càng tăng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c7041622a5cf0f63044503a308641fe44286c219",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 617,
+      "length_token": 316,
+      "global_order": 81
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong buổi học về chăm sóc sức khoẻ học đường, giáo viên nói: 'ngủ đủ giấc giúp cơ thể hồi phục và tỉnh táo hơn'. Giả sử mức độ tỉnh táo được chấm điểm từ 1 đến 10 điểm (1 là rất buồn ngủ, 10 là hoàn toàn tỉnh táo).\n1. Em hãy lập bảng ghi lại số giờ ngủ và mức độ tỉnh táo mỗi sáng của các bạn trong lớp. Giả định rằng mỗi ngày, số giờ ngủ trong khoảng từ 4 đến 8 giờ.\n2. Dựa trên dữ liệu đó, hãy cho biết mức độ tỉnh táo nếu ngủ 6,25 giờ (6 giờ 15 phút) trong một ngày. Nêu một quy tắc dự đoán mức độ tỉnh táo theo số giờ ngủ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a2f8dc85ee9d8cf2c92bb21c64f25288a037626d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 285,
+      "length_token": 140,
+      "global_order": 82
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được quy tắc dự đoán dựa trên xu hướng tăng/giảm đã quan sát từ biểu đồ.\n- Tạo được chương trình dự đoán đơn giản bằng phần mềm lập trình trực quan dựa vào điều kiện đầu vào."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f4e64082be7eed0d28b1fad3c769496f40eece60",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 294,
+      "length_token": 146,
+      "global_order": 83
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Ghi nhớ:\nQuan sát xu hướng tăng/giảm của dữ liệu là cách đơn giản để xây dựng quy tắc dự đoán giá trị mới, giải bài toán dự đoán trong thực tế.\n2. Thực hành mô phỏng dự đoán mức độ tỉnh táo theo số giờ ngủ bằng phần mềm trực quan"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a924ab23d66ea76895f44bee543d7642749ec396",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 235,
+      "length_token": 113,
+      "global_order": 84
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Vận dụng:\nTrở lại Mục 1, hãy lập trình để dự đoán theo cách của bạn Mai, bạn Bình và trung bình cộng cách tính của cả ba bạn Nam, Mai và Bình.\n- c) 6,9 giờ.\n- d) 7,5 giờ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "241b7657252abc7e7faa6fb68ea1b3fbe1b7791c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 978,
+      "length_token": 484,
+      "parent_chunk_id": "c0a5319b80401ead3530ae1a1fc288c587e9c864",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 85
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Khám phá:\n1. Phát hiện quy luật và quy tắc dự đoán\nSau khi khảo sát nhiều học sinh trong lớp, một nhóm học sinh đã lập được bảng dữ liệu (bảng 9.1) thống kê thời gian ngủ trung bình mỗi ngày và mức độ tỉnh táo vào buổi sáng (do học sinh tự đánh giá trên thang điểm 10).\nBảng 9.1. Bảng dữ liệu số giờ ngủ mỗi ngày và mức độ tỉnh táo\n| Thời gian ngủ (giờ) | 4 | 5 | 6 | 7 | 8 |\n|-------------------------------|-----|-----|-----|-----|-----|\n| Mức độ tỉnh táo (1 - 10 điểm) | 3 | 4,5 | 7,5 | 9 | 10 |\nBiểu đồ giúp chúng ta dễ dàng nhìn thấy mối quan hệ giữa số giờ ngủ và mức độ tỉnh táo. Biểu đồ trong Hình 9.1 được xây dựng từ dữ liệu trong Bảng 9.1. So với bảng số, biểu đồ trực quan và dễ nhận ra quy luật hơn.\nHình 9.1. Biểu đồ mối quan hệ giữa số giờ ngủ mỗi ngày và mức độ tỉnh táo\nDựa trên dữ liệu đã có, ba bạn học sinh đưa ra những cách suy luận khác nhau về mức độ tỉnh táo nếu ngủ 6,25 giờ mỗi ngày:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "976e43c5a31ccf8739dcc72fdbc7f421a858c30f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1019,
+      "length_token": 498,
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 86
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\nNhiệm vụ: Hãy sử dụng phần mềm trực quan để tạo một chương trình dự đoán mức độ tỉnh táo theo số giờ ngủ. Chương trình sẽ chọn số giờ ngủ gần nhất nhưng không lớn hơn số giờ được đưa ra (ví dụ, nếu ngủ 6,25 giờ thì chọn mức 6 giờ), giống như cách tính của bạn Nam.\nHướng dẫn:\n(hình ảnh và hướng dẫn thực hành sau đây sử dụng phần mềm lập trình trực quan Scratch.)\nBước 1. Tạo danh sách và biến.\n- Tạo hai danh sách Số giờ ngủ và Mức độ tỉnh táo có độ dài bằng nhau (hình 9.2).\n- Nhập dữ liệu cho hai danh sách dựa trên bảng dữ liệu đã cho. Lưu ý dữ liệu được nhập theo thứ tự tăng dần của Số giờ ngủ.\n- Tạo các biến:\n+ n lưu độ dài danh sách;\n+ x và y lần lượt lưu giá trị số giờ ngủ cho trước và mức độ tỉnh táo cần dự đoán;\n+ i là biến chạy qua các vị trí của danh sách để so sánh.\nBước 2. Tạo khối lệnh gán giá trị ban đầu.\nHình 9.2. Khối lệnh gán giá trị ban đầu\nBước 3. Tạo khối lệnh lặp tìm kiếm.\nHình 9.3. Tạo khối lệnh lặp tìm kiếm\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "124c7e3891fa94386dc4e3993a3d3e305a0c146b",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 617,
+      "length_token": 305,
+      "global_order": 87
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Ghi nhớ:\nTrong Scratch, ta có thể mô phỏng việc dự đoán bằng cách dùng các lệnh kiểm tra và thuật toán tìm kiếm. Quy tắc càng rõ ràng, máy tính càng phản hồi chính xác.\n\n## Luyện tập:\n1. Sử dụng chương trình tạo được ở Mục 2, tính mức độ tỉnh táo với số giờ ngủ trong ngày là:\n- a) 4,8 giờ.\n- b) 5,6 giờ.\n2. Em hãy thực hiện các yêu cầu sau:\n- a) Chia thời gian ngủ theo cách riêng của mình (chẳng hạn chia thành ba mức).\n- b) Trình bày lại quy tắc đó bằng lời để một người chưa biết về phần mềm lập trình cũng có thể hiểu được quy tắc em đang áp dụng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "fa90aaa6c40891baf634ecec9c28c97dc5034c17",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 942,
+      "length_token": 469,
+      "parent_chunk_id": "c0a5319b80401ead3530ae1a1fc288c587e9c864",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 88
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Khám phá:\n...\nBiểu đồ mối quan hệ giữa số giờ ngủ mỗi ngày và mức độ tỉnh táo Dựa trên dữ liệu đã có, ba bạn học sinh đưa ra những cách suy luận khác nhau về mức độ tỉnh táo nếu ngủ 6,25 giờ mỗi ngày:\n- Nam chọn theo mức giờ gần nhất nhưng không vượt quá 6,25, là 6 giờ, nên dự đoán mức độ tỉnh táo là 7,5 điểm.\n- Mai chọn theo mức giờ gần nhất không nhỏ hơn 6,25 là 7 giờ, nên dự đoán mức độ tỉnh táo là 9 điểm.\n- Bình chọn theo mức giờ gần 6,25 nhất, là 6 giờ nên nên dự đoán mức độ tỉnh táo là 7,5 điểm.\nMỗi cách tính mức độ tỉnh táo là một quy tắc khác nhau, dẫn đến những kết quả khác nhau. Tuy các bạn đều dựa vào dữ liệu gần với số giờ ngủ cần dự đoán, nhưng quy tắc chọn giá trị không giống nhau. Những quy tắc đó là những mô hình dự đoán đơn giản, giúp suy ra giá trị mới từ dữ liệu đã có. Dù còn thô sơ, chúng thể hiện tư duy mô hình hoá trong Khoa học dữ liệu và AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "d9bf801994e9fab80d79463f421f9a8a0e084e79",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1068,
+      "length_token": 549,
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 89
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\n...\nHình 9.3. Tạo khối lệnh lặp tìm kiếm\n- Biến i được gán giá trị ban đầu bằng 0.\n- Lặp cho đến khi thấy phần tử tiếp theo lớn hơn x hoặc đến vị trí cuối cùng mà vẫn không tìm thấy.\n- Vị trí tìm được sẽ là phần tử gần x nhất nhưng không vượt quá x.\nBước 4. Tạo thông báo kết quả.\n- Nếu i = 0, nghĩa là số giờ ngủ x quá ít, nhỏ hơn cả giá trị nhỏ nhất trong bảng dữ liệu.\n- Khi đó thông báo độ tỉnh táo nhận giá trị thấp nhất.\n- Trường hợp còn lại thông báo mức độ tỉnh táo tương ứng với ngưỡng giờ ngủ tìm được.\nHình 9.4. Tạo thông báo kết quả\nBước 5. Ghép các khối lệnh thành chương trình hoàn chỉnh như Hình 9.5.\nHình 9.5. Ghép các lệnh để tạo chương trình hoàn chỉnh\nLưu ý:\n- Khi xây dựng một mô hình dự đoán hoặc phân loại, việc thay đổi ngưỡng (khoảng chia) sẽ ảnh hưởng đến kết quả. Ví dụ, nếu ta đặt ngưỡng phân loại ở mức 5,5 thay vì 5, thì kết quả mà máy đưa ra cho cùng một dữ liệu có thể khác. Điều này cho thấy việc chọn ngưỡng ảnh hưởng trực tiếp đến quyết định của mô hình.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "207016575a1d69f3f4943f45aaca7ca2e9f19be3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 613,
+      "length_token": 294,
+      "parent_chunk_id": "0956d64b72563f5b85a1bc83b875bb8dba8ac4eb",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 90
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 9\"]\n### Thực hành:\n...\nVí dụ, nếu ta đặt ngưỡng phân loại ở mức 5,5 thay vì 5, thì kết quả mà máy đưa ra cho cùng một dữ liệu có thể khác. Điều này cho thấy việc chọn ngưỡng ảnh hưởng trực tiếp đến quyết định của mô hình.\n- Ngoài ra, trong các chương trình tương tác, ta cũng có thể thiết kế phản hồi khác nhau tuỳ theo đối tượng sử dụng. Ví dụ, chương trình có thể nói lời chào khác nhau nếu người dùng là bạn nam hoặc bạn nữ. Đây là một dạng điều chỉnh phổ biến trong lập trình và cũng là cách để mô hình trở nên thân thiện và phù hợp hơn với người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5b45b635ba09439d2d1a5cd6deb5b656c881a804",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 357,
+      "length_token": 174,
+      "global_order": 91
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Mục tiêu:\nBÀI 10. CÔNG BẰNG VÀ TRÁCH NHIỆM TRONG AI\n\n\n\nSau bài học này, em sẽ:\n- Giải thích được khái niệm công bằng trong AI.\n- Xác định được trách nhiệm khi AI mắc lỗi hoặc gây ra hậu quả không mong muốn.\n- Nêu được sự cần thiết của yếu tố đạo đức trong quá trình phát triển và sử dụng AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "d254fc899e0aa8c7740e3a03dd4d7d9fc34409b7",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1150,
+      "length_token": 553,
+      "global_order": 92
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Khám phá:\n1. Công bằng trong AI\nTrong lớp học, giáo viên có thể điều chỉnh cách dạy để phù hợp với từng học sinh: có bạn cần học chậm hơn để theo kịp việc tiếp thu kiến thức, có bạn cần được giao thêm bài nâng cao để phát triển năng lực. Đó chính là một biểu hiện của sự công bằng.\nAI cũng cần như vậy. Nếu một ứng dụng học tập dùng cùng một tiêu chí đánh giá cho mọi học sinh mà không xét đến hoàn cảnh khác nhau, thì những bạn có điều kiện áp dụng công nghệ tốt sẽ được đánh giá cao, còn các bạn ít điều kiện áp dụng công nghệ sẽ bị xếp vào nhóm đánh giá thấp cho dù các bạn đều có năng lực học tập và đều cố gắng như nhau.\nCông bằng trong AI là nguyên tắc đảm bảo rằng hệ thống đưa ra quyết định một cách khách quan, không thiên vị, và không gây bất lợi cho bất kì cá nhân hay nhóm nào chỉ vì sự khác biệt về điều kiện, hoàn cảnh hoặc đặc điểm riêng.\nTrong tình huống Khởi động, công bằng trong AI được thể hiện qua việc hệ thống không thiên vị, không đánh giá sai chỉ vì học sinh có hoàn cảnh khác nhau. Hệ thống cần đảm bảo mọi người đều có cơ hội học tập và được hỗ trợ phù hợp."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "64bb5a0266f3b082a9ae314ea2f42984508d1783",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1344,
+      "length_token": 634,
+      "global_order": 93
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Ghi nhớ:\nCông bằng trong AI là việc đảm bảo các quyết định của hệ thống và cần phản ánh đúng thực tế của người dùng, kể cả khi họ đến từ những hoàn cảnh khác nhau.\n2. Trách nhiệm khi AI mắc lỗi hoặc gây hậu quả không mong muốn\nAI là công cụ do con người tạo ra và sử dụng. Nếu AI đưa ra kết quả sai, như gợi ý nội dung học không phù hợp, xếp nhầm nhóm học lực hoặc bỏ sót học sinh cần được hỗ trợ, thì lỗi đó không thuộc về AI mà là trách nhiệm của những người xây dựng và sử dụng hệ thống.\nVí dụ, nếu một ứng dụng AI đề xuất nội dung ôn tập nâng cao cho học sinh đang cần ôn tập cơ bản, khiến bạn ấy mất phương hướng và tự tin, thì cần xem lại cách thiết kế và kiểm tra hệ thống. Trách nhiệm không chỉ thuộc về người lập trình, mà còn liên quan đến đơn vị triển khai và người sử dụng:\n- Nhà phát triển hệ thống cần đảm bảo hệ thống hoạt động chính xác, an toàn;\n- Nhà trường phải đảm bảo AI hoạt động phù hợp, hiệu quả đối với giáo viên, học sinh.\n- Giáo viên với vai trò là người trực tiếp áp dụng công cụ AI trong giảng dạy, chịu trách nhiệm về việc sử dụng AI trong môi trường dạy học của mình.\nAI là công cụ do con người tạo ra và hoạt động dựa trên dữ liệu được huấn luyện. Vì thế, con người phải chịu trách nhiệm cuối cùng và phải kiểm tra, xử lí khi hệ thống có sai sót."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e7f12bae940347469ba565e7d709f2c837387ef7",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1085,
+      "length_token": 511,
+      "global_order": 94
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Ghi nhớ:\n\n## Luyện tập:\nTình huống: 'bạn Linh bị xếp sai lớp'\nTrường của bạn Linh sử dụng một ứng dụng AI để xếp nhóm học tập cho học sinh mới. Dựa trên một vài bài kiểm tra đầu vào, phần mềm đề xuất Linh vào nhóm học nâng cao. Tuy nhiên, Linh thực chất vẫn cần ôn lại kiến thức cơ bản. Sau vài buổi học, Linh cảm thấy mất phương hướng, không theo kịp và dần mất tự tin.\n1. Theo em, trong tình huống trên, AI đã mắc lỗi gì?\n2. Nhà phát triển ứng dụng AI, trường học, giáo viên hay ứng dụng AI, bên nào cần chịu trách nhiệm khi AI mắc lỗi và trách nhiệm đó là gì?\n1. Nêu một ví dụ khác trong đời sống có thể xảy ra tranh cãi về trách nhiệm khi AI gây hậu quả. Khi đó, AI hay con người là bên phải chịu trách nhiệm? Vì sao?\n2. Hãy tưởng tượng em là một người thiết kế hệ thống AI dùng trong trường học.\n- a) Em sẽ làm gì để hệ thống của em không thiên vị học sinh theo điều kiện kinh tế?\n- b) Em sẽ thiết kế hệ thống AI này thế nào để giáo viên và nhà trường vẫn kiểm soát được kết quả, không để máy quyết định hoàn toàn?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "efc2957c12afb1dd04abff1080938b8b08d48e93",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1335,
+      "length_token": 666,
+      "parent_chunk_id": "55ae85dd38ea7e9a36f42028a584397db8a73f49",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 95
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Mục tiêu:\n\n## Khởi động:\nMột số trường học hiện nay bắt đầu sử dụng ứng dụng học tập có tích hợp AI. Ứng dụng sẽ dựa trên quá trình làm bài của học sinh để gợi ý nội dung học phù hợp, giúp các bạn tiến bộ nhanh hơn.\nTuy nhiên, điều kiện học tập của mỗi học sinh không giống nhau. Chẳng hạn, một số bạn học ở nơi có Internet ổn định, có thể dễ dàng sử dụng máy tính hoặc điện thoại để học tập và thực hành đều đặn mỗi ngày, nên có điều kiện thuận lợi để tiếp cận và sử dụng công nghệ giúp quá trình học trực tuyến. Trong khi đó, một số bạn khác học ở nơi chưa có Internet ổn định, hoặc phải chia sẻ thiết bị học tập với người thân, thậm chí chưa có đủ thiết bị để tiếp cận và sử dụng công nghệ hỗ trợ học tập, nên việc học trực tuyến gặp nhiều khó khăn.\nHình 10.1. Công bằng trong AI hỗ trợ học tập\nNếu một ứng dụng AI đánh giá và xếp hạng tất cả học sinh theo cùng một tiêu chí như: thời gian làm bài, số lần truy cập, hay tốc độ hoàn thành, thì những bạn có điều kiện học tập tốt sẽ được AI đề xuất xếp hạng cao. Còn những bạn gặp khó khăn về thiết bị hay kết nối Internet có thể bị xếp hạng thấp dù các bạn ấy cũng rất nỗ lực để hoàn thành nhiệm vụ học tập.\nĐiều này cho thấy: Dù tiêu chí dùng để đánh giá và xếp hạng là giống nhau chưa chắc đã đảm bảo công bằng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "fd111a47eacb300f95ae1a7fe66f74a85b031548",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1340,
+      "length_token": 635,
+      "global_order": 96
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Ghi nhớ:\nAI là công cụ do con người tạo ra, vì vậy con người phải chịu trách nhiệm khi AI gây ra sai sót hoặc hậu quả không mong muốn.\n3. Sự cần thiết của yếu tố đạo đức trong quá trình phát triển và sử dụng AI\nTrong phần Khởi động, em đã thấy rằng cùng một ứng dụng AI, nhưng trải nghiệm và kết quả mà mỗi học sinh nhận được có thể rất khác nhau, tuỳ thuộc vào điều kiện học tập của từng bạn. Điều này đặt ra một câu hỏi: AI có thật sự công bằng với tất cả mọi người?\nAI ngày càng được sử dụng rộng rãi trong các lĩnh vực như học tập, y tế, giao thông,... Tuy nhiên, nếu không được thiết kế và huấn luyện một cách toàn diện, AI có thể đưa ra những quyết định chưa chính xác, gây hiểu lầm hoặc vô tình tạo ra sự đối xử không công bằng giữa các nhóm người dùng. Chẳng hạn, một ứng dụng học tập tích hợp AI có thể nhận dạng tốt giọng nói của học sinh địa phương này mà không nhận dạng tốt giọng nói của học sinh ở địa phương khác.\nĐể tránh những tình huống như vậy, khi phát triển hệ thống AI, người thiết kế cần đặc biệt quan tâm đến vấn đề đạo đức. Hệ thống phải minh bạch, giải thích rõ ràng, đang làm gì và lí do đưa ra quyết định. Đồng thời, hệ thống cần được thiết kế công bằng, không thiên vị,... có khả năng hỗ trợ mọi học sinh, bất kể vùng miền hay điều kiện học tập."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "efe741bbc1b0ce589212e20f8b9a062be81566bd",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 523,
+      "length_token": 260,
+      "parent_chunk_id": "55ae85dd38ea7e9a36f42028a584397db8a73f49",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 97
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Mục tiêu:\n\n## Khởi động:\n...\ngặp khó khăn về thiết bị hay kết nối Internet có thể bị xếp hạng thấp dù các bạn ấy cũng rất nỗ lực để hoàn thành nhiệm vụ học tập. Điều này cho thấy: Dù tiêu chí dùng để đánh giá và xếp hạng là giống nhau chưa chắc đã đảm bảo công bằng.\n1. Theo em, nếu AI đánh giá giống nhau với tất cả học sinh, có công bằng không? Vì sao?\n2. Làm thế nào để ứng dụng học tập có thể hỗ trợ mọi học sinh tiến bộ, dù điều kiện học tập khác nhau?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "3016fe1abe97bedeb18894e55ec04e6c89feef45",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 183,
+      "length_token": 86,
+      "global_order": 98
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 10\"]\n### Ghi nhớ:\nAI cần được phát triển dựa trên nguyên tắc đạo đức: minh bạch, công bằng và chịu sự kiểm soát của con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "2e55e1b942645b1eeb6075ff9bac5192f04f3b6d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1179,
+      "length_token": 547,
+      "global_order": 99
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Mục tiêu:\n\n## Khởi động:\nKhi tham gia các hoạt động ở trường, em thường gặp nhiều bạn học khác nhau: có bạn hoạt ngôn, có bạn thích chơi thể thao, có bạn thích vẽ,... Nếu không ai giới thiệu, chỉ cần quan sát cách các bạn hành động, em vẫn có thể 'tự chia nhóm' như: nhóm bạn năng động, nhóm bạn yêu nghệ thuật,... Đây chính là một dạng phân nhóm không cần nhãn trước , vì em tự quan sát và rút ra điểm chung.\nMáy tính cũng có thể làm điều tương tự. Dù không hiểu 'tên gọi' hay 'chức năng' của từng dữ liệu, máy vẫn có thể quan sát hình dạng, màu sắc hoặc các đặc điểm bên trong để tự chia các dữ liệu thành nhóm có điểm giống nhau. Phương pháp đó được gọi là Học không giám sát - việc máy tính tự nhận ra quy luật mà không cần con người gán nhãn.\nHình 11.1. Cách chia nhóm của con người và máy\n1. Nếu không ai giới thiệu, em có thể tự phân nhóm các bạn trong lớp theo sở thích hay không? Em sẽ dựa vào đặc điểm gì?\n2. Theo em, máy tính có thể 'quan sát' để chia nhóm giống như con người không? Máy sẽ dùng thông tin gì để làm việc đó?\n3. Em nghĩ việc chia nhóm mà không có nhãn sẵn sẽ khó hơn hay dễ hơn? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0a111c96d75d1ff8b693ec6eaffcd584b1664aaa",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 369,
+      "length_token": 167,
+      "global_order": 100
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được Học không giám sát là gì.\n- Nhận biết được ví dụ đơn giản về máy tự tìm nhóm dữ liệu (như gom khách hàng hoặc tin tức).\n- Nêu được ví dụ cho thấy Học không giám sát là máy tự khám phá các nhóm hoặc quy luật ẩn trong dữ liệu mà không cần nhãn cho trước."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8b1f22fa5c98cffa817a9b69c1abc2f238446d9b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1330,
+      "length_token": 626,
+      "global_order": 101
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Khám phá:\n1. Học không giám sát\nTrong phần Khởi động, chúng ta đã thấy rằng con người có thể tự phân nhóm bạn bè mà không cần ai giới thiệu trước, sở thích hoặc điểm chung. Ví dụ, em có thể dễ dàng nhận ra nhóm bạn thích thể thao hay nhóm bạn yêu nghệ thuật - mặc dù không ai dán nhãn lên từng bạn.\nMáy tính cũng có thể làm điều tương tự: Thay vì cần ai đó nói 'đây là ảnh con mèo', 'đây là ảnh con chó', máy sẽ tự phân tích các đặc điểm bên trong dữ liệu (như hình dạng, màu sắc, vị trí) để chia các dữ liệu thành nhóm có đặc điểm giống nhau.\nVí dụ, khi được đưa 100 hình ảnh (có các dạng hình tròn, hình vuông, hình tam giác) về không gán nhãn, một chương trình máy tính có thể tự động phát hiện:\n- Một nhóm có dạng hình tròn màu vàng;\n- Một nhóm có dạng hình vuông màu xanh;\n- Một nhóm có dạng hình tam giác màu đỏ.\nMặc dù máy không biết tên gọi của từng nhóm, nhưng nó vẫn tìm được cách chia hợp lí, giống như em tự chia nhóm bạn bè trong lớp. Quá trình này trong Học máy được gọi là Học không giám sát (unsupervised Learning). Khác với Học có giám sát - việc máy tính cần được dạy trước bằng dữ liệu đã gán nhãn, Học không giám sát cho phép máy tính khám phá ra nhóm hoặc mẫu ẩn trong dữ liệu một cách tự động.\nHình 11.2. Máy tự nhóm dữ liệu mà không cần nhãn"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7cd9eef3fd845b987d411b71eb85ea89434b93a0",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1655,
+      "length_token": 749,
+      "global_order": 102
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Ghi nhớ:\nHọc không giám sát là cách máy quan sát dữ liệu chưa gán nhãn, tự tìm điểm giống nhau và nhóm lại. Đây là phương pháp hữu ích khi dữ liệu nhiều, chưa phân loại, hoặc không có người gán nhãn.\n2. Học không giám sát trong thực tế\nCó rất nhiều ứng dụng về Học không giám sát trong thực tế, sau đây là một số ví dụ:\n- Chia nhóm khách hàng: Máy quan sát thói quen mua hàng trực tuyến của nhiều người như thời gian mua, loại sản phẩm, số tiền chi tiêu,... rồi tự chia khách hàng thành nhóm như 'hay mua ban đêm', 'thích giảm giá', 'mua đồ thể thao',... mà không biết trước họ là ai.\n- Chia nhóm bài báo hoặc tin tức: Hệ thống đọc nội dung các bài viết và tự phát hiện nhóm có chủ đề tương tự nhau - ví dụ nhóm về 'giáo dục', 'thể thao', 'công nghệ',... dù không có nhãn trước.\n- Chia nhóm ảnh trong điện thoại: Ảnh được máy sắp xếp thành các nhóm 'ảnh trong nhà', 'ảnh ngoài trời', 'ảnh có người',... dựa vào điểm giống nhau về ánh sáng, khung cảnh - chứ không phải dựa vào tên ảnh.\n- Gợi ý video hoặc bài hát theo sở thích: Máy nhóm những người nghe nội dung giống nhau và từ đó gợi ý các nội dung tương tự, dù không ai nói họ cùng sở thích.\n- Phát hiện dữ liệu bất thường: Trong hệ thống ngân hàng, nếu một giao dịch khác hẳn với các giao dịch thông thường, máy có thể tự gắn nhãn 'nghi ngờ' dù không ai đánh dấu trước.\n- Học không giám sát là cách máy tính tự tìm ra những điểm giống nhau trong dữ liệu chưa được gán nhãn, để chia chúng thành các nhóm phù hợp.\n- Phân loại khách hàng, gợi ý sản phẩm hay phát hiện bất thường trong dữ liệu,... là những ứng dụng của Học không giám sát."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "7b326883c75e1531e81c0f117f9050a797745185",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 818,
+      "length_token": 387,
+      "global_order": 103
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Học không giám sát cần dữ liệu như thế nào?\n- A. Dữ liệu đã được gán nhãn rõ ràng.\n- B. Dữ liệu có hình ảnh và âm thanh cụ thể.\n- C. Dữ liệu chưa có nhãn, không phân loại sẵn.\n- D. Dữ liệu phải là số hoặc chữ.\n2. Máy có thể làm gì khi không biết tên nhóm của dữ liệu?\n- A. Từ chối xử lí vì thiếu thông tin.\n- B. Tự nhóm các dữ liệu giống nhau dựa vào đặc điểm.\n- C. Đoán tên nhóm và gán ngẫu nhiên.\n- D. Gửi dữ liệu về cho con người xử lí.\n3. Khi nào nên dùng Học không giám sát?\n- A. Khi đã có nhiều ví dụ được gán nhãn.\n- B. Khi muốn máy học theo trình tự thời gian.\n- C. Khi dữ liệu rất lớn và chưa được phân loại.\n- D. Khi dữ liệu chỉ là văn bản.\n4. Theo em, khi máy tự chia nhóm, liệu kết quả có luôn đúng không? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "1ea4550fd2b7c4b26a470880cf7a830ad7660477",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 678,
+      "length_token": 326,
+      "global_order": 104
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Vận dụng:\nTrong một thư viện lớn có hàng trăm quyển sách mới chuyển đến nhưng chưa được dán nhãn thể loại (ví dụ: văn học, khoa học, truyện tranh,...). Thủ thư chưa kịp phân loại nhưng cần tìm cách sắp xếp tạm thời để người đọc dễ tra cứu.\n1. Nếu được giao nhiệm vụ này, em sẽ làm gì để chia các sách thành nhóm mà không cần biết tên thể loại? Em sẽ dựa vào đặc điểm nào?\n2. Theo em, nếu giao việc này cho máy tính, máy có thể sử dụng thông tin nào (tên sách, bìa sách, từ khoá,...) để nhóm sách lại?\n3. Em hãy thử vẽ sơ đồ thể hiện cách chia nhóm của con người và của máy tính. Nhóm nào dễ gây nhầm lẫn? Vì sao?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "483470fa4bf493ffb414e0a715ce49fd240d3789",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1037,
+      "length_token": 482,
+      "global_order": 105
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Ghi nhớ:\n3. Học không giám sát giúp máy tự phát hiện quy luật ẩn trong dữ liệu\nTrong thực tế, có những lúc con người không biết rõ nên chia dữ liệu thành bao nhiêu nhóm, hoặc không có nhãn để phân loại từ đầu. Lúc này, máy có thể tự quan sát các điểm tương đồng và khám phá ra các quy luật ẩn mà con người chưa từng định nghĩa rõ, như hình dạng giống nhau, xu hướng thói quen,...\nHình 11.3. Máy phát hiện quy luật ẩn\nVí dụ: Trong một tập hợp các bài viết trên mạng, máy không được gán nhãn như 'thể thao' hay 'giải trí', nhưng máy có thể nhận ra rằng:\n- Những bài có từ khoá 'bóng đá', 'trận đấu', 'tỉ số' thường xuất hiện cùng nhau do đó máy có thể tự tạo thành nhóm Thể thao.\n- Một nhóm khác lại thường có từ 'phim', 'diễn viên', 'giải thưởng', do đó máy phát hiện ra nhóm Giải trí.\nTừ đó, ta thấy rằng: Học không giám sát không chỉ chia nhóm theo bề ngoài, mà còn có thể phát hiện ra mối liên hệ phức tạp và quy luật ẩn trong dữ liệu mà con người không nhận thấy ngay."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "21f22bb95202e62cfdab1d430de4292fca2bc449",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 262,
+      "length_token": 126,
+      "global_order": 106
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 11\"]\n### Ghi nhớ:\nHọc không giám sát không chỉ giúp máy chia nhóm, mà còn cho phép phát hiện các mẫu ẩn và quy luật trong dữ liệu, đặc biệt hữu ích khi không có sẵn nhãn hoặc hướng dẫn cụ thể từ con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b01d9d069ce4ac46cbbce8ff79f7c44edfe43fbf",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 595,
+      "length_token": 281,
+      "global_order": 107
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Nêu được ví dụ về Học tăng cường.\n- Phân biệt được Học tăng cường với Học máy.\n\n## Khởi động:\nỞ triển lãm Máy móc thông minh, bạn Lâm xem chú robot học leo cầu tháng. Rất nhiều lần bị ngã, robot lại đứng dậy và bắt đầu lại từ đầu. Lâm quan sát thấy robot dần trở nên khéo léo hơn và có thể leo được nhiều bậc thang hơn. Bạn Lâm nhìn lên tấm băng rôn thì thấy ghi dòng chữ 'máy móc Ứng dụng Học tăng cường'.\nTheo em: Robot có thay đổi cách tư thế và cách bước chân sau mỗi lần bị ngã hay không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ca53e4b65418790b1363e2242b9f22a390d25ab2",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1242,
+      "length_token": 602,
+      "global_order": 108
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Khám phá:\n1. Học tăng cường\nHọc tăng cường là cách mà máy móc và chương trình máy tính tự học thông qua thử và sai nghĩa là:\n- Khi làm đúng sẽ nhận được phần thưởng.\n- Khi làm sai sẽ bị phạt.\n- Quá trình thử và sai sẽ lặp lại nhiều lần nhờ đó máy móc và chương trình máy tính sẽ tìm ra cách tốt nhất để đạt mục tiêu.\nNhư vậy, khác với Học máy (gồm Học có giám sát và Học không giám sát) vốn học trên dữ liệu, Học tăng cường thử hành động nhiều lần và dựa trên phản hồi mà tìm được cách hoàn thành công việc.\nMột số ví dụ về Học tăng cường như:\n- Robot học đi bộ: Dựa vào một số chỉ dẫn ban đầu, robot sẽ thử bước đi và giữ thăng bằng nhiều lần theo quy tắc 'ngã thì phạt, đi được bước thì thưởng' mà robot dần đi bộ được vững vàng.\n- Chương trình máy tính điều khiển cánh tay robot nhặt trứng gà theo quy tắc 'cầm được mà không vỡ trứng thì thưởng, ngược lại thì phạt' mà chương trình dần học được cách nhặt trứng gà.\n- Alpha Go của Google Mind học cách chơi cờ vây bằng cách tự đấu hàng triệu ván và nhận thưởng khi thắng.\n- Ứng dụng gợi ý video gợi ý phim/bài hát mà người dùng xem hoặc nghe lâu thì thưởng còn nếu bỏ qua thì phạt.\nHình 12.1. Cảnh tay robot cầm quả trứng gà"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "73ef38bc2a620cd5b5486a5b33de7fc45c7a08c9",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1096,
+      "length_token": 517,
+      "global_order": 109
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Ghi nhớ:\nHọc tăng cường là máy học bằng cách thử nhiều lần và dựa vào kết quả mỗi lần thử để tìm ra cách hoàn thành một việc.\n2. Trạng thái trong Học tăng cường\nMáy học tăng cường trong một môi trường cụ thể. Mô tả về môi trường ở mỗi thời điểm được gọi là trạng thái. Một số ví dụ về trạng thái:\n- Trong trò chơi cờ vua đó là vị trí của tất cả các quân cờ trên bàn cờ.\n- Trong trò chơi điện tử đó có thể là toạ độ nhân vật, lượng năng lượng còn lại.\n- Với robot hút bụi là vị trí của robot trong phòng, vị trí các đồ vật và dung lượng pin còn lại.\n- Trong trò rắn ăn táo là vị trí các quả táo, vị trí các khúc của con rắn và hướng con rắn di chuyển.\nHình 12.2. Giao diện trò chơi rắn ăn táo\nTrạng thái có thể không mô tả đầy đủ về môi trường mà chỉ cần những thông tin đủ cho máy học. Chẳng hạn, chương trình AI học lái xe có thể không quan tâm đến phong cảnh núi non ven đường. Chương trình AI học lái xe chỉ quan tâm đến vị trí trên đường, tốc độ hiện tại, biển báo bên đường, vạch kẻ đường, các phương tiện giao thông gần kề,…"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "e033a29c49799fee28fdf50e830ef73c56e3e28a",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 758,
+      "length_token": 360,
+      "global_order": 110
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Em hãy chọn những ví dụ về Học tăng cường.\n- a) Chương trình máy tính dựa vào lịch sử lượng mưa trung bình mỗi tuần để dự đoán lượng mưa tuần tới.\n- b) Robot học cách phân loại hạt điều theo kích thước nhờ học qua kho dữ liệu đặc điểm hàng nghìn hạt điều.\n- c) Tàu biển tự hành tự học cách giữ thăng bằng, điều chỉnh khi có gió, sóng và tránh vật cản qua hàng nghìn giờ học bơi trên mặt biển.\n- d) Chương trình máy tính học chơi trò xếp gạch bằng cách thử chơi nhiều lần.\n- e) Chương trình máy tính giải phương trình bậc nhất nhờ lập trình công thức toán học.\n2. Đối với một chương trình AI học lái máy bay sẽ quan tâm đến những yếu tố gì của môi trường xung quanh?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "6e32ca1b1d5e2ad6ec159f7199ee790433271f02",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 759,
+      "length_token": 376,
+      "global_order": 111
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Vận dụng:\n1. Em hãy tìm trong cuộc sống và học tập một tình huống mà máy móc có thể học bằng cách nhận thưởng và phạt, chẳng hạn:\n- Máy hút bụi robot biết quay lại sạc khi pin yếu.\n- Ứng dụng nghe nhạc đề xuất thêm bài đúng sở thích của em. Nếu em là kĩ sư thiết kế robot hay ứng dụng đó, em sẽ đặt quy tắc thưởng/phạt như thế nào cho hợp lí?\n2. Liên hệ với đến phần thưởng và hình phạt trong việc học tập của con người. Chẳng hạn, bạn Bình rất thích trở thành lập trình viên. Bạn ấy đọc rất nhiều sách về lập trình, kĩ thuật máy tính, toán học đến nỗi còn rất ít thời gian để hoàn thành bài tập các môn học khác. Theo em bạn ấy nhắm tới mục tiêu lâu dài gì và bỏ qua phần thưởng ngắn hạn nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "bca3a7962db24d8c19216a09931e767d5ab57df1",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 965,
+      "length_token": 469,
+      "global_order": 112
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Ghi nhớ:\nTrong học tăng cường, trạng thái là một mô tả về môi trường tại mỗi thời điểm cụ thể. Trạng thái mang tất cả thông tin mà chương trình máy tính hay máy móc cần sử dụng để lựa chọn hành động.\n3. Mục tiêu của Học tăng cường\nHọc tăng cường nhắm đến tối đa hoá tổng phần thưởng trong dài hạn. Tổng phần thưởng là gộp của các phần thưởng hay hình phạt sau khi thực hiện mỗi hành động.\nChẳng hạn, khi máy học chơi trò Mario có thể đề ra nguyên tắc thưởng phạt như sau:\n- Ăn được nấm thưởng 20 điểm;\n- Ăn được một đồng xu thưởng 10 điểm;\n- Rơi xuống hố bị trừ 100 điểm;\n- Qua màn được cộng 500 điểm.\nNhư vậy, máy học chơi Mario bằng cách tối đa hoá tổng số điểm.\nHọc tăng cường phải cân bằng giữa phần thưởng trước mắt và tổng phần thưởng lâu dài. Chẳng hạn, trong trò chơi Mario, chương trình có thể cho nhân vật chạy thẳng để qua màn cho an toàn hay mạo hiểm khám phá để ăn thêm nhiều nấm và xu."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "e22a09e0795b0906202717ad79ace50f2f682ed5",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 246,
+      "length_token": 116,
+      "global_order": 113
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 12\"]\n### Ghi nhớ:\nTrong Học tăng cường, mục tiêu của chương trình máy tính hay robot là tối đa lợi ích lâu dài. Lợi ích này được cụ thể hoá bằng phần thưởng hay hình phạt sau mỗi hoạt động."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8b877716b9d089b2f0280ed8a7ff609f5dad6838",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 640,
+      "length_token": 311,
+      "global_order": 114
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Mục tiêu:\n\n## Khởi động:\nBạn Ngọc là người yêu thích phim. Sau khi được học về cách máy phân loại dữ liệu và dự đoán dựa trên thông tin đầu vào, Ngọc nảy ra ý tưởng xây dựng một ứng dụng AI đơn giản, sử dụng dữ liệu phim đã được phân loại theo khảo sát từ các bạn trong lớp để gợi ý phim phù hợp cho người dùng. Dự án có tên 'gợi ý phim'.\nTheo em:\n1. Làm sao để hệ thống có thể đưa ra gợi ý đúng với sở thích và đặc điểm riêng của từng bạn?\n2. Làm thế nào để gợi ý không bị thiên vị mà giới thiệu được với các bạn nhiều phim hay?\nHình 13.1. Bạn Ngọc và ý tưởng AI gợi ý phim"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "970e37cbd722487e46f4dd0efd8a1490ebf4858a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 273,
+      "length_token": 129,
+      "global_order": 115
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Vận dụng được kiến thức về phân loại, dự đoán đơn giản, dữ liệu và đạo đức để thực hiện một dự án nhóm nhỏ.\n- Trình bày được sản phẩm theo cách rõ ràng, hợp tác cùng nhóm."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "767f429a6ceb6ef45fe4ff7cbd6da5592d76ed05",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1211,
+      "length_token": 606,
+      "global_order": 116
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Ghi nhớ:\nKhi bắt đầu một dự án AI, cần xác định rõ chủ đề, mô tả sản phẩm, đối tượng sử dụng, các chức năng chính, lựa chọn công nghệ,… Ngoài ra, cần đảm bảo dữ liệu đầy đủ, công bằng, phù hợp với người dùng.\n2. Quy trình tạo sản phẩm AI cơ bản\nSau khi có ý tưởng, nhóm sẽ thực hiện sản phẩm theo 4 bước cơ bản:\nBước 1. Chuẩn bị dữ liệu.\n- -chọn thể loại phim phổ biến với học sinh như: hoạt hình, siêu anh hùng, hài hước, phiêu lưu.\n- -lập danh sách phim. Mỗi phim được gán nhãn thể loại và độ tuổi phù hợp.\nBước 2. Lập trình ứng dụng.\n- -tạo giao diện với nhân vật (ví dụ: mèo Scratch).\n- -lập trình theo quy tắc.\nBước 3. Kiểm thử và sửa lỗi.\n- -chạy thử để kiểm tra và phát hiện lỗi gợi ý phim sai so với yêu cầu.\n- -xác định vị trí lỗi trong chương trình và sửa chữa.\nBước 4. Hoàn thiện sản phẩm.\n- -thêm hiệu ứng, âm thanh (nếu cần).\n- -chuẩn bị phần trình bày dự án trước lớp.\n3. Thực hành xây dựng hệ thống gợi ý phim đơn giản\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm Scratch.)\nBài thực hành này yêu cầu viết chương trình giúp người dùng là học sinh cấp Tiểu học và Trung học cơ sở chọn phim phù hợp với sở thích và độ tuổi của họ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "d16db920be2c3fdd4acd5b34e46842c5b440cf72",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 419,
+      "length_token": 210,
+      "parent_chunk_id": "edee42f54cd9b289667e8c0dae6d668eb3742c73",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 117
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Khám phá:\n1. Xác định chủ đề - Từ ý tưởng đến giải pháp\na) Xác định bài toán cần giải quyết\nNhiều học sinh không biết nên xem phim gì vào cuối tuần vì mỗi người có sở thích khác nhau: hoạt hình, siêu anh hùng, hài hước hay khám phá. Bài toán đặt ra là: Làm sao để xây dựng một hệ thống có thể gợi ý phim phù hợp với sở thích và độ tuổi của từng bạn?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f6357408519bf708be498d8118222c327c60883a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1260,
+      "length_token": 621,
+      "parent_chunk_id": "375dc5421a22072a2e994bf7cf47f6eb5e53d472",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 118
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Thực hành:\nNhiệm vụ 1: Viết chương trình xác định thể loại phim yêu thích và độ tuổi dựa vào ba bộ phim mà họ lựa chọn bằng cách nhập số thứ tự của phim từ bàn phím.\nHướng dẫn:\nBước 1. Tạo các biến và danh sách\n- Tạo các biến c1, c2, c3 để người dùng nhập số thứ tự các phim họ lựa chọn.\n- Tạo biến c để tính số thứ tự thể loại phim yêu thích của người dùng (1 - 4) và tạo biến t để tính độ tuổi của họ (6 - 14).\n- Tạo ba danh sách gồm Tên phim, Thể loại và Độ tuổi để lưu trữ dữ liệu từ bảng đã cho (bảng 13.2).\nLưu ý:\n+ Mỗi thể loại phim như 'hoạt hình', 'siêu anh hùng',… được lưu bằng giá trị số (1 - 4) cho 4 thể loại. Như vậy cần danh sách Tên loại để lưu trữ các tên đó.\n+ Độ tuổi được lưu bằng giá trị trung bình của khoảng tuổi mỗi phim. Ví dụ, khoảng 8 - 12 tuổi sẽ được lưu là 10.\n- Tạo danh sách Tên loại lưu trữ tên gọi các thể loại phim với các giá trị lần lượt là 'hoạt hình', 'siêu anh Hùng','hài hước học đường' và 'phiêu lưu - khám phá'.\nBước 2. Tạo khối lệnh nhập dữ liệu.\nKhối lệnh yêu cầu người dùng lần lượt nhập từ bàn phím số thứ tự của ba bộ phim mà họ yêu thích (hình 13.3).\nHình 13.3. Khối lệnh nhập dữ liệu\nBước 3. Tạo khối lệnh xác định thể loại phim yêu thích.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8ff3962473e48571c52c479b3d20b4351a4b7729",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1255,
+      "length_token": 483,
+      "parent_chunk_id": "0f05e2266cca2e89e67476d78a398acf610870e9",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 119
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Vận dụng:\nBổ sung chương trình để ứng dụng thông báo người dùng thuộc nhóm Tiểu học hay Trung học cơ sở, dựa trên giá trị của biến t đang lưu độ tuổi của người dùng.\nBẢNG GIẢI THÍCH THUẬT NGỮ\n| | Thuật ngữ | Giải thích | Trang |\n|-----------------------|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|---------|\n| D | Dữ liệu | Thông tin máy dùng để học, dự đoán hoặc đưa ra quyết định.\nVí dụ: ảnh, âm thanh, số liệu,...\n| 12 |\n| G Google Trang | tính | Phần mềm bảng tính trực tuyến của Google giúp nhập số liệu, tính toán, vẽ biểu đồ.\n| 50 |\n| Học máy | | Học máy là cách mà máy tính học từ dữ liệu để tự đưa ra dự đoán hoặc quyết định, mà không cần được lập trình sẵn từng bước cụ thể.\n| 69 |\n| Huấn luyện mô hình | | Quá trình dạy cho máy học từ dữ liệu, để tạo ra mô hình thông minh.\n| 14 |\n| M | Mô hình | Bộ quy tắc hoặc công cụ mà máy tạo ra để đưa ra dự đoán hoặc quyết định.\n| 12 |\n| S | Scratch | Một ngôn ngữ lập trình trực quan được thiết kế dành cho trẻ em và người mới bắt đầu học lập trình.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "641e2fe9f9af45e41b9afc78630a3c510cc10fd3",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1651,
+      "length_token": 734,
+      "parent_chunk_id": "edee42f54cd9b289667e8c0dae6d668eb3742c73",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 120
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Khám phá:\n...\nsinh không biết nên xem phim gì vào cuối tuần vì mỗi người có sở thích khác nhau: hoạt hình, siêu anh hùng, hài hước hay khám phá. Bài toán đặt ra là: Làm sao để xây dựng một hệ thống có thể gợi ý phim phù hợp với sở thích và độ tuổi của từng bạn?\nb) Mô tả sản phẩm\nBản mô tả cần nêu rõ mục tiêu, nhu cầu của người dùng, dữ liệu sử dụng và các chức năng chính. Nhờ đó, nhóm phát triển có thể thống nhất cách triển khai và đảm bảo sản phẩm cuối cùng phù hợp với người dùng, đồng thời đáp ứng yêu cầu về phân loại, dự đoán và đạo đức trong Học máy.\nBảng 13.1. Mô tả sản phẩm\n| Nội dung | Ý nghĩa | Ví dụ |\n|---------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|\n| Tên chủ đề, dự án | Tên gọi của sản phẩm. | Gợi ý phim. |\n| Mục tiêu dự án | Sản phẩm dùng để giải quyết vấn đề gì? Mang lại lợi ích gì cho người dùng? | Giúp học sinh chọn phim phù hợp với sở thích và độ tuổi. |\n| Đối tượng sử dụng | Ai sẽ sử dụng sản phẩm? (theo độ tuổi, nhóm người,...) | Học sinh lớp 1 đến lớp 9. |\n| Các chức năng chính | Người dùng làm gì? Hệ thống phản hồi như thế nào? | Người dùng chọn 3 phim yêu thích. AI phân tích đặc điểm người dùng. Hệ thống gợi ý phim phù hợp. |\n| Dữ liệu cần thiết | Loại dữ liệu nào cần thu thập và xử lí? | Danh sách phim theo từng thể loại và lứa tuổi |\n| Lưu ý đạo đức | Cần đảm bảo điều gì về công bằng, quyền riêng tư, đa dạng,...? | Phim phải phù hợp độ tuổi, tránh định kiến, đảm bảo đa dạng sở thích. |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "f079d61f2da16879085173dc2ef3d800638bd94a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1118,
+      "length_token": 533,
+      "parent_chunk_id": "375dc5421a22072a2e994bf7cf47f6eb5e53d472",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 121
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Thực hành:\n...\nBước 3. Tạo khối lệnh xác định thể loại phim yêu thích.\n- Nếu có hai trong ba lựa chọn của người dùng có cùng thể loại phim thì đó là thể loại được họ yêu thích.\n- Nếu ba lựa chọn khác nhau từng cặp về thể loại phim thì người dùng thích xem nhiều thể loại và cần giới thiệu cho họ thể loại phim mới.\n- Trong Hình 13.4, nếu điều kiện của lệnh rẽ nhánh không được thoả mãn, nghĩa là lựa chọn 1 khác thể loại với hai lựa chọn 2 và 3. Khi đó, ta cần phải tiếp tục so sánh thể loại của hai lựa chọn này. Khối lệnh so sánh được thực hiện như trong Hình 13.5.\nHình 13.4. So sánh thể loại của bộ phim đầu tiên với hai bộ phim còn lại.\nHình 13.5. So sánh thể loại của hai bộ phim thứ hai và thứ ba đã được chọn\nBước 4. Ước lượng độ tuổi người dùng.\nĐộ tuổi của người dùng có thể ước lượng bằng trung bình cộng độ tuổi các bộ phim mà họ đã lựa chọn (hình 13.6).\nHình 13.6. Tính trung bình cộng độ tuổi phù hợp của người xem với các bộ phim được chọn.\nSau khi thực hiện Nhiệm vụ 1, hai giá trị c và t lần lượt là thể loại và độ tuổi của người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "ae0d7f9a1bdd4c53f0c1d7bc0ac87a925fc56c80",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1383,
+      "length_token": 685,
+      "parent_chunk_id": "0f05e2266cca2e89e67476d78a398acf610870e9",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 122
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Vận dụng:\n...\n| 12 | | S | Scratch | Một ngôn ngữ lập trình trực quan được thiết kế dành cho trẻ em và người mới bắt đầu học lập trình.\n| 7 |\n| Teachable Machine | | Một công cụ của Google giúp dạy máy học.\nNgười dùng sẽ dạy máy tính nhận dạng sự vật thông qua hình ảnh, âm thanh, tư thế,...\n| 12 |\n| T | Thiên vị (bias) | Sự thiên vị của máy khi học từ dữ liệu chưa đầy đủ hoặc không công bằng.\nKhi đó, máy sẽ đưa ra kết quả sai lệch, không đúng với thực tế.\n| 15 |\n| Trí tuệ nhân tạo (AI) | Bộ não thông minh của máy, giúp máy có nghe, nhìn, hiểu và làm việc giống con người.\n| thể | 6 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên -tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: LƯU THẾ SƠN - ĐỖ CHÂU GIANG Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LƯU THẾ SƠN - ĐỖ CHÂU GIANG\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "5c9e805fba6971d365d2c0cdcfde8a9cff7a74a5",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1105,
+      "length_token": 531,
+      "global_order": 123
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Thực hành:\nNhiệm vụ 2: Viết chương trình tìm kiếm và hiển thị tên các phim phù hợp với người dùng.\nHướng dẫn:\nBước 1. Tạo vòng lặp tìm kiếm.\nSử dụng biến i duyệt qua danh sách các phim.\nHình 13.7. Khối lệnh duyệt qua các phim có trong danh sách\nBước 2. Kiểm tra điều kiện và hiển thị kết quả.\nTại mỗi bước lặp, cần kiểm tra điều kiện: Phim nào đúng thể loại người dùng yêu thích và chênh lệch độ tuổi không quá 2 với tuổi người dùng thì hiển thị để gợi ý.\nHình 13.8. Khối lệnh liệt kê các phim phù hợp với sở thích và độ tuổi của người dùng\nBước 3. Ghép các khối lệnh thành chương trình hoàn chỉnh.\nCuối cùng, ghép các khối lệnh đã được tạo theo thứ tự sắp xếp như Hình 13.9 thành chương trình hoàn chỉnh.\nHình 13.9. Thứ tự sắp xếp các khối lệnh tạo thành chương trình hoàn chỉnh\n\n## Luyện tập:\n1. Việc xác định thể loại phim mà người dùng yêu thích được thực hiện bằng mấy khối lệnh rẽ nhánh?\n2. Hãy giải thích vì sao bộ phim được giới thiệu cho người dùng có thể có độ tuổi phù hợp chênh lệch với độ tuổi của người dùng không quá 2 tuổi."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "1129b15a88327560b1938c1759a4f659a203e086",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1359,
+      "length_token": 628,
+      "parent_chunk_id": "edee42f54cd9b289667e8c0dae6d668eb3742c73",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 124
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Khám phá:\n...\n| Phim phải phù hợp độ tuổi, tránh định kiến, đảm bảo đa dạng sở thích. |\nc) Chuẩn bị dữ liệu\nDựa trên khảo sát từ các bạn trong lớp và những nguồn thông tin đáng tin cậy, để đảm bảo các bạn có nhiều cơ hội lựa chọn, Ngọc đã xây dựng một bảng phân loại phim theo thể loại và độ tuổi như sau:\nBảng 13.2. Dữ liệu phim đã được phân loại theo thể loại và độ tuổi\n| STT | Tên phim | Thể loại | Độ tuổi |\n|-------|-----------------------------------|----------------------|-----------|\n| 1 | Doraemon | Hoạt hình | 5 - 9 |\n| 2 | Minions | Hoạt hình | 5 - 9 |\n| 3 | Kungfu Panda | Hoạt hình | 6 - 10 |\n| 4 | Frozen | Hoạt hình | 5 - 9 |\n| 5 | Toy Story | Hoạt hình | 5 - 9 |\n| 6 | Spider-man: Into the Spider-verse | Siêu anh hùng | 11 - 15 |\n| 7 | Big Hero 6 | Siêu anh hùng | 9 - 13 |\n| 8 | The Incredibles | Siêu anh hùng | 9 - 13 |\n| 9 | Iron Man | Siêu anh hùng | 13 - 17 |\n| 10 | Mr. Bean (hoạt hình) | Hài hước học đường | 5 - 9 |\n| 11 | Diary of a Wimpy Kid | Hài hước học đường | 8 - 12 |\n| 12 | Turning Red | Hài hước học đường | 10 - 14 |\n| 13 | How to Train Your Dragon | Phiêu lưu - khám phá | 9 - 13 |\n| 14 | The Lego Movie | Phiêu lưu - khám phá | 5 - 9 |\n| 15 | Moana | Phiêu lưu - khám phá | 5 - 9 |\n| 16 | Raya and the Last Dragon | Phiêu lưu - khám phá | 8 - 12 |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "19d6eebeae75877aa2837d00bf9d392a361deed6",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 864,
+      "length_token": 425,
+      "parent_chunk_id": "0f05e2266cca2e89e67476d78a398acf610870e9",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 125
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Vận dụng:\n...\nmĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LƯU THẾ SƠN - ĐỖ CHÂU GIANG Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 7\nMã số: ...\nIn …………\nbản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../……………\nngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý ……\nnăm ……\nMã số ISBN: 978-604-0-..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "b9e1e16a433d8b7a505a73d5fcd5929fb25d410e",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1060,
+      "length_token": 512,
+      "parent_chunk_id": "edee42f54cd9b289667e8c0dae6d668eb3742c73",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 126
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Khám phá:\n...\n| 15 | Moana | Phiêu lưu - khám phá | 5 - 9 | | 16 | Raya and the Last Dragon | Phiêu lưu - khám phá | 8 - 12 |\nd) Lựa chọn công nghệ và quy tắc hoạt động\nỨng dụng mô phỏng một hệ thống gợi ý phim đơn giản. Dựa trên lựa chọn của người dùng, ứng dụng xác định sở thích và độ tuổi của họ. Từ đó chọn ra những phim phù hợp để giới thiệu. Sản phẩm được lập trình trong ngôn ngữ lập trình trực quan.\nHình 13.2. Sơ đồ luồng xử lí thông tin gợi ý phim\nĐể gợi ý những bộ phim phù hợp với sở thích và độ tuổi của người dùng, ứng dụng cần phân loại sở thích và dự đoán độ tuổi của người dùng dựa trên các phim mà họ đã chọn. Việc phân loại và dự đoán được thực hiện theo quy tắc sau:\n- 1) Phân loại sở thích của người dùng theo thể loại phim:\n- Nếu 3 lựa chọn của người dùng tập trung vào một thể loại thì đó là thể loại được lựa chọn (hình 13.4).\n- Nếu 3 lựa chọn của người dùng khác nhau, họ được xem là thích xem nhiều loại phim nên sẽ được giới thiệu thể loại phim khác (hình 13.5).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "2b361792dc1f1e590296471b54deaab408eb80c3",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 691,
+      "length_token": 333,
+      "parent_chunk_id": "edee42f54cd9b289667e8c0dae6d668eb3742c73",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 127
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 7 Bài 13\"]\n### Khám phá:\n...\n- Nếu 3 lựa chọn của người dùng tập trung vào một thể loại thì đó là thể loại được lựa chọn (hình 13.4). - Nếu 3 lựa chọn của người dùng khác nhau, họ được xem là thích xem nhiều loại phim nên sẽ được giới thiệu thể loại phim khác (hình 13.5).\n4. Độ tuổi của người dùng được ước lượng bằng trung bình cộng độ tuổi của ba\n- 2) Dự đoán độ tuổi của người dùng. bộ phim mà họ lựa chọn (hình 13.6).\n- 3) Lựa chọn phim để giới thiệu theo thể loại và độ tuổi:\nCác bộ phim phù hợp về thể loại và độ tuổi với người dùng (hình 13.8) sẽ được gợi ý cho họ nhờ một vòng lặp (hình 13.7) duyệt qua các bô phim trong danh sách."
+  }
+]

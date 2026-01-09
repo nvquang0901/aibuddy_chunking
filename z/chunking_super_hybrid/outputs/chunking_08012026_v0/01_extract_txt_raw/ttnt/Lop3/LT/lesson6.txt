@@ -1,0 +1,71 @@
+BÀI 6. MÁY QUYẾT ĐỊNH CÓ GIỐNG EM KHÔNG?
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Quan sát được máy đưa ra quyết định dựa trên đặc điểm của đồ vật.
+- So sánh được kết quả quyết định của máy và của người.
+
+## Heading: Khởi động
+
+Khoa  và  Bình  đang  chơi  trò chơi  'thám  tử  tài  ba'.  Hai bạn lần lượt đưa ra câu đố về đồ vật.
+-  Khoa  đố:  'tớ  có  4  bánh, không  có  cánh  đâu,  chạy chơi trong nhà. Tớ là ai?'
+-    Bình suy nghĩ rồi đoán: 'đó là ô tô đồ chơi.'
+-  Khoa  gật  đầu  xác  nhận: 'đúng rồi!'
+-  Bình đã nhận ra chiếc ô tô đồ chơi nhờ những đặc điểm nào?
+-  Nếu có một chiếc máy thông minh, theo em, làm thế nào để máy cũng nhận ra đó là ô tô đồ chơi giống như Bình?
+
+## Heading: Câu hỏi
+
+Hình 1. Bình nhận ra chiếc ô tô đồ chơi nhờ đặc điểm của xe.
+
+## Heading: Khám phá
+
+1. Máy đưa ra quyết định dựa trên đặc điểm của đồ vật
+Máy đưa ra dự đoán dựa trên đặc điểm của đồ vật. Khi cung cấp hình ảnh cho máy học, máy sẽ nhận biết các đặc điểm của đồ vật và sử dụng chúng để đưa ra quyết định.
+Ví dụ: Bạn Bình đoán đúng chiếc ô tô do bạn đã nhận ra đặc điểm của nó. Cũng như vậy, để máy phân biệt các loại đồ chơi như ô tô hay máy bay, chúng ta cần cho máy học từ nhiều hình ảnh của từng loại.
+Các bước dạy máy học như sau:
+Bước 1: Khi dạy máy học về ô tô, chúng ta sử dụng các hình ảnh có đặc điểm: có 4 bánh, không có cánh (hình 2).
+Hình 2. Hình minh hoạ về dữ liệu dạy máy nhận biết ô tô
+Bước 2: Khi dạy máy học về máy bay, chúng ta sử dụng các hình ảnh có đặc điểm: có cánh, có bánh (hình 3).
+Hình 3. Hình minh hoạ về dữ liệu dạy máy nhận biết máy bay
+Bước 3: Kiểm tra kết quả khi máy học xong.
+Máy dựa vào đặc điểm ảnh đồ chơi có 4 bánh và không có cánh để quyết định đó là ô tô.
+
+## Heading: Ghi nhớ
+
+Máy đưa ra quyết định dựa trên các đặc điểm của đồ vật.
+2. So sánh kết quả quyết định của máy và người
+Con người có thể đưa ra quyết định ngay cả khi gặp dữ liệu mới, vì con người có trí nhớ và kinh nghiệm. Trong khi đó, máy chỉ nhận ra những gì giống với dữ liệu đã được học. Khi gặp những dữ liệu mới, như ô tô bị lật ngược hay thiếu bánh, máy dễ đoán sai hoặc không đưa ra được kết quả.
+Hình 4. Sử dụng hình ảnh dùng để kiểm tra và kết quả máy dự đoán
+Máy dựa vào đặc điểm đồ chơi có cánh và có bánh để quyết định đó là máy bay.
+Hình 5. Sử dụng hình ảnh dùng để kiểm tra và kết quả máy dự đoán
+Ví dụ:  Khi ta đưa vào máy hình ảnh máy bay đồ chơi có đặc điểm khác (có 4 bánh, thân ngắn, có cánh quạt), máy sẽ đoán sai. Nhưng con người vẫn dễ dàng nhận ra được đây là một chiếc máy bay đồ chơi.
+Hình 6. Kết quả con người dự đoán
+
+## Heading: Ghi nhớ
+
+-  Máy dựa vào dữ liệu được học để đưa ra quyết định. Máy có thể quyết định sai với những dữ liệu chưa được học.
+-  Con người có thể quyết định đúng ngay cả với những dữ liệu mới.
+1. Khi máy thông minh đưa ra quyết định "đây là một bông hoa hồng.", máy đã dựa vào dữ liệu gì dưới đây?
+- A. Những câu chuyện về hoa hồng.
+- B. Những đặc điểm của hoa hồng (màu sắc, hình dạng cánh hoa, có gai,...).
+- C. Cách con người trồng hoa hồng.
+2. Chiếc máy ở phần Khám phá đã được học cách nhận biết ô tô và máy bay dựa vào dữ liệu hình ảnh.
+- a) Theo em, nếu cho máy xem thêm một hình ảnh ô tô khác (hình 8) thì:
+- Máy có đưa ra quyết định đây là ô tô không?
+- Những đặc điểm gì của đồ vật giúp máy đưa ra quyết định?
+
+## Heading: Luyện tập
+
+Hình 7. Kết quả do máy dự đoán
+Hình 8. Hình ảnh ô tô khác để máy đưa ra quyết định
+- b) Khi cho máy xem hình ảnh đồ chơi tàu hoả (hình 9), máy đưa ra quyết định sai.
+- Vì sao máy đưa ra quyết định sai?
+- Nếu là em, em có nhận ra đồ chơi tàu hoả không?
+-  Kết  quả  quyết  định  của  em  và  máy giống hay khác nhau?
+Hình 9. Máy đưa ra quyết định sai vì chưa được học về đặc điểm của tàu hoả.
+
+## Heading: Vận dụng
+
+Em hãy lấy thêm một ví dụ để thấy được sự khác nhau giữa quyết định của người và máy.

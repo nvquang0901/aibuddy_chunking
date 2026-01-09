@@ -1,0 +1,114 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d1af934928839ccb1552256ffc6b8f883c7a913a",
+      "heading": "Mục tiêu",
+      "length": 292,
+      "length_token": 147,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "BÀI 8. TÌM QUY LUẬT BẰNG Trực QUAN HOÁ DỮ LIỆU\n\n\n\nSau bài học này, em sẽ:\n- Vẽ được biểu đồ Scatter trong phần mềm bảng tính với hai đại lượng.\n- Giải thích được biểu đồ giúp dễ dàng nhận ra quy luật hoặc xu hướng trong dữ liệu.\n- Quan sát và nhận xét được về xu hướng tăng/giảm trên biểu đồ."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8e8880627f792217416fdffecc052adcab1fd89b",
+      "heading": "Khởi động",
+      "length": 1219,
+      "length_token": 564,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "Trong Bài 7, em đã cùng các bạn tìm hiểu cách dự đoán chiều cao tăng thêm của cây sau 7 ngày dựa trên số giờ được nhận ánh nắng mỗi ngày. Từ đó, em đã rút ra rằng: khi có dữ liệu từ những lần quan sát trước, ta có thể dự đoán giá trị mới bằng cách tìm ra quy luật giữa các đại lượng.\nCũng trong Bài 7, chúng ta đã dùng bảng dữ liệu sau:\nBảng 8.1. Số giờ được nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày\n| Số giờ nhận ánh nắng mỗi ngày (giờ) | Chiều cao tăng thêm của cây sau 7 ngày (cm) |\n|---------------------------------------|-----------------------------------------------|\n| 3 | 6,5 |\n| 4,5 | 9 |\n| 5 | 10,1 |\n| 6,5 | 12,6 |\n| 7 | 13,8 |\nDựa vào bảng này, ta đã ước lượng chiều cao tăng thêm của cây sau 7 ngày nếu nhận được 5,5 giờ nắng mỗi ngày là khoảng bao nhiêu, dựa vào mối liên hệ giữa các con số. Tuy nhiên, nhìn bảng số liệu đôi khi không giúp em thấy rõ xu hướng tăng/giảm.\n1. Em hãy vẽ biểu đồ thể hiện mối quan hệ giữa số giờ được nhận ánh nắng mỗi ngày và chiều cao tăng thêm của cây sau 7 ngày.\n2. So với bảng số liệu, em có thấy biểu đồ dễ quan sát và nhận ra xu hướng hơn không?\n3. Dựa vào biểu đồ, em thấy chiều cao cây thay đổi ra sao khi số giờ được nhận ánh nắng mỗi ngày tăng dần?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "93b9e8f6ce286b3578a6092a6f7c7efcd6ce297b",
+      "heading": "Khám phá",
+      "length": 71,
+      "length_token": 25,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "1. Thực hành vẽ biểu đồ Scatter trong Google Trang tính (google Sheets)"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "72d061c8a0f198aff961027a5c07fed423aeb9f1",
+      "heading": "Thực hành",
+      "length": 2106,
+      "length_token": 1010,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "Nhiệm vụ: Dựa vào Bảng 8.1 trong phần Khởi động, vẽ biểu đồ thể hiện mối quan hệ giữa số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Google Trang tính.)\nBước 1. Nhập dữ liệu vào hai cột trong Google Trang tính như Hình 8.1.\nBước 2. Chọn vùng dữ liệu từ A1 đến B6 (hình 8.2).\n| A | B |\n|-------------------------------------|---------------------------------------------|\n| S6 gio nhgn anh nang mdi ngay (gio) | Chieu cao tang them cia cay sau 7 ngay (cm) |\n| 2 3 | 6,5 |\n| 3 4,5 | 6 |\n| 4 5 | 10,1 |\n| 5 6,5 | 12,6 |\n| 6 7 | 13,8 |\nHình 8.1. Nhập dữ liệu trong Google Trang tính\nHình 8.2. Chọn vùng dữ liệu\n| | A | B |\n|----|-------------------------------------|---------------------------------------------|\n| | S6 gio nhan anh nang moi ngay (gio) | Chieu cao tang them cua cay sau 7 ngay (cm) |\n| 2 | 3 4,5 | 6,5 |\n| 3 | | 9 |\n| 4 | 5 | 10,1 |\n| 5 | 6,5 | 12,6 |\n| 6 | 7 | 13,8 |\nBước 3. Chọn Chèn → Biểu đồ (hình 8.3a). Trong thẻ Thiết lập của Trình chỉnh sửa biểu đồ , chọn loại biểu đồ là Biểu đồ tán xạ (scatter chart) (hình 8.3b).\nHình 8.3. Các bước tạo biểu đồ Scatter\nBước 4. Đặt tiêu đề cho biểu đồ là Số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày. Điều chỉnh trục X là Số giờ (h), trục Y là Chiều cao (cm) được kết quả như Hình 8.4.\nHình 8.4. Biểu đồ Scatter\n2. Biểu đồ giúp ta thấy rõ xu hướng hơn\nTừ Bảng 8.1 ở phần Khởi động, một số học sinh đưa ra dự đoán về chiều cao tăng thêm của cây sẽ cao hơn nếu được nhận nhiều nắng hơn mỗi ngày. Tuy nhiên, khi chỉ có các con số rời rạc trong bảng, không phải ai cũng dễ nhận ra được quy luật tăng trưởng chiều cao của cây theo số giờ nhận ánh nắng. Để quan sát xu hướng rõ ràng hơn, giáo viên đề nghị cả lớp vẽ biểu đồ.\nGiáo viên hướng dẫn lớp vẽ biểu đồ như sau:\n- Trục X: Số giờ nhận ánh nắng mỗi ngày;\n- Trục Y: Chiều cao tăng thêm của cây sau 7 ngày (cm);\n- Mỗi cặp giá trị là một điểm trên biểu đồ.\nQuan sát biểu đồ (hình 8.4), em có thể thấy mối quan hệ giữa hai đại lượng: Số giờ được nhận ánh nắng càng nhiều thì chiều cao tăng thêm của cây càng tăng."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "7adbf8cb3f77d8f795145699f4afdf397f5139fd",
+      "heading": "Ghi nhớ",
+      "length": 496,
+      "length_token": 227,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "Biểu đồ giúp thể hiện trực quan mối liên hệ giữa hai đại lượng. Khi các điểm có xu hướng đi lên hoặc đi xuống, ta có thể dự đoán giá trị chưa biết dựa vào xu hướng đó.\n3. Nhận xét và dự đoán từ xu hướng\nSau khi hoàn thành biểu đồ, các điểm trên biểu đồ đều nằm gần một đường hướng lên trên, từ trái sang phải. Đường đó gọi là đường xu hướng (trendline) . Đường này (đường màu đỏ trong Hình 8.5) thể hiện quy luật chung của dữ liệu.\nHình 8.5. Tạo đường xu hướng trong Google Trang tính cho dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "b1e445ca41f21656a75f84a990a962b35e3007a7",
+      "heading": "Ghi nhớ",
+      "length": 161,
+      "length_token": 76,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "Khi dữ liệu có xu hướng rõ ràng, ta có thể dùng biểu đồ để ước đoán giá trị chưa biết. Đường xu hướng là đường thể hiện quy luật tổng quát mà dữ liệu đang mô tả."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c30251d9d3307a762f2cebad41ac348e0120fb42",
+      "heading": "Luyện tập",
+      "length": 1138,
+      "length_token": 536,
+      "source_file": "ttnt\\Lop7\\LT\\lesson8.txt"
+    },
+    "page_content": "1. Sau khi vẽ biểu đồ Scatter từ bảng dữ liệu về số giờ được nhận ánh nắng mỗi ngày và chiều cao tăng thêm của cây, em quan sát thấy các điểm tạo thành một xu hướng tăng đều từ trái sang phải. Nhận định nào dưới đây là đúng?\n- A. Cây nào cũng cao bằng nhau vì cùng một loại.\n- B. Số giờ nhận ánh nắng không ảnh hưởng đến chiều cao của cây.\n- C. Cây được nhận nhiều ánh nắng hơn có xu hướng cao hơn.\n- D. Chiều cao cây tăng hoàn toàn ngẫu nhiên, không liên quan gì đến ánh nắng.\n2. Cho bảng dữ liệu:\n| Số giờ xem video hướng dẫn tâng bóng | Số lần tâng bóng liên tiếp |\n|----------------------------------------|------------------------------|\n| 1 | 6 |\n| 2 | 10 |\n| 3 | 14 |\n| 4 | 17 |\n| 5 | 21 |\n- a) Vẽ biểu đồ Scatter cho bảng dữ liệu trên bằng phần mềm bảng tính.\n- b) Quan sát biểu đồ và cho biết xu hướng tăng/giảm của dữ liệu.\n1. Em hãy ghi lại thời gian luyện tập kĩ năng (đọc sách, đá bóng, đánh đàn,…) và kết quả đạt được trong 1 tuần.\n2. Vẽ biểu đồ Scatter cho dữ liệu em thu thập được, quan sát và trả lời các câu hỏi sau:\n- a) Việc luyện tập có giúp kết quả cải thiện không?\n- b) Có mối liên hệ rõ ràng giữa hai yếu tố không?"
+  }
+]

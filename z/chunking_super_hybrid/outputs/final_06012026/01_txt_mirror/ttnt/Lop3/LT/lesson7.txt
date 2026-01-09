@@ -1,0 +1,108 @@
+BÀI 7. MÁY CÓ DỰ ĐOÁN SAI KHÔNG?
+AI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được rằng máy dễ đoán sai nếu có ít dữ liệu.
+- Quan sát và ghi lại được kết quả sai của máy khi thiếu dữ liệu.
+
+## Heading: Khởi động
+
+Cô giáo  em  có  một  chiếc máy  thông minh. Chiếc máy này đã được dạy để dự đoán hình ảnh về nhà mái dốc và nhà mái bằng. Đặc  điểm  để  máy  nhận dạng nhà như sau:
+-  Nhà mái dốc: Là nhà có kiểu mái với hai mặt dốc từ đỉnh xuống, tạo thành hình  tam  giác  ở  mặt trước hoặc mặt sau.
+-  Nhà  mái  bằng:  Là  nhà có kiểu mái phẳng, không  có  độ  dốc  như nhà mái dốc.
+Dữ  liệu  để  cô  giáo  dạy máy  chỉ  có  hai  hình  ảnh như Hình 1:
+a) Dữ liệu dạy máy dự đoán nhà mái bằng
+b) Dữ liệu dạy máy dự đoán nhà mái dốc
+Hình 1. Dữ liệu dạy máy
+
+## Heading: Câu hỏi
+
+Nếu  cô  giáo  đưa  vào  máy  một  hình  ảnh  mới (hình 2), theo em, máy có thể đoán được chính xác đây là kiểu nhà nào không?
+
+## Heading: Khám phá
+
+1. Máy dễ đoán sai khi có ít dữ liệu
+Máy cần dữ liệu để dự đoán. Nhưng khi được học ít dữ liệu, máy có thể đưa ra dự đoán không chính xác.
+Theo tình huống ở phần Khởi động, em hãy:
+-  Quan sát cô giáo đưa vào máy hình ảnh mới để máy dự đoán qua truy cập link hoặc quét mã QR.
+-  Cho biết kết quả máy dự đoán như thế nào.
+Truy cập link hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/imj1nzrbg/
+Sau khi kiểm tra, máy cho ra kết quả dự đoán không chắc chắn ngôi nhà trong ảnh là mái dốc hay mái bằng.
+
+## Heading: Câu hỏi
+
+Hình 3. Máy đoán không chính xác khi chỉ thấy một bộ phận nhỏ của đồ vật.
+Nếu cô giáo thử với 2 hình ảnh khác, theo em kết quả máy dự đoán như thế nào?
+Hình 2. Hình ảnh để máy kiểm tra
+Cô giáo tiếp tục thử với hai hình ảnh khác (hình 4 và Hình 5):
+a) Hình ảnh dùng để kiểm tra
+doc
+b) Kết quả dự đoán của máy
+b) Kết quả dự đoán của máy
+Hình 4
+
+## Heading: Câu hỏi
+
+a) Hình ảnh dùng để kiểm tra
+Hình 5
+Qua các ví dụ trên, em có nhận xét gì về kết quả dự đoán của máy khi có ít dữ liệu?
+Máy không dự đoán được kết quả chính xác khi được học dữ liệu ít và đơn giản do các đồ vật, sự vật trong thực tế rất đa dạng.
+
+## Heading: Ghi nhớ
+
+Nếu có ít  dữ  liệu  để  dạy  máy  học  thì  máy  dễ  dự đoán sai.
+2. Thực hành: Quan sát và ghi lại kết quả sai của máy khi thiếu dữ liệu
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Sử dụng một hình ảnh mà máy chưa từng được học để máy dự đoán.
+Hướng dẫn:
+- Bước 1: Sưu tầm một hình ảnh nhà mái dốc hoặc nhà mái bằng.
+Bước 2: Truy cập vào link hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/imj1nzrbg/
+Bước 3: Nạp ảnh:
+- Bật Input từ OFF thành ON.
+- Chọn File và tải ảnh từ máy tính (choose images from your files, or drag &amp; drop here) (hình 6).
+Hình 6. Cách nạp ảnh để kiểm tra
+Bước 4: Quan sát kết quả (hình 7).
+doc
+Hình 7. Kết quả máy dự đoán
+Bước 5: Ghi lại kết quả máy dự đoán và nhận xét về kết quả này.
+Ví dụ: Máy dự đoán:
+-  Nhà mái bằng: 48%
+-  Nhà mái dốc: 52%
+Nhận xét: Máy dự đoán sai. Ảnh là nhà mái bằng nhưng máy lại nghiêng về dự đoán nhà mái dốc.
+
+## Heading: Thực hành
+
+Nhiệm vụ 2: Sử dụng một hình ảnh do em tự vẽ để máy dự đoán.
+Hướng dẫn:
+Bước 1: Vẽ hình một ngôi nhà mái dốc hoặc mái bằng (em có thể thêm các chi tiết như ống khói, ăng-ten cho ngôi nhà) (hình 8).
+Bước 2: Truy cập link hoặc quét mã QR:
+https://teachablemachine.withgoogle.com/ Models/imj1nzrbg/
+Bước 3: Nạp ảnh:
+- Bật Input từ OFF thành ON.
+- Chụp ảnh qua Webcam, hoặc đưa hình ảnh đã vẽ vào trước webcam trên máy tính (hình 9).
+Hình 9. Bảng lựa chọn cách nạp ảnh để kiểm tra.
+Bước 4: Quan sát kết quả (hình 10).
+Bước 5: Ghi lại kết quả máy dự đoán và nhận xét về kết quả này.
+Hình 8. Ngôi nhà em tự vẽ để kiểm tra kết quả dự đoán của máy.
+Hình 10. Kết quả dự đoán của máy
+
+## Heading: Luyện tập
+
+1. Em hãy chọn một phương án đúng. Máy dễ đoán sai khi:
+- A. Dữ liệu nhiều.
+- B. Dữ liệu rõ ràng.
+- C. Dữ liệu quá ít hoặc không đủ để phân biệt.
+2. Thảo luận: Theo em, nếu đưa vào chiếc máy trên  một  hình  ảnh  mới  (hình  11),  máy  sẽ  dự đoán đúng hay sai? Vì sao?
+3. Em hãy vẽ thêm một hình ngôi nhà khác để máy dự đoán và ghi lại kết quả.
+
+## Heading: Vận dụng
+
+Để chiếc cửa thông minh biết nhận ra đúng người trong gia đình và tự động mở cửa, em cần chuẩn bị những bức ảnh của ai?
+Hình 11. Hình ảnh nhà mái dốc có ống khói
+Hình 12. Cửa thông minh

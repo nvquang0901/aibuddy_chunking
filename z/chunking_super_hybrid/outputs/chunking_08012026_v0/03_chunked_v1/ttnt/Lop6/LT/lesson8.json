@@ -1,0 +1,166 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8ec03e64ec043488741e1b6086ffbf7991a43de0",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 564,
+      "length_token": 255,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Mục tiêu:\n\n## Khởi động:\nNam đang học tiếng Anh và gặp từ mới environment. Nam chưa biết nghĩa và cách đọc từ này. Mẹ Nam gợi ý dùng Google Dịch (google Translate) để tra cứu. Nam mở ứng dụng trong điện thoại, nhập từ và bấm nút loa. Ngay lập tức, điện thoại phát ra giọng đọc tiếng Anh và hiển thị nghĩa tiếng Việt là môi trường khiến Nam rất thích thú.\nHình 8.1. Google Dịch (google Translate) dịch tiếng Anh sang tiếng Việt\nTheo em, máy tính có thực sự \"hiểu\" và \"dịch\" được như con người không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "77a0a1b7aab0d808c4a0d347c4c2d8f5b3c61071",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 308,
+      "length_token": 140,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Thêm và dùng được nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan.\n- Lập trình được nhân vật dịch câu đơn giản từ tiếng Việt sang tiếng Anh và ngược lại.\n- Tạo được sản phẩm nhỏ có chức năng dịch."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e02472b23e10e05faff99525ea7039d0b78c2ef8",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1159,
+      "length_token": 553,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Khám phá:\n1. Nhóm lệnh Dịch trong phần mềm lập trình trực quan\nPhần mềm máy tính có thể giúp người dùng dịch văn bản sang nhiều ngôn ngữ khác nhau, chẳng hạn như Google Dịch. Khi người dùng nhập một câu vào Google Dịch, hệ thống sẽ tự động xác định ngôn ngữ đầu vào, phân tích và tách câu thành các thành phần như từ hoặc cụm từ. Sau đó, Google Dịch sử dụng mô hình dịch theo ngữ cảnh để tìm bản dịch phù hợp nhất, rồi sắp xếp lại thành một câu hoàn chỉnh ở ngôn ngữ đích. Nhờ đó, kết quả dịch thường đảm bảo đúng nghĩa và đúng ngữ pháp.\nTrong phần mềm lập trình trực quan, có nhóm lệnh mở rộng tên là Dịch . Các lệnh thuộc nhóm này cho phép lập trình để nhân vật dịch văn bản sang một số ngôn ngữ.\nCác lệnh trong nhóm lệnh Dịch (hình 8.2) bao gồm:\nHình 8.2. Các lệnh trong nhóm lệnh Dịch\nDùng để dịch từ xin chào sang tiếng Anh. Em có thể thay từ xin chào bản khác và tiếng Anh bằng tên ngôn ngữ khác.\n- Lệnh dịch...sang ngôn ngữ... thành văn + A dich xin chao sang ngon ngup Anh\nDùng để chọn tên ngôn ngữ như Anh, Pháp, … và dùng trong lệnh ngôn ngữ... .\n- Lệnh language dịch...sang language"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6d13a590629ce968a0e8ddf315f08a2238c755bf",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 242,
+      "length_token": 119,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Ghi nhớ:\nNhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan dùng để dịch văn bản giữa các ngôn ngữ khác nhau.\n2. Lập trình dịch văn bản bằng phần mềm lập trình trực quan"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a6b70a455c580de91f9d7419671033f7dd7be65b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1188,
+      "length_token": 618,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Thực hành:\n- Nhiệm vụ 1. Lập trình nhân vật nói một đoạn văn bản bằng tiếng Anh.\nHướng dẫn\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.)\n- Bước 1. Nháy chuột vào nút thêm phần mở rộng . 1\n- Bước 2. Chọn Dịch\n- Bước 3. Nhóm lệnh Dịch và các lệnh xuất hiện.\nHình 8.3. Hiển thị nhóm lệnh Dịch\nBước 4. Sử dụng các lệnh như Hình 8.4.\n- -: bắt đầu chương trình Khibamvao\n- Sử dụng lệnh Nói… để dịch một đoạn văn bản (ví dụ: Chào các bạn, mình là học sinh lớp 6 ) sang tiếng Anh. noi dich Chaocacban,minhlahocsinhlop6 sang ngonngu Anh\n- Sử dụng lệnh sau mỗi lệnh Nói… để nhân vật nói (hiển thị) văn bản một lát (đủ thời gian người dùng đọc hết). !op 3 giay\nHãy viết đoạn chương trình dịch từng câu trong đoạn văn bản sau:\n'chào các bạn, mình là học sinh lớp 6. Mình rất thích khám phá những điều mới mẻ về công nghệ. Hôm nay mình học về nhóm lệnh mở rộng 'dịch'. Những lời mình nói bằng tiếng Việt có thể chuyển thành tiếng Anh.'\nHình 8.4. Các lệnh dịch tiếng Việt sang tiếng Anh\nBước 5. Chạy chương trình và xem kết quả (hình 8.5).\nHình 8.5. Dịch sang tiếng Anh trong phần mềm lập trình trực quan"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "701980dcf3e983664256b4b526d25b60a4b223ff",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 723,
+      "length_token": 374,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Thực hành:\nNhiệm vụ 2. Tạo đoạn chương trình dịch một từ hoặc cụm từ tiếng Anh được nhập từ bàn phím (chẳng hạn school ) sang tiếng Việt.\nHướng dẫn\nBước 1. Mở nhóm lệnh Dịch (hình 8.3).\nBước 2. Sử dụng lệnh Hỏi... và đợi để người dùng nhập từ tiếng Anh. Sử dụng lệnh nói... kết hợp với lệnh dịch trả lời sang ngôn ngữ Việt để dịch và hiển thị văn bản dịch. Đoạn chương trình có thể như Hình 8.6:\nHình 8.6. Đoạn chương trình dịch tiếng Anh sang tiếng Việt\nBước 3. Chạy chương trình, nhập từ tiếng Anh và xem kết quả (hình 8.7).\nHình 8.7. Chương trình dịch tiếng Anh sang tiếng Việt\nNhiệm vụ 3. Tạo chương trình có lời chúc mừng sinh nhật bằng nhiều ngôn ngữ."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "9b01e80f11f4dc41ddfca9a5a95f524b50270f74",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1165,
+      "length_token": 577,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "included_subheadings": [
+        "Luyện tập"
+      ]
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Thực hành:\nHướng dẫn\nBước 1. Thêm nhân vật Cake (hình 8.8).\nHình 8.8. Thêm nhân vật Cake\nBước 2. Thêm các nhân vật nút (hình 8.9).\nHình 8.9. Thêm nhân vật nút (button3)\nBước 3. Thêm kí tự Tiếng Việt, Tiếng Anh cho các nhân vật nút và đặt vào phía trên (hình 8.10).\nHình 8.10. Minh hoạ các nút bấm chọn ngôn ngữ\nBước 4. Tạo biến Ngôn ngữ và lập trình cho các nhân vật nút Tiếng Việt và Tiếng Anh (hình 8.11).\nHình 8.11. Lập trình cho các nút ngôn ngữ\nBước 5. Lập trình nhân vật nói câu dịch lời chúc Chúc mừng sinh nhật! (hình 8.12).\nHình 8.12. Lập trình nhân vật nói Chúc mừng sinh nhật!\nBước 6. Chạy chương trình. Thay đổi ngôn ngữ và quan sát (hình 8.13).\nHình 8.13. Hiển thị lời chúc bằng tiếng Anh khi nháy chuột chọn nút Tiếng Anh .\n\n## Luyện tập:\nEm hãy liệt kê một số câu được sử dụng hằng ngày. Tạo chương trình dịch bằng ngôn ngữ lập trình trực quan để dịch từng văn bản sang tiếng Anh. Chạy chương trình và quan sát kết quả dịch rồi ghi vào bảng theo mẫu sau đây:\n| Câu tiếng Việt | Kết quả dịch sang tiếng Anh | Nhận xét |\n|------------------|-------------------------------|------------|"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "316fa9fe2aad25043d50d8d0b6695c27e5e60357",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 274,
+      "length_token": 132,
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson8/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 8\"]\n### Vận dụng:\nSử dụng nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan để xây dựng một chương trình dịch thuật đơn giản. Khi nhập vào một câu bằng tiếng Việt thì có thể dịch ra một số ngôn ngữ khác nhau."
+  }
+]

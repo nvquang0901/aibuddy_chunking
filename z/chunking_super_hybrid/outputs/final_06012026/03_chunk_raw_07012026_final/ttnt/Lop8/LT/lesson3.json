@@ -1,0 +1,181 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9d887898b3908ce75a57091f058bef4ea3a59c31",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 1026,
+      "length_token": 510,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nCác bạn học sinh đang viết vở kịch cho câu lạc bộ Em yêu tin học, vở kịch về nhân vật Người Thiếc trích đoạn từ câu chuyện Phù thủy xứ Oz. Các bạn ấy nghĩ rằng linh hồn của Người Thiếc là một kiến trúc AI. Vì vậy, các bạn đã liệt kê những phần của kiến trúc AI để viết vào kịch bản như sau:\nMai: Đầu tiên là dữ liệu. Đó là nguyên liệu để Người Thiếc học hỏi, giống như là những trải nghiệm mà cậu ấy đã trải qua vậy.\nViệt: Không thể thiếu mô hình. Đây là cách Người Thiếc xử lí dữ liệu và đưa ra dự đoán/quyết định. Nó giống như cách tư duy của bộ não vậy.\nNam: Còn phần cứng nữa. Đó chính là tất cả máy móc, linh kiện giúp Người Thiếc hoạt động.\nMi: Mình nghĩ còn cần cả giao diện nữa. Nó như là cách Người Thiếc biểu cảm bằng nét mặt, giọng nói.\nHình 3.1. Tạo hình Người Thiếc trong vở kịch\nTheo em:\n1. Nếu Người Thiếc không có dữ liệu thì chuyện gì sẽ xảy ra?\n2. Nếu Người Thiếc có giao diện dữ tợn thì cậu ấy có kết bạn được không?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "af181e5329837d8de534c6097cba905cf9f609eb",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 265,
+      "length_token": 122,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Nhận biết được một số thành phần cơ bản của kiến trúc AI (dữ liệu, mô hình, phần cứng, giao diện).\n- Phân tích được ví dụ kiến trúc AI lấy con người làm trung tâm.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bd0c09de87fa40336a9371bc8dc179d9cbf2d492",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1031,
+      "length_token": 517,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "82bcdf5035a4ae021fd54b84f6269fbcdf45b700",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n1. Tìm hiểu kiến trúc AI cơ bản\na) Các thành phần cơ bản của kiến trúc AI\nKiến trúc AI là cách sắp xếp và kết nối các thành phần cơ bản của một hệ thống AI để nó có thể hoạt động. Các thành phần cơ bản của kiến trúc AI gồm có:\n- -dữ liệu: Là những con số, chữ, hình ảnh, âm thanh,… thu thập được rồi tổ chức thành nguyên liệu đầu vào để AI học hỏi và xử lí.\n- -mô hình: Được ví như bộ não của AI giúp xử lí dữ liệu và đưa ra dự đoán/ quyết định.\n- -phần cứng: Là nơi mô hình chạy bao gồm: máy tính, chip xử lí, cảm biến, pin,…\n- -giao diện: Là phần trung gian giữa AI với con người gồm có: màn hình, giọng nói,…\nb) Một số gợi ý về một kiến trúc AI tốt\nMột kiến trúc AI tốt cần đảm bảo tất cả các thành phần cơ bản đều tốt. Cụ thể:\n- -dữ liệu: Dữ liệu giống như những cuốn sách chúng ta đọc. Dữ liệu cần chính xác, đa dạng và đủ nhiều. Nếu dữ liệu bị sai lệch hoặc không đủ lớn, ứng dụng AI sẽ dễ bị thiên vị hoặc đưa ra dự đoán/quyết định kém tin cậy.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "487db2d56297649ad100ebb1dbad99a2a9d1e9cd",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1297,
+      "length_token": 646,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "82bcdf5035a4ae021fd54b84f6269fbcdf45b700",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n...\n- -dữ liệu: Dữ liệu giống như những cuốn sách chúng ta đọc. Dữ liệu cần chính xác, đa dạng và đủ nhiều. Nếu dữ liệu bị sai lệch hoặc không đủ lớn, ứng dụng AI sẽ dễ bị thiên vị hoặc đưa ra dự đoán/quyết định kém tin cậy.\n- -mô hình: Mô hình giống như cách tư duy của bộ não. Mô hình tốt mới đảm bảo ứng dụng AI tốt và giải quyết được những hạn chế của các thành phần khác. Chẳng hạn, một số mô hình có thể khắc phục được vấn đề dữ liệu chưa đủ nhiều. Một số mô hình có thể giải quyết được hạn chế về phần cứng.\n- -phần cứng: Phần cứng giống như cơ thể vậy. Đa phần ứng dụng AI tốt cần phần cứng đi kèm phải đủ chất lượng và số lượng. Chẳng hạn, một số ứng dụng AI rất phức tạp như Chatgpt cần hàng nghìn chip xử lí và bộ nhớ máy tính chất lượng cao để học và ghi nhớ dữ liệu.\n- -giao diện: Giao diện là cầu nối giữa người dùng với mô hình AI. Giao diện trước hết gồm có các nút bấm, khung nhập văn bản, nơi hiển thị ảnh,… Giao diện thân thiện phải dễ dùng, rõ ràng, trực quan. Giao diện thân thiện còn là cách sắp xếp, màu sắc, kích thước phù hợp với thị hiếu thẩm mĩ của đa số người dùng. Cuối cùng giao diện thân thiện có thể cung cấp một số tương tác khơi gợi sự thoải mái như: chào, mỉm cười, nói lời cảm ơn,…\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "0c22b59b9a1c6dc7a2f9f7782496b5d70daad468",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 646,
+      "length_token": 324,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "82bcdf5035a4ae021fd54b84f6269fbcdf45b700",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Khám phá:\n...\n- -giao diện: Giao diện là cầu nối giữa người dùng với mô hình AI. Giao diện trước hết gồm có các nút bấm, khung nhập văn bản, nơi hiển thị ảnh,… Giao diện thân thiện phải dễ dùng, rõ ràng, trực quan. Giao diện thân thiện còn là cách sắp xếp, màu sắc, kích thước phù hợp với thị hiếu thẩm mĩ của đa số người dùng. Cuối cùng giao diện thân thiện có thể cung cấp một số tương tác khơi gợi sự thoải mái như: chào, mỉm cười, nói lời cảm ơn,…\nDưới đây là một ví dụ về giao diện ứng dụng AI không thân thiện (hình 3.2).\nHình 3.2. Một giao diện ứng dụng AI không thân thiện\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c3004011181445dea07298d611406d1fc9484dd2",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1652,
+      "length_token": 779,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nKiến trúc AI gồm các thành phần cơ bản là: dữ liệu, mô hình, phần cứng và giao diện. Kiến trúc AI tốt cần tất cả các thành phần chất lượng cao: dữ liệu đầy đủ, chính xác và cân bằng; mô hình được thiết kế tốt; phần cứng chất lượng cao và đủ số lượng; giao diện thân thiện và khoa học.\n2. Kiến trúc AI lấy con người làm trung tâm\nKiến trúc AI lấy con người làm trung tâm không chỉ chú trọng công nghệ mà phải phục vụ con người, thân thiện, công bằng và hướng tới các giá trị bền vững khác của cuộc sống con người. Sau đây là một số tình huống tiêu biểu:\n- AI được tạo ra không nhằm thay thế con người mà để phục vụ các nhu cầu đa dạng của con người. Chẳng hạn, robot hút bụi giúp việc nhà để con người có thêm thời gian học tập, nghỉ ngơi; phần mềm đọc văn bản cho người khiếm thị,…\n- AI cần mang các giá trị nhân văn. Trước hết, AI cần đảm bảo công bằng và tôn trọng sự đa dạng. Cụ thể, phần dữ liệu phải đến từ nhiều nhóm người khác nhau để tránh thiên vị. Ví dụ: dữ liệu phải đủ đa dạng để ứng dụng AI nhận dạng giọng nói có thể hiểu cả giọng của các giới tính khác nhau, lứa tuổi khác nhau và trong nhiều loại môi trường. Tiếp theo là các\nHình 3.3. AI vì một tương lai bền vững\n- giá trị tự do. Kiến trúc AI cần đảm bảo dữ liệu phải được thu thập công khai và có sự đồng thuận. Các nguyên lí của mô hình liên quan đến quyền riêng tư của con người cần minh bạch và được giám sát.\n- AI cần an toàn, tiết kiệm, thân thiện với môi trường. Phần cứng tốt kèm theo mô hình gọn sẽ giúp giảm lượng điện tiêu thụ để huấn luyện và vận hành mô hình AI, từ đó góp phần bảo vệ môi trường.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4e2f06b4b36fae0df9180a836b27de4f00c87eb6",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 617,
+      "length_token": 301,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\nKiến trúc AI cần hướng tới phục vụ cho cuộc sống con người bền vững, tiện nghi, đảm bảo các giá trị công bằng, tự do và bao trùm lên tất cả là bác ái.\n\n## Luyện tập:\nMỗi phát biểu sau đây là đúng hay sai?\n- a) Người dùng cũng là một phần trong kiến trúc AI.\n- b) Mô hình càng phức tạp thì càng tốt.\n- c) Đối với dữ liệu, số lượng nhiều luôn luôn quan trọng hơn sự chính xác.\n- d) Phần cứng tuy tốt nhưng nếu không đủ điện để chạy thì không tạo được mô hình AI.\n- e) Giao diện tốt là giao diện sặc sỡ.\n- g) Robot chỉ cần hiểu tiếng Việt là đủ.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e88f4ed23c52ef46571108584811c7fcbb8deaf9",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 365,
+      "length_token": 181,
+      "source_file": "ttnt\\Lop8\\LT\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson3/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nThảo luận nhóm: H ãy chọn một ứng dụng AI gần gũi (ví dụ: Google Translate, chatbot, xe tự lái, robot hút bụi).\n- a) Xác định các thành phần kiến trúc AI có trong ứng dụng đó.\n- b) Đề xuất một số cách giúp ứng dụng AI đó tốt hơn, chẳng hạn tiết kiệm năng lượng hơn, dữ liệu đa dạng hơn,...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 3\"]"
+  }
+]

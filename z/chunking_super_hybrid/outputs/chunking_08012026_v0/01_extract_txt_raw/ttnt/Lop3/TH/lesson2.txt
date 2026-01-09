@@ -1,0 +1,186 @@
+Bài 2.  máy Hiểu Dữ Liệu
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thực hành ghi nhớ và sắp xếp dữ liệu.
+- Bước đầu tìm được thông tin nhanh theo yêu cầu (như tìm tên, tìm số).
+- Sử dụng được phần mềm thực hành sắp xếp trên một nhóm dữ liệu cho trước.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến THỨC
+- Máy có thể ghi nhớ và sắp xếp dữ liệu giống như con người. Máy làm việc này rất nhanh với độ chính xác cao.
+- Máy có thể tìm kiếm và lọc ra dữ liệu (số, chữ, hình ảnh,...) theo đúng yêu cầu một cách nhanh chóng và chính xác.
+CÂU HỎI VÀ BÀI TẬP
+
+## Heading: Câu hỏi và bài tập
+
+1. Cho dãy số gồm các số: 4, 9, 2, 8, 1. Nếu máy tính sắp xếp dãy số từ bé đến lớn, dãy số sẽ là:
+- A. 9, 8, 4, 2, 1.
+- B. 1, 2, 4, 8, 9.
+- C. 4, 2, 1, 8, 9.
+2. Bạn Nam đọc tên các bạn trong tổ: 'lan, Mai, Bình, Hưng, An, Dũng, Hoa'. Cô giáo yêu cầu sắp xếp tên các bạn theo thứ tự bảng chữ cái. Em chọn phương án nào?
+- A. Lan, Mai, Bình, Hưng, An, Dũng, Hoa.
+- B. An, Bình, Dũng, Hoa, Hưng, Lan, Mai.
+- C. Hoa, Dũng, An, Lan, Bình, Mai, Hưng.
+3. Một cửa hàng đồ chơi ghi lại số lượng bán được của từng loại đồ chơi trong một ngày ở Bảng 1:
+Bảng 1. Bảng số đồ chơi bán được trong ngày
+| Đồ chơi     |   Số lượng đã bán |
+|-------------|-------------------|
+| Búp bê      |                12 |
+| Xe ô tô     |                 9 |
+| Bộ xếp hình |                15 |
+| Bóng bàn    |                 6 |
+| Gấu bông    |                10 |
+Dựa vào bảng trên, em hãy trả lời các câu hỏi sau:
+- a) Đồ chơi nào bán được nhiều nhất?
+- A. Búp bê.
+- B. Xe ô tô.
+- C. Bộ xếp hình.
+- b) Loại đồ chơi nào bán được ít nhất?
+- A. Xe ô tô.
+- B. Bóng bàn.
+- C. Gấu bông.
+- c) Nếu sắp xếp theo thứ tự từ ít đến nhiều, em chọn đáp án nào?
+- A. Bóng bàn - Xe ô tô - Gấu bông - Búp bê - Bộ xếp hình.
+- B. Bóng bàn - Búp bê - Xe ô tô - Gấu bông - Bộ xếp hình.
+- C. Xe ô tô - Bóng bàn - Gấu bông - Bộ xếp hình - Búp bê.
+- d) Nếu cần trả lời câu hỏi: 'cửa hàng bán được bao nhiêu gấu bông?', em sẽ:
+- A. Đếm lại từng loại.
+- B. Đọc số lượng ở dòng 'gấu bông' trong bảng.
+- C. Hỏi bạn ngồi bên cạnh.
+- e) Nếu  dùng  máy  tính  thì việc tìm ra loại đồ chơi bán  ít nhất sẽ như thế nào?
+- A. Lâu hơn làm bằng tay.
+- B. Cần nhiều người giúp.
+- C. Rất nhanh và chính xác.
+4. Trong cuộc thi Trạng Nguyên Nhí, cô giáo ghi kết quả của các bạn theo danh sách như sau:
+Bảng 2. Bảng điểm chuyên cần của các bạn trong lớp
+| Tên học sinh   |   Điểm |
+|----------------|--------|
+| Duy            |     75 |
+| Bình           |     92 |
+| Lan            |     68 |
+| An             |     95 |
+| Mỹ             |     59 |
+Em hãy sắp xếp lại danh sách điểm chuyên cần theo thứ tự từ cao đến thấp, rồi ghi lại kết quả vào vở theo mẫu.
+| Tên học sinh   | Điểm   |
+|----------------|--------|
+| An             | 95     |
+| …              | …      |
+| …              | …      |
+| …              | …      |
+| …              | …      |
+Bạn An ghi lại số hoa điểm tốt trong tuần vào bảng như sau:
+Bảng 3. Bảng hoa điểm tốt trong tuần
+| Thứ     |   Số hoa điểm tốt |
+|---------|-------------------|
+| Thứ Hai |                 3 |
+| Thứ Ba  |                 5 |
+| Thứ Tư  |                 4 |
+| Thứ Năm |                 2 |
+| Thứ Sáu |                 6 |
+Em hãy quan sát Bảng 3 và cho biết:
+- a) Ngày bạn An nhiều có nhiều hoa điểm tốt nhất.
+- b) Ngày bạn An có ít hoa điểm tốt nhất.
+
+## Heading: Thực hành
+
+1. Nhiệm vụ 1. So sánh để tìm số lớn nhất, số nhỏ nhất trong một danh sách và viết nhận xét
+Mẹ  của  Mai  đi  bộ  thể  dục  mỗi  ngày.  Chiếc  đồng  hồ  thông  minh  đeo  tay sẽ  đếm  và  cho  mẹ  Mai  biết  số  bước  chân  đã  đi  được  của  từng  ngày. Mẹ của Mai đã ghi lại số bước chân đi bộ mỗi ngày trong tuần vào bảng như sau:
+Bảng 4. Bảng ghi số bước chân mỗi ngày trong tuần
+| Ngày     | Số bước chân   |
+|----------|----------------|
+| Thứ Hai  | 4 589          |
+| Thứ Ba   | 2 105          |
+| Thứ Tư   | 3 050          |
+| Thứ Năm  | 3 200          |
+| Thứ Sáu  | 4 110          |
+| Thứ Bảy  | 2 390          |
+| Chủ Nhật | 4 679          |
+Em hãy sử dụng một phần mềm AI phù hợp để so sánh dữ liệu về số bước chân mỗi ngày trong Bảng 4, tìm ra ngày có số bước chân nhiều nhất, ngày có số bước chân ít nhất.
+Hướng dẫn: Em mở một phần mềm AI để nhập dữ liệu, đặt câu hỏi và nhận kết quả trả lời. Các bước sau đây dùng AI Buddy để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.
+Bước 1: Quan sát bảng số liệu và cho biết các thông tin.
+-  Em dựa vào bảng và trả lời:
++  Số  bước  chân  nhiều  nhất  là bao nhiêu?
++  Số  bước  chân  ít  nhất  là  bao nhiêu?
+- Bước 2: Dùng AI Buddy để thực hiện việc tìm số lớn nhất, nhỏ nhất.
+-  Truy cập vào link https://aibud -dy.vn/.
+-  Đăng  nhập  theo tài  khoản được cấp (hình 1).
+- Nhập lớp 3 bài 2 thực hành để bắt đầu (hình 2).
+Hình 1. Đăng nhập vào tài khoản
+Hình 2. Bắt đầu thực hành
+- Chọn Nhiệm vụ 1 (hình 3).
+- Nhập dữ liệu bước chân từ bảng vào ô nhập của AI Buddy: Tìm  số  nhỏ  nhất  và  lớn  nhất:  4  589,  2  105,  3  050,  3  200,  4  110,  2  390, 4 679 (hình 4).
+- Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 5).
+Hình 3. Chọn Nhiệm vụ 1
+Hình 4. Nhập yêu cầu nhiệm vụ
+Hình 5. Kết quả hiển thị trên màn hình
+Bước 3: Ghi lại kết quả của máy.
+-  Máy sẽ hiển thị số lớn nhất và nhỏ nhất trên màn hình.
+-  Em đối chiếu kết quả của máy với kết quả mình đã làm.
+Bước 4: Ghi nhận xét về cách làm của em và máy thực hiện.
+-  Cách em làm:
++  Em làm thế nào để tìm được số lớn nhất và nhỏ nhất trong 1 dãy số?
++  Em có thấy dễ bị nhầm lẫn không? Vì sao?
+-  Cách máy làm (AI Buddy):
++  Máy mất bao lâu để tìm kết quả?
++  Kết quả máy cho có chính xác không?
++  Máy có giúp ích gì cho em trong việc thực hiện tìm số không?
+Bước 5: Viết câu nhận xét.
+-  Dựa vào kết quả, em viết 1 - 2 câu nhận xét. Ví dụ:
++  Mẹ của Mai đi bộ nhiều nhất vào ngày Chủ Nhật.
++  Mẹ của Mai đi bộ ít nhất vào ngày Thứ Hai.
+Mở rộng:
+Cho bảng dữ liệu về số bài tập bạn Minh làm trong tuần như Bảng 5, em hãy thực hiện:
+1. Quan sát số liệu.
+2. Tìm ngày Minh làm bài tập nhiều nhất và ít nhất.
+3. Dùng AI Buddy để kiểm tra lại kết quả.
+4. Viết câu nhận xét.
+Bảng 5. Bảng dữ liệu về số bài tập của bạn Minh trong tuần
+| Ngày     |   Số bài tập đã làm |
+|----------|---------------------|
+| Thứ Hai  |                   5 |
+| Thứ Ba   |                   3 |
+| Thứ Tư   |                   6 |
+| Thứ Năm  |                   4 |
+| Thứ Sáu  |                   7 |
+| Thứ Bảy  |                   2 |
+| Chủ Nhật |                   1 |
+2. Nhiệm vụ 2. Sắp xếp danh sách tên theo thứ tự bảng chữ cái bằng cách làm thủ công và sử dụng máy tính
+Lan có danh sách các bạn trong tổ gồm: Mai, Bình, Lan, An, Dũng, Hoa. Lan muốn sử dụng máy để sắp xếp tên các bạn trong tổ theo bảng chữ cái. Em sắp xếp danh sách tên các bạn trong tổ theo bảng chữ cái bằng cách làm thủ công, sau đó, dùng một phần mềm AI để thực hiện việc sắp xếp.
+Hướng dẫn:
+Bước 1: Sắp xếp thủ công.
+-  Em hãy viết tên các bạn ra giấy.
+-  Sau đó sắp xếp tên bằng chữ cái đầu tiên theo thứ tự trong bảng chữ cái.
+Câu hỏi gợi ý:
++  Tên nào bắt đầu bằng chữ cái gần nhất với chữ đầu bảng chữ cái?
++  Tên nào nên xếp cuối?
+Bước 2: Sắp xếp bằng phần mềm AI Buddy và thực hiện theo các thao tác sau:
+-  Nhập lớp 3 bài 2 thực hành để mở bài thực hành (tương tự Bước 2 - Nhiệm vụ 1).
+-  Chọn Nhiệm vụ 2 (hình 6).
+-  Nhập dữ liệu tên các bạn từ bảng vào ô nhập của AI Buddy:
+- Sắp xếp: Mai, Bình, Lan, An, Dũng, Hoa (hình 7).
+Hình 6. Chọn Nhiệm vụ 2
+Hình 7. Nhập yêu cầu nhiệm vụ
+-  Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 8).
+Hình 8. Kết quả hiện thị trên màn hình
+Bước 3: Ghi lại kết quả của máy
+-  Máy sẽ hiển thị danh sách sắp xếp theo thứ tự bảng chữ cái.
+-  Em đối chiếu kết quả của máy với kết quả mình đã làm.
+Bước 4: Ghi nhận xét về cách làm của em và máy thực hiện
+-  Cách em làm:
++  Em làm thế nào để sắp xếp tên các bạn trong danh sách?
++  Em có thấy dễ bị nhầm lẫn không? Vì sao?
+-  Cách máy làm (AI Buddy):
++  Máy mất bao lâu để sắp xếp danh sách?
++  Kết quả máy đưa ra có chính xác không?
++  Máy có giúp ích gì cho em trong việc sắp xếp không?
+Bước 5: Viết câu nhận xét.
+Dựa vào kết quả, em viết 1 - 2 câu nhận xét.
+Ví dụ: Máy tính sắp xếp nhanh và không nhầm lẫn.
+Mở rộng:
+1. Sau khi sắp xếp các tên trong danh sách trên theo A → Z, tên nào đứng đầu danh sách?
+2. Sau khi sắp xếp các tên trong danh sách trên theo Z → A, tên nào đứng cuối danh sách?
+3. Nếu danh sách gồm 20 tên, máy tính có giúp em sắp xếp nhanh hơn không?
+4. Em dùng AI Buddy để sắp xếp tên đồ vật, con vật hoặc môn học em yêu thích.

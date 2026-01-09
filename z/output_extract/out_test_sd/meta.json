@@ -1,0 +1,10 @@
+{
+  "pdf": "E:\\QuangNV\\Chunking\\data_book_pdf\\test_lession\\sđ\\bac ho 1.pdf",
+  "n_pages_requested": 2,
+  "page_slicing_used_markers": false,
+  "docling_markdown_path": "out_test_sd\\_docling\\bac ho 1.md",
+  "raw_text_path": "out_test_sd\\raw_text.txt",
+  "images_json_path": "out_test_sd\\images.json",
+  "images_folder": "out_test_sd\\images",
+  "test_fast": true
+}

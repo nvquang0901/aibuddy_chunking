@@ -1,0 +1,370 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c4df1fcae8a6c5cd4e0fcdabec6037b17bb4bad0",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 827,
+      "length_token": 402,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nCuối tuần trước, bạn Sơn có dịp đến thăm một 'nông trại thông minh'. Tại đây, Sơn nhìn thấy các robot làm việc trên đồng ruộng. Những robot này được điều khiển bằng AI, có thể đo độ ẩm của đất, tự động bón phân và tưới nước mà không cần người điều khiển.\nTrên đường đi, Sơn còn quan sát thấy hệ thống đèn giao thông ở ngã tư hoạt động rất linh hoạt. Nhờ có AI, đèn có thể tự điều chỉnh thời gian bật - tắt đèn xanh, đỏ theo số lượng xe đang di chuyển.\nTừ câu chuyện của bạn Sơn, em có thể thấy AI đã xuất hiện trong nhiều hoạt động của cuộc sống hằng ngày.\nEm hãy suy nghĩ và trả lời:\n1. AI đã được ứng dụng trong những lĩnh vực nào?\n2. Theo em, khi con người sử dụng AI trong cuộc sống sẽ có những lợi ích gì? Có gặp khó khăn nào không?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6dd15b450f9b95ec27c860fc61c7bd3e1f81aa3e",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 351,
+      "length_token": 176,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Kể được một số ứng dụng AI trong các lĩnh vực như nông nghiệp, y tế, giáo dục.\n- Nêu được ít nhất một lợi ích và một khó khăn khi sử dụng AI.\n- Thảo luận được tác động của một ứng dụng AI cụ thể.\nHình 11.1. Ứng dụng AI trong nông nghiệp và giao thông\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8dcb39c9cc057817d201b45ed770e5b0d6c35b73",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 930,
+      "length_token": 462,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "34e852075a24fda08cb28e302c1514563814eb78",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n1. Ứng dụng của AI trong các lĩnh vực\nNgày nay, AI không chỉ xuất hiện trong các trò chơi, điện thoại hay máy tính. AI còn được ứng dụng đa dạng trong nhiều lĩnh vực của cuộc sống như học tập, giải trí, y tế, nông nghiệp, giao thông, giáo dục… Ở mỗi lĩnh vực, AI đều giúp con người làm việc hiệu quả và sáng tạo hơn. Sau đây, chúng ta sẽ tìm hiểu một số ví dụ về ứng dụng AI trong các lĩnh vực khác nhau.\na) Ứng dụng AI trong nông nghiệp\nHình 11.2. Ứng dụng AI trong nông nghiệp\nTrong nông nghiệp, AI ngày càng được ứng dụng sâu rộng, giúp người nông dân trong quá trình tạo ra sản phẩm, giảm chi phí và nâng cao hiệu quả kinh tế. AI hỗ trợ người nông dân trong dự báo và ra quyết định, tự động hoá nhiều công đoạn từ gieo trồng đến thu hoạch.\n- Dự báo thời tiết, mùa vụ và giá cả\nAI giúp xác định thời điểm gieo trồng, tưới tiêu và thu hoạch phù hợp.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "185493f309eae7cc87f1d317ca8c77510e2643c4",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1103,
+      "length_token": 541,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "34e852075a24fda08cb28e302c1514563814eb78",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n...\nAI giúp xác định thời điểm gieo trồng, tưới tiêu và thu hoạch phù hợp.\nVí dụ như hệ thống AI dự báo mưa trong 72 giờ, hỗ trợ điều chỉnh lịch tưới tiêu kịp thời.\n- Giám sát cây trồng bằng máy bay không người lái (drone)\nSử dụng drone gắn camera độ phân giải cao thu thập ảnh định kì, hệ thống AI được tích hợp giúp phát hiện sớm sâu bệnh và thiếu dinh dưỡng. AI sẽ cảnh báo qua ứng dụng di động để người nông dân can thiệp kịp thời.\n- Robot tự động gieo hạt, phun thuốc, thu hoạch\nSử dụng robot tự động hoạt động liên tục 24/7 theo lệnh AI, giúp giảm lượng phân bón lá so với phương pháp thủ công.\n● Phân tích dữ liệu thị trường và chọn giống\nAI khảo sát xu hướng tiêu thụ, so sánh các giống cây để đề xuất chọn giống có năng suất cao, phù hợp nhu cầu xuất khẩu.\nNhững lợi ích kinh tế và bền vững mà AI mang lại như giảm thất thoát phân bón, thuốc trừ sâu và nước; tăng năng suất nhờ thu hoạch đúng lúc; hạn chế lãng phí tài nguyên. Do đó, ứng dụng AI trong nông nghiệp hứa hẹn mở ra một kỉ nguyên của nông nghiệp thông minh.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "12f0954a99494867ed391cd632105ec457596694",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 972,
+      "length_token": 492,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "267e64866c7d69f8b477cfd838e2aa2b17f61b4f",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\nAI giúp tối ưu hoá quy trình sản xuất nông nghiệp, giảm chi phí và tự động hóa từ gieo trồng đến thu hoạch. Nhờ đó, nông dân giảm lãng phí phân bón, thuốc trừ sâu và nước, đồng thời tăng năng suất và hướng tới canh tác thông minh, bền vững.\nb) Ứng dụng AI trong y tế\nHình 11.3. Ứng dụng AI trong y tế\nNhờ sự phát triển mạnh mẽ của trí tuệ nhân tạo, ngành y tế đã thay đổi sâu rộng. AI giúp bác sĩ làm việc hiệu quả hơn và nâng cao chất lượng chăm sóc từ phòng khám nhỏ đến bệnh viện lớn. AI hỗ trợ quá trình chẩn đoán, điều trị và theo dõi sức khoẻ một cách toàn diện.\n● Phân tích hình ảnh y tế\nAI đọc và phân tích hình ảnh X-quang, MRI, CT. Nhờ đó AI giúp phát hiện sớm ung thư, viêm phổi, tổn thương xương mà mắt thường dễ bỏ sót.\n- Dự báo nguy cơ bệnh tật\nAI tổng hợp thông tin sức khoẻ cá nhân để ước tính nguy cơ tiểu đường, tim mạch, ung thư. Nhờ đó AI sẽ hỗ trợ biện pháp phòng ngừa sớm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cfa413013fee31aa5407632aeea10970bc6b5054",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 664,
+      "length_token": 346,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "267e64866c7d69f8b477cfd838e2aa2b17f61b4f",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\nAI tổng hợp thông tin sức khoẻ cá nhân để ước tính nguy cơ tiểu đường, tim mạch, ung thư. Nhờ đó AI sẽ hỗ trợ biện pháp phòng ngừa sớm.\n- Hỗ trợ xây dựng phác đồ điều trị\nDựa trên dữ liệu y học và đặc điểm từng bệnh nhân, AI sẽ đề xuất phác đồ, lựa chọn thuốc và liều lượng phù hợp.\n● Theo dõi và nhắc nhở điều trị\nAI giám sát quá trình hồi phục, nhắc uống thuốc, tái khám đúng hẹn. AI cảnh báo kịp thời các dấu hiệu tái phát.\nNhờ AI, các bác sĩ như có thêm 'trợ lí thông minh' để khám chữa bệnh nhanh chóng, chính xác và giảm bớt gánh nặng, góp phần bảo vệ sức khoẻ cộng đồng bền vững.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "92840294b6bfc21954991fe2155853505ac2df88",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 883,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "176b6597246749fe7c3d115f7b9da8c8189cad8b",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\nAI phân tích hình ảnh y tế, dự báo nguy cơ và tự động đề xuất phác đồ điều trị. Nhờ đó, bác sĩ phát hiện bệnh sớm, nâng cao độ chính xác chẩn đoán, giảm thời gian chờ và cải thiện hiệu quả chăm sóc sức khoẻ.\nc) Ứng dụng AI trong giáo dục\nHình 11.4. Ứng dụng AI trong giáo dục\nTrong lĩnh vực giáo dục, AI đang làm thay đổi cách dạy và học. AI có thể giúp mỗi học sinh học theo một tiến trình riêng, từ đó phát huy tối đa thế mạnh và khắc phục điểm yếu.\n- Tạo hệ thống học tập thông minh\n- Hệ thống trực tuyến tích hợp AI sẽ tự động điều chỉnh nội dung và cấp độ bài\ngiảng theo năng lực của từng học sinh.\n- Cá nhân hoá quá trình học\nAI theo dõi tiến trình học, phát hiện chỗ học sinh còn hổng kiến thức. Sau đó, AI gợi ý bài tập, tài liệu hoặc video bổ trợ kịp thời.\n- Giải đáp thắc mắc và phản hồi tức thì\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "2c6a103ee30b929d0dcc82637776d78cdd66d77e",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 834,
+      "length_token": 411,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "176b6597246749fe7c3d115f7b9da8c8189cad8b",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\n- Giải đáp thắc mắc và phản hồi tức thì\nChatbot và công cụ điểm tự động giúp học sinh được hướng dẫn, sửa lỗi ngay lập tức mà không cần chờ giáo viên.\n- Hỗ trợ giáo viên quản lí lớp học\nAI tổng hợp kết quả học tập, phát hiện học sinh gặp khó khăn. AI cũng tự động chấm bài và báo cáo chi tiết để giáo viên can thiệp đúng lúc.\n● Hỗ trợ học ngoại ngữ và kĩ năng mới\nỨng dụng AI mô phỏng đối thoại, luyện phát âm, cung cấp bài tập tương tác. AI giúp học sinh rèn luyện ngôn ngữ và kĩ năng mềm hiệu quả.\nNhờ những ứng dụng này, AI đang làm cho việc học tập trở nên linh hoạt, hiệu quả và phù hợp hơn với từng học sinh. AI không chỉ hỗ trợ thầy cô mà còn giúp mỗi học sinh phát triển tốt hơn, giải quyết được nhiều khó khăn trong học tập và cuộc sống hằng ngày.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "5cdf0a98da966bf2e0caa2209a171b92f4294fe3",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 936,
+      "length_token": 452,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "6e12619ad74844f0e5cbdd4d57703ed85c169669",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\nAI có thể hỗ trợ cá nhân hóa học tập theo trình độ của từng học sinh, tự động điều chỉnh bài học và phát hiện điểm yếu để hỗ trợ kịp thời. Nhờ đó, việc học trở nên linh hoạt, hiệu quả và phù hợp hơn với mỗi học sinh.\n2. Lợi ích và khó khăn khi sử dụng AI\nAI mang lại nhiều lợi ích thiết thực cho con người trong học tập, công việc và cuộc sống. Tuy nhiên, giống như bất kì công nghệ nào khác, AI cũng có thể gặp phải những thách thức nếu không được sử dụng đúng cách.\na) Lợi ích của AI\n- -tiết kiệm thời gian: AI làm nhanh việc lặp lại, người dùng tiết kiệm được thời gian.\n- -cá nhân hoá học tập: AI gợi ý bài học phù hợp trình độ của từng người.\n- -gợi ý thông minh: AI đề xuất sách, phim, bài hát theo sở thích cá nhân.\n- -giúp ra quyết định: AI hỗ trợ người dùng chọn phương án tốt nhất.\n- -phát hiện lỗi nhanh: AI tìm và sửa lỗi trong bài làm nhanh hơn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "82f1fa0d17306293f45ecf0c775678a8013af158",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1366,
+      "length_token": 669,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "6e12619ad74844f0e5cbdd4d57703ed85c169669",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Ghi nhớ:\n...\n- -phát hiện lỗi nhanh: AI tìm và sửa lỗi trong bài làm nhanh hơn.\nAI mang lại nhiều lợi ích trong đời sống. Nó giúp chúng ta tiết kiệm thời gian bằng cách làm nhanh những việc lặp lại. AI còn gợi ý bài học phù hợp với trình độ của mỗi người, giúp việc học trở nên dễ dàng hơn. Đặc biệt, AI hỗ trợ người khuyết tật và người lớn tuổi sử dụng công nghệ thông qua nhận dạng giọng nói và điều khiển thông minh.\nb) Khó khăn khi sử dụng AI\n- -phụ thuộc máy móc: Nếu máy tính hỏng hoặc mất điện, AI sẽ ngừng hoạt động và không giúp được gì.\n- -thiếu cảm xúc và đạo đức: AI không có lòng trắc ẩn và không hiểu đúng - sai như con người.\n- -có thể gây ra nguy cơ mất việc làm: Những công việc mang tính lặp lại, đơn giản dễ bị AI thay thế. Nếu người lao động không chủ động nâng cao kĩ năng số và năng lực sử dụng AI, họ có thể gặp khó khăn trong việc duy trì việc làm.\nBên cạnh những lợi ích, AI cũng đem lại không ít khó khăn. Nếu phụ thuộc quá nhiều vào máy móc, con người có thể dần mất đi khả năng tự suy nghĩ và giải quyết vấn đề. Hơn nữa, AI không có cảm xúc hay đạo đức như con người nên đôi khi không hiểu được các tình huống cần sự đồng cảm. Ngoài ra, việc AI thay thế một số công việc đơn giản có thể khiến một số người lao động mất việc làm nếu không kịp thích nghi với các kĩ năng mới.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "335d111ae9472a38664d36d8379ac6751ea7ea57",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 407,
+      "length_token": 209,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nAI hỗ trợ ra quyết định nhanh, chính xác nhờ xử lí khối lượng dữ liệu lớn và cá nhân hóa theo nhu cầu người dùng.\nTuy vậy, lạm dụng AI sẽ làm giảm kĩ năng tự suy nghĩ, sự sáng tạo, thiếu sự đồng cảm. AI cũng dần thay thế một số công việc đơn giản gây ra nguy cơ thất nghiệp cho con người.\n3. Thảo luận tác động của ứng dụng AI cụ thể\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b5c72cbab020360619597ac3b826f1b9f70f37fd",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1014,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "02198cb16b6950b38bc95aff412095cbccc24773",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ\nChia nhóm trong lớp để thảo luận tình huống phía dưới. Sau khi các nhóm thảo luận xong tình huống sẽ cử một bạn trong mỗi nhóm trình bày nội dung trước lớp.\nTình huống\nMột trong những ứng dụng AI rất phổ biến trong đời sống hiện nay là hệ thống giao thông thông minh . Ta có thể thấy các đèn giao thông ở thành phố không còn chỉ hoạt động theo thời gian cố định mà chúng đã được điều khiển bằng AI để điều chỉnh dòng xe một cách hợp lí. Hệ thống giao thông thông minh sử dụng các cảm biến và camera để theo dõi lưu lượng xe, giúp điều khiển đèn giao thông sao cho giảm tắc nghẽn, để các phương tiện di chuyển nhanh chóng hơn.\nCâu hỏi thảo luận:\n1. Lợi ích của hệ thống giao thông thông minh là gì?\n2. Những khó khăn hoặc thách thức mà hệ thống giao thông thông minh gặp phải là gì?\n3. Liệu AI có thể thay thế hoàn toàn con người trong việc điều khiển giao thông không?\nHướng dẫn\n1. Lợi ích của hệ thống giao thông thông minh.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "74513bbb2547e85a9135455ace3e9a546c832f1d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1078,
+      "length_token": 485,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "02198cb16b6950b38bc95aff412095cbccc24773",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Thực hành:\n...\n1. Lợi ích của hệ thống giao thông thông minh.\n- Hệ thống này giúp giảm tắc nghẽn giao thông như thế nào? Nó có thể giúp tiết kiệm thời gian và làm cho các phương tiện di chuyển nhanh hơn không?\n- Hệ thống này có thể giúp giảm tai nạn giao thông bằng cách nào?\n2. Những khó khăn hay thách thức mà hệ thống giao thông thông minh gặp phải.\n- Hệ thống này có thể gặp sự cố không? Ví dụ như khi có sự cố về công nghệ hoặc khi có các tình huống không thể đoán trước được (như tai nạn hoặc thời tiết xấu)?\n- Liệu chi phí để lắp đặt và duy trì hệ thống giao thông thông minh có phải là một vấn đề lớn không?\n3. Liệu AI có thể thay thế hoàn toàn con người trong việc điều khiển giao thông không?\nLiệu con người vẫn cần có mặt để xử lí các tình huống đặc biệt hay không?\nHệ thống giao thông thông minh giảm tắc nghẽn, rút ngắn thời gian di chuyển và hạn chế tai nạn. Tuy nhiên, chi phí đầu tư lớn và nguy cơ trục trặc trong tình huống bất ngờ đòi hỏi con người phải can thiệp để đảm bảo an toàn và hiệu quả.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8c028da568e00f7f353e9f1e24b57b71d3c599d2",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1070,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Nối ý đúng: Nối mỗi ưu điểm hoặc nhược điểm của AI ở cột A với mô tả tương ứng ở cột B.\n2. Em có đồng ý với ý kiến: 'AI càng phát triển thì con người càng lười suy nghĩ'? Vì sao?\n| Cột A | Cột B |\n|--------------------------------------|----------------------------------------------------------|\n| a) AI giúp đưa ra quyết định nhanh. | 1) Đưa ra bài tập và lộ trình phù hợp cho từng học sinh. |\n| b) AI có thể hỗ trợ học tập cá nhân. | 2) Có thể thực hiện các công việc đơn giản. |\n| c) AI không có cảm xúc. | 3) Có thể đưa ra quyết định thiếu sự đồng cảm. |\n| d) AI thay thế lao động đơn giản. | 4) Xử lí dữ liệu nhanh, chính xác. |\n3. Cho tình huống: Ở trường A, nhà trường lắp đặt camera AI để giám sát hành lang và điểm danh học sinh. Tuy nhiên, đôi khi hệ thống nhận nhầm học sinh, khiến một số bạn bị đánh dấu nghỉ dù có mặt.\nEm hãy trả lời câu hỏi sau:\n- a) Việc dùng AI trong trường hợp này có lợi ích gì?\n- b) Em thấy có điểm gì cần cải thiện để sử dụng AI hợp lí hơn?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "9fda47aafc4124772d47dcc00def30aa00a332a3",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 315,
+      "length_token": 143,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nAI ngày càng được ứng dụng nhiều trong các lĩnh vực quan trọng như y tế, giáo dục, sản xuất và giao thông. Trong đó, hệ thống giao thông thông minh là một ví dụ cụ thể. Tác động của AI sẽ ngày càng sâu rộng hơn trong cuộc sống của con người.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ae77b8850d42f295b98b9d79db4abfa36e5572ea",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 767,
+      "length_token": 395,
+      "source_file": "ttnt\\Lop6\\LT\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson11/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nHằng ngày, em có thể bắt gặp nhiều ứng dụng của AI trong cuộc sống (ví dụ: trợ lí ảo trên điện thoại, xe tự lái, robot hút bụi, phần mềm học tập thông minh,…).\nEm hãy chọn một ứng dụng AI mà em biết hoặc em tự tìm hiểu, sau đó trả lời các câu hỏi sau:\n1. Ứng dụng AI đó thuộc lĩnh vực nào?\n2. Lợi ích mà AI mang lại cho người sử dụng là gì?\n3. Theo em, có khó khăn hoặc hạn chế nào khi sử dụng ứng dụng AI này không?\n4. Nếu được cải tiến ứng dụng đó, em muốn bổ sung tính năng gì?\nGợi ý. Em có thể hỏi người thân, bạn bè, tìm trên Internet hoặc quan sát xung quanh để lấy ví dụ thực tế. Viết câu trả lời ngắn gọn, dễ hiểu cho từng ý trên. Khuyến khích minh hoạ bằng hình vẽ hoặc ảnh (nếu có).\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 11]"
+  }
+]

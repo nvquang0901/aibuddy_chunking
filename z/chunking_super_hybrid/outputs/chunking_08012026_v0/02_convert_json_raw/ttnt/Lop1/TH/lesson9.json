@@ -1,0 +1,62 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0216697bb0eb104cd5a6658390c6233133f540a2",
+      "heading": "Mục tiêu",
+      "length": 286,
+      "length_token": 133
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được lí do cần nói đúng và rõ ràng thì máy mới hiểu được.\n- Trình bày được cách em trò chuyện với máy để máy hiểu được yêu cầu và phản hồi lại.\n- Sử dụng công cụ AI Buddy để luyện tập nói chuyện, nhận diện phản hồi phù hợp từ máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "6f3172cf007504872adf460927f96ac9d587ce08",
+      "heading": "Tóm tắt kiến thức",
+      "length": 59,
+      "length_token": 34
+    },
+    "page_content": "Tóm TẮT Kiến Thức\nEm cần nói rõ ràng, ngắn gọn để máy hiểu."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d4233cfb50b9837546059fc45366653b3500be65",
+      "heading": "Câu hỏi và bài tập",
+      "length": 1176,
+      "length_token": 647
+    },
+    "page_content": "1. Vì sao khi dạy máy, cần lặp lại các câu nói nhiều lần?\n- A. Vì máy dễ bị mất tập trung.\n- B. Vì việc lặp lại giúp máy hiểu rõ hơn.\n- C. Vì máy cần nghỉ giải lao.\n2. Nếu máy trả lời không đúng, em sẽ làm gì?\n- A. Em lặp lại câu nói rõ ràng, dễ hiểu hơn.\n- B. Em kể chuyện cho máy nghe.\n4. C . Em ghi âm một bài hát.\n3. Cách nào sau đây giúp máy hiểu em hơn?\n- A. Nói thật nhanh và to.\n- B. Nói rõ ràng, dễ hiểu.\n- C. Nói tiếng nước ngoài bất kì.\n4. Vì sao máy trả lời sai?\n- A. Vì máy chưa hiểu em nói.\n- B. Vì máy đang buồn.\n- C. Vì máy bị ốm.\n5. Máy cần gì để hiểu em?\n- A. Tai nghe to.\n- B. Câu lệnh rõ ràng từ em.\n- C. Bạn cùng lớp giúp.\n6. Ghép câu hỏi mà máy có thể hiểu và câu trả lời tương ứng.\n7. Khi em muốn máy bật một bài hát, em sẽ nói câu nào dưới đây để máy hiểu và làm theo?\n- A. Bật bài hát 'con cò bé bé' giúp em nhé!\n- B. Trời hôm nay thật đẹp, em thích trời xanh.\n- C. Em đang buồn ngủ, muốn nghỉ ngơi.\n8. Theo em, cách nói nào dưới đây giúp máy hiểu và làm đúng yêu cầu nhất?\n- A. Em muốn nghe nhạc.\n- B. Hãy bật nhạc.\n- C. Nhạc hay quá!\n| Câu hỏi |\n|--------------------------|\n| 1. Bạn tên là gì? |\n| 2. Bạn học lớp mấy? |\n| 3. Bạn có thể hát không? |"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "4b1324dfe4bbd4d3c007d4c457ccb1988eca3489",
+      "heading": "Thực hành",
+      "length": 2185,
+      "length_token": 1084
+    },
+    "page_content": "Nhiệm vụ 1: Trò chuyện khởi động cùng AI Buddy\nThực hiện các bước chào hỏi đơn giản cùng AI Buddy .\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\nHình 1. Kích hoạt nhiệm vụ thực hành\nBước 3: Nhấn nút Ghi âm . Nói lần lượt từng câu sau theo thứ tự:\n- -mình tên là [tên của em], còn bạn?\n- -bạn học lớp mấy?\n- -bạn khoẻ không?\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\nHình 2. Trò chuyện cùng AI Buddy\nNhiệm vụ 2: Nói chuyện về học tập\nDùng AI Buddy để ôn tập một nội dung đơn giản.\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn nút Ghi âm và nói lần lượt từng câu sau:\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\n| Câu lệnh của em | Kết quả mong đợi |\n|-----------------------|---------------------------------------------------------------------------------------|\n| Mình muốn ôn bài. | Bạn muốn ôn bài môn gì? |\n| Mình ôn bài môn Toán. | Bạn học phép cộng hay phép trừ? |\n| Mình học phép cộng. | AI Buddy hiển thị các phép toán cộng đơn giản như: '1 + 4 = ?' '2 + 3 = ?' '3 + 5 =?' |\nNhiệm vụ 3: Dạy máy hiểu các câu chào\nDạy máy các cách chào khác như: 'chào buổi sáng!', 'xin chào bạn nhỏ!',...\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 3 .\nBước 3: Nhấn nút Ghi âm và nói lần lượt từng câu như sau:\n| Câu của em | Kết quả mong đợi |\n|-----------------|------------------------|\n| Chào buổi sáng! | Chào buổi sáng! |\n| Chào buổi tối! | Chào buổi tối! |\n| Tạm biệt nhé! | Tạm biệt! Hẹn gặp lại! |\nNhiệm vụ 4: Trò chuyện sáng tạo với AI Buddy\nTạo một đoạn đối thoại vui vẻ với AI Buddy .\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 4 .\nBước 3: Nhấn Ghi âm . Nói các câu mà em muốn giao tiếp với AI Buddy .\nGợi ý:\n- -bạn thích ăn gì?\n- -bạn biết hát bài gì không?\n- -bạn có thích vẽ tranh không?\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy ."
+  }
+]

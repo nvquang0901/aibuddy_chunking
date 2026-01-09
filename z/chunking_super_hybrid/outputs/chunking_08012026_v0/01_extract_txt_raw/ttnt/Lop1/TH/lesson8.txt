@@ -1,0 +1,96 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận ra rằng cần nói rõ ràng để máy hiểu và làm theo.
+- Nói được lệnh để máy thực hiện đúng yêu cầu.
+- Sử dụng công cụ AI Buddy để  luyện  kĩ  năng nói rõ ràng, giúp máy thực hiện đúng yêu cầu.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến Thức
+Em cần nói từ đúng, rõ ràng và ngắn gọn để máy hiểu và làm theo.
+
+## Heading: Câu hỏi và bài tập
+
+1. Khi em nói: 'cho em bài tập về phép cộng, nhưng đừng khó quá!', máy sẽ:
+- A. Đưa em bài tập về phép cộng dễ.
+- B. Không hiểu rõ yêu cầu.
+- C. Tắt máy.
+2. Câu nào sau đây có thể giúp máy hiểu đúng yêu cầu của em?
+- A. Em muốn nghe bài hát giống trên ti vi hôm qua.
+- B. Bật bài Một con vịt cho em.
+- C. Cậu cho tớ bài tập dễ thôi.
+3. Máy có thể hiểu khi em nói yêu cầu như thế nào?
+- A. Nói không có từ khoá.
+- B. Nói dài dòng.
+- C. Nói ngắn gọn, rõ ràng.
+4. Khi em nói: 'bật bài hát Rửa mặt như mèo! ', loa thông minh có thể thực hiện như thế nào?
+- A. Mở chính xác bài hát đó.
+- B. Không hiểu vì không có từ khoá.
+- C. Phát bài hát bất kì.
+5. Em nói: 'đọc truyện có nhân vật vui tính!', máy sẽ phản hồi như thế nào?
+- A. Tự chọn truyện có nhân vật vui tính và đọc cho em.
+- B. Không có phản hồi nào.
+- C. Hỏi lại em cụ thể hơn.
+6. Linh nói với máy: 'kể chuyện Cô bé quàng khăn đỏ! '. Từ khoá nào giúp máy mở đúng truyện Linh muốn nghe?
+- A. Kể chuyện.
+- B. Khăn đỏ.
+- C. Cô bé quàng khăn đỏ.
+7. Ghép mỗi câu lệnh với một hành động của máy cho phù hợp.
+8. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+| Câu lệnh                              | Hành động của máy                  |
+|---------------------------------------|------------------------------------|
+| 1. Bật bài Em yêu trường em!          | a) Hiển thị bài toán cộng đơn giản |
+| 2. Cho mình bài dễ như hôm trước nhé! | b) Chọn một truyện hài hước        |
+| 3. Em muốn ôn tập Toán lớp 1!         | c) Không hiểu yêu cầu              |
+| 4. Kể chuyện vui đi!                  | d) Phát bài hát Em yêu trường em   |
+| Phát biểu                                                 | Đúng   | Sai   |
+|-----------------------------------------------------------|--------|-------|
+| a) Máy có thể hiểu mọi câu nói, kể cả câu không rõ nghĩa. |        |       |
+| b) Nói có từ khoá giúp máy hiểu dễ hơn.                   |        |       |
+| c) Càng nói dài, máy càng hiểu đúng.                      |        |       |
+| d) Câu ngắn gọn, rõ ràng giúp máy dễ hiểu hơn.            |        |       |
+9. Em chọn từ khoá Bật hoặc Kể và thay vào chỗ trống phù hợp:
+-  \_\_(1)\_\_ bài Trống cơm !
+-  \_\_(2)\_\_ truyện cổ tích đi!
+-  \_\_(3)\_\_ về một loài vật đáng yêu!
+-  \_\_(4)\_\_ ti vi cho em!
+10. a) Em hãy kể về một lần em nói chuyện với AI Buddy hoặc máy thông minh trong nhà mà máy không hiểu.
+- b) Theo em, vì sao máy không hiểu? Em sẽ sửa lại câu nói đó như thế nào để máy hiểu?
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Bật nhạc bằng câu lệnh
+Kiểm tra xem AI Buddy có hiểu yêu cầu của em khi em nói câu ngắn gọn, có từ khoá hay không.
+Hướng dẫn:
+Bước 1: Truy cập vào link https://aibuddy.vn/.
+- Bước 2: Nhấn vào Ghi âm ,  nói:  Lớp 1 bài 8 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .
+Bước 3: Nhấn vào Ghi âm và nói lần lượt từng câu lệnh sau:
+| Câu lệnh của em                                    | Kết quả mong đợi                                                               |
+|----------------------------------------------------|--------------------------------------------------------------------------------|
+| Bật bài hát thiếu nhi cho mình đi!                 | Máy bật ngẫu nhiên 1 trong 3 bài: Em yêu trường em; Bắc kim thang; Trống cơm . |
+| Cho em nghe bài Em yêu trường em !                 | Máy bật đúng bài Em yêu trường em .                                            |
+| Em muốn nghe bài Con cò bé bé do chị Xuân Mai hát. | Máy bật đúng bài Con cò bé bé do Xuân Mai hát.                                 |
+| Tớ muốn nghe nhạc nhẹ hôm qua.                     | Máy không hiểu yêu cầu.                                                        |
+Bước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .
+Em kiểm tra lại kết quả phản hồi của AI Buddy bằng cách trả lời các câu hỏi sau:
+- -máy hiểu câu lệnh nào của em? Vì sao?
+- -máy không hiểu câu lệnh nào? Vì sao?
+- -nhấn vào Ghi âm và nói: Tớ yêu âm nhạc!. Máy trả lời thế nào?
+- -em sẽ nói gì để máy bật bài Tạm biệt búp bê thân yêu ?
+Nhiệm vụ 2: Học toán bằng câu lệnh
+Nói câu lệnh đúng để AI Buddy đưa ra bài toán phù hợp.
+Hướng dẫn:
+Bước 1: Truy cập vào link https://aibuddy.vn/.
+Bước 2: Nhấn vào Ghi âm ,  nói:  Lớp 1 bài 8 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .
+Bước 3: Nhấn vào nút Ghi âm và nói lần lượt từng câu sau:
+| Câu lệnh của em                    | Kết quả mong đợi                                                        |
+|------------------------------------|-------------------------------------------------------------------------|
+| Em muốn luyện tập phép cộng.       | Máy hiển thị các bài toán đơn giản: '1 + 4 = ?' '4 + 3 = ?' '6 + 2 = ?' |
+| Cho em làm bài toán cộng với số 3. | Máy hiển thị các bài toán với số 3: '3 + 4 = ?' '3 + 1 = ?' '3 + 2 = ?' |
+| Em thích số 5 nhất.                | Không rõ ràng, máy có thể không hiểu.                                   |
+| 2 + 3 = 5 đúng không?              | Máy trả lời: 'đúng rồi. 2 + 3 = 5'.                                     |
+Bước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .
+Em kiểm tra lại kết quả phản hồi của AI Buddy bằng cách trả lời các câu hỏi sau:
+- -máy hiểu câu nào mà em nói? Máy phản hồi câu đó như thế nào?
+- -máy không hiểu câu nào? Máy phản hồi câu đó như thế nào?

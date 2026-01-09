@@ -1,0 +1,308 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2a2a760f8550a1a83a79223840c47633ffd00fbf",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 312,
+      "length_token": 145,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Khám phá được bản chất của Học máy và phân biệt hai dạng bài toán cơ bản: Hồi quy và Phân loại.\n- Phân tích vai trò của dữ liệu và đánh giá ảnh hưởng của dữ liệu đến kết quả mô hình."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e465e7f3961f2c4da1e3223563d9ca15791097f0",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 336,
+      "length_token": 170,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Bản chất của Học máy là quá trình tìm quy luật từ dữ liệu.\n- Hai dạng bài toán chính:\n- Hồi quy: Dự đoán giá trị số liên tục.\n- Phân loại: Gán nhãn cho dữ liệu.\n- Dữ liệu càng đa dạng, chất lượng càng cao, mô hình càng chính xác."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a06219aa1efd66386ab5426f196edf6e1f0db5f9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 917,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4da23ea264eb8be2e3030954ec59d3973653df57",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Câu hỏi và bài tập:\n10.1. Bản chất cốt lõi của Học máy là gì?\n- A. Lập trình sẵn mọi bước xử lí và ràng buộc chặt chẽ các điều kiện.\n- B. Dùng dữ liệu lịch sử để tự khám phá quy luật và áp dụng quy luật đó vào trường hợp mới.\n- C. Tự động sinh ra phần cứng mới khi gặp dữ liệu lớn.\n- D. Lưu trữ dữ liệu rồi trả lại nguyên văn cho người dùng.\n- 10.2. Tình huống nào sau đây là bài toán Phân loại, chứ không phải bài toán Hồi quy?\n- A. Ước tính lượng mưa (milimet) ngày mai ở Hà Nội.\n- B. Dự đoán giá cà phê (nghìn đồng/kg) vào tuần tới.\n- C. Xác định ảnh chụp là mèo hay chó.\n- D. Tính điểm trung bình học kì của học sinh dựa trên điểm kiểm tra thành phần.\n- 10.3. Tình huống nào sau đây không thuộc dạng bài toán Hồi quy?\n- A. Dự đoán số học sinh sẽ tham gia câu lạc bộ đọc sách năm tới.\n- B. Xác định một giao dịch có phải là lừa đảo hay không.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5bacf987a4527e2289b0da8fd8263769e98db020",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 652,
+      "length_token": 326,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4da23ea264eb8be2e3030954ec59d3973653df57",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- B. Xác định một giao dịch có phải là lừa đảo hay không.\n- C. Ước lượng mức độ ô nhiễm không khí (chỉ số AQI) trong ngày mai.\n- D. Dự báo sản lượng nông sản (tấn) của một vụ mùa.\n- 10.4. Điều gì có khả năng xảy ra nhất nếu dữ liệu dùng để huấn luyện một mô hình Học máy có sự thiên lệch (bias) hoặc không đầy đủ?\n- A. Mô hình sẽ học nhanh hơn và cho kết quả chính xác hơn.\n- B. Mô hình sẽ gặp khó khăn trong việc khái quát hoá và có thể đưa ra dự đoán sai lệch cho các trường hợp mới.\n- C. Mô hình sẽ tự động điều chỉnh và loại bỏ phần dữ liệu thiên lệch.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "66b4e634793b96bb4ea892450e8cbd1d0ca1e3aa",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1580,
+      "length_token": 647,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4da23ea264eb8be2e3030954ec59d3973653df57",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- C. Mô hình sẽ tự động điều chỉnh và loại bỏ phần dữ liệu thiên lệch.\n- D. Mô hình chỉ hoạt động tốt với những dữ liệu giống hệt với dữ liệu huấn luyện.\n10.5. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Học máy là việc máy tính được lập trình chi tiết từng bước để giải quyết một vấn đề. | | |\n| b) Dữ liệu đa dạng giúp mô hình học được nhiều đặc điểm khác nhau và dự đoán tốt cho những trường hợp chưa từng thấy. | | |\n| c) Dự đoán Đỗ tốt nghiệp hay Trượt tốt nghiệp là một ví dụ của bài toán Hồi quy. | | |\n| d) Bước Tiền xử lí dữ liệu giúp loại bỏ các giá trị sai hoặc không đầy đủ trong dữ liệu. | | |\n10.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Chất lượng dữ liệu huấn luyện (tính chính xác, đầy đủ) có ảnh hưởng trực tiếp đến độ tin cậy của mô hình. | | |\n| b) Việc thu thập càng nhiều dữ liệu càng tốt, bất kể chất lượng, sẽ luôn đảm bảo mô hình có hiệu suất cao hơn. | | |\n| c) Dữ liệu huấn luyện chỉ nên chứa các trường hợp \"tốt\" để mô hình không học được các mẫu xấu. | | |\n| d) Nếu dữ liệu huấn luyện không đại diện cho thực tế, mô hình có thể hoạt động kém hiệu quả khi gặp các tình huống trong thế giới thực. | | |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "85757cbd1b70ef4c9fdd8e8195683cd5de12418f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 2403,
+      "length_token": 1045,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4da23ea264eb8be2e3030954ec59d3973653df57",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- D. Mô hình chỉ hoạt động tốt với những dữ liệu giống hệt với dữ liệu huấn luyện.\n10.5. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Học máy là việc máy tính được lập trình chi tiết từng bước để giải quyết một vấn đề. | | |\n| b) Dữ liệu đa dạng giúp mô hình học được nhiều đặc điểm khác nhau và dự đoán tốt cho những trường hợp chưa từng thấy. | | |\n| c) Dự đoán Đỗ tốt nghiệp hay Trượt tốt nghiệp là một ví dụ của bài toán Hồi quy. | | |\n| d) Bước Tiền xử lí dữ liệu giúp loại bỏ các giá trị sai hoặc không đầy đủ trong dữ liệu. | | |\n10.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Chất lượng dữ liệu huấn luyện (tính chính xác, đầy đủ) có ảnh hưởng trực tiếp đến độ tin cậy của mô hình. | | |\n| b) Việc thu thập càng nhiều dữ liệu càng tốt, bất kể chất lượng, sẽ luôn đảm bảo mô hình có hiệu suất cao hơn. | | |\n| c) Dữ liệu huấn luyện chỉ nên chứa các trường hợp \"tốt\" để mô hình không học được các mẫu xấu. | | |\n| d) Nếu dữ liệu huấn luyện không đại diện cho thực tế, mô hình có thể hoạt động kém hiệu quả khi gặp các tình huống trong thế giới thực. | | |\n- 10.7. Giải thích ngắn gọn vì sao việc máy tính 'học' từ dữ liệu lại khác biệt so với cách lập trình truyền thống.\n- 10.8. Giải thích vì sao dữ liệu chỉ thu thập từ một trường ở thành phố không đủ để xây dựng ứng dụng dự đoán điểm cho học sinh ở nông thôn.\n- 10.9. Một nhóm học sinh muốn xây dựng một ứng dụng Học máy để giúp phân loại các loại rác thải thành hai loại là Tái chế và Không tái chế.\n- a) Đây là dạng bài toán gì? Giải thích.\n- b) Nêu một ví dụ khác về bài toán tương tự trong đời sống mà kết quả trả về là một nhãn rời rạc.\n- 10.10. Em hãy kể tên hai ứng dụng Học máy trong đời sống tại Việt Nam và xác định bài toán (hồi quy hay Phân loại) mà chúng giải quyết.\n- Trong phần này, các em sẽ thực hành để hiểu rõ hơn về hai dạng bài toán Học máy cơ bản: Hồi quy và Phân loại. Chúng ta sẽ sử dụng các công cụ quen thuộc như bảng tính và Chatgpt để trực quan hoá các nguyên lí này.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "2eaabbafc7150ea5a594014980c4636bda447cd8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 413,
+      "length_token": 185,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "4da23ea264eb8be2e3030954ec59d3973653df57",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- Trong phần này, các em sẽ thực hành để hiểu rõ hơn về hai dạng bài toán Học máy cơ bản: Hồi quy và Phân loại. Chúng ta sẽ sử dụng các công cụ quen thuộc như bảng tính và Chatgpt để trực quan hoá các nguyên lí này.\n- -chuẩn bị: Máy tính cá nhân có kết nối Internet và phần mềm bảng tính (microsoft Excel, Google Sheets)."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b0ff4104415d9988d24e6681c2e772e2d0ace97c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1166,
+      "length_token": 581,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\nNhiệm vụ 10.1. Dự đoán điểm thi thật dựa trên dữ liệu đầu vào\nHãy điều tra dữ liệu thực tế (điểm thi thử, điểm trung bình theo học bạ, xếp loại học lực, điểm thi thật) của 10 đến 20 thí sinh những năm trước. Dựa vào dữ liệu đó, ước lượng điểm thi của bạn Minh Châu. Biết rằng Minh Châu có điểm thi thử là 23.5, học lực Khá, điểm trung bình học bạ là 8.2.\nHướng dẫn:\nBước 1.\n(phần hướng dẫn sau đây sử dụng Google Sheets để minh hoạ.) Điều tra và nhập dữ liệu vào bảng tính.\nNhập dữ liệu gồm điểm thi thử, điểm trung bình theo học bạ, điểm thi thật của 10 thí sinh (bảng 10.1) vào bảng tính.\nBảng 10.1. Dữ liệu điểm giả định\n| Tên | Điểm thi thử | Điểm TB học bạ | Điểm thi thật |\n|-------|----------------|------------------|-----------------|\n| An | 24 | 8.5 | 25.2 |\n| Bình | 20 | 7.8 | 21.1 |\n| Chi | 27 | 9.1 | 28.3 |\n| Dũng | 19 | 6.9 | 19.5 |\n| Hà | 22 | 8 | 23.3 |\n| Lan | 26 | 9 | 27 |\n| Mai | 23 | 8.2 | 24.5 |\n| Nam | 25 | 8.8 | 26.2 |\n| Oanh | 21 | 7.9 | 22.8 |\n| Phúc | 18 | 6.5 | 18.3 |\nBước 2. Vẽ biểu đồ phân tán thể hiện tương quan giữa điểm thi thử và điểm thi thật.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "2fe31aaca9c0e615d68f38ffe958d6ee077a0bc1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1132,
+      "length_token": 543,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\n...\nVẽ biểu đồ phân tán thể hiện tương quan giữa điểm thi thử và điểm thi thật.\n- Chọn hai cột dữ liệu: Điểm thi thử và Điểm thi thật .\n- Trên thanh công cụ, nháy chuột chọn Chèn (hình 10.1), chọn Biểu đồ . Trong khu vực Trình chỉnh sửa biểu đồ chọn Thiết lập → Loại biểu đồ → Biểu đồ tán xạ (hình 10.2).\nHình 10.1. Thanh công cụ của ứng dụng Google Sheets\nHình 10.2. Thiết lập loại biểu đồ tán xạ để mô tả tương quan giữa các loại điểm thi\nBước 3. Vẽ đường xu hướng thể hiện tương quan giữa điểm thi thử và điểm thi thật.\n- Chọn biểu đồ.\n- Nháy chuột chọn Trình chỉnh sửa biểu đồ → Tuỳ chỉnh → Chuỗi (hình 10.3), nháy chuột đánh dấu chọn Đường chiều hướng (hình 10.4). Trong phần Loại chọn Tuyến tính .\nHình 10.3. Khu vực Tuỳ chỉnh trong Trình chỉnh sửa biểu đồ\nHình 10.4. Hướng dẫn vẽ đường chiều hướng thể hiện đường hồi quy tuyến tính\n- Trong phần Nhãn chọn Sử dụng phương trình để vẽ phương trình hồi quy trên biểu đồ (hình 10.5).\nHình 10.5. Đường xu hướng thể hiện tương quan giữa điểm thi thử và điểm thi thật\nBước 4. Ước lượng điểm thi thật.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d610416522d3e05b130f57c33b369afa79cefad8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1164,
+      "length_token": 570,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\n...\n- Trong phần Nhãn chọn Sử dụng phương trình để vẽ phương trình hồi quy trên biểu đồ (hình 10.5).\nHình 10.5. Đường xu hướng thể hiện tương quan giữa điểm thi thử và điểm thi thật\nBước 4. Ước lượng điểm thi thật.\n- -sao chép phương trình hồi quy hiển thị trên biểu đồ (y = 1.07x - 0.435) vào một ô tính.\n- -ước lượng điểm thi thật của Châu bằng phương trình hồi quy. Giả sử điểm thi thử của Châu là 23.5. Khi đó điểm thi thật ước lượng của Châu sẽ là y = 1.07 x 23.5 - 0.435 ≈ 24.71.\nBước 5. Ước lượng điểm thi thật từ điểm trung bình theo học bạ.\n- -tương tự, thực hiện các bước từ 2 đến 4 (vẽ biểu đồ phân tán, vẽ đường xu hướng, hiển thị phương trình hồi quy và tính toán điểm thi thực tế) với dữ liệu hai cột Điểm TB học bạ và Điểm thi thật (hình 10.6).\nHình 10.6. Đường xu hướng thể hiện tương quan giữa điểm trung bình theo học bạ và điểm thi thật\nNhiệm vụ 10.2. Bài toán Phân loại - Hỗ trợ lựa chọn nguyện vọng đại học\n- -mục tiêu: Hiểu bản chất của bài toán Phân loại và cách AI (qua các LLM như Chatgpt) có thể hỗ trợ trong việc đưa ra các quyết định phân loại phức tạp.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "067e06b20f8b9fed92159fb126583ec94dbb8a11",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1590,
+      "length_token": 757,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\n...\n- -mục tiêu: Hiểu bản chất của bài toán Phân loại và cách AI (qua các LLM như Chatgpt) có thể hỗ trợ trong việc đưa ra các quyết định phân loại phức tạp.\n- -tình huống: Châu đã có điểm thi thật ước lượng từ Nhiệm vụ 10.1 là 24.71 điểm (khối A00/A01). Châu có học lực Khá/giỏi, ước mơ nghề nghiệp là Kĩ sư phần mềm và mong muốn học ở thành phố lớn, trường có danh tiếng tốt và cơ hội việc làm cao. Châu cần xác định ba nguyện vọng đại học phù hợp để tối ưu cơ hội trúng tuyển.\n- -yêu cầu: Em sẽ phân loại các nguyện vọng đại học cho Châu, sau đó sử dụng một LLM (ví dụ: Chatgpt) để nhận đề xuất phân loại tương tự và cuối cùng so sánh kết quả.\nHướng dẫn:\nBước 1. Phân loại nguyện vọng.\n- -dựa trên thông tin của Châu, em hãy nghiên cứu (hoặc tự suy luận dựa trên kiến thức phổ biến) và điền vào Bảng 10.2 ba nguyện vọng đại học theo ba nhóm: an toàn, phù hợp, thử thách.\nBảng 10.2. Bảng nguyện vọng phân loại cho bạn Minh Châu\n| Nguyện vọng | Đại học | Ngành | Điểm chuẩn năm trước | Điểm dự kiến của Châu | Tình trạng |\n|---------------|--------------------|-----------------------|------------------------|-------------------------|----------------|\n| An toàn | [tên Đhan toàn] | [tên Ngành An toàn] | [điểm chuẩn] | 24.71 | [chắc chắn đỗ] |\n| Phù hợp | [tên ĐH Phù hợp] | [tên Ngành Phù hợp] | [điểm chuẩn] | 24.71 | [khả năng cao] |\n| Thử thách | [tên ĐH Thử thách] | [tên Ngành Thử thách] | [điểm chuẩn] | 24.71 | [cần cố gắng] |\nBước 2. Sử dụng Chatgpt để phân loại và đề xuất nguyện vọng cho Châu.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "0e3ec256facdec71700aac90d89cfca11089309d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1738,
+      "length_token": 817,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\n...\n- -dựa trên thông tin của Châu, em hãy nghiên cứu (hoặc tự suy luận dựa trên kiến thức phổ biến) và điền vào Bảng 10.2 ba nguyện vọng đại học theo ba nhóm: an toàn, phù hợp, thử thách.\nBảng 10.2. Bảng nguyện vọng phân loại cho bạn Minh Châu\n| Nguyện vọng | Đại học | Ngành | Điểm chuẩn năm trước | Điểm dự kiến của Châu | Tình trạng |\n|---------------|--------------------|-----------------------|------------------------|-------------------------|----------------|\n| An toàn | [tên Đhan toàn] | [tên Ngành An toàn] | [điểm chuẩn] | 24.71 | [chắc chắn đỗ] |\n| Phù hợp | [tên ĐH Phù hợp] | [tên Ngành Phù hợp] | [điểm chuẩn] | 24.71 | [khả năng cao] |\n| Thử thách | [tên ĐH Thử thách] | [tên Ngành Thử thách] | [điểm chuẩn] | 24.71 | [cần cố gắng] |\nBước 2. Sử dụng Chatgpt để phân loại và đề xuất nguyện vọng cho Châu.\n- -mở trình duyệt web và truy cập Chatgpt (hoặc một LLM tương tự).\n- -nhập một câu hỏi (prompt) tương tự như sau cho Chatgpt:\nTôi có một học sinh tên Châu, dự kiến được 24.71 điểm thi THPT Quốc gia khối A00/A01. Châu có học lực Khá/giỏi, ước mơ làm kĩ sư phần mềm, thích lập trình. Châu muốn học ở thành phố lớn, trường có danh tiếng và cơ hội việc làm cao. Dựa trên thông tin này, hãy đề xuất ba nguyện vọng đại học cho Châu theo ba nhóm: an toàn, phù hợp, thử thách. (nêu rõ tên trường và ngành).\n- -chờ Chatgpt đưa ra câu trả lời.\n- -điền các đề xuất của Chatgpt vào một bảng tương tự như Bảng 1.2.\nBước 3. So sánh và rút kinh nghiệm.\n- -so sánh các nguyện vọng em tự đưa ra ở Bước 1 với đề xuất của Chatgpt ở Bước 2.\n- -thảo luận:\n+ Kết quả phân loại của em và Chatgpt có giống nhau không? Nếu không, điểm khác biệt chính là gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "be6bc0a5cc7afcf1276304b491294eb408969650",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 893,
+      "length_token": 402,
+      "source_file": "ttnt\\Lop12\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5e6fcad5da538bc7810887b97d212054e23f2257",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 10\"]\n### Thực hành:\n...\n+ Kết quả phân loại của em và Chatgpt có giống nhau không? Nếu không, điểm khác biệt chính là gì?\n+ Theo em, đâu là điểm mạnh và điểm yếu khi em tự phân loại so với việc nhờ AI (chatgpt) phân loại trong tình huống này?\n+ Chatgpt đã sử dụng những tiêu chí phân loại nào để đưa ra đề xuất (dựa trên cách nó trình bày câu trả lời)?\n- -kết luận:\n+ Em đã thực hành bài toán Phân loại bằng cách phân loại các trường hợp (nguyện vọng) vào các nhóm (an toàn, phù hợp, thử thách) dựa trên nhiều tiêu chí khác nhau.\n+ AI (thông qua LLM) có khả năng xử lí thông tin phức tạp và đưa ra các đề xuất phân loại có tính logic, tương tự như cách con người đưa ra quyết định dựa trên các quy tắc và kinh nghiệm.\n+ Việc so sánh kết quả giúp em hiểu rõ hơn về cách AI phân loại và vai trò của dữ liệu/tiêu chí trong quá trình này."
+  }
+]

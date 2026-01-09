@@ -1,0 +1,184 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "78a91a7b623431450cf1f89d61748f44ba47f941",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 668,
+      "length_token": 333,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Làm quen với cách hoạt động của mô hình tư thế trong dự án.\n- Lập trình được một trò chơi điều khiển bằng tư thế.\nHình 7.1. Trò chơi điều khiển bằng tư thế, chuyển động\n\n## Khởi động:\nTrong một số trò chơi, người chơi có thể điều khiển nhân vật mà không cần sử dụng bàn phím hay chuột, chỉ thông qua các tư thế hoặc chuyển động của cơ thể. Ví dụ, trong một trò chơi thể thao đánh Tennis ảo, khi người chơi giơ tay phải, nhân vật trong trò chơi cũng giơ vợt bên tay phải lên.\nEm đã từng trải nghiệm những trò chơi như vậy chưa? Nếu có, em hãy kể tên những trò chơi đó."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b6d1638dcad862af1adce53731cdc6318fa08367",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1252,
+      "length_token": 609,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Khám phá"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Khám phá:\n1. Làm quen với mô hình nhận dạng tư thế\nKhi chơi một số trò chơi điều khiển bằng tư thế, nhân vật trong trò chơi sẽ di chuyển hoặc thực hiện hành động giống như những tư thế mà người chơi thực hiện. Chẳng hạn, khi em giơ tay trái thì nhân vật trong trò chơi sẽ di chuyển sang trái hoặc cũng giơ tay trái.\nĐể làm được điều này, máy tính sử dụng một camera (thường là webcam) để ghi lại chuyển động của người dùng. Hình ảnh từ camera sẽ được gửi vào một phần mềm thông minh, ví dụ phần mềm học máy. Trong phần mềm học máy, em có thể 'huấn luyện' mô hình bằng cách cho máy xem nhiều hình ảnh mẫu của các tư thế và chuyển động khác nhau như: giơ tay trái, giơ tay phải, đứng yên,... Sau khi học xong, mô hình sẽ biết cách nhận ra tư thế, chuyển động mà em đang thực hiện trong lúc chơi trò chơi. Khi mô hình được sử dụng trong phần mềm lập trình trực quan, người dùng có thể điều khiển nhân vật trong trò chơi bằng tư thế và chuyển động.\nNhờ mô hình nhận dạng tư thế, máy tính không chỉ quan sát mà còn 'hiểu' được người dùng đang làm gì và giúp trò chơi trở nên sinh động hơn. Đây là một cách rất thú vị để em vừa chơi trò chơi, vừa học về trí tuệ nhân tạo và công nghệ hiện đại."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5848a8ea052054b0630abed56ecff18f937333bf",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1282,
+      "length_token": 618,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Ghi nhớ:\nMô hình nhận dạng tư thế sử dụng camera để ghi lại các tư thế, chuyển động của người chơi, sau đó phân loại các tư thế, chuyển động này và thực hiện hành động trong phần mềm, như di chuyển nhân vật trong trò chơi.\n2. Sử dụng nhóm lệnh mở rộng Cảm biến Video\nNhóm lệnh mở rộng Cảm biến Video trong phần mềm lập trình trực quan cung cấp những công cụ cần thiết để nhận dạng các chuyển động và đưa ra phản hồi phù hợp với từng tư thế, chuyển động của người chơi. Ví dụ, khi người chơi giơ tay trái, nhân vật có thể di chuyển sang trái; khi giơ tay phải, nhân vật sẽ di chuyển sang phải.\nHình 7.2. Nhóm lệnh Cảm biến Video\nMô tả các lệnh trong nhóm lệnh Cảm biến Video :\nkhi chuyển động của video &gt; [giá trị]: Kiểm tra mức độ chuyển động trước camera, [giá trị] là mức nhạy của cảm biến, từ 0 đến 100.\n[giá trị] nhỏ (ví dụ 10): dễ phát hiện chuyển động, kể cả chuyển động nhỏ.\n[giá trị] lớn (ví dụ 70): chỉ phản ứng khi có chuyển động mạnh.\nmở [loại cảm biến] trên [nhân vật]: Bật cảm biến theo dõi chuyển động cho một nhân vật cụ thể.\nmở video [bật/tắt]: Hiển thị hoặc ẩn hình ảnh từ camera.\nđặt độ trong suốt của video thành [giá trị]: Điều chỉnh độ mờ của hình ảnh webcam (0 là rõ nhất, 100 là trong suốt)."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "30c5dd34243adb76c78ba02e8522301d37498814",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 713,
+      "length_token": 357,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Ghi nhớ:\nNhóm lệnh mở rộng Cảm biến Video cho phép nhận dạng hình ảnh từ camera và sử dụng các tư thế, chuyển động cơ thể để điều khiển nhân vật trong trò chơi.\n3. Thực hành: Lập trình trò chơi bắt bóng\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực tuyến Scratch.)\nMô tả trò chơi:\n- Tạo ra nhân vật bóng ở vị trí ngẫu nhiên trên màn hình.\n- Mỗi lần bắt bóng các em sẽ được 1 điểm.\n- Thời gian của trò chơi là 30 giây.\n- Sử dụng cảm biến video để nhận dạng hình ảnh từ camera của máy tính, dùng chuyển động cơ thể (ví dụ: vung tay) để chạm vào nhân vật bóng (bắt bóng). Mỗi khi bóng bị bắt thì sẽ biến mất và hiện ra ở một chỗ khác."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "1bedd8ad1425e56b594652f545c7e4eb1bcb3663",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 306,
+      "length_token": 169,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Thực hành"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Thực hành:\nNhiệm vụ 1. Tạo nhân vật bóng xuất hiện ở vị trí ngẫu nhiên trên màn hình.\nHướng dẫn\nBước 1. Thêm nhân vật bóng (hình 7.3).\nHình 7.3. Thêm nhân vật bóng\nBước 2. Lập trình cho nhân vật bóng xuất hiện ở vị trí ngẫu nhiên (hình 7.4)."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "14268b5dc35d0d7471ec3011a001df69ad762882",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 677,
+      "length_token": 351,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Thực hành"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Thực hành:\nHình 7.4. Lập trình nhân vật bóng hiện ra và xuất hiện ở vị trí ngẫu nhiên.\nNhiệm vụ 2. Tạo biến Điểm và Thời gian để tính điểm và hạn chế thời gian cho trò chơi.\nHướng dẫn\nBước 1. Tạo biến Điểm và Thời gian (hình 7.5). Hai biến này đều trong phần lập trình của nhân vật bóng.\nBước 2. Lập trình cho biến Điểm và biến Thời gian (hình 7.6).\n- Biến Điểm: Giá trị khởi tạo là 0 điểm.\n- Biến Thời gian: Giá trị khởi tạo là 30 giây. Sau đó sẽ đếm ngược về 0 giây và trò chơi sẽ kết thúc. Sử dụng lệnh phát tin tin nhắn 1 và đợi là lệnh kết thúc.\nHình 7.6. Lập trình điều kiện cho biến Điểm và biến Thời gian"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "8850db7d46fca57d9f61ffa135f66c34fa8feab7",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1033,
+      "length_token": 511,
+      "title": "",
+      "heading_join": "Thực hành + Luyện tập",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Thực hành:\n\n## Luyện tập:\n1. Sử dụng nhóm lệnh mở rộng Cảm biến video trong phần mềm lập trình trực quan nhằm mục đích gì?\n- A. Để ghi âm giọng nói của người chơi.\n- B. Để nhận dạng các chuyển động của người chơi và điều khiển nhân vật trong trò chơi.\n- C. Để kiểm tra chất lượng hình ảnh từ camera.\n- D. Để thay đổi màu sắc của nhân vật trong trò chơi.\n2. Điều kiện nào sau đây là cần thiết để mô hình nhận dạng tư thế hoạt động chính xác trong phần mềm lập trình?\n- A. Cảm biến video phải được tắt.\n- B. Camera phải ở góc nghiêng.\n- C. Có đủ ánh sáng và người chơi phải đứng đủ xa.\n- D. Camera phải ghi lại hình ảnh có độ phân giải thấp.\n3. Để trò chơi điều khiển bằng tư thế hoạt động hiệu quả, điều nào sau đây là yếu tố quan trọng?\n- A. Tư thế, chuyển động của người chơi phải được huấn luyện và nhận dạng chính xác.\n- B. Người chơi phải sử dụng bàn phím để điều khiển.\n- C. Hình nền phải có nhiều màu sắc và hoạ tiết.\n- D. Trò chơi phải có âm thanh nền liên tục."
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "8fb9ba31ae390eaeb2411df6059db811038a3a75",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1347,
+      "length_token": 668,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Thực hành"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Thực hành:\nNhiệm vụ 3. Sử dụng nhóm lệnh Cảm biến Video để nhận dạng hình ảnh từ camera máy tính. Sau đó dùng chuyển động cơ thể (ví dụ vung tay) để chạm vào nhân vật bóng (bắt bóng).\nHướng dẫn\nBước 1. Để mở nhóm lệnh Cảm biến Video (hình 7.7), trong phần mềm lập trình trực quan, em thực hiện:\nNháy chuột chọn phần mở rộng nhóm lệnh → chọn Cảm biến Video. Khi đó các lệnh thuộc nhóm lệnh Cảm biến Video xuất hiện.\nHình 7.7. Nhóm lệnh Cảm biến Video\nBước 2. Các lệnh bật camera khi bắt đầu trò chơi như Hình 7.8. Các lệnh này nằm trong phần lập trình của nhân vật bóng.\nHình 7.8. Lập trình camera mở khi bắt đầu trò chơi.\nHình 7.9. Đoạn chương trình bắt bóng\nBước 3. Hoàn thiện đoạn chương trình bắt bóng như Hình 7.9.\nChú ý. Số 20 trong lệnh khi chuyển động của video &gt; 20 có thể điều chỉnh thành số khác tuỳ ý (chẳng hạn, 10 hoặc 30):\n- Nếu camera rất nhạy trong việc bắt chuyển động thì tăng lên 30.\n- Nếu camera bình thường thì có thể sửa từ 20 xuống 10.\nBước 3. Chạy chương trình và ghi nhận kết quả (hình 7.10).\nHình 7.10. Trò chơi kết thúc khi thời gian về 0\nChú ý. Có thể kiểm tra điều kiện của camera để kết thúc trò chơi (hình 7.11). Trò chơi sẽ dừng lại nếu camera không được mở, em chỉ cần dùng lệnh mở video tắt.\nHình 7.11. Nếu camera không bật thì kết thúc trò chơi"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5fa8d2b5d53df68c3e650c6c262f27af2020be8c",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 160,
+      "length_token": 79,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop6/LT/lesson7/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 7\"]\n### Vận dụng:\nSử dụng các lệnh trong nhóm lệnh mở rộng Cảm biến Video để tạo trò chơi Hứng hoa quả."
+  }
+]

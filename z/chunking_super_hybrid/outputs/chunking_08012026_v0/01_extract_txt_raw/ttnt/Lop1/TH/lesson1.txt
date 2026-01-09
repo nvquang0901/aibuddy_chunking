@@ -1,0 +1,66 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận ra máy thông minh có thể hiểu và tự động làm theo yêu cầu của con người.
+- Tương tác  được  với  phần  mềm AI  để  khám  phá  kiến  thức AI  qua hội thoại tự nhiên.
+- Đặt được câu hỏi và hiểu phản hồi từ AI ở mức độ rất đơn giản.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến Thức
+Một số máy thông minh như loa thông minh, đèn thông minh, điện thoại thông minh,... có thể hiểu và làm theo yêu cầu của con người.
+
+## Heading: Câu hỏi và bài tập
+
+1. Quan sát các hình ảnh sau và cho biết máy đang làm gì theo yêu cầu của con người. Mở bài hát
+a)
+b)
+Hình 1. Máy làm theo yêu cầu của con người.
+c)
+2. Quan sát các hình ảnh sau và cho biết máy đang giúp con người làm gì.
+3. Vẽ một chiếc máy thông minh, sau đó trả lời các câu hỏi:
+-  Máy thông minh của em tên là gì?
+-  Máy thông minh giúp em việc gì?
+Hình 2. Máy giúp đỡ con người.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Đăng nhập phần mềm
+AI Buddy
+Thực hiện đăng nhập tài khoản để sử dụng AI Buddy .
+Hướng dẫn
+: Sử dụng máy tính có kết nối Internet để đăng nhập vào AI Buddy .
+Bước 1: Truy cập vào link https://aibuddy.vn/.
+Bước 2: Nhập tên tài khoản và mật khẩu em được cấp. Nhấn nút Đăng nhập để vào tài khoản (hình 3).
+Hình 3. Đăng nhập tài khoản AI Buddy
+Bước 3: Nhấn Ghi âm , nói: Lớp 1 bài 1 thực hành để bắt đầu. Màn hình hiển thị thứ tự nhiệm vụ để học sinh bấm vào từng nhiệm vụ và thực hiện (hình 4).
+Hình 4. Nhiệm vụ thực hành của học sinh trên AI Buddy
+Nhiệm vụ 2: Đặt tên cho tài khoản AI Buddy
+Hướng dẫn
+: Đăng nhập vào AI Buddy để đặt tên cho tài khoản của mình.
+- Bước 1: Trong màn hình của AI Buddy , em chọn nút ở góc trên cùng bên trái để vào màn hình đặt tên cho tài khoản. 三
+- Bước 2: Nhập tên và tuổi của em.
+- Bước 3: Chụp ảnh đại diện hoặc tải ảnh có sẵn.
+Hình 5. Thay đổi thông tin cho tài khoản AI Buddy
+Nhiệm vụ 3: Trò chuyện cùng AI Buddy
+Hướng dẫn
+: Nhập thông tin trao đổi với AI Buddy .
+Bước 1: Nhấn chọn Nhiệm vụ 3 (hình 6).
+Hình 6. Nhấn chọn Nhiệm vụ 3
+Bước 2: Nhấn nút Ghi âm và nói: Xin chào bạn.
+Quan sát kết quả AI Buddy trả lời.
+Bước 3: Nhấn nút Ghi âm và nói câu: Mình tên là Hùng Anh. Bạn tên là gì?. (học sinh thay đổi tên gọi theo tên của mình.)
+Quan sát kết quả AI Buddy trả lời.
+Bước 4: Nhấn nút Ghi âm và nói: Mình gọi bạn là Tí được không?. (học sinh thay đổi tên gọi AI Buddy theo ý thích.)
+Bước 5: Nhập câu hỏi: Bạn học lớp mấy? và quan sát kết quả AI Buddy trả lời.
+Hình 7. Trò chuyện cùng AI Buddy
+Nhiệm vụ 4: Học từ vựng cùng AI Buddy
+Học từ vựng tiếng Anh cùng người bạn AI Buddy bằng cách nhập từ tiếng Việt, AI Buddy hiển thị (đọc) tiếng Anh.
+Hướng dẫn:
+Bước 1: Nhấn chọn Nhiệm vụ 4 (hình 8).
+Hình 8 . Nhấn chọn Nhiệm vụ 4
+Bước 2: Nhập từ Chó và quan sát AI Buddy trả lời (hình 9).
+Bước 3: Nhập từ Mèo và quan sát AI Buddy trả lời.
+Bước 4: Nhập từ Sách và quan sát AI Buddy trả lời.
+Bước 5: Nhập từ Bàn và quan sát AI Buddy trả lời.
+Hình 9 . Học từ vựng cùng AI Buddy

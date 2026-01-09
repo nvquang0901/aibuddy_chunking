@@ -1,0 +1,63 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+-   Giải thích được: Bài toán dự đoán là bài toán đưa ra ước lượng giá trị của một đại lượng chưa biết dựa trên dữ liệu đã biết.
+- Phân biệt được dự đoán dựa trên dữ liệu (có cơ sở) với dự đoán không dựa trên dữ liệu.
+- Nêu được các ví dụ về dự đoán trong đời sống hằng ngày.
+
+## Heading: Khởi động
+
+Trong một buổi thực hành khoa học, các nhóm học sinh được giao nhiệm vụ theo dõi sự phát triển chiều cao của cây. Tất cả cây đều được gieo từ cùng một loại hạt giống và trồng trong điều kiện giống nhau, chỉ khác về số giờ nhận ánh nắng mỗi ngày. Sau 7 ngày, mỗi nhóm ghi lại mức tăng chiều cao của cây mình quan sát. Dữ liệu thu thập được như sau:
+Bảng 7.1. Số giờ được nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày
+| Số giờ cây được nhận ánh nắng mỗi ngày (giờ)   | Chiều cao tăng thêm của cây sau 7 ngày (cm)   |
+|------------------------------------------------|-----------------------------------------------|
+| 3                                              | 6,5                                           |
+| 4,5                                            | 9                                             |
+| 5                                              | 10,1                                          |
+| 6,5                                            | 12,6                                          |
+| 7                                              | 13,8                                          |
+Dựa vào bảng dữ liệu trên, em hãy trả lời các câu hỏi sau:
+1. Nếu cây được nhận 5,5 giờ ánh nắng mỗi ngày, em dự đoán cây sẽ cao thêm bao nhiêu centimét sau 7 ngày? Vì sao?
+2. Em hãy kể một ví dụ trong đời sống mà em từng dự đoán dựa trên dữ liệu có sẵn.
+
+## Heading: Khám phá
+
+1. Bài toán dự đoán
+Nếu cây được nhận 5,5 giờ ánh nắng mỗi ngày, em dự đoán cây sẽ cao thêm khoảng 11 cm, vì chiều cao của cây tăng dần theo số giờ nhận ánh nắng. Số 5,5 nằm giữa 5 và 6,5 nên chiều cao tăng thêm cũng sẽ nằm giữa 10,1 cm và 12,6 cm. Dự đoán này dựa vào dữ liệu đã có và xu hướng quan sát được, chứ không phải đoán ngẫu nhiên. Đây là cách đưa ra phán đoán có cơ sở từ thông tin quá khứ.
+Trong Học máy, bài toán dự đoán là một dạng của Học có giám sát. Máy được cung cấp dữ liệu đầu vào đã gắn nhãn (ví dụ: số giờ nhận ánh nắng và chiều cao tăng thêm) để học mối quan hệ giữa chúng. Từ đó, khi gặp dữ liệu mới, máy có thể ước lượng giá trị đầu ra phù hợp dựa trên quy luật đã học.
+Bài toán dự đoán giúp con người ước lượng trước những điều chưa biết, từ đó đưa ra quyết định phù hợp và giảm thiểu rủi ro. Trong cuộc sống hằng ngày, việc dự đoán dựa trên dữ liệu giúp chúng ta chủ động hơn trong học tập, công việc và sinh hoạt. Nhờ biết phân tích xu hướng, con người có thể lựa chọn phương án tối ưu ngay cả khi chưa có kết quả thực tế.
+Ví dụ 1: Dự báo thời tiết sử dụng dữ liệu khí tượng từ những ngày trước đó để ước lượng khả năng mưa, từ đó giúp người dân mang theo áo mưa hoặc sắp xếp lại lịch trình.
+Ví dụ 2: Học sinh theo dõi điểm kiểm tra các môn trong học kì để dự đoán điểm trung bình cuối kì, từ đó điều chỉnh kế hoạch học tập cho phù hợp.
+
+## Heading: Ghi nhớ
+
+- Bài toán dự đoán là bài toán ước lượng giá trị của một đại lượng chưa biết, dựa vào dữ liệu và quy luật đã có từ trước.
+-   Bài toán dự đoán xuất hiện rất nhiều trong cuộc sống hằng ngày. Nhờ biết dự đoán, chúng ta có thể chuẩn bị tốt hơn cho những việc sắp xảy ra.
+2. Dự đoán dựa trên dữ liệu
+Không phải mọi dự đoán đều dựa trên dữ liệu đã có. Trong tình huống Khởi động, nếu một bạn nói: 'em đoán cây sẽ cao thêm khoảng 7 cm vì em nghĩ cây nhỏ thì lớn chậm hơn', thì đây là một ví dụ về dự đoán không dựa trên dữ liệu. Bạn đó không xét đến số giờ nhận ánh nắng hay xu hướng trong bảng mà chỉ suy nghĩ theo cảm tính.
+Từ tình huống trên, ta có thể thấy: nếu không dựa vào dữ liệu mà chỉ đoán theo suy nghĩ riêng, dự đoán đó sẽ dễ sai và không thuyết phục. Những suy đoán kiểu này thường thiếu căn cứ, vì không xem xét thông tin đã có. Muốn dự đoán đúng, chúng ta cần phân tích dữ liệu để nhận ra quy luật giữa các yếu tố như số giờ nắng và chiều cao cây. Dữ liệu giúp ta dự đoán chính xác hơn và đưa ra quyết định hợp lí.
+Dữ liệu không nhất thiết chỉ trình bày bằng con số trong bảng như Bảng 7.1. Khi được thể hiện dưới dạng hình ảnh, như biểu đồ, dữ liệu trở nên trực quan và dễ quan sát. Nhờ đó, ta có thể nhanh chóng nhận ra xu hướng hoặc mối liên hệ giữa các đại lượng, giúp việc dự đoán chính xác hơn.
+Dưới đây là ví dụ sử dụng biểu đồ để thể hiện mối quan hệ giữa số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày:
+Hình 7.1. Biểu đồ số giờ nhận ánh nắng và chiều cao tăng thêm của cây sau 7 ngày
+Trong biểu đồ trên thể hiện mối quan hệ giữa số giờ nhận ánh nắng mỗi ngày (trục ngang) và chiều cao tăng thêm của cây sau 7 ngày (trục dọc). Mỗi điểm trên biểu đồ tương ứng với một cặp số liệu đã được ghi lại từ quan sát thực tế. Quan sát biểu đồ cho thấy khi số giờ nhận ánh nắng tăng thì chiều cao tăng thêm của cây cũng tăng theo. Nhờ biểu đồ, ta dễ dàng quan sát và dự đoán chiều cao tăng thêm của cây khi số giờ được nhận ánh nắng thay đổi.
+
+## Heading: Ghi nhớ
+
+Dự đoán dựa trên dữ liệu thường chính xác hơn vì sử dụng thông tin quan sát được để nhận ra quy luật. Ngược lại, dự đoán không có dữ liệu dễ mang tính cảm tính và thiếu căn cứ rõ ràng.
+
+## Heading: Luyện tập
+
+1. Bài toán dự đoán là gì?
+- A. Là đưa ra ý kiến cá nhân không cần căn cứ.
+- B. Là ghi lại dữ liệu sau khi quan sát.
+- C. Là đưa ra ước lượng giá trị chưa biết dựa trên dữ liệu đã có.
+- D. Là chọn một con số bất kì để làm kết quả.
+2. Dự đoán dựa trên dữ liệu có đặc điểm nào sau đây?
+- A. Dựa vào cảm giác hoặc ý kiến riêng để đưa ra kết quả.
+- B. Chọn ngẫu nhiên một con số gần với dữ liệu đã có.
+- C. Dựa vào quy luật và xu hướng quan sát được từ dữ liệu.
+- D. Dự đoán kết quả thấp nhất để tránh sai lệch.
+
+## Heading: Vận dụng
+
+Hãy nêu một ví dụ trong đời sống mà em (hoặc người khác) đã dự đoán một giá trị mới dựa trên các dữ liệu đã quan sát. Em hãy giải thích vì sao dự đoán đó có cơ sở.

@@ -1,0 +1,81 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được máy hiểu em qua những từ em nói.
+- Sử dụng được đúng từ khoá trong câu hỏi để máy trả lời.
+- Tương tác được với AI Buddy để thử nghiệm máy có hiểu được mình hay không qua từ khoá.
+
+## Heading: Tóm tắt kiến thức
+
+Tóm TẮT Kiến Thức
+- Máy hiểu em qua những từ quan trọng trong câu nói.
+1. Khi em nói: 'bật đèn!', máy thông minh sẽ:
+- A. Không làm gì cả.
+- B. Bật đèn.
+2. Máy hiểu được em nhờ vào những từ như thế nào?
+- A. Từ quan trọng.
+- B. Từ chỉ hoạt động.
+- C. Từ nào cũng được.
+- C. Tắt đèn.
+
+## Heading: Câu hỏi và bài tập
+
+3. Bạn An muốn máy thông minh bật nhạc. Câu nói nào của An giúp máy hiểu và làm theo?
+- A. Mở nhạc lên!
+- B. Tớ muốn căn phòng sáng.
+- C. Cho tớ ánh sáng.
+4. Ghép các từ khoá với hành động của máy cho phù hợp.
+5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+6. Em hãy nói câu lệnh để máy thông minh hiểu và thực hiện hành động sau:
+- a) Quạt thông minh tăng tốc.
+- b) Rô-bốt thông minh hút bụi.
+- c) Điều hoà thông minh bật lên.
+| Từ khoá      | Hành động của máy   |
+|--------------|---------------------|
+| 1. Bật đèn!  | a) Loa phát nhạc    |
+| 2. Chụp ảnh! | b) Đèn sáng lên     |
+| 3. Mở nhạc!  | c) Máy ảnh chụp     |
+| Phát biểu                                                   | Đúng   | Sai   |
+|-------------------------------------------------------------|--------|-------|
+| a) Máy hiểu tất cả những gì em nói, kể cả không có từ khoá. |        |       |
+| b) Nếu em nói: 'tớ muốn sáng.', đèn sẽ tự bật.              |        |       |
+| c) Nếu em nói: "bật đèn!", máy sẽ hiểu và làm theo.         |        |       |
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Dùng từ khoá thông minh
+Dùng giọng nói để ra lệnh cho AI Buddy bật bài hát yêu thích. Sau đó, quan sát xem máy có hiểu từ khoá không.
+Hướng dẫn:
+- Bước 1: Truy cập vào đường link https://aibuddy.vn/.
+- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 7 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .
+- Bước 3: Nhấn nút Ghi âm và nói lần lượt từng câu sau:
+| Câu lệnh của em            | Kết quả mong đợi                                                                    |
+|----------------------------|-------------------------------------------------------------------------------------|
+| Bật nhạc đi!               | Máy sẽ bật ngẫu nhiên 1 trong 3 bài: Em yêu trường em / Trống cơm / Bắc kim thang . |
+| Bật bài Em yêu trường em ! | Máy sẽ bật đúng bài Em yêu trường em .                                              |
+| Bật bài Trống cơm !        | Máy sẽ bật đúng bài Trống cơm .                                                     |
+| Tớ thích hát quá!          | Máy không hiểu rõ, có thể hỏi lại hoặc không phản hồi.                              |
+Màn hình AI Buddy phát nhạc (hình 1).
+Hình 1. Màn hình AI Buddy phát nhạc
+Bước 4: Tổng kết.
+Trả lời những câu hỏi sau:
+- -máy hiểu câu nào mà em nói? Vì sao?
+- -máy không hiểu câu nào? Vì sao?
+- -nhấn nút Ghi âm và nói: Tớ muốn sáng!. Theo em, máy có hiểu không?
+Nhiệm vụ 2: Dạy em học Toán
+Kiểm tra xem AI Buddy có thể dạy Toán khi sử dụng đúng từ khoá không.
+Hướng dẫn:
+Bước 1 : Truy cập vào đường link https://aibuddy.vn/.
+Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 7 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .
+Bước 3: Nhấn nút Ghi âm . Nói lần lượt từng câu sau:
+Hình 2. Màn hình AI Buddy dạy em học Toán
+| Câu lệnh của em   | Kết quả mong đợi                                    |
+|-------------------|-----------------------------------------------------|
+| Dạy Toán!         | Máy hiển thị bài toán đơn giản: 3 + 4 = ? (hình 2). |
+| Dạy phép cộng!    | Máy hỏi: 'em thử tính 4 + 1 bằng mấy?'.             |
+| Em muốn Toán!     | Máy không trả lời hoặc yêu cầu nói rõ hơn.          |
+| Toán đi!          | Không rõ ràng, máy có thể không hiểu.               |
+Bước 4: Tổng kết.
+Trả lời những câu hỏi sau:
+- -máy hiểu câu nào mà em nói? Máy phản hồi câu đó như thế nào?
+- -máy không hiểu câu nào? Máy phản hồi câu đó như thế nào?

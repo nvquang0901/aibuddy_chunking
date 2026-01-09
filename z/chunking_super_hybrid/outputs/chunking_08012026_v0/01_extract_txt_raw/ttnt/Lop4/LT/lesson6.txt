@@ -1,0 +1,68 @@
+BÀI 6. HẠNH PHÚC VÀ AN TOÀN CÙNG AI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Hiểu được công bằng và quyền trẻ em trong AI.
+- Biết cách bảo vệ bản thân trước những rủi ro khi sử dụng AI.
+- Sử dụng AI một cách lành mạnh, công bằng, an toàn.
+
+## Heading: Khởi động
+
+Các ứng dụng AI ngày nay có thể giúp các bạn học sinh học nhanh hơn. Tuy nhiên các ứng dụng này chủ yếu dùng các ngôn ngữ thông dụng như tiếng Anh và một số thứ tiếng khác. Điều này khiến các bạn nhỏ dân tộc thiểu số gặp khó khăn khi sử dụng AI để học tập.
+
+## Heading: Câu hỏi
+
+- Em có cảm thấy công bằng không nếu chỉ một số bạn được sử dụng AI dễ dàng còn số khác thì gặp khó khăn?
+- Nếu em được tham gia góp ý khi tạo ra ứng dụng AI đó, em sẽ đề xuất điều gì để tất cả trẻ em đều có thể sử dụng?
+
+## Heading: Khám phá
+
+1. Công bằng và quyền trẻ em trong AI
+AI được tạo ra và dạy bởi con người. Nếu chỉ có người lớn tham gia xây dựng, AI có thể chưa hiểu hết nhu cầu, suy nghĩ và mong muốn của trẻ em. Vì vậy, trẻ em cũng có quyền được tham gia, đưa ra ý kiến và được lắng nghe trong quá trình phát triển AI. Như vậy, AI mới thật sự công bằng và phục vụ cho tất cả mọi người.
+Hình 1. Các em học sinh đang chia sẻ suy nghĩ của mình về AI.
+
+## Heading: Câu hỏi
+
+Thảo luận nhóm và trả lời các câu hỏi sau:
+- Vì sao trẻ em cũng cần được tham gia và bày tỏ ý kiến khi con người xây dựng AI?
+- Điều gì có thể xảy ra nếu AI chỉ phản ánh quan điểm của một nhóm nhỏ người lớn?
+
+## Heading: Ghi nhớ
+
+Trẻ em có quyền được tham gia, có tiếng nói và được lắng nghe trong việc thiết kế, sử dụng AI. Cần có sự tham gia của nhiều nhóm người khác nhau để tránh thiên vị. Người lớn cần đảm bảo AI không ảnh hưởng tiêu cực đến quyền trẻ em, như quyền được tiếp cận thông tin chính xác, quyền được bảo vệ khỏi sự phân biệt đối xử.
+2. An toàn và bảo mật dữ liệu của trẻ em
+Khi các em sử dụng AI, những thông tin cá nhân (như tên, hình ảnh, thói quen học tập,...) có thể bị thu thập. Nếu không có quy định rõ ràng, dữ liệu đó có thể bị dùng sai cách, gây ảnh hưởng đến quyền riêng tư và sự an toàn của trẻ em. Vì vậy, trẻ em có quyền được bảo vệ dữ liệu cá nhân và có quyền được biết dữ liệu của mình được dùng vào mục đích gì.
+Hình 2. Các em học sinh đang thảo luận về bảo mật dữ liệu của trẻ em.
+
+## Heading: Câu hỏi
+
+Công ty công nghệ có được phép thu thập dữ liệu của trẻ em không?
+Gợi ý: Chỉ khi thật sự cần thiết, và phải có sự đồng ý rõ ràng của cả phụ huynh và trẻ em. Không được dùng dữ liệu vào mục đích khác hoặc chia sẻ bừa bãi.
+
+## Heading: Câu hỏi
+
+Điều gì xảy ra nếu dữ liệu bị dùng mà em không biết?
+Gợi ý: Em sẽ mất quyền kiểm soát thông tin cá nhân, dễ bị xâm phạm quyền riêng tư. Do đó, dữ liệu của trẻ em không được sử dụng để huấn luyện AI khi chưa có sự đồng ý.
+
+## Heading: Câu hỏi
+
+Làm thế nào để em an toàn hơn khi sử dụng AI?
+Gợi ý:
+-  Không chia sẻ quá nhiều thông tin cá nhân (tên thật, địa chỉ, ảnh riêng tư,…).
+-  Hỏi ý kiến người lớn trước khi dùng ứng dụng AI mới.
+-  Chọn ứng dụng AI uy tín, thân thiện với trẻ em.
+-  Em cần hiểu rằng AI có thể sai, nên cần kiểm chứng thông tin.
+
+## Heading: Ghi nhớ
+
+Trẻ em có quyền được bảo vệ dữ liệu cá nhân và có quyền được biết dữ liệu của mình được dùng vào mục đích gì.
+
+## Heading: Luyện tập
+
+1. Em hãy nêu một tình huống mà AI có thể không công bằng.
+2. Em cần làm gì nếu cảm thấy một ứng dụng AI không an toàn hoặc thu thập quá nhiều thông tin cá nhân?
+
+## Heading: Vận dụng
+
+Nếu được góp ý với một công ty đang tạo ra ứng dụng AI cho học sinh, em sẽ đề xuất điều gì để ứng dụng vừa công bằng vừa an toàn?

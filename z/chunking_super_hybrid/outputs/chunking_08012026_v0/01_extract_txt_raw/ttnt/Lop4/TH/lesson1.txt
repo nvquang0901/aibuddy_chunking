@@ -1,0 +1,109 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+-   Trình bày được một số thiết bị có AI.
+-   Mô tả được một số ví dụ về sự trợ giúp của AI trong cuộc sống hằng ngày.
+tóm Tắt Kiến Thức
+
+## Heading: Tóm tắt kiến thức
+
+-   Thiết bị có AI có thể nhìn, nghe, hiểu và tự động thực hiện công việc theo yêu cầu của con người.
+-   Các thiết bị có AI hỗ trợ con người trong công việc, học tập và giải trí hằng ngày.
+1. Thiết bị nào sau đây có sử dụng AI?
+- A. Một chiếc quạt máy chỉ có nút bật - tắt.
+- B. Một chiếc bút chì gỗ để viết và vẽ.
+- C. Một chiếc điện thoại thông minh có chức năng mở khoá bằng khuôn mặt.
+- D. Một chiếc máy tính chỉ có chức năng soạn thảo văn bản.
+
+## Heading: Câu hỏi và bài tập
+
+2. Bạn An ra lệnh bằng giọng nói: 'hãy bật đèn bàn học!', chiếc đèn bàn ngay lập tức phát sáng. Khả năng nào của AI đã được thể hiện trong tình huống này?
+- A. Nhận dạng hình ảnh.
+- B. Nhận dạng giọng nói.
+- C. Tạo ra hình ảnh mới.
+- D. Dịch thuật ngôn ngữ.
+3. Sự khác biệt cơ bản nhất giữa một chiếc ti vi thường và một chiếc ti vi thông minh (smart TV) có AI là gì?
+- A. Kích thước màn hình.
+- B. Khả năng xử lí thông minh và khả năng tương tác linh hoạt với người dùng.
+- C. Âm thanh của ti vi to hay nhỏ.
+- D. Số lượng kênh truyền hình có thể xem.
+4. Ứng dụng bản đồ trên điện thoại gợi ý cho người dùng một lộ trình khác để tránh tắc đường. đây là ví dụ về việc AI hỗ trợ con người trong lĩnh vực nào?
+- A. Nông nghiệp.
+- B. Y tế.
+- C. Giáo dục.
+- D. Giao thông.
+5. Một rô-bốt hút bụi đồ chơi chỉ biết di chuyển theo một đường thẳng cho đến khi đụng vào tường thì dừng lại. để trở thành một rô-bốt hút bụi thông minh, thiết bị cần có thêm đặc điểm quan trọng nhất nào?
+- A. Khả năng phát hiện vật cản và tự động tìm một lối đi khác.
+- B. Có vỏ ngoài được làm bằng kim loại cho bền hơn.
+- C. Có đèn báo sáng khi đang hoạt động.
+- D. Có động cơ mạnh hơn để hút bụi sạch hơn.
+6. Chọn từ thích hợp (hiểu, thực hiện, trợ giúp) thay cho chỗ trống trong đoạn thông tin sau:
+Thiết bị AI được tạo ra để \_\_\_\_\_(1)\_\_\_\_\_  con người. Nó có thể \_\_\_\_\_(2)\_\_\_\_\_ được lời nói hoặc hình ảnh để \_\_\_\_\_(3)\_\_\_\_\_  các công việc một cách tự động.
+7. Ghép mỗi tên thiết bị AI với một công việc AI thực hiện tương ứng.
+Tên thiết bị AI
+1. Trợ lí ảo học tập
+2. Bàn chải đánh răng thông minh
+3. Ứng dụng mua sắm thông minh
+4. Máy bay giao hàng không người lái
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Phân biệt thiết bị có AI và thiết bị không có AI
+Dưới đây là danh sách một số đồ vật quen thuộc. Em hãy phân loại chúng vào hai nhóm: 'có sử dụng AI' và 'không sử dụng AI', đồng thời giải thích ngắn gọn lí do em lựa chọn như vậy.
+Danh sách đồ vật:
+- 1) Loa thông minh có thể trả lời câu hỏi.
+- 2) Máy ảnh thông minh tự động chụp khi nhận diện được gương mặt.
+- 3) Ứng dụng nghe nhạc gợi ý bài hát mới dựa trên lịch sử nghe.
+- 4) Chiếc đèn bàn học bật -tắt bằng công tắc.
+Công việc AI thực hiện
+- a) Tự động gợi ý những món đồ mà em có thể sẽ thích, dựa vào những gì em đã xem
+- b) Tự tìm đường bay ngắn nhất và an toàn nhất để giao một gói hàng đến đúng địa chỉ
+- c)  Trả  lời  các  câu  hỏi  về  bài  học, kiểm tra lỗi chính tả và giải thích các từ khó
+- d)  Nhắc  nhở  khi  em  bỏ  sót  một  số vùng răng chưa được làm sạch
+Hướng dẫn:
+Bước 1: đọc và hiểu yêu cầu.
+-  Xác định nhiệm vụ: Phân loại các thiết bị và giải thích.
+-  Xác định tiêu chí phân loại: Dựa vào sự "thông minh" (tự nhận biết, học hỏi, ra quyết định) của thiết bị.
+Bước 2: Phân tích từng thiết bị.
+Tự đặt câu hỏi về mỗi thiết bị:
+-  Thiết bị có thể "nghe" hoặc "nhìn" không?
+-  Thiết bị có tự đưa ra quyết định dựa trên thông tin nhận được không hay chỉ thực hiện một hành động đơn giản đã được lập trình sẵn?
+Bước 3: hoàn thành bảng phân loại.
+Lập bảng phân loại và hoàn thành các nội dung trong bảng theo mẫu:
+Bước 4: Chia sẻ và thảo luận.
+| Tên thiết bị          | Phân loại (có AI/ Không có AI)   | Giải thích ngắn gọn lí do                                        |
+|-----------------------|----------------------------------|------------------------------------------------------------------|
+| 1. Loa thông minh     | Có AI                            | Vì nó có thể hiểu giọng nói và tự tìm kiếm thông tin để trả lời. |
+| 2. Máy ảnh thông minh | ?                                | ?                                                                |
+| 3. Ứng dụng nghe nhạc | ?                                | ?                                                                |
+| 4. Chiếc đèn bàn học  | ?                                | ?                                                                |
+-  Trình bày kết quả phân loại của em.
+-  Thảo luận cùng các bạn: Theo em, điểm khác biệt lớn nhất giữa thiết bị có AI và thiết bị không có AI là gì?
+Nhiệm vụ 2: Vẽ lại khoảnh khắc "AI ra tay!"
+Em hãy thử tài làm hoạ sĩ truyện tranh, vẽ tranh minh hoạ một câu chuyện ngắn về một lần thiết bị AI đã giúp đỡ em hoặc gia đình.
+Hướng dẫn:
+Bước 1: Lựa chọn bối cảnh và ý tưởng.
+-  Chọn thiết bị AI: Em muốn kể câu chuyện về thiết bị nào? (loa thông minh, ti vi thông minh, điện thoại thông minh, rô-bốt hút bụi,...)
+-  Nhớ lại một trải nghiệm hoặc tưởng tượng về một lần thiết bị đó đã giúp đỡ em hoặc gia đình:
+-  Tình huống lúc đó là gì? (em đang buồn Chán./em không hiểu một từ tiếng Anh./ Nhà có nhiều bụi./...)
+-  AI đã làm gì?
+-  Kết quả ra sao?
+Bước 2: Phác thảo câu chuyện thành 3 cảnh.
+hãy chia tờ giấy của em thành 3 ô truyện tranh liền nhau và vẽ câu chuyện theo 3 bước:
+-  Khung 1: Tình huống.
+Vẽ lại cảnh em (hoặc người thân) đang gặp một vấn đề trong cuộc sống.
+Ví dụ: Vẽ một căn phòng bừa bộn với nhiều bụi trên sàn.
+-  Khung 2: AI hành động.
+Vẽ thiết bị AI đang thực hiện công việc để giải quyết vấn đề đó.
+Ví dụ: Vẽ một rô-bốt hút bụi đang tự động di chuyển và làm sạch sàn nhà.
+-  Khung 3: Kết quả.
+Vẽ lại kết quả tốt đẹp sau khi có sự giúp đỡ của AI.
+Ví dụ: Vẽ căn phòng trở nên sạch sẽ, sáng bóng.
+a) Tình huống
+b) AI hành động
+Hình 1. Minh hoạ câu chuyện 'rô-bốt siêu dọn dẹp'
+Bước 3: hoàn thiện và viết mô tả.
+-  Tô màu cho bức tranh của em thêm sinh động.
+-  Bên dưới tác phẩm, viết một câu mô tả ngắn gọn cho câu chuyện của em.
+Ví dụ: Nhờ có rô-bốt hút bụi, căn phòng của em trở nên sạch sẽ và sáng bóng.
+c) Kết quả

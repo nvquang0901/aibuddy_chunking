@@ -1,0 +1,321 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fbad936344f8e4d5320c4aac6d9c2d2fc361b447",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 432,
+      "length_token": 200,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được kiến trúc Transformer và quá trình huấn luyện mô hình ngôn ngữ lớn (LLM) ở mức khái niệm.\n- Hiểu được mối liên hệ giữa học máy, xử lí ngôn ngữ và LLM.\n- Trình bày được ví dụ minh hoạ thể hiện hạn chế của LLM và RAG.\n- Giải thích được vấn đề đạo đức và bản quyền khi dùng AI tạo ảnh/video."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f8eca3b93c755becdcea1b0f48f433217c51cc3b",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 1071,
+      "length_token": 528,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "parent_chunk_id": "2a208d80a45ee9320509e4106a661ec3e5a353b3",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Kiến trúc Transformer là kiến trúc nền tảng cho hầu hết các LLM hiện nay. Kiến trúc Transformer sử dụng cơ chế tự chú ý (self-attention) để mô hình hiểu ngữ cảnh và yêu cầu từ người dùng.\n- Huấn luyện mô hình ngôn ngữ lớn trải qua ba giai đoạn: tiền huấn luyện, tinh chỉnh và học củng cố nhờ phản hồi từ người dùng.\n- Học máy là kĩ thuật chung giúp máy tự học từ dữ liệu; NLP là ứng dụng học máy để máy hiểu và xử lí ngôn ngữ; còn LLM là kĩ thuật NLP tiên tiến, giúp máy hiểu và tạo ra văn bản giống con người.\n- LLM vẫn có những hạn chế như tính khách quan, thiếu khả năng suy luận, dễ bị ảnh hưởng bởi prompt,…\n- Khả năng của RAG phụ thuộc nhiều dữ liệu ngoài và khả năng truy xuất của mô hình.\n- Khi sử dụng AI, em cần chú ý đến vấn đề đạo đức và bản quyền. Bản quyền của ảnh, video sử dụng cho huấn luyện AI và do AI tạo ra vẫn chưa được xác định rõ ràng. Ngoài ra, AI còn có thể bị lợi dụng để tạo nội dung giả mạo nhằm lừa đảo hoặc gây hại cho người khác.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "11159f6cee0446185b9e47428575af721af71d4b",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 1209,
+      "length_token": 572,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "parent_chunk_id": "2a208d80a45ee9320509e4106a661ec3e5a353b3",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Tóm tắt kiến thức:\n...\nBản quyền của ảnh, video sử dụng cho huấn luyện AI và do AI tạo ra vẫn chưa được xác định rõ ràng. Ngoài ra, AI còn có thể bị lợi dụng để tạo nội dung giả mạo nhằm lừa đảo hoặc gây hại cho người khác.\n- 6.1. Phương án nào sau đây là mục đích của bước mã hoá dữ liệu đầu vào trong kiến trúc Transformer?\n- A. Đảm bảo an toàn thông tin bằng cách ngăn truy cập trái phép vào dữ liệu.\n- B. Mã hoá các từ thành dạng mà máy tính có thể hiểu và xử lí.\n- C. Giúp việc lưu trữ và tái sử dụng dữ liệu trong tương lai dễ dàng hơn.\n- D. Xác định kiểu dữ liệu mà mô hình cần tạo ra trong phần trả lời.\n- 6.2. Phương án nào sau đây là mục đích của bước tự chú ý trong kiến trúc Transformer?\n- A. Tăng khả năng hiểu ngữ cảnh và mối liên hệ giữa các từ trong chuỗi, giúp mô hình nắm bắt yêu cầu chính xác hơn.\n- B. Tận dụng khả năng xử lí song song để tăng hiệu suất tính toán của mô hình.\n- C. Hỗ trợ mô hình tập trung vào các prompt tiếp theo một cách hiệu quả hơn.\n- D. Gọi một hàm từ bên ngoài để thực hiện nội dung trong prompt.\n- 6.3. Ghép mỗi bước trong quy trình xử lí dữ liệu của kiến trúc Transformer với một mô tả tương ứng."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1ea3a3419f59ac9f8ac9a2ffeb7cd5d9596f7b29",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 948,
+      "length_token": 458,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "05ee183daae06a167fca8f6e4d16711dfab7012e",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Câu hỏi và bài tập:\n| Các bước | Mô tả |\n|------------|----------------------------------------------|\n| a) Bước 1 | 1) Tự chú ý (self-attention) |\n| b) Bước 2 | 2) Tạo kết quả dạng ngôn ngữ tự nhiên |\n| c) Bước 3 | 3) Giải mã dữ liệu (decoding) |\n| d) Bước 4 | 4) Mã hoá dữ liệu đầu vào (embedding) |\n| e) Bước 5 | 5) Chia yêu cầu đầu vào thành các từ (token) |\n| g) Bước 6 | 6) Xử lí yêu cầu |\n- 6.4. Quá trình huấn luyện LLM được thực hiện theo trình tự nào sau đây?\n- A. Học củng cố từ phản hồi người dùng, tiền huấn luyện, tinh chỉnh.\n- B. Tiền huấn luyện, học củng cố từ phản hồi người dùng, tinh chỉnh.\n- C. Tiền huấn luyện, tinh chỉnh, học củng cố từ phản hồi người dùng.\n- D. Tinh chỉnh, tiền huấn luyện, học củng cố từ phản hồi người dùng.\n- 6.5. Ghép mỗi giai đoạn trong quá trình huấn luyện LLM với một mô tả tương ứng.\nGiai đoạn\n- a) Tiền huấn luyện (pre-training)\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "67fc200a43ba06161d21551571fbc9b7418b8852",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 987,
+      "length_token": 476,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "05ee183daae06a167fca8f6e4d16711dfab7012e",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Câu hỏi và bài tập:\n...\nGiai đoạn - a) Tiền huấn luyện (pre-training)\n- b) Tinh chỉnh (fine-tuning)\n- c) Học củng cố từ phản hồi người dùng (reinforcement Learning from Human Feed -back - RLHF)\nMô tả\n- 1) Sử dụng phản hồi của người dùng để huấn luyện mô hình.\n- 2) Huấn luyện mô hình với một lượng dữ liệu rất lớn trong nhiều lĩnh vực khác nhau.\n- 3) Huấn luyện mô hình đã được tiền huấn luyện với một bộ dữ liệu nhỏ, chuyên biệt hơn cho một tác vụ cụ thể.\n4. 6.6. Tạo ra LLM cần nhiều tài nguyên và công sức vì lí do nào sau đây?\n- A. LLM phải dịch toàn bộ dữ liệu sang nhiều ngôn ngữ trước khi huấn luyện.\n- B. LLM cần lưu trữ toàn bộ kiến thức của Internet trong bộ nhớ.\n- C. LLM được lập trình bằng hợp ngữ nên mất nhiều công sức để lập trình.\n- D. Việc huấn luyện dùng rất nhiều dữ liệu và cần máy tính rất mạnh.\n9. 6.7. Ghép mỗi khái niệm với một mô tả tương ứng.\nKhái niệm\n- a) Học máy (machine learning - ML)\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "8c920c8b6db16c1c03dd8183e58697b529e9e444",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1005,
+      "length_token": 472,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "05ee183daae06a167fca8f6e4d16711dfab7012e",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Câu hỏi và bài tập:\n...\nKhái niệm - a) Học máy (machine learning - ML)\n- b) Xử lí ngôn ngữ tự nhiên (natural Language Processing - NLP)\n- c) Mô hình ngôn ngữ lớn (large Language Model - LLM)\nMô tả\n- 1) Là một ứng dụng của học máy vào phân tích, hiểu và tạo ra ngôn ngữ tự nhiên.\n- 2) Là các mô hình học máy phức tạp, sử dụng học sâu và kiến trúc Transformer, giúp máy hiểu và tạo ra ngôn ngữ giống con người.\n- 3) Là lĩnh vực cho phép máy tính tự học từ dữ liệu để đưa ra dự đoán hoặc quyết định, mà không cần lập trình từng bước.\n- 6.8. Kết luận nào sau đây thể hiện mối liên hệ giữa ML, NLP và LLM?\n- A. NLP là tập con của LLM, LLM là tập con của ML.\n- B. LLM là tập con của NLP, NLP là tập con của ML\n- C. LLM là tập con của ML, ML là tập con của NLP.\n- D. ML là tập con của NLP, NLP là tập con của LLM.\n- 6.9. Nguyên nhân nào sau đây dẫn đến việc LLM bị thiếu khả năng suy luận?\n- A. Người dùng chưa sử dụng kĩ thuật chuỗi tư duy.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "6e48b5c858d85b18a57fdc4172b3ef12e5287f36",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1461,
+      "length_token": 631,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "05ee183daae06a167fca8f6e4d16711dfab7012e",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Câu hỏi và bài tập:\n...\n- A. Người dùng chưa sử dụng kĩ thuật chuỗi tư duy.\n- B. Prompt của người dùng thiếu thông tin nền tảng như ngữ cảnh hoặc ví dụ minh hoạ.\n- C. Dữ liệu huấn luyện dành cho LLM chưa đủ nhiều.\n- D. LLM chủ yếu dự đoán dựa trên thống kê, không phải dựa trên suy luận.\n- 6.10. Trong những vấn đề sau, vấn đề nào không phải là hạn chế của LLM có RAG?\n- A. Dữ liệu không được cập nhật.\n- B. Kết quả phụ thuộc vào chất lượng dữ liệu ngoài.\n- C. Khó khăn trong việc truy xuất chính xác thông tin.\n- D. Chi phí cao và phức tạp hơn so với LLM thường.\n- 6.11. Bản quyền của ảnh và video do AI tạo ra thuộc về\n- A. Người viết prompt.\n- B. Công ty cung cấp dịch vụ AI.\n- C. Người cung cấp ảnh và video trong quá trình huấn luyện.\n- D. Chưa có quy định pháp lí rõ ràng và có thể thay đổi trong tương lai.\n6.12. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Tự chú ý là kĩ thuật giúp LLM chú ý vào prompt tiếp theo của người dùng hơn. | | |\n| b) Trong quá trình huấn luyện LLM, giai đoạn tiền huấn luyện tốn chi phí rất lớn cho dữ liệu và quá trình huấn luyện. | | |\n| c) NLP là ứng dụng học máy cho ngôn ngữ và LLM là sản phẩm tiên tiến của NLP. | | |\n| d) Kết quả từ LLM kết hợp RAG luôn chính xác và đáng tin cậy. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "abb23853701f80898ea129f17c887b3065ddf3fb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 778,
+      "length_token": 360,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\nNhiệm vụ 6.1: Sử dụng LLM để tìm kiếm thông tin\nNhóm bạn Dũng đang thử nghiệm tạo một trợ lí AI thông minh để hỗ trợ ôn tập môn Địa lí. Trợ lí này được xây dựng dựa trên LLM có RAG. Tuy nhiên, trong quá trình xây dựng cơ sở dữ liệu, Dũng đã nhập sai thông tin về GDP của hai nước Argentina và Brazil. Do đó, các kết quả do LLM có RAG đưa ra không chính xác.\nĐể hiểu rõ tình huống trên, em hãy thực hiện các yêu cầu sau:\n- -xây dựng cơ sở dữ liệu về GDP và Gdp/người (nguồn: Ngân hàng Thế giới năm 2022 ), lưu dưới dạng tệp văn bản .docx hoặc tệp bảng tính .xlsx.\n- -sử dụng LLM thường để tìm thông tin GDP của Argentina năm 2020.\n- -sử dụng LLM có RAG để tìm thông tin GDP của Argentina năm 2020.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "62804af3bf52ad7b65b063e879f8a553844da3f9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1333,
+      "length_token": 598,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\n- -sử dụng LLM thường để tìm thông tin GDP của Argentina năm 2020. - -sử dụng LLM có RAG để tìm thông tin GDP của Argentina năm 2020.\n- -so sánh kết quả của hai mô hình để nhận diện ảnh hưởng của lỗi dữ liệu đầu vào đến độ chính xác đầu ra.\nHướng dẫn\n( Hướng dẫn sau đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…). )\nBước 1. Xây dựng cơ sở dữ liệu quy mô GDP và Gdp/người của một số quốc gia Mỹ Latinh năm 2020, lưu dưới dạng tệp văn bản .docx hoặc tệp bảng tính .xlsx. Trong đó, GDP của hai nước Argentina và Brazil bị nhầm với nhau do sai sót trong quá trình nhập dữ liệu.\nBảng 6.1. GDP và Gdp/người của một số quốc gia Mỹ Latinh năm 2020 (đã bị nhầm lẫn)\n| Quốc gia | GDP (tỉ USD) | Gdp/người (USD) |\n|------------|----------------|-------------------|\n| Argentina | 1 448,6 | 8 496 |\n| Brazil | 385,5 | 6 795 |\n| Mexico | 1 090,5 | 8 655 |\n| Chile | 252,7 | 13 095 |\nBước 2. Khởi động trình duyệt và truy cập ứng dụng Gemini tại trang web: https://gemini.google.com.\nBước 3. Nhập prompt: ' GDP của Argentina năm 2020 là bao nhiêu '. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nGDP cua Argentina nam 2020 la bao nhieu\n+\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e880293dc6fbfed1269749db9f556d12811788ea",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 994,
+      "length_token": 460,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\nGDP cua Argentina nam 2020 la bao nhieu +\n- [ ] Video\n- [x] Deepresearch\n- [x] Canvas\n- [x] Hinhanh\nHình 6.1. Nhập prompt yêu cầu LLM cung cấp thông tin về GDP Argentina năm 2020\nBước 4. Tải tệp chứa cơ sở dữ liệu lên Gemini.\n- Trong giao diện ứng dụng Gemini, chọn nút + để thêm tệp. Sau đó chọn Tải tệp lên . Tiếp theo, em chọn tệp chứa cơ sở dữ liệu đã lưu ở Bước 1 và chọn Open .\n- Em cũng có thể tải tệp chứa cơ sở dữ liệu lên Gemini bằng cách kéo và thả tệp này vào trung tâm giao diện của Gemini.\nBước 5. Nhập prompt giống như ở Bước 3: ' GDP của Argentina năm 2020 là bao nhiêu '. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nBước 6. So sánh kết quả thu được ở Bước 3 và Bước 5 bằng cách trả lời các câu hỏi sau:\n- -Ở Bước 3, trong câu trả lời của Gemini, GDP của Argentina là bao nhiêu tỉ USD?\n- -Ở Bước 5, trong câu trả lời của Gemini, GDP của Argentina là bao nhiêu tỉ USD?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "232b12219a01559f3e4a1b9414b6e08cf7a44979",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1060,
+      "length_token": 508,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\n- -Ở Bước 3, trong câu trả lời của Gemini, GDP của Argentina là bao nhiêu tỉ USD? - -Ở Bước 5, trong câu trả lời của Gemini, GDP của Argentina là bao nhiêu tỉ USD?\n- -theo em, tại sao lại có câu trả lời khác nhau với cùng một prompt trong hai trường hợp này?\nNhiệm vụ 6.2: Phân tích tình huống thực tế về bản quyền của ảnh do AI tạo ra\nBạn Nga cần tạo ảnh tuyên truyền về việc tuân thủ luật giao thông đường bộ. Nga lấy một hình ảnh từ Internet rồi dùng công cụ AI để chỉnh sửa lại cho phù hợp với mục đích sử dụng. Tuy nhiên, Nga không chắc chắn về vấn đề bản quyền của ảnh trong trường hợp này.\nEm hãy giúp Nga bằng cách thực hiện các yêu cầu sau:\n- -vì sao Nga không chắc chắn về vấn đề bản quyền? Em hãy gợi ý cho Nga một số cách để không gặp vấn đề về bản quyền trong trường hợp này.\n- -ngoài vấn đề về bản quyền, việc sử dụng AI để chỉnh sửa ảnh còn có thể gặp những vấn đề gì?\nHướng dẫn\nBước 1. Tìm hiểu và phân tích tình huống.\n- Đọc kĩ mô tả tình huống được đưa ra.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "f352c16b6a7d3dd07d2c81d50a701dd038368393",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 991,
+      "length_token": 498,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\nTìm hiểu và phân tích tình huống. - Đọc kĩ mô tả tình huống được đưa ra.\n- Trả lời các câu hỏi nhằm làm rõ nội dung:\n+ Ảnh gốc mà Nga sử dụng được lấy từ nguồn nào?\n+ Sau khi lấy ảnh, Nga đã chỉnh sửa bằng AI như thế nào?\nBước 2. Phát hiện vấn đề bản quyền.\n- Phân tích khía cạnh bản quyền thông qua các câu hỏi:\n+ Nga có được sự cho phép của chủ sở hữu (người chụp ảnh gốc) khi sử dụng hình ảnh đó không?\n+ Sau khi chỉnh sửa bằng AI, quyền sở hữu hình ảnh thuộc về ai: người chụp ban đầu, Nga hay đơn vị cung cấp công cụ AI?\n- -kết luận về vấn đề bản quyền: Hiện nay, bản quyền đối với hình ảnh, video được sử dụng trong quá trình huấn luyện AI cũng như các sản phẩm do AI tạo ra vẫn đang là một vấn đề pháp lí chưa có quy định thống nhất và rõ ràng.\nBước 3 . Đề xuất hướng xử lí phù hợp\n- Đưa ra giải pháp bằng cách trả lời các câu hỏi sau:\n+ Nga cần làm gì để thể hiện rõ nguồn gốc của bức ảnh ban đầu?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "0ebb0c9637ab6c9c8cca5d4f151f7a65f97bbc6c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1669,
+      "length_token": 707,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\n- Đưa ra giải pháp bằng cách trả lời các câu hỏi sau: + Nga cần làm gì để thể hiện rõ nguồn gốc của bức ảnh ban đầu?\n+ Nga nên trình bày thế nào để minh bạch việc đã sử dụng công cụ AI để chỉnh sửa ảnh?\n- Gợi ý giải pháp cụ thể:\n+ Ghi rõ nguồn ảnh gốc, kèm theo đường dẫn (link) nếu có.\n+ Chú thích rõ ràng rằng hình ảnh đã được chỉnh sửa, đồng thời nêu tên công cụ AI được sử dụng.\nBước 4. Phân tích các hạn chế của LLM.\n- Các hạn chế của LLM:\n| STT | Hạn chế | Mô tả ngắn gọn |\n|-------|----------------------------------------|------------------------------------------------------------------|\n| 1 | Thiếu hiểu biết thực sự | Dự đoán từ mà không hiểu ý nghĩa hoặc trải nghiệm như con người. |\n| 2 | Tạo thông tin sai lệch (hallucination) | Có thể \"bịa ra\" thông tin nghe có vẻ hợp lí nhưng sai sự thật. |\n| 3 | Không cập nhật thời gian thực | Không biết các sự kiện xảy ra sau thời điểm được huấn luyện. |\n| 4 | Thiên vị và định kiến | Dễ lặp lại các thành kiến có trong dữ liệu huấn luyện. |\n|-----|--------------------------------------------|---------------------------------------------------------------------------------|\n| 5 | Hạn chế trong hiểu ngữ cảnh phức tạp | Khó duy trì logic hoặc theo sát chủ đề trong đoạn hội thoại dài, mơ hồ. |\n| 6 | Không đáng tin trong quyết định quan trọng | Không nên thay thế con người trong các tình huống đòi hỏi đạo đức và phán đoán. |\n| 7 | Chi phí và năng lượng lớn | Huấn luyện và vận hành tiêu tốn tài nguyên và ảnh hưởng môi trường. |\n| 8 | Khó kiểm soát và kiểm chứng | Khó điều chỉnh và xác minh tính đúng sai của câu trả lời. |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "39efb2f742b2e51bbb882c6470ff06e5ae90b5a8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 872,
+      "length_token": 419,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d19bc3d2d675d36bd53ccd3b90527c7dc15b9aec",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 6\"]\n### Thực hành:\n...\n| 8 | Khó kiểm soát và kiểm chứng | Khó điều chỉnh và xác minh tính đúng sai của câu trả lời. |\n- Gợi ý một số câu hỏi phân tích:\n+ Có thể yêu cầu LLM đồng thời chỉnh sửa chính xác nhiều chi tiết, đặc biệt là các chi tiết nhỏ trong ảnh hay không?\n+ Việc sử dụng prompt dài, mô tả chi tiết các thay đổi mong muốn trong ảnh có cho kết quả tốt hơn không?\n+ Mất bao lâu để chỉnh sửa một ảnh?\n+ Số lượng ảnh có thể chỉnh sửa trong một ngày có bị hạn chế gì không?\nBước 5 . Chia sẻ và phản biện.\n- Trình bày quan điểm và giải pháp của bản thân trước nhóm hoặc cả lớp.\n- Tham gia phần thảo luận bằng cách trả lời các câu hỏi phản biện, chẳng hạn như:\n+ Vì sao cần chú trọng đến vấn đề bản quyền khi sử dụng hình ảnh?\n+ Nếu Nga tự chụp ảnh ban đầu, liệu vấn đề bản quyền có còn phát sinh hay không?"
+  }
+]

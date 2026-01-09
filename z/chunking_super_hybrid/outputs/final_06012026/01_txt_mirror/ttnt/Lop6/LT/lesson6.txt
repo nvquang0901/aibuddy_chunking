@@ -1,0 +1,137 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nêu được ba bước cơ bản của máy học: Thu thập - Huấn luyện Thử nghiệm.
+- Thực hiện được mô hình đơn giản để phân biệt đồ vật.
+- Nêu được ví dụ cho thấy vai trò của số lượng và chất lượng dữ liệu đối với kết quả học máy
+- Kết hợp được mô hình phần mềm học máy vào phần mềm lập trình trực quan để tạo phản hồi.
+
+## Heading: Khởi động
+
+Bạn Minh sử dụng công cụ có tên là "phần mềm học máy" huấn luyện mô hình nhận dạng đồ vật qua hình ảnh.
+-  Đầu  tiên,  khi  Minh  giơ cái cốc (hình 6.1a) trước camera, nhân vật trong phần mềm lập trình trực quan phản hồi: "đây là cái cốc!".
+-  Sau  đó,  khi  Minh  thử lại với một cái cốc khác (hình  6.1b),  nhân  vật không đưa  ra bất kì phản hồi nào.
+a)
+b)
+Hình 6.1. Mô hình học máy phản hồi khác nhau khi nhận dạng hình ảnh hai đồ vật tương tự
+1. Vì sao mô hình học máy có thể nhận ra cái cốc đầu tiên nhưng lại không nhận ra cái cốc thứ hai?
+2. Để mô hình nhận ra được nhiều loại cốc khác nhau, em cần làm gì trong ba bước sau?
+- (1) Thu thập dữ liệu; (2) Huấn luyện mô hình; (3) Thử nghiệm mô hình.
+
+## Heading: Khám phá
+
+1. Quy trình học máy hoạt động
+Cái cốc đầu tiên được nhận ra vì máy đã được "học" hình ảnh của cái cốc, còn cái cốc thứ hai thì máy chưa được "học" nên máy không nhận ra và không phản hồi gì.
+Khi huấn luyện máy tính học, em cần cung cấp cho máy nhiều hình ảnh để  máy "ghi nhớ" và học cách nhận biết. Cũng như khi con người phải xem thật nhiều hình ảnh để nhận biết các con vật (ví dụ nhận biết con mèo hay con chó), máy tính cũng cần học từ nhiều ví dụ để phân biệt các đối tượng.
+Quy trình để huấn luyện máy tính nhận biết một đồ vật gồm ba bước như sau:
+Bước 1. Thu thập dữ liệu:
+Chuẩn bị nhiều dữ liệu để huấn luyện  máy tính nhận biết được đối tượng. Dữ liệu có thể là hình ảnh, âm thanh, văn bản,... tuỳ theo mục tiêu của chúng ta cần, (ví dụ nếu muốn nhận biết cái cốc thì có thể sử dụng nhiều hình ảnh của các loại cốc khác nhau).
+Bước 2. Huấn luyện máy tính:
+Cho máy tính "xem" các hình ảnh để máy tính có thể phân biệt được các đồ vật, tìm điểm giống nhau giữa các đồ vật.
+Bước 3. Thử nghiệm mô hình:
+Thử đưa một cái cốc mới để xem máy tính có nhận ra không.
+Hình 6.2. Hình ảnh minh hoạ quy trình học máy hoạt động
+Ví dụ, với ba đối tượng là cốc, bút, sách, em cần cung cấp khoảng 10 hình ảnh cho mỗi loại. Sau đó, em đưa vào vật thật để kiểm tra xem máy có thể phân biệt đúng từng loại không.
+
+## Heading: Ghi nhớ
+
+Máy tính cũng cần học từ nhiều ví dụ giống như con người. Khi huấn luyện máy tính, em cần cung cấp nhiều dữ liệu, ví dụ để máy tính 'ghi nhớ' và học cách nhận biết.
+Quá trình học gồm ba bước:
+- (1) Thu thập dữ liệu;
+- (2) Huấn luyện mô hình;
+- (3) Thử nghiệm mô hình.
+2. Một số yếu tố ảnh hưởng đến hoạt động thu nhận thông tin của máy tính
+Trước hết, các em cần hiểu về "lớp" trong học máy: "lớp" là nhóm các đối tượng giống nhau (ví dụ, nếu chúng ta muốn dạy máy tính nhận biết các cái cốc thì tất cả hình ảnh của cốc sẽ được xếp vào lớp cốc ). Nếu có thêm ảnh của bút, thước kẻ hoặc sách thì mỗi loại đó sẽ là một lớp khác nhau: l ớp bút, lớp thước kẻ, lớp sách . Mỗi lớp đại diện cho một loại đồ vật mà máy cần phân biệt.
+Để học máy hoạt động đúng, chúng ta cần cung cấp dữ liệu đầy đủ, rõ ràng và đa dạng (ví dụ hình ảnh của cái cốc là dữ liệu).
+Có một số yếu tố quan trọng ảnh hưởng đến việc máy nhận dạng đúng hay sai:
+- -số lượng ảnh: Nếu mỗi lớp chỉ có 1 đến 2 ảnh thì máy sẽ không học đủ để có thể nhận dạng trong các tình huống mới.
+- -chất lượng ảnh: Ảnh mờ, thiếu sáng hoặc bị lệch góc chụp có thể gây hiểu nhầm.
+- -tính đa dạng: Máy cần thấy cùng đối tượng ở nhiều góc chụp, tư thế, điều kiện ánh sáng khác nhau.
+- -độ rõ nét và phông nền: Phông nền đơn giản và hình ảnh rõ nét giúp máy nhận ra chính xác hơn.
+Vì vậy, muốn mô hình học máy hoạt động tốt, chúng ta cần chụp nhiều ảnh, từ nhiều góc chụp thật rõ ràng.
+
+## Heading: Ghi nhớ
+
+- Mô hình học máy hoạt động hiệu quả khi được cung cấp dữ liệu huấn luyện chất lượng cao và đa dạng.
+- Dữ liệu đầu vào cần được chụp rõ nét, từ nhiều góc chụp và trong điều kiện ánh sáng khác nhau để giúp mô hình nhận dạng chính xác các đối tượng trong thực tế.
+3. Thực hành: Tạo và kiểm tra mô hình học máy
+(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy trực tuyến Teachable Machine.)
+
+## Heading: Thực hành
+
+Nhiệm vụ 1. Sử dụng phần mềm học máy trực tuyến để nhập hình ảnh mẫu của hai đối tượng, ví dụ cái cốc và cái bút.
+Hướng dẫn
+Bước 1. Truy cập phần mềm học máy tại địa chỉ:
+https://teachablemachine.withgoogle.com/.
+Chọn Get Started → Image Project → Standard image model (hình 6.3).
+Hình 6.3. Hướng dẫn thao tác Bước 1
+Bước 2. Sau khi nháy chuột vào mục Standard image model ở Bước 1, em sẽ thấy một giao diện mới hiện ra (hình 6.4).
+Hình 6.4. Giao diện huấn luyện mô hình thêm ảnh mẫu trong phần mềm học máy
+Bước 3. Đổi tên lớp Class 1 thành "cốc", lớp Class 2 thành "bút" (hình 6.5). Sử dụng nút Webcam để chọn camera nhận dạng hình ảnh hoặc nút Upload để chọn tải ảnh có sẵn lên.
+Hình 6.5. Đổi tên lớp ( Class 1 thành Cốc )
+Bước 4. Sử dụng camera để chụp từ 10 đến 15 ảnh cho mỗi lớp. Nhấn giữ nút Hold to Record để chụp liên tiếp từ nhiều góc chụp khác nhau (hình 6.6).
+Bước 5. Sau khi chụp xong, nháy nút Train Model để bắt đầu huấn luyện mô hình (hình 6.6).
+Hình 6.6. Chụp ảnh cho từng lớp và huấn luyện mô hình bằng nút Train Model
+
+## Heading: Thực hành
+
+Nhiệm vụ 2. Tiến hành huấn luyện để máy có thể phân biệt từng đối tượng qua hình ảnh.
+Hướng dẫn
+Bước  1. Sau  khi  đã  hoàn  thành  việc  huấn  luyện  mô  hình,  chuyển  sang  mục Preview để kiểm tra khả năng hoạt động của hệ thống.
+Bước 2. Chọn thiết bị đầu vào phù hợp (webcam) trong mục Input , sau đó bật công tắc Input từ chế độ OFF sang ON (hình 6.7).
+Hình 6.7. Kiểm tra mô hình: bật Input và chọn Webcam để kiểm tra nhận dạng
+Bước 3. Đưa từng đối tượng thật (cốc, bút) lần lượt trước camera và theo dõi phản hồi của mô hình về tên lớp và tỉ lệ phần trăm nhận dạng.
+Bước 4. Ghi lại các trường hợp mô hình nhận đúng và nhận sai, phân tích nguyên nhân có thể đến từ dữ liệu huấn luyện chưa đầy đủ, hình ảnh thiếu ánh sáng, hoặc góc chụp chưa phù hợp (hình 6.8).
+
+## Heading: Thực hành
+
+- a) Nhận dạng đúng đối tượng bút
+b) Nhận dạng đúng đối tượng cốc
+Hình 6.8. Kết quả thử nghiệm mô hình
+Nhiệm vụ 3. Kiểm thử mô hình với các đồ vật thật để đánh giá khả năng nhận dạng của máy.
+Hướng dẫn
+Bước 1. Truy cập lại phần mềm học máy, chọn Export Model , sau đó chọn Upload my model để tạo và sao chép đường liên kết (link) mô hình chia sẻ (hình 6.9).
+Hình 6.9. Xuất mô hình từ phần mềm học máy để lấy đường liên kết tích hợp vào phần mềm lập trình trực quan
+Bước 2. Truy cập phần mềm lập trình trực quan RAISE Playground tại địa chỉ: https://playground.raise.mit.edu/httyr/
+Bước 3. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model... và dán đường liên kết tới mô hình vào ô liên kết (hình 6.10).
+Hình 6.10. Sử dụng liên kết trong phần mềm lập trình trực quan
+Chú ý. Để tải mô hình từ phần mềm Teachable  Machine  sang  chương trình  Scratch  thì  dùng  lệnh use model... , dán đường liên kết và đợi từ 3 đến 5 giây để mô hình được tải vào chương trình Scratch.
+Bước 4. Sử dụng các lệnh lập trình cho  nhân  vật  phản  hồi  các  tình huống như Hình 6.11.
+Hình 6.11. Khối lệnh lập trình cho nhân vật
+Bước 5. Chạy chương trình và kiểm tra.
+-  Cho phép Scratch truy cập vào camera.
+-  Đưa ra trước camera lần lượt các đối tượng cốc và bút, mỗi đối tượng 10 lần.
+-  Ghi nhận mức độ chính xác của chương trình theo bảng sau đây:
+| Đối tượng thử nghiệm   | Số lần đúng (trên 10)   | Nhận xét   |
+|------------------------|-------------------------|------------|
+| Cái cốc                |                         |            |
+| Cái bút                |                         |            |
+
+## Heading: Luyện tập
+
+Thực hành: Kiểm tra độ chính xác của mô hình nhận dạng hình ảnh trong các điều kiện môi trường khác nhau.
+- a) Sử dụng mô hình đã huấn luyện với ba lớp: Cái bút, Cái thước, Quyển vở .
+- b) Thử nghiệm đưa hình ảnh các đồ vật trước camera trong các điều kiện:
+- Môi trường đủ sáng.
+- Ánh sáng yếu (ban đêm, phòng tối).
+- Góc chụp nghiêng, không thẳng góc.
+Ghi lại kết quả vào bảng sau:
+| Đối tượng thử nghiệm   | Môi trường       | Số lần đúng (trên 10)   | Nhận xét   |
+|------------------------|------------------|-------------------------|------------|
+| Cái bút                | Đủ sáng          |                         |            |
+| Cái thước              | Ánh sáng yếu     |                         |            |
+| Quyển vở               | Góc chụp nghiêng |                         |            |
+
+## Heading: Vận dụng
+
+Thiết kế một chương trình kiểm tra dụng cụ học tập bằng hình ảnh. Khi đưa các đồ dùng như bút, thước và vở ra trước camera, nhân vật sẽ cho biết em đã mang đủ hay còn thiếu đồ dùng.
+Hướng dẫn
+-  Dùng phần mềm học máy huấn luyện mô hình nhận dạng ba đồ vật: bút, thước, vở.
+-  Kết nối mô hình với phần mềm lập trình trực quan.
+-  Lập trình nhân vật phản hồi như sau:
++ Nếu thấy bút thì nhân vật nói: "bạn đã mang bút."
++ Nếu thấy thước thì nhân vật nói: "bạn đã mang thước."
++ Nếu thấy vở thì nhân vật nói: "bạn đã mang vở."
++ Nếu nhận đủ cả ba món thì nói: "bạn đã mang đủ dụng cụ học tập."
++ Nếu thiếu thì nhân vật nói: "bạn còn thiếu [tên món bị thiếu]."
+-  Có thể thêm nút Kiểm tra lại để  chương trình chạy nhiều lần như trò chơi luyện tập.

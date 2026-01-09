@@ -1,0 +1,247 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8feb05355200c05d6cc7032eb5d96cb95b7ca4ed",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 455,
+      "length_token": 201,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Kiểm thử được tính năng và hiệu quả của sản phẩm AI.\n\n## Khởi động:\nTrong Bài 11, em đã kết nối thành công mô hình huấn luyện AI với ứng dụng lập trình để hoàn thành giải pháp AI sao cho AI nhận dạng được đồ vật qua camera và thông báo qua giọng nói.\nTheo em, làm thế nào để đánh giá một giải pháp AI có hiệu quả và sản phẩm có hoạt động tốt hay không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9ff0f59dedceb56d22a332fb7b1bdcf082257315",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1495,
+      "length_token": 687,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "378f90b9d0d073ecc6358a8ca90fa4362afdbae2",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Khám phá:\n1.\nKiểm thử sản phẩm\nSau khi xây dựng xong sản phẩm AI, chúng ta cần kiểm tra xem sản phẩm có hoạt động đúng như mong đợi hay không.\nĐây là bước kiểm thử, quan trọng giúp đánh giá tính chính xác, độ tin cậy và hiệu quả của mô hình AI trong thực tế.\nViệc kiểm thử không chỉ giúp phát hiện lỗi mà còn là cơ hội để cải tiến mô hình, làm sản phẩm AI trở nên hoàn thiện hơn trước khi sử dụng chính thức.\nTrong bài này, chúng ta sẽ cùng thực hành kiểm thử sản phẩm AI đã xây dựng và ghi lại kết quả một cách rõ ràng.\nViệc kiểm thử sản phẩm AI gồm các bước như sau:\nBước 1.\nChuẩn bị dữ liệu kiểm thử\nĐể kiểm thử sản phẩm AI một cách khách quan, chúng ta cần chuẩn bị một tập dữ liệu mới, khác với dữ liệu đã dùng để huấn luyện mô hình.\nTập dữ liệu này cần bao gồm các dữ liệu đại diện cho các tình huống thực tế, đa dạng khác nhau.\nMục tiêu là kiểm tra xem mô hình AI có thể nhận dạng chính xác trong các trường hợp khác nhau này hay không.\nViệc chuẩn bị dữ liệu kiểm thử tốt sẽ giúp đánh giá đúng khả năng tổng quát và độ chính xác của sản phẩm AI.\nVí dụ, nếu sản phẩm AI dùng để nhận dạng đồ vật trong nhà và đọc tên bằng giọng nói, chúng ta có thể chuẩn bị dữ liệu kiểm thử bằng cách chụp ảnh các đồ vật quen thuộc như cốc, điều khiển ti vi, sách,...\nvới đa dạng góc chụp, ánh sáng khác nhau hoặc tải những hình ảnh từng loại đồ vật từ trên Internet khác với hình ảnh đã huấn luyện trước đó để xem AI có nhận ra không.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f4f9e9d79a2eda72f1df851ce992d2dc0cbd3098",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1415,
+      "length_token": 677,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "378f90b9d0d073ecc6358a8ca90fa4362afdbae2",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Khám phá:\n...\nvới đa dạng góc chụp, ánh sáng khác nhau hoặc tải những hình ảnh từng loại đồ vật từ trên Internet khác với hình ảnh đã huấn luyện trước đó để xem AI có nhận ra không.\nSau khi có ảnh, cần lưu trữ ảnh vào từng thư mục tương ứng với tên đồ vật để dễ quản lí và dùng khi kiểm thử.\nHình 12.1.\nChuẩn bị dữ liệu kiểm thử\nBước 2.\nThử nghiệm mô hình với dữ liệu kiểm thử\nSau khi đã chuẩn bị xong dữ liệu kiểm thử, chúng ta sẽ dùng những dữ liệu này để chạy thử mô hình AI.\nMỗi dữ liệu được đưa vào mô hình để AI nhận dạng.\nSau đó, so sánh kết quả AI đưa ra với đáp án đúng để kiểm tra độ chính xác.\nVí dụ, khi đưa ảnh một chiếc cốc vào mô hình, nếu AI nhận dạng đúng và thông báo 'this is a cup', thì kết quả được xem là tốt.\nNgược lại, nếu AI phản hồi sai là 'this is a book' hoặc 'this is a pen', thì đó là lỗi nhận dạng.\nChúng ta cần thử lần lượt các ảnh đã chuẩn bị để kiểm tra xem AI có nhận dạng đúng nhiều lần hay không.\nBước 3.\nGhi chép kết quả kiểm thử vào bảng\nSau khi thử nghiệm mô hình với từng dữ liệu kiểm thử, chúng ta cần ghi lại kết quả vào bảng để theo dõi và đánh giá.\nMỗi dòng trong bảng tương ứng với một lần kiểm thử.\nBảng kiểm thử giúp chúng ta đánh giá tổng quan về khả năng nhận dạng của mô hình, xác định những trường hợp dễ sai để từ đó điều chỉnh, cải tiến mô hình hoặc bổ sung thêm dữ liệu huấn luyện nếu cần.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5f9d07d7ae55b901ad018682f24a89ecd05940d8",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1512,
+      "length_token": 719,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "378f90b9d0d073ecc6358a8ca90fa4362afdbae2",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Khám phá:\n...\nBảng kiểm thử giúp chúng ta đánh giá tổng quan về khả năng nhận dạng của mô hình, xác định những trường hợp dễ sai để từ đó điều chỉnh, cải tiến mô hình hoặc bổ sung thêm dữ liệu huấn luyện nếu cần.\nTrong dự án nhận dạng đồ vật và thông báo qua giọng nói, chúng ta sẽ thử nghiệm mô hình với từng ảnh đồ vật mà chúng ta đã chuẩn bị trước đó sau đó lập bảng theo mẫu sau để theo dõi và đánh giá.\nBảng 12.1.\nThống kê kết quả kiểm thử\nBước 4.\nPhân tích kết quả\n| STT | Tên đồ vật thử nghiệm | Kết quả nhận dạng | Độ chính xác |\n|-------|-------------------------|---------------------|----------------|\n| 1 | Bút | This is a pen |  Đúng |\n| 2 | Cốc | This is a pen |  Sai |\n| 3 | Sách | This is a book |  Đúng |\n| 4 | Sách | This is a pen |  Sai |\n| 5 | Cốc | This is a book |  Sai |\nSau khi hoàn thành bảng kiểm thử, chúng ta cần phân tích kết quả để đánh giá độ chính xác và hiệu quả của mô hình AI.\nTrước tiên, hãy tính tỉ lệ phần trăm số lần AI nhận dạng đúng trên tổng số lần kiểm thử.\nTừ đó, ta có thể xác định mức độ chính xác của mô hình.\nViệc phân tích này sẽ giúp ta rút kinh nghiệm và quyết định có cần bổ sung thêm dữ liệu huấn luyện hay điều chỉnh mô hình không.\nVí dụ, trong quá trình kiểm thử nhận dạng các đồ vật trên, chúng ta đã chạy mô hình AI với 5 hình ảnh của các đồ vật khác nhau trong nhà:\nbút, cốc, sách.\nKết quả cho thấy mô hình nhận dạng đúng 3 lần và sai 2 lần, tương đương với độ chính xác là 60%.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "9031ff52d3c550ae11b8a1cbcd97fe9fe8aee22e",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 496,
+      "length_token": 232,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "378f90b9d0d073ecc6358a8ca90fa4362afdbae2",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Khám phá:\n...\nKết quả cho thấy mô hình nhận dạng đúng 3 lần và sai 2 lần, tương đương với độ chính xác là 60%.\nCụ thể, AI nhận đúng 3 ảnh của bút, sách và cốc, nhưng lại nhận sai 1 ảnh cái cốc (nhận thành bút) và nhận sai 1 ảnh quyển sách (nhận thành bút).\nQua 4 bước trên, chúng ta có thể biết được mức độ hiệu quả và tính năng của sản phẩm AI nhận dạng đồ vật qua camera và thông báo qua giọng nói.\nHình 12.2.\nKiểm thử sản phẩm"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19a2aa440c38f9a55761395e667ed22e546e142d",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 3161,
+      "length_token": 1480,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Ghi nhớ:\nKiểm thử sản phẩm AI gồm 4 bước: (1) Chuẩn bị dữ liệu kiểm thử → (2) Thử nghiệm mô hình → (3) Ghi lại kết quả → (4) Phân tích kết quả\n2. Hoàn thiện và cải tiến sản phẩm\nSau khi kiểm thử và phân tích kết quả, chúng ta cần xem xét các lỗi mà mô hình AI còn gặp phải để tìm cách cải tiến. Nếu AI nhận dạng sai trong một số trường hợp, chúng ta có thể bổ sung thêm dữ liệu huấn luyện, đa dạng dữ liệu hơn để giúp AI học tốt hơn. Ngoài ra, có thể điều chỉnh mô hình hoặc giao diện sử dụng sao cho dễ thao tác và thân thiện hơn với người dùng.\nViệc hoàn thiện và cải tiến sản phẩm gồm các bước chính như sau:\nBước 1. Phân tích lỗi và nguyên nhân\nSau khi kiểm thử, chúng ta cần xem lại những trường hợp AI nhận sai hoặc không nhận dạng được để xác định điểm yếu của mô hình. Việc phân tích lỗi giúp hiểu nguyên nhân gây ra sai sót như: dữ liệu kiểm thử quá khác với dữ liệu huấn luyện, do dữ liệu chưa đa dạng các trường hợp. Từ đó, chúng ta có thể xác định rõ phần nào của mô hình cần được cải thiện: bổ sung dữ liệu, điều chỉnh cách thu thập dữ liệu hay tinh chỉnh lại mô hình AI.\nVí dụ, khi kiểm thử với nhận dạng đồ vật, đưa vào một ảnh chụp cái cốc. Tuy nhiên, AI lại nhận nhầm đó là 'this is a book', xem lại ảnh và phát hiện rằng ảnh bị mờ nhẹ, cốc có hình in chữ giống bìa sách nên AI bị nhầm lẫn. Ngoài ra, trong dữ liệu huấn luyện trước đó chưa có ảnh nào của cốc bị mờ hoặc có in hình tương tự sách. Nhờ phân tích này, chúng ta hiểu rằng cần bổ sung thêm ảnh cốc rõ nét hơn và ảnh trong các tình huống dễ gây nhầm để giúp AI học tốt hơn.\nBước 2. Bổ sung dữ liệu và huấn luyện lại\nSau khi phân tích lỗi, chúng ta cần thu thập thêm dữ liệu mới cho những trường hợp mà AI thường nhận dạng sai. Các dữ liệu nên được thu thập đa dạng các tình huống khác nhau. Mỗi dữ liệu cần được dán nhãn cụ thể. Tiếp theo, chúng đưa toàn bộ dữ liệu mới vào công cụ huấn luyện (như Teachable Machine) và tiến hành huấn luyện lại mô hình. Sau khi hoàn thành, mô hình sẽ hiểu rõ hơn về các dữ liệu và nhận dạng chính xác hơn trong thực tế.\nVí dụ, sau khi AI nhận nhầm cốc thành sách, chúng ta đã chụp thêm ảnh cốc từ nhiều góc độ, trong điều kiện ánh sáng khác nhau và trên các nền khác nhau. Những ảnh này được gắn nhãn 'cups' và đưa vào huấn luyện lại. Sau khi huấn luyện xong, AI đã nhận dạng đúng cốc trong các trường hợp mà trước đó từng nhận sai.\nBước 3. Cải tiến và kiểm thử lại\nSau khi huấn luyện lại mô hình AI, chúng ta tiếp tục cải tiến sản phẩm để dễ sử dụng và hoạt động hiệu quả hơn. Có thể chỉnh sửa giao diện cho trực quan hơn, cải thiện phần chức năng rõ ràng hơn hoặc thêm thông báo khi AI không nhận dạng được.\nSau đó, chúng ta tiến hành kiểm thử lại bằng cách sử dụng các dữ liệu cũ và mới để đánh giá mức độ cải thiện. Kết quả được ghi lại vào bảng kiểm thử mới để so sánh với lần trước, từ đó đánh giá xem mô hình đã chính xác và ổn định hơn chưa.\nVí dụ, sau khi cập nhật mô hình, chúng ta kiểm thử lại ảnh cái cốc trong điều kiện ánh sáng yếu, lần này AI đã nhận dạng đúng. Giao diện cũng được điều chỉnh để dễ thao tác hơn, và giọng nói phát ra to, rõ hơn so với phiên bản trước."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "b0e2c869f212c2fc2d811ee33b13c9bf3dca6dcb",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1563,
+      "length_token": 721,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Ghi nhớ:\nViệc kiểm thử, phân tích lỗi và cải tiến mô hình giúp sản phẩm AI ngày càng chính xác, hiệu quả và phù hợp hơn với nhu cầu thực tế.\n3. Thực hành: Kiểm thử, hoàn thiện và cải tiến sản phẩm\nSau khi hoàn thành Bài 11, các em đã cơ bản xây dựng xong một giải pháp AI cho dự án cộng đồng mà mình đã lựa chọn. Ở Bài 12, em chuyển sang giai đoạn tiếp theo là kiểm thử và cải tiến sản phẩm.\nPhân tích lỗi và nguyên nhân\nXác định và hiểu các điểm yếu của mô hình.\nBổ sung dữ liệu và huấn luyện lại\nThu thập và gán nhãn dữ liệu mới để tăng cường sự đa dạng sau đó huấn luyện lại để cải thiện khả năng nhận dạng.\nCải tiến và kiểm thử lại\nTinh chỉnh giao diện và kiểm tra lại độ chính xác của mô hình.\nHình 12.3. Hoàn thiện và cải tiến sản phẩm\nDựa vào kiến thức và các ví dụ trong mục 1 và mục 2, em hãy thực hành kiểm thử sản phẩm AI bằng cách sử dụng các dữ liệu thực tế (ví dụ như hình ảnh, âm thanh,...) để đánh giá xem mô hình hoạt động có tốt không. Ghi lại các kết quả kiểm thử vào bảng, xác định những lỗi sai hoặc những tình huống mà AI nhận dạng chưa đúng.\nSau khi kiểm thử, các em cần phân tích nguyên nhân gây lỗi, từ đó đưa ra phương án cải tiến sản phẩm. Việc cải tiến có thể bao gồm: bổ sung thêm dữ liệu huấn luyện, huấn luyện lại mô hình, điều chỉnh thuật toán, sửa lại giao diện người dùng hoặc thêm tính năng hỗ trợ sử dụng dễ hơn. Quá trình kiểm thử và hoàn thiện này sẽ giúp sản phẩm AI của các em ngày càng chính xác, tiện lợi và phù hợp hơn với nhu cầu thực tế của cộng đồng."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ecf5fe08ba3596fa44dc99d94ac884b8a9fd3f61",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 934,
+      "length_token": 449,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Thực hành:\nNhiệm vụ 1: Kiểm thử sản phẩm\nHướng dẫn:\nBước 1. Chuẩn bị dữ liệu kiểm thử\nChọn ra một số ảnh hoặc mẫu dữ liệu mới, khác với dữ liệu huấn luyện, nhưng vẫn thuộc các loại mô hình đã học (ví dụ: bút, sách, điện thoại,…). Dữ liệu này dùng để đánh giá độ chính xác của mô hình.\nBước 2. Thử nghiệm mô hình với dữ liệu kiểm thử\nĐưa từng mẫu vào mô hình để mô hình nhận dạng. Ghi lại kết quả mô hình dự đoán được để so sánh với kết quả đúng.\nBước 3. Ghi chép kết quả kiểm thử vào bảng\nLập bảng theo mẫu kiểm thử sản phẩm sau. Ghi lại kết quả từng mẫu.\nBước 4. Phân tích kết quả\n| STT | Tên dữ liệu thử nghiệm | Kết quả nhận dạng | Độ chính xác (đúng/sai) |\n|-------|--------------------------|---------------------|---------------------------|\nTính tỉ lệ độ chính xác của mô hình bằng công thức:\nĐộ chính xác (%) = (số kết quả đúng / Tổng số mẫu kiểm thử) × 100%."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9587e9808cf2d3becc6610a1bb0664f1e2712814",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 816,
+      "length_token": 398,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Thực hành:\n\n## Luyện tập:\n1. Mục đích chính của bước kiểm thử sản phẩm AI là gì?\n- A. Giới thiệu sản phẩm với người dùng.\n- B. Trang trí giao diện sản phẩm.\n- C. Đánh giá độ chính xác và phát hiện lỗi của mô hình.\n- D. Tạo thêm nhiều dữ liệu huấn luyện.\n2. Trong quá trình kiểm thử, vì sao cần sử dụng ảnh khác với ảnh đã huấn luyện mô hình?\n- A. Để tiết kiệm dung lượng lưu trữ.\n- B. Để đánh giá khả năng hoạt động trong tình huống thực tế.\n- C. Vì ảnh cũ không sử dụng được.\n- D. Để thử các màu sắc mới cho đồ vật.\n3. Mục đích của việc huấn luyện lại mô hình AI sau khi bổ sung dữ liệu là gì?\n- A. Làm cho ứng dụng đẹp hơn.\n- B. Giúp AI học thêm các tình huống mới để nhận dạng chính xác hơn.\n- C. Xoá hết dữ liệu cũ.\n- D. Đổi tên các lớp (class)."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "57ad5870e716e846dce3bc704c40a6177cfae33b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 645,
+      "length_token": 320,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Thực hành:\nNhiệm vụ 2: Hoàn thiện và cải tiến sản phẩm\nHướng dẫn:\nBước 1. Phân tích lỗi và nguyên nhân\nXem xét các kết quả sai trong quá trình kiểm thử để xác định nguyên nhân, có thể do dữ liệu chưa đủ, bị nhiễu hoặc mô hình chưa học đúng đặc trưng.\nBước 2. Bổ sung dữ liệu và huấn luyện lại\nBổ sung các dữ liệu còn thiếu, đặc biệt là những trường hợp mô hình dự đoán sai, sau đó huấn luyện lại mô hình để cải thiện kết quả.\nBước 3. Cải tiến và kiểm thử lại\nĐiều chỉnh mô hình hoặc thuật toán nếu cần, rồi kiểm thử lại để đánh giá hiệu quả và đảm bảo mô hình hoạt động tốt hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "27a7fab654e995672c80e8dbd3fe2eb404fb4323",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 252,
+      "length_token": 120,
+      "source_file": "ttnt\\Lop9\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop9/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 12\"]\n### Vận dụng:\nCác em hãy hoàn thiện báo cáo tiến trình, có hình ảnh minh hoạ các bước kiểm thử, hoàn thiện và cải tiến sản phẩm về chủ đề AI vì cộng đồng mà em đã lựa chọn ở phần thực hành."
+  }
+]

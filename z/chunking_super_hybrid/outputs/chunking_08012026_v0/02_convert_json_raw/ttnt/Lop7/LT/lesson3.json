@@ -1,0 +1,122 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "b2669091649a6c038bdbf8ec13706d6e567abf33",
+      "heading": "Mục tiêu",
+      "length": 258,
+      "length_token": 131
+    },
+    "page_content": "BÀI 3. GIỚI THIỆU HỌC CÓ GIÁM SÁT\n\n\n\nSau bài học này, em sẽ:\n- Nêu được ví dụ về Học có giám sát và Học không giám sát.\n- Phân biệt được hai dạng bài toán trong học máy: phân loại và dự đoán.\n- Thực hiện được huấn luyện mô hình đơn giản với phần mềm học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "cb537bbbc474c0d5aac78895179461d46bc1eccb",
+      "heading": "Khởi động",
+      "length": 1193,
+      "length_token": 562
+    },
+    "page_content": "Trong giờ Tin học, nhóm bạn Mai được giao tìm hiểu cách máy tính học bằng phần mềm huấn luyện. Nhóm đã chụp hình ảnh một số chai sữa, nước cam và trà xanh, sau đó ghi rõ tên từng loại đồ uống cho mỗi hình ảnh đã chụp. Dựa vào hình dạng, màu sắc và nhãn chai trên các hình ảnh đã ghi rõ tên đó, phần mềm học cách gọi đúng tên từng loại đồ uống.\nTiếp theo, nhóm bạn Mai thử cho phần mềm học lại nhưng từ các hình ảnh cũ không được ghi tên từng loại đồ uống cho mỗi hình ảnh. Kết quả là phần mềm không thể nhận biết được hình ảnh nào là chai sữa hay chai nước cam hay chai trà xanh, nhưng nó vẫn cố gắng tự nhóm các hình ảnh giống nhau vào cùng một loại.\nSau khi phần mềm học phân biệt đồ uống, nhóm bạn Mai thử cho phần mềm dự đoán hạn sử dụng của mỗi loại đồ uống đó.\n1. Vì sao phần mềm không thể nhận biết được hình ảnh nào là chai sữa, chai nước cam hay chai trà xanh nếu nhóm Mai không gán nhãn ghi rõ tên từng loại đồ uống cho mỗi hình ảnh?\n2. Việc máy tính phân biệt loại đồ uống khác với việc dự đoán hạn sử dụng của một sản phẩm ở điểm nào?\n3. Nếu là một thành viên trong nhóm bạn Mai, em sẽ bắt đầu huấn luyện phần mềm như thế nào để phần mềm đó có thể nhận dạng đúng từng loại đồ uống?"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8bca305b79278595c25dc9a2019dcf2b877a4259",
+      "heading": "Khám phá",
+      "length": 1061,
+      "length_token": 504
+    },
+    "page_content": "1. Ví dụ về Học có giám sát và Học không giám sát\nTrong tình huống Khởi động, nhóm bạn Mai sử dụng phần mềm huấn luyện để dạy máy tính nhận dạng các loại đồ uống. Nhóm đã chụp ảnh và ghi rõ tên đồ uống cho mỗi hình ảnh ví dụ: 'sữa', 'nước cam', 'trà xanh'. Việc ghi tên đó chính là gán nhãn cho từng hình ảnh nói riêng hay gán nhãn cho dữ liệu nói chung. Phần mềm đã học từ những dữ liệu đã có nhãn này để nhận biết từng loại đồ uống dựa trên đặc điểm như màu sắc, hình dáng và nhãn chai. Đây là một ví dụ về Học có giám sát - hình thức học mà máy tính được cung cấp dữ liệu có gán nhãn đúng để luyện tập.\nKhi nhóm bạn thử cho phần mềm học lại với các hình ảnh không gán nhãn, phần mềm vẫn cố gắng tự nhóm những ảnh có đặc điểm tương đồng vào cùng một nhóm. Ví dụ, các chai có màu cam được đưa vào một nhóm, các chai có màu trắng được đưa vào nhóm khác. Tuy nhiên, phần mềm không biết chính xác tên của từng loại đồ uống. Đây là một ví dụ về Học không giám sát - hình thức học mà máy tính phải tự tìm cách nhóm dữ liệu vì không được cung cấp nhãn đúng từ trước."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "147c862182faa212a8f517774db1dd14bcf1ffcf",
+      "heading": "Ghi nhớ",
+      "length": 2375,
+      "length_token": 993
+    },
+    "page_content": "- Học có giám sát là hình thức máy tính học bằng dữ liệu đã được gán nhãn đúng.\n- Học không giám sát là cách máy tính học từ dữ liệu chưa gán nhãn và tự tìm ra cách phân nhóm dựa trên các đặc điểm giống nhau trong dữ liệu.\n2. Hai bài toán trong Học có giám sát\nTrở lại tình huống trong phần Khởi động, nhóm bạn Mai đã cho máy tính học nhận dạng hình ảnh các loại đồ uống và sau đó thử để máy tính dự đoán hạn sử dụng của loại đồ uống đó. Cả hai việc này đều thuộc lĩnh vực Học máy, nhưng thực chất đó là hai dạng bài toán khác nhau.\na) Bài toán phân loại (classification)\nPhân loại là một dạng bài toán trong Học máy, trong đó máy tính được huấn luyện để xác định một đối tượng thuộc về nhóm nào trong số các nhóm đã có sẵn. Kết quả của bài toán phân loại luôn là một nhãn hoặc danh mục cụ thể. Máy tính sẽ học từ các ví dụ có gán nhãn và dần dần nhận biết được các đặc điểm để phân biệt các nhóm.\nVí dụ:\n- Phân biệt hình ảnh là 'mèo' hay 'chó';\n- Xác định thư điện tử là 'thư rác' hay 'thư thường';\n- Nhận dạng biểu cảm gương mặt: 'vui', 'buồn', 'ngạc nhiên';...\nBài toán phân loại thường dùng trong các hệ thống nhận dạng hình ảnh, phân tích văn bản và nhiều ứng dụng trí tuệ nhân tạo khác.\nb) Bài toán dự đoán (prediction/regression)\nDự đoán là một dạng bài toán trong đó máy tính không phân loại đối tượng vào các nhóm, mà ước lượng một giá trị số cụ thể dựa trên dữ liệu đầu vào. Kết quả của bài toán dự đoán không phải là tên nhóm mà là một giá trị số gần đúng được tính toán từ các thông tin liên quan đã được học trước đó.\nVí dụ:\n- Dự đoán chiều cao của học sinh theo tuổi;\n- Ước lượng nhiệt độ hôm nay dựa vào dữ liệu thời tiết hôm qua;\n- Dự đoán điểm kiểm tra dựa trên số giờ học;...\nBài toán dự đoán thường dùng trong các hệ thống dự báo thời tiết, quản lí học tập, tài chính và y tế.\n| Cách học | Dữ liệu có gán nhãn hay không? | Bài toán phổ biến | Ví dụ đơn giản |\n|--------------------|----------------------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------------|\n| Học có giám sát | Có | - Phân loại (classification); - Dự đoán (prediction/ Regression). | - Dạy máy phân biệt sữa - trà (phân loại); - Dự đoán lượng tiêu thụ (dự đoán). |\n| Học không giám sát | Không | Phân cụm (clustering). | Máy tự chia các ảnh đồ uống thành nhóm mà không biết tên. |"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "fd71103e15da91e7d502b41a7d0a086bcc763437",
+      "heading": "Ghi nhớ",
+      "length": 1472,
+      "length_token": 722
+    },
+    "page_content": "Hai bài toán của Học có giám sát là:\n- Bài toán phân loại: Xác định đối tượng thuộc nhóm nào cho kết quả là một nhãn hoặc nhóm.\n- Bài toán dự đoán: Giúp máy tính ước lượng một giá trị bằng số dựa trên dữ liệu đầu vào cho kết quả là một giá trị số gần đúng.\n3. Huấn luyện máy học từ dữ liệu\na) Các bước huấn luyện máy học từ dữ liệu\nTrong tình huống Khởi động, để máy tính nhận dạng đúng từng loại đồ uống như sữa, nước cam hay trà xanh, nhóm Mai cần thu thập dữ liệu đầu vào rõ ràng và chính xác. Cụ thể, các bạn đã chụp ảnh từng loại chai đồ uống và gán nhãn đúng cho mỗi hình ảnh. Sau đó, sử dụng phần mềm Học máy để huấn luyện mô hình. Nhờ quá trình này, máy tính sẽ học được đặc điểm của từng loại và có thể phân biệt chính xác khi gặp ảnh mới. Đây là ví dụ điển hình của Học có giám sát, trong đó máy tính học từ dữ liệu đã gán nhãn đúng.\nSau đây là các bước huấn luyện máy học từ dữ liệu theo máy Học có giám sát:\nBước 1. Thu thập dữ liệu và gán nhãn rõ ràng.\nVí dụ: Hình ảnh mèo, hình ảnh chó, tiếng vỗ tay, tiếng nói,... Mỗi mẫu phải gán nhãn bằng cách ghi rõ thuộc nhóm nào. Cần có nhiều mẫu khác nhau trong cùng một nhóm để giúp máy học tốt hơn.\nBước 2. Huấn luyện mô hình.\nMáy học bằng cách so sánh các mẫu trong cùng một nhóm để tìm ra đặc điểm chung và ghi nhớ chúng.\nBước 3. Kiểm tra mô hình.\nSau khi huấn luyện, thử đưa vào dữ liệu mới để xem máy có phân loại đúng không. Nếu kết quả đúng, mô hình đã học hiệu quả.\nb) Thực hành huấn luyện máy học từ dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a2c82324455ee8e31f76dbfcb0aa5c3f72a8806b",
+      "heading": "Thực hành",
+      "length": 1687,
+      "length_token": 818
+    },
+    "page_content": "Nhiệm vụ: Trong ứng dụng trực tuyến phần mềm dạy máy học, ghi âm mẫu giọng nói và huấn luyện cho máy phân loại các âm thanh. Kiểm tra xem máy phân loại đối tượng có đúng hay không.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)\nBước 1. Truy cập phần mềm Teachable Machine của Google tại trang web https://teachablemachine.withgoogle.com/ .\nChọn Get Started (hình 3.1a) → Audio Project (hình 3.1b) để hiển thị các bước dạy máy nhận dạng âm thanh (hình 3.2).\na)\nb)\nHình 3.1. Hướng dẫn truy cập phần dạy máy nhận dạng âm thanh\nBước 2. Huấn luyện máy tạo các lớp âm thanh.\nHình 3.2. Ba bước huấn luyện máy nhận dạng âm thanh\n- -background Noise (tiếng ồn nền): Đây là lớp đặc biệt để huấn luyện máy nhận ra khi không có âm thanh chính (âm thanh mà mô hình cần nhận dạng). Yêu cầu ít nhất 20 bản ghi tiếng ồn nền: như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,... Chọn Mic (hình 3.3a) → Record 20 Seconds , sau đó chọn Extract Sample (hình 3.3b).\n- -class 2: Đây là lớp chứa âm thanh chính cần nhận dạng, có thể đổi tên 'class 2' thành một tên khác. Làm tương tự như thao tác về Background Noise (hình 3.4).\nHình 3.3. Ba bước huấn luyện máy nhận dạng tiếng ồn nền\nHình 3.4. Ba bước huấn luyện máy nhận dạng âm thanh chính\nBước 3. Huấn luyện máy. Sau khi nhập đủ dữ liệu, chọn Train Model (hình 3.5) để huấn luyện máy.\nHình 3.5. Hướng dẫn máy học phân loại âm thanh\nBước 4. Sau khi máy học xong, chuyển sang mục Preview để kiểm tra khả năng phân loại của máy bằng cách bật nút Input từ OFF thành ON (hình 3.6).\nBước 5. Quan sát tỉ lệ cho biết khả năng máy nhận dạng âm thanh (hình 3.7).\nHình 3.6. Bật nút Input\nHình 3.7. Máy nhận dạng âm thanh"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "76140976c7d318e525879445df12c3fc855ac702",
+      "heading": "Luyện tập",
+      "length": 431,
+      "length_token": 217
+    },
+    "page_content": "1. Bài toán nào dưới đây là thuộc dạng bài toán phân loại?\n- A. Dự đoán điểm thi học kì.\n- B. Nhận dạng biểu cảm gương mặt: vui hay buồn.\n- C. Ước lượng chiều cao học sinh theo tuổi.\n- D. Tính số giờ học cần thiết để đạt điểm 9.\n2. Em hãy nêu một ví dụ trong thực tế về Học có giám sát và một ví dụ là Học không giám sát.\n3. Hãy trình bày sự khác nhau giữa bài toán phân loại và bài toán dự đoán. Đưa ra ví dụ cụ thể cho từng loại."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "7ac8e499b28223a080225247f20344e9403f3891",
+      "heading": "Vận dụng",
+      "length": 417,
+      "length_token": 206
+    },
+    "page_content": "Một nhóm học sinh lớp 7 muốn tạo một trò chơi về ôn tập môn học. Khi người chơi giơ tay trái, trò chơi hiểu là chọn đáp án A; giơ tay phải là chọn đáp án B. Trò chơi cần máy tính nhận dạng đúng từng tư thế tay để phản hồi chính xác.\n1. Theo em, hệ thống này sử dụng Học có giám sát hay Học không giám sát? Giải thích lí do.\n2. Bài toán trong tình huống trên thuộc dạng bài toán phân loại hay bài toán dự đoán? Vì sao?"
+  }
+]

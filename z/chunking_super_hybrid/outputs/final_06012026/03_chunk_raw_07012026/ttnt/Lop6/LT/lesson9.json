@@ -1,0 +1,178 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2cd5e8b1c28ffa51dd78a0953bc616c5969a3430",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 816,
+      "length_token": 402,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nTối hôm trước, My đang xem một video trên nền tảng chia sẻ video trực tuyến miễn phí, với nội dung kể về những điều thú vị xoay quanh Trái Đất. Trong video, một giọng nói rõ ràng cất lên trình bày từng nội dung, nhưng hoàn toàn không có ai xuất hiện trên màn hình. My cảm thấy ngạc nhiên tự hỏi: \"sao giọng nói giống người thật mà lại đều đều như máy đọc vậy nhỉ?\".\nSáng hôm sau, trong giờ học Tin học, bạn Khoa cũng chia sẻ: \"mình cũng từng xem video hướng dẫn làm thí nghiệm có giọng máy đọc. Giọng đọc đó là do phần mềm đọc chữ, không phải người thật đâu!\".\n1. Những giọng nói đó được tạo ra như thế nào?\n2. Liệu em có thể tự làm ra một sản phẩm máy biết nói giống như vậy không?\nHình 9.1. Chuyển đổi văn bản thành giọng nói\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "daa026ce72c2d5f121c83ebae492a2efd11c3dc3",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 287,
+      "length_token": 134,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Thêm và sử dụng được nhóm lệnh mở rộng Text to Speech trong phần mềm lập trình trực quan.\n- Lập trình được nhân vật phát âm một đoạn văn bản.\n- Thử được nhiều giọng và ngôn ngữ khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f6dff7ef6fdf9bfffb570bb07f0bd3244707b41d",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 944,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "17c86aac0d3f7212c5e05ae2460da83eaff6b762",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n1. Chuyển văn bản thành giọng nói\nGiọng nói trong những video trong hoạt động Khởi động có thể không phải do người đọc mà do máy tính tạo ra. Máy có thể 'đọc' văn bản nhờ công nghệ chuyển văn bản thành giọng nói (text to Speech - TTS).\nĐầu tiên, máy sẽ phân tích văn bản em nhập, tách ra từng câu, từng từ. Sau đó, máy ghép các âm thanh đã được thu từ giọng người thật trước đó - như âm a, b, m,… để tạo thành câu nói hoàn chỉnh. Nhờ trí tuệ nhân tạo, giọng máy ngày càng tự nhiên hơn, thậm chí có thể chọn giọng nam hay giọng nữ, nói tiếng Việt hay tiếng Anh,...\nTrong phần mềm lập trình trực quan, có nhóm lệnh mở rộng Text to Speech cho phép em tạo ra giọng nói từ văn bản một cách đơn giản. Nhờ đó, em có thể lập trình cho nhân vật nói chuyện bằng nhiều giọng khác nhau, giống như một chiếc máy biết nói thật sự.\nHình 9.2. Các lệnh trong nhóm lệnh Text to Speech\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "89d7a78f25d6767a8f380a6e719433523b5bc012",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 769,
+      "length_token": 357,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "17c86aac0d3f7212c5e05ae2460da83eaff6b762",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n...\nHình 9.2. Các lệnh trong nhóm lệnh Text to Speech\nTrong phần mềm lập trình trực quan, nhóm lệnh mở rộng Text to Speech cung cấp các lệnh để nhân vật phát ra giọng đọc các câu văn bản. Có thể chọn giọng nói và ngôn ngữ của nhân vật bằng cách sử dụng các lệnh như nói, set voice to , và set language to .\nNhóm lệnh này giúp các dự án phần mềm lập trình trực quan trở nên sinh động và tương tác hiệu quả hơn.\n2. Thực hành\nSử dụng nhóm lệnh mở rộng Text to Speech trong phần mềm lập trình trực quan để tạo chương trình có nhân vật đọc một đoạn văn bản bằng ngôn ngữ tiếng Anh (hiện nay chưa hỗ trợ giọng đọc bằng tiếng Việt).\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan.)\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c7e0f1dd0d859df77d7c5af2f6b9e5b7eadb2154",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1277,
+      "length_token": 660,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Sử dụng phần mềm lập trình trực quan tạo chương trình máy đọc một đoạn văn bản tiếng Anh.\nHướng dẫn\nBước 1. Mở nhóm lệnh mở rộng bằng cách nháy chuột chọn rồi chọn Text to Speech (hình 9.3).\nHình 9.3. Cách mở nhóm lệnh Text to Speech\nBước 2. Cài đặt tiếng nói là alto và ngôn ngữ là tiếng Anh (hình 9.4).\nHình 9.4. Khối lệnh cài đặt tiếng nói và ngôn ngữ\nBước 3. Lập trình để dịch một đoạn văn bản có nội dung như sau:\nChào các bạn, mình là học sinh lớp 6. Mình thích khám phá những điều mới mẻ về công nghệ. Hôm nay mình học về nhóm lệnh \"text to Speech\", giúp mình chuyển đổi chữ viết thành lời nói.\nChú ý. Do đoạn văn khá dài so với lệnh nên phải tách làm hai câu lệnh thì nhân vật mới phát âm hết được nội dung.\nĐoạn chương trình có thể như Hình 9.5.\nHình 9.5. Khối lệnh dịch và phát âm đoạn văn tiếng Việt ra tiếng Anh\nBước 4. Thêm lệnh để hiển thị nội dung nhân vật Mèo đã dịch.\nHình 9.6. Mèo nói đoạn văn đã được dịch\nChú ý. Để khớp thời gian giữa nội dung Dịch và nội dung hiển thị, em dùng lệnh phát tin… và nhận tin…\nBước 5. Chạy chương trình và quan sát. Em sẽ thấy nhân vật mèo dịch đoạn văn bản sang tiếng Anh như Hình 9.7.\nHình 9.7. Mèo dịch đoạn văn tiếng Việt sang tiếng Anh\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d8c0b47b6c08c6a7b2d40f74d4b1c199fb274c94",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 719,
+      "length_token": 315,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Phương án nào sau đây mô tả đúng nhóm lệnh Text to Speech ?\n- A. Chuyển hình ảnh thành văn bản.\n- B. Chuyển văn bản thành giọng nói.\n- C. Chuyển giọng nói thành văn bản.\n- D. Chuyển giọng nói thành hình ảnh.\n2. Nhóm lệnh mở rộng Text to Speech trong phần mềm lập trình trực quan có những lệnh nào?\n- A. speak , set voice to , set language to .\n- B. move , say , jump .\n- C. stop , wait , go .\n- D. repeat , forever .\n3. Trong phần mở rộng Text to Speech của phần mềm lập trình trực quan, ngôn ngữ nào sau đây không có trong danh sách của lệnh set language to ?\n- A. Tiếng Việt.\n- B. Tiếng Anh.\n- C. Tiếng Hàn.\n- D. Tiếng Nhật.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "db52cd703e07faee2072dbe6cc1004a51cac577a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1100,
+      "length_token": 566,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 2. Sử dụng phần mềm lập trình trực quan để tạo chương trình đọc số theo mỗi loại ngôn ngữ.\nHướng dẫn\nBước 1. Mở nhóm lệnh Text to Speech (hình 9.3).\nBước 2. Tạo biến Ngôn ngữ (hình 9.8).\nBước 3. Sử dụng các lệnh như trong hình minh hoạ (hình 9.9) để khi bấm vào lá cờ màu xanh, nhân vật mèo yêu cầu người dùng chọn một ngôn ngữ và nhập một câu nói. Sau đó nhân vật sẽ phát âm số đó bằng giọng máy theo đúng ngôn ngữ đã chọn.\nHình 9.8. Tạo biến Ngôn ngữ\nHình 9.9. Đoạn chương trình phát âm câu nói bằng ngôn ngữ đã chọn\nChú ý. Phần mềm lập trình trực quan chỉ cho phép chọn một số ngôn ngữ như Hình 9.10.\nHình 9.10. Một số ngôn ngữ được hỗ trợ trong phần mềm lập trình trực quan\nBước 4.\nChú ý. phải 'anh' hay 'ANH'.\nChạy chương trình, lựa chọn một ngôn ngữ (anh) (hình 9.11). Cần nhập chính xác tên ngôn ngữ theo Hình 9.10. Ví dụ, 'anh' chứ không\nHình 9.11. Nhập tên ngôn ngữ chọn để máy đọc\nBước 5. Nhập một câu nói. Ví dụ: Xin chào, mình là học sinh lớp 6 (hình 9.12).\nHình 9.12. Nhân vật đọc câu nói bằng tiếng Anh\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "229c2d99551f0c0993db3e1517b1bcb4171c1356",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 238,
+      "length_token": 118,
+      "source_file": "ttnt\\Lop6\\LT\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson9/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nSử dụng nhóm lệnh Text to Speech để tạo một ứng dụng kể chuyện đơn giản hoặc đọc các số từ 1 đến 10, bằng các ngôn ngữ khác nhau (tiếng Anh, tiếng Pháp, tiếng Đức).\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 9]"
+  }
+]

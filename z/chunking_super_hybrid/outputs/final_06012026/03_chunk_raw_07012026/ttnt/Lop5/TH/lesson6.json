@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1794d0d22b60ded7409b995b91e224e58efd471d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 244,
+      "length_token": 113,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được ý tưởng lập trình AI cho sản phẩm của mình.\n- Sử dụng được phần mở rộng chuyển văn bản thành giọng nói.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "253b3673422f22f640725a4d2f55dc3b47698544",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 532,
+      "length_token": 254,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Trước khi lập trình phần mềm AI, em cần có ý tưởng rõ ràng.\n- Trả lời các câu hỏi để làm rõ ý tưởng và trình bày ý tưởng bằng lời.\n1. Trong Scratch , để nhân vật có thể chuyển được những văn bản em nhập vào thành âm thanh, em cần thực hiện thao tác nào đầu tiên?\n- A. Nháy chuột vào nhóm lệnh Âm thanh .\n- B. Nháy chuột vào nút lệnh cờ xanh.\n- C. Nháy chuột vào nhóm lệnh Hiển thị .\n- D. Nháy chuột vào Phần mở rộng (extensions).\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6bae813b5f752ca584aed628e665b6b7cb15485a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 912,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2866a6e2def151a79eb86227f57aaaf137a57b2d",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- A. Nhân vật sẽ hiển thị bóng chat có chữ 'xin chào!'.\n- B. Chương trình sẽ chờ em nói 'xin chào!' vào mi-crô.\n- C. Nhân vật sẽ phát ra âm thanh, đọc to chữ 'xin chào!'.\n- D. Nhân vật sẽ di chuyển đến vị trí có chữ 'xin chào!'.\n3. Lệnh có ý nghĩa gì?\n- A. Chọn giọng đọc của nhân vật là giọng nữ trầm (alto).\n- B. Yêu cầu nhân vật chỉ nói những từ có chữ 'alto'.\n- C. Đặt tên cho nhân vật là 'alto\".\n- D. Thay đổi màu sắc của nhân vật.\n4. Trước khi bắt đầu lập trình phần mềm AI Từ điển biết nói , em cần làm gì?\n- A. Chọn ngay một nhân vật rô-bốt thật đẹp trong Scratch .\n- B. Lên ý tưởng rõ ràng về phần mềm AI mình muốn tạo.\n- C. Chuẩn bị sẵn một danh sách các từ tiếng Anh khó.\n- D. Khởi động Scratch để làm luôn, không cần lên ý tưởng.\n5. Sắp xếp các bước sau theo thứ tự đúng để tạo chương trình AI Từ điển biết nói .\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fa2bfa167ccb774d4045f3a7ff9434514c1b12db",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1193,
+      "length_token": 518,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2866a6e2def151a79eb86227f57aaaf137a57b2d",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n5. Sắp xếp các bước sau theo thứ tự đúng để tạo chương trình AI Từ điển biết nói .\n- a) Thêm phần mở rộng Text to Speech .\n- b) Kéo thả lệnh và nhập văn bản vào.\n- c) Khởi động phần mềm Scratch và chọn một nhân vật.\n- d) Chọn lệnh để bắt đầu chương trình.\n6. Chọn các từ ngữ: Text to Speech, giọng nói, nhân vật, văn bản để điền vào chỗ trống thích hợp.\nĐể tạo một chương trình AI chuyển văn bản thành giọng nói, đầu tiên, em cần thêm phần mở rộng \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ vào Scratch . Sau đó, em chọn một \\_\\_\\_\\_\\_ (2)\\_\\_\\_\\_\\_ mà em yêu thích. Cuối cùng, em có thể lập trình để nhân vật chuyển một đoạn \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_ thành \\_\\_\\_\\_\\_(4)\\_\\_\\_\\_\\_ và phát ra loa.\n7. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------------------------|--------|-------|\n| a) Em chỉ có thể lập trình cho một nhân vật nói trong một chương trình. | | |\n8. Sau khi lập trình cho nhân vật của mình nói 'hello', bạn Bình nhấn nút cờ xanh để chạy thử nhưng không nghe thấy âm thanh. Theo em, Bình có thể đã quên thao tác nào?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a3667d4f4a4b6ec708611e15cca48235255a9311",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 884,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Trình bày ý tưởng lập trình AI cho sản phẩm\nEm muốn tạo một chương trình rô-bốt đọc tên tiếng Anh các thứ trong tuần. Khi người chơi bấm một phím số trên bàn phím máy tính, Rô-bốt sẽ đọc tên thứ tương ứng với số trên phím. Ví dụ:\n- Nếu bấm phím số 2, rô-bốt đọc 'monday'.\n- Nếu bấm phím số 3, rô-bốt đọc 'tuesday'.\n- Nếu bấm phím số 4, rô-bốt đọc 'wednesday'.\nHướng dẫn:\nĐầu tiên, em lên ý tưởng về chương trình em muốn tạo; trình bày ý tưởng bằng lời nói, viết hoặc bằng sơ đồ đơn giản.\nBước 1: Trả lời các câu hỏi sau để làm rõ ý tưởng:\n- Phần mềm của em dùng để làm gì? (ví dụ: Để luyện nghe - nói tên các thứ trong tuần bằng tiếng Anh).\n- Phần mềm sẽ hoạt động như thế nào? (ví dụ: Khi người dùng bấm phím trên bàn phím máy tính, nhân vật rô-bốt đọc tên của thứ trong tuần bằng tiếng Anh).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a582d0a0e2f50f06283920e05fc2c553a0e6a212",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1038,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- Phần mềm sẽ hoạt động như thế nào? (ví dụ: Khi người dùng bấm phím trên bàn phím máy tính, nhân vật rô-bốt đọc tên của thứ trong tuần bằng tiếng Anh).\n- Em sẽ lập trình bằng công cụ nào? ( Scratch kết hợp phần mở rộng Text to Speech ).\n- Ai sẽ sử dụng phần mềm này? (ví dụ: Các bạn học sinh tiểu học học tiếng Anh).\n- Phần mềm điểm gì thú vị? (ví dụ: Rô-bốt phát âm tiếng Anh chuẩn, giúp người dùng luyện nghe - nói tiếng Anh).\nBước 2: Trình bày ý tưởng\nEm có thể trình bày ý tưởng bằng lời hoặc sơ đồ.\nVí dụ, trình bày bằng lời nói:\nEm sẽ tạo một chương trình có nhân vật là rô-bốt, để học sinh luyện nghe nói tên các thứ trong tuần bằng tiếng Anh.\nKhi người dùng bấm phím 2, rô-bốt sẽ nói: 'monday'. Khi bấm phím 3, rô-bốt sẽ nói: 'tuesday'. Khi bấm phím 4, rô-bốt sẽ nói: 'wednesday'\nChương trình sử dụng phần mở rộng Text to Speech để chuyển văn bản thành giọng nói thật.\nNhiệm vụ 2: Tạo chương trình Rô-bốt nói tên các thứ trong tuần bằng tiếng Anh\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "645ef4eba7b761b133625d85a2f9fe11c00b0b17",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1090,
+      "length_token": 512,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\nNhiệm vụ 2: Tạo chương trình Rô-bốt nói tên các thứ trong tuần bằng tiếng Anh\nHướng dẫn: Em sử dụng phần mở rộng trong Scratch để lập trình AI cho sản phẩm rô-bốt nói tên các thứ trong tuần bằng tiếng Anh theo ý tưởng ở nhiệm vụ 1.\nBước 1: Kết nối phần mở rộng Text to Speech.\n- Khởi động phần mềm Scratch hoặc truy cập vào đường link https://scratch.mit. edu. Nháy chuột vào nút Tạo (create) để bắt đầu dự án.\n- Ở góc dưới bên trái màn hình, nháy chuột vào biểu tượng để mở màn hình danh sách các phần mở rộng.\n- Chọn Text to Speech trong danh sách phần mở rộng.\nHình 1. Chọn Text to Speech\nBước 2: Chọn sân khấu và nhân vật cho chương trình.\n- Chọn một sân khấu trong danh sách các sân khấu có sẵn của Scratch (ví dụ sân khấu Phông nền 2 ).\n- Xoá nhân vật Mèo và chọn nhân vật em yêu thích (ví dụ: nhân vật Rô-bốt Kiran).\nHình 2. Màn hình sân khấu và nhân vật Rô-bốt\nBước 3: Tạo khối lệnh chọn giọng nói và ngôn ngữ cho nhân vật\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh để bắt đầu chương trình. Khibamvao\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "88c2d41f22ed80c4812115919d033e7050116040",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1165,
+      "length_token": 528,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh để bắt đầu chương trình. Khibamvao\n- Nháy chuột vào nhóm lệnh Text to Speech , kéo thả lệnh vào dưới lệnh để chọn giọng nói cho nhân vật (thay giọng nói thành squeak). setvoiceto alto Khibamvao\n- Kéo thả lệnh vào dưới lệnh , chọn ngôn ngữ là tiếng Anh. setlanguageto Anh setvoice to squeak\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh vào dưới lệnh và thay lời thông báo vào ô nói: Bạn hãy bấm các phím số 2, 3, 4 để nghe tên tiếng Anh của Thứ Hai, Thứ Ba và Thứ Tư! , trong 5 giây. Kết quả như Hình 3. noi Xin chao! trong 2 giay set languageto Anh\nHình 3. Khối lệnh chọn giọng nói và ngôn ngữ cho nhân vật\nBước 4: Tạo các lệnh kiểm tra điều kiện bấm phím cho nhân vật phát âm.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh để kiểm tra điều kiện bấm phím. neu thi\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh vào trong điều kiện của lệnh , đặt lại phím chọn là 2. phim phim trang duro'c bam? Cambien Video thi\n- Nháy chuột vào nhóm lệnh Text to Speech , kéo thả lệnh vào trong lệnh và thay nội dung là Monday (khi bấm phím số 2) như Hình 4. noi hello\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "70894f43ff0faae89af76a947a05e918899a4604",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1045,
+      "length_token": 517,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\n- Nháy chuột vào nhóm lệnh Text to Speech , kéo thả lệnh vào trong lệnh và thay nội dung là Monday (khi bấm phím số 2) như Hình 4. noi hello\n- Thực hiện tương tự cho các điều kiện chọn bấm phím số 3 và số 4 (hình 5, 6).\nHình 4. Khối lệnh kiểm tra điều kiện khi bấm phím số 2\nHình 5. Khối lệnh kiểm tra điều kiện khi bấm phím số 3\nHình 6. Khối lệnh kiểm tra\nđiều kiện khi bấm phím số 4\nBước 5: Tạo chương trình điều khiển nhân vật phát âm theo phím bấm.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt nối tiếp khối lệnh ở bước 3 (hình 2). Iwen tuc Dieu khien\n- Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 2 (hình 4) vào trong lệnh . ien tuc\n- Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 3 (hình 5) vào dưới khối lệnh kiểm tra điều kiện bấm phím số 2.\n- Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 4 (hình 6) nối tiếp khối lệnh kiểm tra điều kiện bấm phím số 3.\nKết quả hiển thị như Hình 7.\nHình 7. Chương trình Rô-bốt dự báo thời tiết bằng tiếng Anh\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "49a6b6bf89c14314e7406edd12a0b3f3c465502d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 559,
+      "length_token": 289,
+      "source_file": "ttnt\\Lop5\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "de7b7d5d8005889a1f384cfea22836c96faa08f2",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "### Thực hành:\n...\nHình 7. Chương trình Rô-bốt dự báo thời tiết bằng tiếng Anh\nBước 6: Chạy thử chương trình\n- Bấm nút để chạy chương trình.\n- Quan sát màn hình và thực hiện bấm phím theo hướng dẫn .\n- Nghe nhân vật phát âm thứ trong tuần bằng tiếng Anh, tương ứng với phím bấm.\nHình 8. Màn hình hướng dẫn bấm phím\nMở rộng\nEm hãy thực hiện thêm các lệnh bấm phím để Rô-bôt đọc tên các thứ khác trong tuần.\nVí dụ: bấm phím số 5, 6, 7, 8 để đọc tên tiếng Anh của thứ Năm, thứ Sáu, thứ Bảy và Chủ nhật.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 6]"
+  }
+]

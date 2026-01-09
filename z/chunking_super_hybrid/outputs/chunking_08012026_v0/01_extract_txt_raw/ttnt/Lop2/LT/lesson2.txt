@@ -1,0 +1,85 @@
+BÀI 2. DẠY MÁY NHẬN DẠNG HÌNH
+All
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được máy cần được dạy để nhận ra đúng các hình.
+-   Nhận biết được máy nhận ra hình là do được dạy nhiều lần.
+
+## Heading: Khởi động
+
+Bạn Lâm chơi trò nhận dạng hình với máy. Máy nhìn vào hình tròn và nói đó là hình tam giác. Sau nhiều lần nghe Lâm nhắc lại tên hình, máy đã nói đúng: 'hình tròn'.
+Hình 1. Máy nói sai tên hình.
+Hình 3. Lâm nhắc tên hình lần 2.
+Hình 2. Lâm nhắc máy tên hình lần 1.
+Hình 4. Máy nói đúng tên hình.
+
+## Heading: Câu hỏi
+
+Theo  em,  bạn Lâm đã  làm  gì để giúp máy nói đúng tên hình?
+
+## Heading: Khám phá
+
+1. Máy cần được dạy để nhận dạng đúng các hình
+Khi nhìn vào một hình mới, máy chưa nhận dạng đúng. Máy không tự biết hình nào là hình tròn, hình nào là hình vuông. Máy cần được con người dạy để biết được các hình dạng khác nhau.
+Chúng ta dạy máy bằng cách đưa ra các ví dụ và nói đúng tên hình cho máy nghe.
+a)
+b)
+Hình 5. Bạn Hoa đang dạy máy học.
+
+## Heading: Ghi nhớ
+
+Máy có thể nhận dạng đúng hình nếu được dạy các hình đó.
+
+## Heading: Câu hỏi
+
+-  Nếu không được dạy, máy có tự biết tên các hình không? Vì sao?
+-  Em có thể dạy máy nhận dạng các hình bằng cách nào?
+2. Máy học bằng cách được dạy nhiều lần
+Máy học tốt hơn khi được dạy nhiều lần với nhiều ví dụ.
+Nếu chỉ được xem hình ảnh một lần, máy có thể bị nhầm lẫn và nhận dạng sai. Nếu máy được xem nhiều hình ảnh và xem nhiều lần, máy sẽ quen và nhận dạng đúng.
+a)
+b)
+Hình 6. Bảo đang dạy máy học hình vuông.
+Vì sao máy cần được xem hình nhiều lần mới nhận dạng đúng?
+
+## Heading: Câu hỏi
+
+## Heading: Ghi nhớ
+
+Máy cần được học nhiều ví dụ để nhận dạng đúng.
+3.  Thực  hành:  Dùng  mô  hình  đã  được  huấn  luyện  trên  phần  mềm học máy để nhận dạng hình vuông
+
+## Heading: Thực hành
+
+Nhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được hình vuông không.
+Hướng dẫn:
+Máy đã được huấn luyện để nhận ra hình vuông.
+Truy cập link hoặc quét mã QR:
+Https://teachablemachine.withgoogle.com/models/cowbd20nd/
+-  Bạn Bảo vẽ hình vuông (hình 7). Bạn đưa hình vuông cho máy đoán. Kết quả máy nhận dạng (hình 8).
+Hình 7. Bảo vẽ hình vuông.
+Hình 8. Máy nhận dạng 'hình vuông'.
+-  Bạn Hoa vẽ hình tam giác và đưa cho máy đoán (hình 9). Máy đưa ra kết quả nhận dạng 'không phải hình vuông' (hình 10).
+Hình 9. Hoa vẽ hình tam giác.
+
+## Heading: Luyện tập
+
+1. Quan sát các ảnh sau và cho biết, hình ảnh nào thể hiện máy nhận ra hình vuông?
+a)
+b)
+Hình 11. Máy đang nhận dạng hình vuông.
+2. Chọn cách giúp máy học hình chữ nhật.
+- A. Đưa máy xem một hình chữ nhật và nói: 'hình chữ nhật'.
+- B. Đưa máy xem nhiều hình chữ nhật có màu sắc khác nhau và nói: "hình chữ nhật".
+- C. Nói to: "chữ nhật, chữ nhật" mà không đưa hình cho máy xem.
+c)
+Hình 10. Máy nhận dạng 'không phải hình vuông'.
+Hình 12. Dạy máy nhận dạng hình chữ nhật
+3. Nếu em đưa cho máy 5 hình tam giác và nói: 'hình tam giác', máy sẽ học được điều gì?
+Hình 13. Dạy máy nhận dạng hình tam giác
+
+## Heading: Vận dụng
+
+Vẽ một loại quả mà em muốn dạy cho máy. Em sẽ dạy máy như thế nào để máy nói đúng tên của loại quả đó?

@@ -1,0 +1,263 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7d7175648203b5c21e812e47ba13e813f349afad",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 848,
+      "length_token": 394,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hiện kéo thả được lệnh để nhân vật hoạt động (di chuyển, nói).\n- Tạo được trò chơi đơn giản như phân loại đúng - sai.\n- Sửa được lỗi đơn giản trong chương trình.\n1. Trong trò chơi phân loại rác, điều kiện ý nghĩa gì?\n- A. để làm cho nhân vật Rác giấy biến mất ngay lập tức.\n- B. để kiểm tra xem người chơi đã kéo và thả nhân vật Rác giấy vào đúng thùng chưa.\n- C. để bắt đầu toàn bộ trò chơi khi người chơi bấm vào.\n- D. để di chuyển nhân vật Thùng rác giấy đến một vị trí mới.\n2. Trong trò chơi phân loại rác, khi người chơi kéo một vật vào đúng thùng rác, chương trình đã hiện thông báo \"chính xác!\". để vật đó biến mất ngay sau khi hiện thông báo, em cần thêm lệnh gì vào bên trong lệnh ? an\n- A. Lệnh\n- C. Lệnh\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cda132d52e2bfdbb8041c028bfcb59a88b097796",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1017,
+      "length_token": 453,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2dd8cbf62e51bf933945da121b9b0174dfc91e28",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n.\n- B. Lệnh\n- D. Lệnh\n.\n.\n.\n3. Mục đích chính của việc chạy thử chương trình nhiều lần sau khi viết xong là gì?\n- A. để làm cho các nhân vật di chuyển nhanh hơn.\n- B. để chương trình tự động lưu lại.\n- C. để kiểm tra xem chương trình có hoạt động đúng như ý muốn và tìm ra lỗi sai không.\n- D. để xem hình ảnh nhân vật và sân khấu có đẹp không.\n4. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Ghép mỗi lệnh với ý nghĩa phù hợp.\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------|--------|-------|\n| a) Lệnh ở đầu chương trình giúp nhân vật luôn xuất hiện ở đúng vị trí khi bắt đầu chơi lại. | | |\n| b) Em chỉ có thể sử dụng các nhân vật có sẵn trong thư viện của Scratch . | | |\n| c) Trong một khối lệnh, thứ tự của các lệnh không quan trọng. | | |\n| d) Trong một khối lệnh, lệnh nào đặt ở trên sẽ được thực hiện trước lệnh đặt ở dưới. | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cae477473f9e9a67cb2a150839f33729c7b2e638",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1168,
+      "length_token": 557,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2dd8cbf62e51bf933945da121b9b0174dfc91e28",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| d) Trong một khối lệnh, lệnh nào đặt ở trên sẽ được thực hiện trước lệnh đặt ở dưới. | | |\nÝ nghĩa\n- a) Thông báo cho người chơi khi họ phân loại sai.\n- b) điều kiện để kiểm tra xem hai nhân vật có chạm vào nhau không.\n- c) Làm cho nhân vật biến mất khỏi sân khấu.\n- d) Tạm dừng chương trình trong một khoảng thời gian ngắn.\n6. Sắp xếp các bước sau theo thứ tự đúng để tạo chương trình kiểm tra cho nhân vật Rác giấy .\n7. Chọn từ thích hợp (điều kiện, thông báo, sửa lỗi, nhân vật) phù hợp với mỗi chỗ trống để hoàn thành đoạn thông tin sau: Khi lập trình trò chơi phân loại, chúng ta cần tạo ra các \\_\\_ (1)\\_\\_ khác nhau như thùng rác và các loại rác. để chương trình hoạt động, ta dùng lệnh để kiểm tra một \\_\\_ (2)\\_\\_ có xảy ra không, ví dụ như rác chạm vào đúng thùng. Nếu đúng, chương trình sẽ hiện một \\_\\_(3)\\_\\_ để khen người chơi. Sau khi viết xong, việc chạy thử chương trình rất quan trọng để tìm và \\_\\_(4)\\_\\_ nếu có. neu thi\n8. Bạn An muốn làm cho trò chơi \"phân loại rác\" trở nên ý nghĩa hơn bằng cách thêm vào một nhân vật mới là Quyển sách bị bỏ quên .\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "e95cd3a2e300f7bafac57126988d8e2d5a8d259f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 603,
+      "length_token": 286,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2dd8cbf62e51bf933945da121b9b0174dfc91e28",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n8. Bạn An muốn làm cho trò chơi \"phân loại rác\" trở nên ý nghĩa hơn bằng cách thêm vào một nhân vật mới là Quyển sách bị bỏ quên .\nQuy tắc mới của trò chơi là:\n-  Sách không phải là rác và không nên bị vứt đi.\n-  Nếu người chơi lỡ kéo Quyển sách chạm vào thùng rác giấy hoặc thùng rác nhựa, chương trình sẽ hiện thông báo: \"khoan đã! Sách là để đọc, không phải để vứt đi!\" và quyển sách sẽ tự động quay trở lại vị trí ban đầu.\nYêu cầu : Em hãy viết kịch bản cho nhân vật Quyển sách thực hiện theo quy tắc trên.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b1d7d96e4b64021ba619aaaa914eb42e7d0a3db6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 982,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Tạo trò chơi đơn giản phân loại đúng - sai\nở bài trước, bạn Bình đã đặt tên cho dữ liệu của dự án Phân loại đồ dùng sống xanh . Bình muốn làm một trò chơi bằng Scratch để giúp phân loại các đồ dùng. Trong trò chơi, người chơi sẽ kéo các đồ dùng vào xe đẩy. Máy sẽ nói đó là đồ dùng thân thiện với môi trường, đồ dùng tái chế hay đồ dùng không thân thiện với môi trường.\nNếu là đồ dùng thân thiện với môi trường, nó sẽ được giữ lại trên màn hình.\nNếu là đồ dùng không thân thiện với môi trường hoặc đồ dùng tái chế, nó sẽ biến mất khỏi màn hình.\nHướng dẫn: Em sử dụng ngôn ngữ lập trình trực quan để tạo chương trình trò chơi đơn giản phân loại đúng - sai đối với các đồ dùng.\nBước 1: Mở chương trình mới và chọn sân khấu cho trò chơi.\n- Mở phần mềm Scratch hoặc truy cập trang https://scratch.mit.edu.\n- Chọn sân khấu từ danh sách sân khấu có sẵn của Scratch (ví dụ: chọn sân khấu Urban).\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5f27dee182f06b3df3b5b87c097ca1c8071b58a9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 963,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Chọn sân khấu từ danh sách sân khấu có sẵn của Scratch (ví dụ: chọn sân khấu Urban).\nBước 2: Chuẩn bị trước các hình ảnh nhân vật và lưu vào máy tính.\n- hình ảnh có thể do các em tự vẽ, tìm kiếm hoặc cô giáo cung cấp sẵn trong thư mục lớp học.\n- Các hình ảnh gồm: xe đẩy hàng, túi vải, vỏ hộp sữa bằng giấy, viên pin.\nBước 3 : Tạo các nhân vật mới từ ảnh có sẵn.\n- Xoá nhân vật mèo.\n- ở góc dưới bên phải khung Nhân vật , nhấn vào biểu tượng hình mặt mèo có dấu + và chọn 'tải nhân vật lên' (hình 1).\n- Tìm và chọn ảnh nhân vật đã lưu trong máy, nhấn Open (mở) để tải ảnh lên.\n- Thực hiện lần lượt để tải ảnh các nhân vật lên.\n- Nháy chuột vào nhóm lệnh trình.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh , đặt giá trị x = -150 và y = -100 để đặt vị trí xuất hiện cho xe đẩy hàng. di toi diem x. 0 y: di toi diem x 。 y.\nHình 2. Minh họa 4 nhân vật đã được tải lên\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c68f9a0878aa19b12a57173fb661c429612cfd49",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 986,
+      "length_token": 495,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nHình 2. Minh họa 4 nhân vật đã được tải lên\nBước 4: Tạo khối lệnh cho nhân vật Xe day (xe đẩy hàng).\n, kéo thả lệnh\nđể bắt đầu chương\nHình 1 . Minh hoạ thao tác mở phần tải ảnh nhân vật\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt nối tiếp lệnh và thay nội dung nói: Bạn hãy chọn cho đồ thân thiện với môi trường nhé! trong 2 giây. di toi diem x. 0 y: 0 0idemx di toi diem x. di toi diem x. 0 y: 0\nHình 3. Khối lệnh điều khiển vị trí xuất hiện của xe đẩy\nBước 5: Tạo khối lệnh hiển thị cho các nhân vật .\n- Chọn nhân vật Tui vai (túi vải).\n- Nháy chuột vào nhóm lệnh\n- Nháy chuột vào nhóm lệnh\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt dưới lệnh , thay giá trị x = 80 và y = -120 để đặt vị trí xuất hiện cho túi vải. 0 -120 Khibamvao Khi blmwlo 10dm 00 -120\n- Thực hiện tương tự, đặt nhân vật vỏ hộp sữa giấy tại vị trí x = 150, y = -130 và nhân vật pin tại vị trí x = 200, y = -130 (hình 5, 6).\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "4535e1943738baa524b75a9fdcae0a6e73774623",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1111,
+      "length_token": 526,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Thực hiện tương tự, đặt nhân vật vỏ hộp sữa giấy tại vị trí x = 150, y = -130 và nhân vật pin tại vị trí x = 200, y = -130 (hình 5, 6).\nHình 4. Khối lệnh hiển thị cho nhân vật túi vải\nHình 5. Khối lệnh hiển thị cho nhân vật vỏ hộp sữa giấy\nHình 6. Khối lệnh hiển thị cho nhân vật pin\nBước 6: Tạo khối lệnh kiểm tra điều kiện chọn nhân vật.\n- đồ dùng sẽ được người chơi kéo từ vị trí xuất hiện đến thả vào xe đẩy hàng. Chương trình cần kiểm tra đồ dùng được chọn và hiển thị thông báo loại đồ dùng đã chọn.\n- Chọn nhân vật Tui vai để viết lệnh kiểm tra.\n- Thực hiện tương tự, tạo khối lệnh kiểm tra điều kiện kéo thả cho nhân vật vo hop (vỏ hộp sữa giấy) với thông báo: Bạn đã chọn đồ tái chế! (hình 8).\n- Thực hiện tương tự, tạo khối lệnh kiểm tra điều kiện kéo thả cho nhân vật pin với thông báo: Bạn đã chọn đồ không thân thiện với môi trường! (hình 9).\nHình 7 . Khối lệnh kiểm tra điều kiện chọn với nhân vật túi vải\nHình 8. Khối lệnh kiểm tra điều kiện chọn vỏ hộp sữa giấy\nHình 9. Khối lệnh kiểm tra điều kiện chọn pin\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "1d72985774b3059970c08303bb5d09a0117ca16f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 986,
+      "length_token": 491,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nHình 9. Khối lệnh kiểm tra điều kiện chọn pin\nBước 7: Tạo khối lệnh điều khiển cho các nhân vật.\nKéo thả khối lệnh kiểm tra điều kiện chọn nhân vật ở Bước 6 vào dưới khối lệnh đặt vị trí xuất hiện ở Bước 5. Ta có các khối lệnh điều khiển cho các nhân vật túi vải, vỏ hộp sữa giấy và pin (hình 10, 11, 12) dưới đây:\nHình 10. Khối lệnh điều khiển nhân vật túi vải\nHình 11 . Khối lệnh điều khiển nhân vật vỏ hộp sữa giấy\nHình 12 . Khối lệnh điều khiển nhân vật pin\nBước 8: Chạy thử chương trình.\n- Nháy chuột vào nút lệnh để chạy chương trình.\n- Chọn lần lượt từng đồ vật và quan sát màn hình.\na) Màn hình trò chơi ban đầu\nc) Màn hình trò chơi khi chọn vỏ hộp sữa giấy\nb) Màn hình trò chơi khi chọn túi vải\nd) Màn hình trò chơi khi chọn pin\nHình 13. Các màn hình trò chơi\nNhiệm vụ 2: Sửa lỗi đơn giản trong chương trình\nHướng dẫn: Em hãy chạy thử chương trình nhiều lần và quan sát màn hình để kiểm tra:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "a0569315edc537217fb3a5a8f324290e95d174d5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1032,
+      "length_token": 494,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nHướng dẫn: Em hãy chạy thử chương trình nhiều lần và quan sát màn hình để kiểm tra:\n- Chương trình có chạy đúng theo mô tả ở Nhiệm vụ 1 không?\n- Chương trình chưa đạt được điều gì theo đúng mô tả? Nếu có, hãy tìm cách cải tiến chương trình hoặc sửa lỗi để chương trình thực hiện đúng mô tả.\nBước 1: Chạy chương trình.\n- Nháy chuột vào nút lệnh để chạy chương trình.\n- Lần lượt chọn các đồ dùng túi vải, vỏ hộp sữa giấy, pin và quan sát màn hình hiển thị.\nBước 2: Ghi lại lỗi.\n- Khi người chơi kéo và thả đồ dùng vào xe đẩy, các đồ dùng đều hiển thị\nthông báo phân loại và biến mất trên màn hình.\n- Trong mô tả ở Nhiệm vụ 1, đồ dùng thân thiện với môi trường sẽ được hiển thị trên màn hinh.\n- Túi vải là đồ dùng thân thiện với môi trường và sẽ được giữ lại trên màn hình.\nBước 3: đưa ra cách sửa lỗi và thực hiện sửa lỗi.\n- Khi kéo thả túi vải vào xe đẩy, túi vải là đồ dùng thân thiện với môi trường nên được giữ lại trên màn hình mà không ẩn đi.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "806f8df789b78fb62c8987c434a5f6c0edaca176",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 936,
+      "length_token": 426,
+      "source_file": "ttnt\\Lop4\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "01984695b31deeb9ce8d901588273d7550eee345",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Khi kéo thả túi vải vào xe đẩy, túi vải là đồ dùng thân thiện với môi trường nên được giữ lại trên màn hình mà không ẩn đi.\n- Sửa bằng cách thêm bỏ lệnh trong khối lệnh của nhân vật túi vải (hình 14). an\n- a) Khối lệnh điều khiển nhân vật túi vải trước khi sửa lỗi\nb) Khối lệnh điều khiển nhân vật túi vải sau khi sửa lỗi Hình 14. Khối lệnh trước và sau khi sửa lỗi\nBước 4: Chạy lại chương trình và quan sát xem lỗi đã được sửa chưa.\nKéo thả các đồ dùng vào xe đẩy và quan sát màn hình: đồ dùng thân thiện với môi trường xuất hiện trên màn hình sau khi chọn. Các đồ dùng tái chế và đồ dùng không thân thiện với môi trường không được giữ trên màn hình.\nHình 15. Màn hình chỉ hiển thị đồ dùng thân thiện với môi trường sau khi chọn\nMở rộng :\nEm hãy thêm các đồ dùng khác vào chương trình. Ví dụ: bình uống nước cá nhân, chai nhựa, cốc nhựa dùng một lần,…\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 12\"]"
+  }
+]

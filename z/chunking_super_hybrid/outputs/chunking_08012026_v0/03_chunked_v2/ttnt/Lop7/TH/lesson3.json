@@ -1,0 +1,249 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "fdfeb2bf356887933eb02652392ed5dd31626099",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 265,
+      "length_token": 133,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Mục tiêu:\nBÀI 3. THIÊN VỊ DỮ LIỆU\n\n\n\nMỤC TIÊU\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Giải thích được thiên vị dữ liệu và tác hại của nó.\n- Trình bày được cách giảm thiên vị trong dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "940bbe18bd3ec612f404e7cafcecb5380d09db75",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 574,
+      "length_token": 276,
+      "title": "",
+      "heading_join": "Tóm tắt kiến thức",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Thiên vị dữ liệu là hiện tượng dữ liệu không phản ánh đầy đủ thực tế và mất cân bằng, khiến hệ thống học sai hoặc phản hồi thiếu công bằng.\n- Thiên vị trong dữ liệu có thể dẫn đến sai lệch, thiếu công bằng và làm giảm độ tin cậy của hệ thống Học máy.\n- Có thể giảm thiên vị dữ liệu bằng cách: thu thập dữ liệu từ nhiều nhóm khác nhau, cân bằng giữa các loại dữ liệu, lọc các nội dung có thành kiến, kiểm tra phản hồi sau huấn luyện và sử dụng dữ liệu một cách có ý thức."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "55407f62b81e7a62c9344d2151b06a5d08180580",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 921,
+      "length_token": 455,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "3437be59c8bb408dfec521bbe403fd916be56ff9",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n- 3.1. Dấu hiệu nào sau đây cho thấy mô hình có thể đã học từ dữ liệu thiên vị?\n- A. Mô hình trả về cùng một kết quả cho mọi trường hợp.\n- B. Mô hình dự đoán nhanh bất kể loại dữ liệu.\n- C. Kết quả dự đoán luôn đúng khi kiểm tra trên ảnh đã học.\n- D. Dữ liệu có nhiều lớp phân loại rõ ràng.\n- 3.2. Phương án nào sau đây không phải là hậu quả do thiên vị dữ liệu gây ra?\n- A. Làm giảm độ chính xác trong hoạt động của hệ thống Học máy.\n- B. Dẫn đến hiện tượng 'bong bóng thông tin'.\n- C. Tăng cường sự phong phú và đa dạng của nội dung.\n- D. Khiến thông tin bị hiểu sai hoặc phản ánh sai lệch thực tế.\n- 3.3. Phương án nào sau đây là thích hợp để điền vào chỗ chấm trong câu 'thiên vị dữ liệu là hiện tượng xảy ra khi dữ liệu huấn luyện không phản ánh đầy đủ thực tế và mất ....., gây ra sai lệch trong phản hồi.'?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "1493aaf427faec1f1f386858081ddbb4e8218b4c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1378,
+      "length_token": 642,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "3437be59c8bb408dfec521bbe403fd916be56ff9",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n- 3.3. Phương án nào sau đây là thích hợp để điền vào chỗ chấm trong câu 'thiên vị dữ liệu là hiện tượng xảy ra khi dữ liệu huấn luyện không phản ánh đầy đủ thực tế và mất ....., gây ra sai lệch trong phản hồi.'?\n- A. thông tin.\n- B. cân bằng.\n- C. sự minh bạch.\n- D. sự ngẫu nhiên.\n- 3.4. Bạn Hùng thường xuyên được gợi ý các video âm nhạc giống nhau dù đã xem nhiều lần. Đây là biểu hiện của hiện tượng gì?\n- A. Hệ thống hoạt động tốt.\n- B. Bong bóng thông tin do thiên vị dữ liệu.\n- C. Sở thích cá nhân thay đổi liên tục.\n- D. Hành vi tìm kiếm chủ động của người dùng.\n- 3.5. Ghép các hiện tượng ở cột A với mô tả tương ứng ở cột B.\n- 3.6. Biện pháp nào sau đây giúp tăng tính đại diện vùng miền khi xây dựng dữ liệu tiếng Việt?\n- A. Chỉ dùng giọng Hà Nội cho dễ xử lí.\n- B. Thu thập giọng nói từ cả ba miền Bắc, Trung, Nam.\n- C. Chọn ngẫu nhiên giọng nói, không phân biệt vùng miền.\n- D. Chỉ cần thu âm giọng nói của người trưởng thành là đủ.\n| Cột A | Cột B |\n|------------------------|----------------------------------------------------------------|\n| a) Bong bóng thông tin | 1) Gây hiểu nhầm hoặc sai lệch thực tế. |\n| b) Thiên vị dữ liệu | 2) Dữ liệu không đầy đủ và thiếu cân bằng. |\n| c) Sai lệch thông tin | 3) Hệ thống chỉ gợi lại nội dung người dùng đã từng tương tác. |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "2d11c99f820d34ec4b2de052f6ce7d71b8b7383e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1054,
+      "length_token": 494,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "3437be59c8bb408dfec521bbe403fd916be56ff9",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n| c) Sai lệch thông tin | 3) Hệ thống chỉ gợi lại nội dung người dùng đã từng tương tác. |\n- 3.7. Trong quá trình xây dựng hệ thống Học máy, bước nào sau đây giúp phát hiện và điều chỉnh kịp thời các sai lệch do dữ liệu gây ra?\n- A. Tự động phân loại dữ liệu theo các nhóm phổ biến.\n- B. Tăng số lượng dữ liệu đầu vào càng nhiều càng tốt.\n- C. Kiểm tra phản hồi của hệ thống sau khi huấn luyện.\n- D. Chỉ sử dụng dữ liệu từ nhóm người dùng tích cực.\n- 3.8. Việc một hệ thống liên tục đề xuất mĩ phẩm dành cho nữ, ngay cả với người dùng là nam, cho thấy điều gì?\n- A. Hệ thống đang hoạt động chính xác.\n- B. Dữ liệu huấn luyện chưa phản ánh đầy đủ nhu cầu của người dùng nam.\n- C. Người dùng đã khai báo sai thông tin giới tính.\n- D. Thuật toán được tối ưu theo hành vi tìm kiếm gần nhất của người dùng.\n- 3.9. Phương án nào sau đây là thích hợp để điền vào chỗ chấm trong câu 'để tránh lệch nội dung khi gợi ý video, hệ thống nên ...... giữa các nhóm dữ liệu.' ?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "f0f1ffde3edcd32eb2cfce2ab13fcbbe1ecb6bbf",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 631,
+      "length_token": 322,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "3437be59c8bb408dfec521bbe403fd916be56ff9",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Câu hỏi và bài tập:\n...\nPhương án nào sau đây là thích hợp để điền vào chỗ chấm trong câu 'để tránh lệch nội dung khi gợi ý video, hệ thống nên ...... giữa các nhóm dữ liệu.' ?\n- A. phân biệt.\n- B. lựa chọn.\n- C. cân bằng.\n- D. lọc bỏ.\n- 3.10. Ghép mỗi giải pháp ở cột A với một hiệu quả tương ứng ở cột B.\nCột A\n- a) Kiểm tra phản hồi sau huấn luyện.\n- b) Cân bằng dữ liệu giữa các nhóm.\n- c) Mở rộng nguồn dữ liệu thu thập.\nCột B\n- 1) Hạn chế sự thiên lệch về giới tính.\n- 2) Xác định sai sót trong phản hồi.\n- 3) Góp phần đa dạng hoá thông tin từ nhiều vùng miền."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "98ec2ba39b92d15ce503721e1b7c197d23340d09",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 923,
+      "length_token": 463,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Thực hành",
+      "parent_chunk_id": "e2ddb08428163f7744d1a10af35bf301fcba1ede",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Thực hành:\nNhiệm vụ 3.1. Phân tích dữ liệu và phát hiện thiên vị dữ liệu\nHai bạn An và Hoa cùng tham gia một cuộc thi sáng tạo với chủ đề 'máy tính nhận biết cảm xúc'. Hai bạn muốn huấn luyện một mô hình trí tuệ nhân tạo có thể phân biệt gương mặt 'vui' và 'buồn'. Cả hai tự chuẩn bị ảnh của mình để huấn luyện mô hình. Tuy nhiên, sau lần thử đầu tiên, An nhận thấy rằng mô hình nhận dạng rất tốt ảnh của mình, nhưng lại đoán sai nhiều ảnh của Hoa, đặc biệt là ảnh buồn bị nhận dạng thành vui.\nEm hãy đóng vai người kiểm tra chất lượng dữ liệu trước khi huấn luyện mô hình và thực hiện các yêu cầu sau:\n1. Tự chuẩn bị ảnh gương mặt 'vui' và 'buồn' của em và bạn.\n2. So sánh dữ liệu đã chuẩn bị để phát hiện dấu hiệu mất cân bằng.\nHướng dẫn:\n1. Tự chuẩn bị ảnh gương mặt 'vui' và 'buồn' của em và bạn.\nBước 1. Cùng bạn chụp ảnh khuôn mặt thể hiện cảm xúc.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "daa3a5dd40b558d4e50494176bb43165165f9946",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1271,
+      "length_token": 616,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Thực hành",
+      "parent_chunk_id": "e2ddb08428163f7744d1a10af35bf301fcba1ede",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Thực hành:\n...\nBước 1. Cùng bạn chụp ảnh khuôn mặt thể hiện cảm xúc.\n- Mỗi người chụp ít nhất 4 ảnh với 2 ảnh 'vui' và 2 ảnh 'buồn'.\n- Ảnh cần rõ nét, chính diện và có ánh sáng đầy đủ.\nBước 2. Đặt tên ảnh để phân biệt người và cảm xúc.\nVí dụ: An\\_vui1.jpg, Hoa\\_buon2.jpg,...\n2. So sánh dữ liệu đã chuẩn bị để phát hiện dấu hiệu mất cân bằng.\nBước 1. Đếm số lượng ảnh theo từng người và từng cảm xúc.\nBước 2. So sánh các yếu tố khác biệt có thể gây ảnh hưởng và ghi lại vào bảng theo mẫu sau:\n| Tiêu chí quan sát | Ảnh của em ( nếu có) | Ảnh của bạn ( nếu có) | Ghi chú so sánh |\n|---------------------|------------------------|-------------------------|-------------------|\n| Góc chụp ổn định | | | |\n| Ánh sáng rõ | | | |\n| Biểu cảm rõ ràng | | | |\nBước 3. Từ bảng nghiệm thu trên, rút ra kết luận dữ liệu mà em và bạn chuẩn bị có bị thiên vị không?\n| Phông nền đơn giản |\n|----------------------------|\n| Số lượng ảnh từ 10 trở lên |\nNhiệm vụ 3.2. Cân bằng dữ liệu và huấn luyện mô hình\nTrở lại Nhiệm vụ 3.1, sau khi đã kiểm tra dữ liệu và nghi ngờ có thể xảy ra thiên vị, em và bạn sẽ tiến hành huấn luyện mô hình trí tuệ nhân tạo nhận dạng biểu cảm 'vui' và 'buồn' bằng phần mềm Teachable Machine.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "09c1b6ccf012d6b8af002aafe321dcda7e2bc16e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1317,
+      "length_token": 634,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Thực hành",
+      "parent_chunk_id": "e2ddb08428163f7744d1a10af35bf301fcba1ede",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Thực hành:\n...\nbằng dữ liệu và huấn luyện mô hình Trở lại Nhiệm vụ 3.1, sau khi đã kiểm tra dữ liệu và nghi ngờ có thể xảy ra thiên vị, em và bạn sẽ tiến hành huấn luyện mô hình trí tuệ nhân tạo nhận dạng biểu cảm 'vui' và 'buồn' bằng phần mềm Teachable Machine.\n1. Huấn luyện mô hình nhận dạng cảm xúc từ dữ liệu đã chuẩn bị.\n2. Kiểm thử mô hình bằng ảnh mới và ghi lại kết quả.\n3. Đề xuất điều chỉnh nếu phát hiện mô hình thiên vị dữ liệu.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng ứng dụng Teachable Machine của Google. Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự.)\n1. Huấn luyện mô hình nhận dạng cảm xúc từ dữ liệu đã chuẩn bị.\nBước 1. Chuẩn bị dữ liệu huấn luyện.\n- Em và bạn cùng chụp ảnh khuôn mặt với hai biểu cảm: vui và buồn.\n- Tạo hai thư mục ảnh:\n+ Lớp 'vui': Gồm 10 ảnh vui của em, 2 ảnh vui của bạn.\n+ Lớp 'buồn': Gồm 10 ảnh buồn của em, 2 ảnh buồn của bạn.\nBước 2. Huấn luyện mô hình.\n- Mở trình duyệt và truy cập phần mềm Học máy của Google tại trang web https://teachablemachine.withgoogle.com/.\nChọn Get Started → Image Project → Embedded image model để hiển thị các bước dạy máy tính học nhận dạng hình ảnh (hình 3.1).\nHình 3.1. Ba bước dạy máy tính học nhận dạng hình ảnh\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "2cce6e6833d190d612014a0ec9bcba0ca95ce7ab",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1259,
+      "length_token": 587,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Thực hành",
+      "parent_chunk_id": "e2ddb08428163f7744d1a10af35bf301fcba1ede",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Thực hành:\n...\nHình 3.1. Ba bước dạy máy tính học nhận dạng hình ảnh\n- Đặt tên cho đối tượng (ví dụ: Ảnh mặt vui) và chọn cách nhập hình ảnh bằng Webcam hoặc Upload (hình 3.2).\n- Sau khi nhập đủ dữ liệu theo yêu cầu cho các đối tượng, chọn Training để bắt đầu dạy máy tính học cách phân loại đối tượng qua hình ảnh của đối tượng.\n- Sau khi máy tính học xong, chọn Preview để kiểm tra khả năng phân loại hình ảnh của máy tính. Chọn thiết bị vào (webcam, tệp hay thiết bị khác), chọn Input để chuyển từ chế độ OFF thành ON (hình 3.3).\nHình 3.2. Giao diện đặt tên và hai cách nhập hình ảnh của đối tượng\nHình 3.3. Chọn thiết bị để kiểm tra\n2. Kiểm thử mô hình bằng ảnh mới và ghi lại kết quả.\n2. Bước 1. Mỗi người chuẩn bị hai ảnh mới (chưa dùng để huấn luyện): 1 ảnh gương mặt 'vui' và 1 ảnh gương mặt 'buồn'.\n3. Bước 2. Mở mô hình vừa huấn luyện. Chọn tab Preview hoặc Test rồi nhập từng ảnh kiểm thử vào.\n4. Bước 3. Ghi lại kết quả của mô hình vào bảng theo mẫu sau:\n| Người kiểm thử | Cảm xúc thật | Kết quả môhình | Kết luận |\n|------------------|----------------|------------------|------------|\n| (em/bạn) | (vui/buồn) | (vui/buồn) | (đúng/sai) |\nBước 4. So sánh kết quả giữa em và bạn:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "2d8315bf32040640dd57da1ed75177d0a1b2506e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 947,
+      "length_token": 481,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop7/TH/lesson3/Thực hành",
+      "parent_chunk_id": "e2ddb08428163f7744d1a10af35bf301fcba1ede",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 3\"]\n### Thực hành:\n...\nBước 4. So sánh kết quả giữa em và bạn:\n- Mô hình có đoán đúng đều cho cả hai không?\n- Có ai bị đoán sai nhiều hơn không?\n3. Đề xuất điều chỉnh nếu phát hiện mô hình thiên vị dữ liệu.\n2. Bước 1. Quan sát lại bảng kết quả kiểm thử. Nếu có sự chênh lệch rõ rệt về độ chính xác giữa hai người, khả năng cao là do dữ liệu thiên vị.\nBước 2. Xem lại dữ liệu huấn luyện:\n- Số lượng ảnh mỗi người có bằng nhau không?\n- Ảnh của ai bị mờ, thiếu sáng, góc mặt không ổn định không?\n- Biểu cảm có rõ ràng không?\nBước 3. Đề xuất các cách cải thiện:\n- Bổ sung thêm ảnh cho người bị đoán sai nhiều.\n- Chụp lại ảnh với biểu cảm rõ ràng, ánh sáng tốt, góc chụp chính diện.\n- Đảm bảo mỗi người có số lượng ảnh 'vui' và 'buồn' bằng nhau.\nBước 4. Viết kết luận vào vở hoặc bảng báo cáo:\n- Mô hình đã hoạt động công bằng chưa?\n- Nếu chưa, điều chỉnh dữ liệu thế nào để mô hình học tốt hơn?"
+  }
+]

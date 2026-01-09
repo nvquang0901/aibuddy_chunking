@@ -1,0 +1,77 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "95970e5160e64c8ace4bce6b454d32628b734bfb",
+      "heading": "Thực hành",
+      "length": 5381,
+      "length_token": 2471
+    },
+    "page_content": "Bước 1: Tạo biến Điểm để lưu trữ điểm cho chương trình.\n- Nháy chuột vào nhóm lệnh , chọn chức năng , đặt tên biến mới chung cho tất cả các nhân vật là Điểm (hình 1). Taomot bien\nHình 1. Tạo biến Điểm chung cho chương trình\nBước 2: Hiển thị biến Điểm lên giao diện của trò chơi.\n- Vẫn trong , đánh dấu vào ô Điểm để hiển thị điểm trên trò chơi (hình 2). Diem\nHình 2. Biến Điểm xuất hiện trên giao diện sân khấu của trò chơi\n\n\n\nNhiệm vụ 2: Sử dụng biến Điểm để tính điểm số cho người chơi trong chương trình.\nHướng dẫn:\nBước 1: Sử dụng biến Điểm để ghi lại điểm khi người chơi bỏ rác đúng chỗ.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối vào lệnh . Ban đầu, đặt giá trị biến Điểm là 0 (hình 3). dat Diem thanh\nHình 3. Đặt giá trị cho biến Điểm khi bắt đầu chương trình\n- Chọn nhân vật Rác nhựa , nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh đợi. Giá trị của biến Điểm sẽ được tăng lên 1 nếu rác nhựa chạm đúng thùng rác nhựa (hình 4). thay doi Diem motlurong\n- a) Khối lệnh trước khi bổ sung lệnh tính điểm\n- Hình 4. Khối lệnh trước và sau khi bổ sung lệnh tính điểm cho nhân vật Rác nhựa\n- Chọn nhân vật Rác giấy . Thực hiện tương tự các thao tác trên để thêm lệnh tăng điểm cho nhân vật Rác giấy.\n- a) Khối lệnh trước khi bổ sung lệnh tính điểm\n- Hình 5. Khối lệnh trước và sau khi bổ sung lệnh tính điểm cho nhân vật Rác giấy\n- Bước 2: Thêm lời khen và thông báo tăng điểm khi người chơi bỏ rác đúng chỗ.\n- Chọn nhân vật Rác nhựa :\n+ Nháy chuột vào nhóm lệnh sử dụng lệnh hiển thị lời khen và đặt thông báo khi được cộng điểm: Bạn đã phân loại rác đúng. Bạn được cộng 1 điểm. Hien thi Ban da phan loai rac dung. Ban duoc cong 1 dieml\n+ Nháy chuột vào nhóm lệnh , kéo thả lệnh và đặt giá trị thời gian hiển thị lời thông báo là 2 giây cho người chơi có thời gian đọc thông báo hiển thị (hình 6). Dieu khien doi 2 giay\nb) Khối lệnh sau khi bổ sung lệnh tính điểm\nb) Khối lệnh sau khi bổ sung lệnh tính điểm\n- a) Khối lệnh trước khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm\n- b) Khối lệnh sau khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm\nHình 6. Khối lệnh trước và sau khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm cho nhân vật Rác nhựa\n- Chọn nhân vật Rác giấy :\nLặp lại các thao tác tạo khối lệnh cho nhân vật Rác nhựa để tạo khối lệnh cho nhân vật Rác giấy (hình 7).\n- a) Khối lệnh trước khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm\n- b) Khối lệnh sau khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm\nHình 7. Khối lệnh trước và sau khi bổ sung lệnh hiển thị lời khen và thông báo cộng điểm cho nhân vật Rác giấy\nBước 3: Chạy thử chương trình và quan sát kết quả.\n- Màn hình có hiển thị lời khen và thông báo khi người chơi bỏ rác đúng chỗ không?\n- Biến Điểm có thị lời khen và thông báo khi người chơi bỏ rác không?\nHình 8. Màn hình chương trình hiển thị thông báo cộng điểm\n2. Trình bày sản phẩm và giải thích cách hoạt động\nKhi hoàn thành một sản phẩm, em có thể chia sẻ với thầy cô và các bạn bằng cách trình bày trước lớp. Cấu trúc của một bài trình bày rõ ràng, cụ thể sẽ giúp mọi người hiểu được hoạt động của sản phẩm và những việc nhóm em đã thực hiện.\na) Cấu trúc một bài trình bày\nCấu trúc một bài trình bày sản phẩm gồm 4 phần chính. Em có thể trình bày bằng phần mềm trình chiếu hoặc trực tiếp trên sản phẩm của mình.\nHình 9. Sơ đồ cấu trúc của một bài trình bày sản phẩm\n- -giới thiệu chung: Giới thiệu tên nhóm, thành viên; tên sản phẩm và lí do chọn đề tài.\n- -giới thiệu sản phẩm: Nêu mục đích, cách hoạt động của sản phẩm (có thể dùng hình vẽ hoặc sơ đồ minh hoạ).\n- -trình diễn sản phẩm: Mở sản phẩm trên máy tính (hoặc bản trình chiếu) và thực hiện cho cả lớp xem một lượt chơi thử.\n- -kết luận: Nếu ý nghĩa và lợi ích của sản phẩm; những điều học được và ý tưởng cái tiến sản phẩm trong tương lai.\nb) Các bước trình bày sản phẩm\nVới sản phẩm trò chơi Máy phân loại rác, em thực hiện theo 4 bước:\nBước 1: Chuẩn bị nội dung cần trình bày.\nTrả lời các câu hỏi gợi ý để chuẩn bị bài trình bày.\n| Câu hỏi gợi ý | Câu trả lời |\n|---------------------------------|-----------------------------------------------------------------------------------------------------|\n| Tên sản phẩm là gì? | Trò chơi Máy phân loại rác . |\n| Sản phẩm dùng để làm gì? | Giúp người chơi nhận biết và phân loại rác đúng vào từng thùng. |\n| Sản phẩm hoạt động như thế nào? | Người chơi kéo từng loại rác đến thùng phù hợp. Nếu đúng thì được cộng điểm, sai thì không có điểm. |\n| Sản phẩm có tính năng gì? | Có tính năng tính điểm số cho người chơi. Nhân vật phản hồi khi người chơi thực hiện đúng hoặc sai. |\n| Sản phẩm có ý nghĩa gì? | Giúp rèn luyện kĩ năng phân loại rác và nâng cao ý thức giữ gìn môi trường. |\n| Cách thức trình bày? | Trình bày trực tiếp trên sản phẩm hoặc bằng slide. |\nBước 2: Phân công nhiệm vụ.\n| Nhiệm vụ | Người thực hiện | Ghi chú |\n|---------------------------------|-------------------|-----------|\n| Chuẩn bị nội dung bài trình bày | ? | ? |\n| Trình bày/trình diễn sản phẩm | ? | ? |\n| Trả lời câu hỏi | ? | ? |\nBước 3: Luyện tập trình bày.\n- Từng nhóm luyện tập trình bày nhiều lần;\n- Nhờ các nhóm khác nghe trình bày thử, góp ý và đặt câu hỏi.\nBước 4: Trình bày trước lớp.\n- Trình bày dự án trước lớp với 4 phần nội dung chính;\n- Lắng nghe góp ý và trả lời các câu hỏi.\n\n## Câu hỏi:\n\nNếu em có mặt trong buổi trình bày sản phẩm của nhóm An và Bình, em sẽ hỏi bạn điều gì về sản phẩm?"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "4599ecbcc1ebc0d230cc2f3eae398200ce208ffa",
+      "heading": "Ghi nhớ",
+      "length": 1278,
+      "length_token": 630
+    },
+    "page_content": "Để trình bày sản phẩm một cách hiệu quả, em cần:\n- Chuẩn bị kĩ nội dung, chọn cách trình bày phù hợp.\n- Phân công nhiệm vụ rõ ràng.\n- Luyện tập nhiều lần.\n- Trình bày rõ ràng, trả lời các câu hỏi theo sự hiểu biết về sản phẩm.\n3. Giải thích ý nghĩa của mô hình sản phẩm\nKhi tạo ra sản phẩm, em sẽ hiểu được sản phẩm hoạt động như thế nào và mang lại lợi ích gì cho người dùng. Khi trình bày trước lớp, em cần giải thích rõ mô hình và nêu ý nghĩa để mọi người thấy lợi ích của sản phẩm trong học tập và cuộc sống.\nĐể trình bày và giải thích rõ ý nghĩa của mô hình sản phẩm, em cần trả lời các câu hỏi sau:\n- Sản phẩm hoạt động như thế nào?\n+ Khi bắt đầu trò chơi, người chơi sẽ làm gì?\n+ Nếu người chơi chọn đúng, trò chơi sẽ phản hồi thế nào?\n+ Nếu người chơi chọn sai, chuyện gì sẽ xảy ra?\n+ Trên màn hình của sản phẩm sẽ hiển thị những nhân vật nào?\n- Sản phẩm được tạo bằng công cụ nào?\n- Các khối lệnh trong mô hình giúp gì cho sản phẩm?\n+ Lệnh nào giúp điều khiển nhân vật?\n+ Lệnh nào giúp tính điểm hoặc phản hồi đúng - sai?\n+ Sản phẩm hoạt động tự động như thế nào?\n- Ý nghĩa của mô hình sản phẩm là gì?\n+ Sản phẩm giúp ích gì cho người dùng và cộng đồng?\n+ Em học được điều gì khi làm ra sản phẩm này?\n+ Sản phẩm có thể ứng dụng trong cuộc sống như thế nào?\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "35c5556e6ab0556c628429d8b98906adc31483ca",
+      "heading": "Ghi nhớ",
+      "length": 99,
+      "length_token": 46
+    },
+    "page_content": "Sản phẩm có ý nghĩa là sản phẩm giúp con người giải quyết vấn đề và mang lại lợi ích cho cộng đồng."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "9f260d2af9b183da619825693716ff99d0cc5ca0",
+      "heading": "Luyện tập",
+      "length": 1247,
+      "length_token": 607
+    },
+    "page_content": "1. Chọn đáp án Đúng hoặc Sai cho các câu sau:\n- A. Em cần tạo một biến riêng cho mỗi loại rác để tính điểm.\n- B. Người chơi kéo rác vào đúng thùng thì điểm sẽ tăng lên.\n- C. Không cần kiểm tra lại sau khi chạy trò chơi.\n- D. Không cần chọn sân khấu cho trò chơi vì đã có sẵn.\n2. Sắp xếp lại các bước lập trình trò chơi Phân loại rác theo đúng thứ tự.\n- A. Kéo - thả các lệnh để tạo chương trình.\n- B. Chọn nhân vật tham gia trò chơi.\n- C. Chạy thử, kiểm tra và điều chỉnh.\n- D. Thiết kế sân khấu cho trò chơi.\n3. Chỉ ra những việc nhóm em đã làm để chuẩn bị trình bày sản phẩm.\n- A. Viết bài trình bày với cấu trúc gồm 4 phần.\n- B. Phân công người trình bày từng phần.\n- C. Luyện tập trình bày nhiều lần.\n- D. Chuẩn bị hình ảnh, bản trình chiếu hoặc mở sản phẩm thử nghiệm.\n- E. Lên kế hoạch trả lời khi có bạn khác, nhóm khác hoặc cô giáo đặt câu hỏi.\n4. Để giải thích ý nghĩa của mô hình sản phẩm, em nên:\n- A. Trả lời các câu hỏi: Sản phẩm hoạt động thế nào? Sản phẩm được tạo bằng công cụ gì? Sản phẩm mang lại lợi ích gì?\n- B. Nói thật nhanh để mọi người nghe được nhiều hơn và nhanh chóng kết thúc bài trình bày.\nDự án của nhóm em giúp ích gì cho người dùng?\n- C. Chỉ giới thiệu tên sản phẩm.\n- D. Tránh trả lời các câu hỏi vì mất thời gian."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "6f1505287d23867138b4657b9b600b951dc2c93e",
+      "heading": "Vận dụng",
+      "length": 2412,
+      "length_token": 1155
+    },
+    "page_content": "Em hãy vận dụng các bước đã học để chuẩn bị và trình bày sản phẩm của mình hoặc của nhóm. Thực hiện các nhiệm vụ sau:\n1. Trả lời các câu hỏi về sản phẩm:\n- Tên sản phẩm của nhóm em là gì?\n- Mục đích của sản phẩm là gì?\n- Sản phẩm hoạt động như thế nào?\n- Sản phẩm có những tính năng gì?\n2. Mô tả những việc nhóm em đã chuẩn bị để trình bày sản phẩm.\nBẢNG GIẢI THÍCH THUẬT NGỮ\n| Thuật ngữ | Giải thích | Trang |\n|---------------------|----------------------------------------------------------------------------------------|---------|\n| Công cụ AI | Một thiết bị hoặc phần mềm dùng AI để hỗ trợ em học hoặc khám phá. | 14 |\n| Google Dịch | Ứng dụng giúp em tra nghĩa của từ, nghe phát âm và dịch nhiều ngôn ngữ. | 14 |\n| Google Ống kính | Ứng dụng giúp em chụp ảnh và tìm thông tin từ hình ảnh đó. | 14 |\n| Phản hồi | Cách máy trả lời lại hoặc hành động sau khi nghe hoặc nhìn thấy điều gì đó. | 8 |\n| Thiết bị thông minh | Là máy móc có thể tự động làm việc, hiểu lệnh và giúp con người trong cuộc sống. | 9 |\n| Trợ lí ảo | Là một phần mềm thông minh có thể nghe, hiểu và trả lời câu hỏi bằng lời nói hoặc chữ. | 10 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên -tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: NGUYỄN THỊ THANH LOAN - LÊ HOÀI THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: NGUYỄN THỊ THANH LOAN - LÊ HOÀI THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 4\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-..."
+  }
+]

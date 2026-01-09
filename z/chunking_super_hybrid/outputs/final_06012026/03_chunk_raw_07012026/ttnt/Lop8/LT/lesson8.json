@@ -1,0 +1,301 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a9583154b2c8d2afacc60a4a8f27885f4566ebdd",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 608,
+      "length_token": 311,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nLan đang sử dụng một phần mềm ứng dụng học máy có khả năng nhận dạng biểu cảm khuôn mặt.\nLan nhìn vào camera và mỉm cười. Phần mềm phản hồi \"vui vẻ\".\nLan thử há miệng hình tròn. Phần mềm phản hồi \"ngạc nhiên\".\nLan thấy rằng phần mềm có thể nhận dạng cảm xúc theo biểu cảm khuôn mặt của người\ndùng. Tuy nhiên, phần mềm có thể không nhận dạng đúng cảm xúc thực sự của người dùng.\n1. Theo em, phần mềm làm thế nào để nhận dạng được cảm xúc của người dùng?\n2. Liệu phần mềm có thể biết cảm xúc thực sự của người dùng không?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c931d17e8e7770e4123e3b0c804b77ffe5e8e577",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 402,
+      "length_token": 217,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Sử dụng được phần mềm học máy để huấn luyện mô hình phân loại các biểu cảm khuôn mặt cơ bản (ví dụ: vui, buồn, ngạc nhiên,...).\n- Nhận biết các yếu tố ảnh hưởng đến độ chính xác (ánh sáng, góc mặt, biểu cảm không rõ ràng, kính mắt,...).\n- Chỉ ra sự khác biệt giữa biểu cảm khuôn mặt và cảm xúc thực sự.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d7b9e7fa20dfc3c8397eedf287e225a718db8c1c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1009,
+      "length_token": 523,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "6e7759c92cbf2767ae168ffad0b6c6c1ebaf2849",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n1. Nhận dạng biểu cảm khuôn mặt\nTrong hoạt động Khởi động, khi người dùng thay đổi biểu cảm trên khuôn mặt, phần mềm đã phản hồi các cảm xúc khác nhau dựa trên các thay đổi đó. Phần mềm đã phán đoán cảm xúc dựa trên những dữ liệu mà máy thu thập và được huấn luyện trước đó.\nBiểu cảm khuôn mặt là những chuyển động tự nhiên hoặc có chủ ý của các cơ trên mặt, thể hiện cảm xúc, tâm trạng hay phản ứng của một người trong một tình huống nào đó.\nMột số đặc điểm nổi bật của biểu cảm khuôn mặt:\n- -tự động và tức thời: Nhiều biểu cảm xảy ra gần như ngay lập tức khi cảm xúc xuất hiện.\n- -mang tính phổ quát: Phần lớn con người trên khắp thế giới đều có những biểu cảm tương tự nhau cho các cảm xúc cơ bản như vui, buồn, tức giận, sợ hãi,...\n- -mang tính cá nhân và văn hoá: Có người biểu lộ cảm xúc rõ ràng nhưng có người lại kín đáo. Một số nền văn hoá khuyến khích thể hiện cảm xúc qua khuôn mặt, một số nền văn hoá khác thì hạn chế.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "982b3b5eaf52dd0ba9edcbc98cbe6ee5788e14c7",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 946,
+      "length_token": 467,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "6e7759c92cbf2767ae168ffad0b6c6c1ebaf2849",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "### Khám phá:\n...\n- -mang tính cá nhân và văn hoá: Có người biểu lộ cảm xúc rõ ràng nhưng có người lại kín đáo. Một số nền văn hoá khuyến khích thể hiện cảm xúc qua khuôn mặt, một số nền văn hoá khác thì hạn chế.\nVí dụ một số biểu cảm thường thấy:\n- Khi ngạc nhiên: mắt mở to, miệng há nhẹ.\n- Khi sợ hãi: lông mày nhướn lên, miệng mở căng.\n- Khi cười thật lòng: hai khoé miệng cong lên, mắt nheo lại nhẹ nhàng.\nDựa trên các biểu cảm cơ bản, phần mềm học máy sẽ thu thập và phân tích các hình ảnh về khuôn mặt, thông qua các hình ảnh và video. Phần mềm có thể phán đoán được cảm xúc của người dùng.\nBiểu cảm khuôn mặt là một tín hiệu quan trọng giúp trí tuệ nhân tạo hiểu con người. Nhờ mô hình học máy, máy có thể nhận dạng và phản hồi theo cảm xúc của người dùng. Vì thế, mô hình cần được huấn luyện với dữ liệu đa dạng và sử dụng thêm các thông tin khác để đưa ra nhận định chính xác.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4bbe6efbdafddfa6e07df81e3813b0d4a4ffbb2a",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 857,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "230ed66035e5c4dd0125bbc8645807da15f442e5",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Ghi nhớ:\nBiểu cảm khuôn mặt là cách con người thể hiện cảm xúc, tâm trạng hay phản ứng bằng nét mặt như cười, cau mày, nhăn mặt,... Đây là hình thức giao tiếp không lời, giúp người khác hiểu được cảm xúc mà không cần nói ra.\n2. Các yếu tố ảnh hưởng đến độ chính xác của phần mềm học máy\nPhần mềm học máy có thể nhận dạng biểu cảm khuôn mặt bằng cách phân tích các đặc điểm khuôn mặt tiêu biểu như mắt, miệng, lông mày,… Tuy nhiên, độ chính xác của phần mềm phụ thuộc vào nhiều yếu tố khác nhau. Các yếu tố sau đây có thể khiến phần mềm hiểu sai cảm xúc thực tế của người dùng.\na) Sự đa dạng của dữ liệu huấn luyện\nDữ liệu thu thập càng đa dạng, khả năng phán đoán của phần mềm càng tăng lên với những người dùng khác nhau.\nVí dụ:\nDữ liệu đa dạng: Có nhiều độ tuổi, nhiều màu da, giới tính.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "13063d9d803eda8ca9043c310a62606fe7e55aaa",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 988,
+      "length_token": 517,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "230ed66035e5c4dd0125bbc8645807da15f442e5",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Ghi nhớ:\n...\nDữ liệu đa dạng: Có nhiều độ tuổi, nhiều màu da, giới tính.\nDữ liệu đơn điệu: Chỉ người trẻ tuổi, da trắng.\nb) Góc nhìn và ánh sáng\nGóc nhìn của người dùng khi sử dụng phần mềm có thể gây nhầm lẫn nếu làm cho máy không thu thập đủ tất cả các góc của khuôn mặt khi biểu cảm.\nÁnh sáng không đủ hoặc quá sáng cũng làm cho dữ liệu bị sai lệch với thực tế.\nVí dụ:\nGóc thẳng, đủ sáng: Nhìn rõ nét mặt.\nGóc lệch, ánh sáng yếu: Dễ bị nhầm lẫn biểu cảm hoặc bỏ sót biểu cảm.\nc) Biểu hiện cảm xúc của từng người dùng\nAI thường được huấn luyện để nhận dạng cảm xúc dựa trên các đặc điểm khuôn mặt phổ biến. Khi biểu cảm của ai đó khác biệt, AI có thể nhận dạng sai.\nVí dụ:\nCười to: Phần mềm nhận dạng là 'vui'.\nMỉm nhẹ: Phần mềm có thể phản hồi sai là 'bình thường'.\nd) Chất lượng hình ảnh và thiết bị\nThiết bị hỗ trợ phần mềm không tốt có thể dẫn đến sai lệch về dữ liệu thu thập và phán đoán biểu cảm của người dùng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "0d7490e934c36f146b4dded1cf8f00bdc3767c36",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 796,
+      "length_token": 400,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ",
+      "parent_chunk_id": "230ed66035e5c4dd0125bbc8645807da15f442e5",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Ghi nhớ:\n...\nThiết bị hỗ trợ phần mềm không tốt có thể dẫn đến sai lệch về dữ liệu thu thập và phán đoán biểu cảm của người dùng.\nVí dụ:\nCamera tốt: Rõ nét từng chuyển động trên khuôn mặt.\nCamera mờ: Biểu cảm bị mờ, dễ bị đánh giá sai.\ne) Phụ kiện che khuôn mặt\nPhụ kiện của người dùng có thể che mất các vùng quan trọng để nhận dạng biểu cảm.\nVí dụ:\nNgười đeo khẩu trang: Không thấy rõ phần miệng.\nĐeo kính râm: Không nhìn rõ ánh mắt.\nCác yếu tố như ánh sáng, dữ liệu huấn luyện, phụ kiện, thiết bị,… đều có thể làm sai lệch việc nhận dạng biểu cảm. Khi thiết kế hệ thống nhận dạng biểu cảm của người dùng, người phát triển cần xem xét kĩ những yếu tố có thể ảnh hưởng đến việc thu thập dữ liệu hoặc phán đoán cảm xúc của phần mềm.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "25fcdaa7fb47f54dc4afc3a62a04472ec4dfde90",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1111,
+      "length_token": 559,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nCác yếu tố như ánh sáng, thiết bị, đặc điểm cá nhân hay dữ liệu huấn luyện có thể khiến phần mềm hiểu sai biểu cảm. Khi một hoặc nhiều yếu tố này không đảm bảo, trí tuệ nhân tạo sẽ đưa ra kết quả thiếu chính xác, ảnh hưởng đến hiệu quả của các phần mềm.\n3. Biểu cảm khuôn mặt và cảm xúc\nTrong hoạt động Khởi động, phần mềm đưa ra phán đoán bạn Lan đang cảm thấy vui vẻ khi biểu cảm khuôn mặt của Lan là mỉm cười. Kết quả này dựa trên các dữ liệu mà phần mềm đã thu thập, phân tích và được hướng dẫn mô hình.\nTuy nhiên, cảm xúc thực sự của Lan khi mỉm cười có thể không phải là vui vẻ. Cảm xúc của con người là trạng thái tâm lí, thể hiện những phản ứng như vui, buồn, tức giận, lo lắng… Những trạng thái này có thể xảy ra trong suy nghĩ và không nhất thiết phải thể hiện ra ngoài.\nBiểu cảm khuôn mặt là một dấu hiệu quan trọng nhưng không hoàn toàn chính xác để đánh giá cảm xúc. Trí tuệ nhân tạo nhận dạng cảm xúc chỉ dựa vào biểu cảm khuôn mặt sẽ có thể đưa ra các phán đoán về cảm xúc không chính xác với cảm xúc thực sự của con người.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "556b110b580ddf0d9f2cb329190f458288138a13",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 432,
+      "length_token": 227,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\n- Cảm xúc là trạng thái tâm lí của con người, thể hiện phản ứng vui, buồn, tức giận, lo lắng,…\n- Biểu cảm khuôn mặt là một cách thức để phán đoán cảm xúc. Nếu chỉ sử dụng biểu cảm khuôn mặt thì phán đoán cảm xúc sẽ không hoàn toàn chính xác vì biểu cảm chỉ là phần bên ngoài, có thể quan sát được.\n4. Thực hành: Huấn luyện mô hình nhận dạng biểu cảm khuôn mặt\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f479e0aa4fb127521742bf5ae6f5f49aed2b6b90",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 978,
+      "length_token": 492,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33a1098ca3cc5cb3ed76cb806fb6540144b329c1",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng phần mềm học máy huấn luyện một mô hình nhận dạng biểu cảm khuôn mặt ngạc nhiên hoặc vui vẻ của người dùng.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine.)\nBước 1. Mở trình duyệt và vào trang: https://teachablemachine.withgoogle.com.\nNháy chuột chọn nút Get Started .\nBước 2. Khởi tạo dự án.\nChọn Image Project để tạo một dự án nhận dạng hình ảnh (hình 8.1a).\nChọn Standard image model để chọn loại mô hình nhận dạng hình ảnh cơ bản (hình 8.1b).\na) Tạo dự án nhận dạng hình ảnh\nHình 8.1\nBước 3. Tạo các lớp biểu cảm Ngạc nhiên và Vui vẻ .\nSửa lớp Class 1 thành lớp Ngạc nhiên . Tạo thêm lớp (bằng cách nháy chuột chọn nút Add a class ) và sửa tên để được lớp Vui vẻ .\nHình 8.2. Tạo các lớp cho mô hình\nBước 4. Thu thập dữ liệu.\nNháy chọn nút Webcam ở dưới tên của mỗi lớp để thêm mẫu cho lớp bằng cách chụp ảnh khuôn mặt thể hiện biểu cảm đó.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a6c0e880a42e5efb57143968a6e7e0b6c5966358",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1000,
+      "length_token": 515,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33a1098ca3cc5cb3ed76cb806fb6540144b329c1",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nNháy chọn nút Webcam ở dưới tên của mỗi lớp để thêm mẫu cho lớp bằng cách chụp ảnh khuôn mặt thể hiện biểu cảm đó.\nLưu ý: Lần đầu sử dụng camera, có thể cần cấp quyền cho phép phần mềm truy cập và sử dụng camera (hình 8.3).\nHình 8.3. Cấp quyền truy cập camera cho phần mềm\nb) Chọn loại mô hình nhận dạng hình ảnh cơ bản\nĐể chụp liên tiếp và tạo nhiều hình ảnh cho lớp bằng camera: giữ khuôn mặt người mẫu trước camera và nhấn giữ nút Hold to Record trong khi người mẫu thể hiện biểu cảm tương ứng. Lưu ý cần thay đổi góc nhìn, độ sáng,... để tăng tính đa dạng.\nCó thể sử dụng các hình ảnh có sẵn bằng cách chọn nút lệnh Upload .\nMỗi lớp nên có từ 20 đến 30 hình ảnh thể hiện biểu cảm.\nBước 5. Huấn luyện mô hình.\nNháy chuột chọn nút lệnh Train Model (hình 8.4) trong mục Training để huấn luyện mô hình học từ dữ liệu vừa thu thập ở Bước 4.\nHình 8.4. Phần huấn luyện và xem kết quả huấn luyện\nBước 6. Kiểm tra mô hình.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "57c6f219c5093897909628242cf700703def146c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 349,
+      "length_token": 166,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33a1098ca3cc5cb3ed76cb806fb6540144b329c1",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nBước 6. Kiểm tra mô hình.\nSau khi huấn luyện xong, nháy nút Preview , bật camera để kiểm thử: người dùng thay đổi nét mặt theo hai lớp đã huấn luyện để xem mô hình phản hồi có đúng không. Nếu tỉ lệ sai nhiều thì cần thêm nhiều hình ảnh hơn cho các lớp và huấn luyện lại.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e819897b73145c464496d49873d2eb9c4452e7ce",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 918,
+      "length_token": 485,
+      "source_file": "ttnt\\Lop8\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop8/LT/lesson8/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\n1. Phần mềm học máy nhận dạng cảm xúc từ khuôn mặt dựa vào\n- A. màu da và kiểu tóc.\n- B. biểu cảm của mắt, miệng, lông mày.\n- C. giọng nói và âm lượng.\n- D. chiều cao và cân nặng.\n2. Yếu tố nào sau đây có thể làm giảm độ chính xác khi trí tuệ nhân tạo phân tích biểu cảm khuôn mặt?\n- A. Chụp rõ ràng, đủ ánh sáng.\n- C. Biểu cảm gương mặt rõ ràng.\n- B. Người dùng đeo kính râm.\n- D. Nhìn thẳng vào máy ảnh.\n3. Vì sao không nên hoàn toàn tin vào biểu cảm khuôn mặt để đoán cảm xúc thực sự của một người?\n- A. Vì người có thể giả vờ hoặc che giấu cảm xúc thật.\n- B. Vì máy chỉ hiểu được ngôn ngữ.\n- C. Vì ai cũng cười khi buồn.\n- D. Vì khuôn mặt luôn không thay đổi.\n1. Em hãy kể lại một lần em có biểu cảm khác với cảm xúc thật của mình.\n2. Theo em, làm thế nào để giúp trí tuệ nhân tạo nhận dạng biểu cảm khuôn mặt chính xác hơn?\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 8 Bài 8]"
+  }
+]

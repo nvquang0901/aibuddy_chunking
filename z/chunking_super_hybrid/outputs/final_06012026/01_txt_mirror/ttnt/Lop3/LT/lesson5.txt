@@ -1,0 +1,83 @@
+BÀI 5. QUYẾT ĐỊNH D𞼊 TRÊN DỮ LIỆU
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Thực hiện được việc ra quyết định chọn đồ vật dựa trên đặc điểm.
+- Ghi lại được cách sử dụng dữ liệu để đưa ra quyết định.
+
+## Heading: Khởi động
+
+Trong  giờ  học  thể  dục,  thầy giáo mang đến ba quả bóng: bóng đá, bóng chuyền và bóng rổ. Thầy giáo hỏi cả lớp: 'các em có biết đây là những loại bóng gì không?'
+Bình nhanh nhẹn trả lời đúng cả  ba  loại  bóng.  Thầy  giáo mỉm  cười  hỏi:  'vì  sao  em nhận ra?'
+
+## Heading: Câu hỏi
+
+Hình 1. Bình nhanh chóng dự đoán đúng cả ba loại bóng.
+-  Theo em, vì sao Bình đoán đúng tên các loại bóng?
+-  Nếu  được  tặng  một  quả  bóng,  em  có  thể  nhận  ra  đó  là  loại  bóng gì không?
+
+## Heading: Khám phá
+
+1. Ra quyết định chọn đồ vật dựa trên đặc điểm
+Ở phần tình huống Khởi động, Bình đã ra quyết định chọn đoán ba loại bóng là bóng rổ, bóng chuyền và bóng đá.
+Bình đã dựa trên các đặc điểm về màu sắc, kích thước và bề mặt của bóng rổ, bóng chuyền và bóng đá để gọi được đúng tên chúng. Tương tự, khi cần nhận biết và lựa chọn các đồ vật, chúng ta sẽ quan sát kĩ những đặc điểm như màu sắc, hình dáng, kích thước, hoa văn,… Bằng cách so sánh các đặc điểm, con người có thể nhận biết đúng đồ vật và đưa ra quyết định lựa chọn chính xác.
+Hình 2. Ba loại bóng khác nhau về màu sắc, hoạ tiết, kích thước
+Ví dụ, để nhận biết các loại bóng thể thao (hình 2), em tham khảo bảng so sánh dưới đây:
+| Đặc điểm Bóng                  | Bóng chuyền                                                 | rổ Bóng đá                  |
+|--------------------------------|-------------------------------------------------------------|-----------------------------|
+| Tròn                           | Tròn Tròn                                                   | Hình dạng                   |
+| Thường có màu cam, có rãnh đen | Thường có nhiều màu (trắng, xanh,...) Thường trắng - có hoa | Màu sắc có màu đen hoặc văn |
+| To nhất trong ba loại bóng     | Nhỏ hơn bóng rổ To gần chuyền                               | Kích thước bằng bóng        |
+| Nhám, có vân sâu               | Mịn, trơn, có các đường uốn cong Nhẵn, có ngũ giác          | Bề mặt các hình             |
+
+## Heading: Câu hỏi
+
+## Heading: Ghi nhớ
+
+Để chọn lựa đúng đồ vật, chúng ta cần dựa trên các đặc điểm của chúng.
+Em hãy chỉ ra điểm giống và khác nhau giữa ba loại bóng.
+2. Ghi lại cách dựa vào dữ liệu đưa ra quyết định
+Sau khi dự đoán đúng ba loại bóng, Bình ghi lại các thông tin mình đã dùng để đưa ra quyết định. Nhờ đó, Bình có thể dùng lại sau này hoặc chia sẻ với bạn bè.
+'quả bóng đá có màu trắng đen và các hình ngũ giác. Quả bóng chuyền có nhiều màu và có các đường kẻ uốn cong. Quả bóng rổ to hơn, màu cam và có các đường kẻ đen xung quanh.'
+
+## Heading: Câu hỏi
+
+## Heading: Ghi nhớ
+
+Để hiểu rõ quyết định  của  mình  và  dễ  dàng  giải  thích  cho người khác, em nên ghi lại những dữ liệu em đã dùng để đưa ra quyết định.
+
+## Heading: Luyện tập
+
+1. Em hãy chọn một câu trả lời đúng trong các câu dưới đây:
+- a) Con người ra quyết định chọn đồ vật bằng cách nào?
+- A. Nhìn màu sắc, hình dáng và đặc điểm của đồ vật.
+- B. Đoán ngay mà không cần dựa trên đặc điểm của đồ vật.
+- C. Đoán theo sở thích của mình.
+Hình 3. Có nhiều cách để ghi lại cách đưa ra quyết định
+Em hãy chọn một đồ vật trong lớp học và ghi lại các đặc điểm của đồ vật đó (về hình dáng, màu sắc, kích thước, hoa văn,...). Sau đó, em đọc cho bạn nghe để bạn đoán đó là đồ vật gì.
+- b) An đã chọn được một chậu cây để đặt trên bàn học. An muốn ghi lại lí do vì sao mình chọn cây đó. An nên làm gì?
+- A. Vẽ một bức tranh về loại cây đã chọn.
+- B. Viết ra những đặc điểm của loại cây mà An đã dựa vào để quyết định.
+- C. Chụp ảnh loại cây đã chọn.
+2. Ba chiếc cặp sách dưới đây có các đặc điểm khác nhau. Dựa vào bảng đặc điểm, em hãy trả lời các câu hỏi:
+- a) Bạn Minh thích màu xanh dương và hoạ tiết khủng long. Minh nên chọn cặp nào?
+- b) Bạn Lan rất thích nhân vật Doraemon. Lan nên chọn cặp nào?
+| Cặp   | Màu sắc    | Hoạ tiết          |
+|-------|------------|-------------------|
+| A     | Xanh dương | Hình khủng long   |
+| B     | Đỏ         | Không có hoạ tiết |
+| C     | Vàng       | Hình mèo máy      |
+
+## Heading: Vận dụng
+
+Quan sát bảng dưới đây:
+Đặc điểm của một số loại bút
+| Cây bút   | Đặc điểm                                    |
+|-----------|---------------------------------------------|
+| Bút A     | Có ngòi, phải bơm mực để viết               |
+| Bút B     | Có đầu tròn, viết trơn, không cần bơm mực   |
+| Bút C     | Có ruột chì bên trong, viết xong có thể tẩy |
+Em hãy:
+-  Đoán các loại bút A, B và C là bút gì?
+-  Ghi lại tên từng loại bút và những đặc điểm giúp em nhận ra và lựa chọn đúng loại bút đó.

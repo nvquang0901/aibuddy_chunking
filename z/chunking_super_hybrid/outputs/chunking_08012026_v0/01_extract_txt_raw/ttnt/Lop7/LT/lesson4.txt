@@ -1,0 +1,97 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Chuẩn bị được tập dữ liệu đơn giản gồm các hình ảnh đã phân loại.
+- Thực hiện được việc huấn luyện mô hình phân loại hình ảnh với phần mềm Học máy.
+- Nhận biết được khi nào máy đoán sai.
+- Trình bày được cách cải thiện dữ liệu.
+
+## Heading: Khởi động
+
+Trong giờ Tin học, nhóm bạn Minh được giao tìm hiểu cách máy tính học bằng phần mềm Học máy. Các bạn chụp ảnh ba loại đồ uống quen thuộc: sữa, nước cam và trà chanh. Mỗi bạn phụ trách một loại, chụp ảnh từ nhiều góc khác nhau, trong nhiều điều kiện ánh sáng. Sau đó, cả nhóm gán nhãn tên cho từng ảnh và dùng phần mềm để huấn luyện mô hình phân loại.
+Khi kiểm tra, nhóm phát hiện ảnh chụp trong lớp thường được mô hình nhận dạng đúng, nhưng ảnh chụp ngoài trời có bóng sáng hoặc nền lạ thì mô hình thường nhận dạng sai. Vấn đề này liên quan đến việc chuẩn bị dữ liệu và độ chính xác của mô hình.
+1. Nhóm bạn  Minh  đã  làm  gì  để  chuẩn  bị  tập  dữ  liệu  hình  ảnh  cho  mô  hình phân loại đồ uống? Theo em, còn cần bổ sung điều gì để dữ liệu đa dạng và phù hợp hơn?
+2. Phần  mềm  Học  máy  hoạt  động  như  thế  nào  để  tạo  ra  mô  hình  phân  loại hình ảnh?
+3. Dựa vào đâu để biết mô hình nhận dạng đã hoạt động chưa chính xác?
+4. Nhóm bạn Minh cần làm gì để mô hình hoạt động chính xác hơn với ảnh chụp ngoài trời?
+
+## Heading: Khám phá
+
+1.  Lên  kế  hoạch  và  thu  thập  dữ  liệu  huấn  luyện  mô  hình  phân  loại hình ảnh
+Dữ liệu huấn luyện là tập hợp các hình ảnh đã được gán nhãn sẵn, cung cấp thông tin nền tảng để mô hình máy học nhận biết và phân biệt các đối tượng. Khi dữ liệu đa dạng và chất lượng cao, mô hình sẽ học sâu hơn và đưa ra kết quả chính xác hơn.
+Trong phần Khởi động, để chuẩn bị được tập dữ liệu hình ảnh phù hợp, nhóm bạn Minh cần lên kế hoạch rõ ràng trước khi thu thập ảnh. Các bạn phải xác định rõ sẽ phân loại những loại đồ uống nào, mỗi loại cần bao nhiêu ảnh và chụp trong những điều kiện ánh sáng, phông nền ra sao để đảm bảo sự đa dạng. Sau đó, từng ảnh cần được gán nhãn chính xác theo tên đồ uống. Việc chuẩn bị kĩ lưỡng này chính là bước đầu tiên trong quá trình lên kế hoạch và thu thập dữ liệu huấn luyện - một phần quan trọng trong Học máy. Kế hoạch càng rõ ràng, tập dữ liệu càng chính xác và mô hình sẽ học hiệu quả hơn.
+Lên kế hoạch và thu thập dữ liệu huấn luyện mô hình phân loại hình ảnh:
+Bước 1. Xác định các lớp phân loại hình ảnh.
+Trước tiên, cần xác định rõ các loại đồ uống mà mô hình sẽ phân biệt, ví dụ các lớp 'sữa', 'nước cam', 'trà chanh'. Mỗi lớp là một loại có đặc điểm riêng trong phần mềm. Việc xác định lớp giúp định hướng cho toàn bộ quá trình thu thập dữ liệu.
+Bước 2. Ước lượng số lượng và tính đa dạng của hình ảnh.
+Mỗi lớp nên có từ 30 đến 50 ảnh để đảm bảo đủ dữ liệu cho mô hình học. Ảnh cần được chụp trong nhiều điều kiện khác nhau như sáng - tối, trong nhà - ngoài trời, nền đơn sắc - nền phức tạp. Sự đa dạng giúp mô hình phân loại chính xác hơn trong thực tế.
+Bước 3. Phân công và tổ chức lưu trữ hình ảnh.
+Cần phân chia nhiệm vụ rõ ràng của từng người (ai chụp hình ảnh gì, vào thời điểm nào, ảnh được lưu ở đâu?,...). Mỗi hình ảnh cần được đặt tên gợi nhớ hoặc lưu vào thư mục tương ứng với lớp phân loại. Tập dữ liệu càng gọn gàng, mô hình càng dễ học và ít mắc lỗi.
+
+## Heading: Ghi nhớ
+
+Trước khi huấn luyện mô hình phân loại hình ảnh, cần lập kế hoạch rõ ràng:
+- Xác định các lớp (class) cần phân loại hình ảnh.
+- Ước lượng số lượng hình ảnh cho mỗi lớp và đảm bảo tính đa dạng.
+- Tổ chức lưu trữ và gán nhãn hình ảnh chính xác, khoa học.
+2. Thực hành huấn luyện mô hình phân loại hình ảnh
+Trong tình huống Khởi động, nhóm bạn Minh sử dụng phần mềm Học máy để huấn luyện mô hình máy tính phân biệt các loại đồ uống. Phần mềm này không tự biết đâu là sữa, nước cam hay trà chanh mà phải được huấn luyện từ dữ liệu đầu vào là các hình ảnh đã được gán nhãn.
+
+## Heading: Thực hành
+
+Nhiệm vụ: Từ dữ liệu đã chuẩn bị, phần mềm sẽ phân tích các đặc điểm đặc trưng của từng lớp hình ảnh để tạo ra một mô hình có khả năng phân loại. Sau khi đã tạo xong các lớp và đưa ảnh vào hệ thống, người dùng sẽ huấn luyện mô hình phân loại hình ảnh.
+Hướng dẫn:
+(hình ảnh và hướng dẫn sau sử dụng phần mềm Teachable Machine của Google.)
+Bước 1. Truy cập phần mềm Teachable Machine của Google tại trang web https:// teachablemachine.withgoogle.com/ .  Chọn Get  Started (hình  4.1a)  → Image Project (hình 4.1b) → Standard image model để hiển thị các bước dạy máy nhận dạng hình ảnh.
+Hình 4.1. Hướng dẫn truy cập phần mềm dạy máy nhận dạng hình ảnh
+Bước 2. Huấn luyện máy tạo các lớp hình ảnh (hình 4.2).
+-  Trước tiên, đổi tên cho Class 1 và Class 2 bằng các tên tương ứng.
+-  Tiếp theo, chọn Webcam để lấy mẫu hình dạng.
+-  Sau khi lấy mẫu đồ vật xong, chọn Training để dạy máy học.
+-  Chọn Preview để kiểm tra kết quả máy học.
+Hình 4.2. Ba bước huấn luyện máy nhận dạng hình ảnh
+3. Cách cải thiện dữ liệu Học máy
+Trong tình huống Khởi động, nhóm bạn Minh nhận thấy mô hình chỉ nhận dạng đúng ảnh các loại nước trên nền trắng, nhưng đoán sai với ảnh ngoài trời. Điều này cho thấy mô hình chưa chính xác và cần xem lại dữ liệu huấn luyện hoặc cách dạy máy tính học.
+Sau  đây  là  một  số  dấu  hiệu  thường  gặp  cho  thấy  mô  hình  chưa  hoạt  động hiệu quả:
+- -dự đoán sai hoàn toàn: Ví  dụ,  hình  ảnh  viên  phấn  lại  bị  nhận  dạng  là  viên pin tiểu.
+- -dự đoán không chắc chắn: Mô hình đưa ra các kết quả với xác suất gần như ngang nhau giữa các nhóm phân loại, khiến máy không rõ nên chọn nhóm nào.
+- -chỉ nhận dạng đúng trong điều kiện nhất định: Ví dụ, máy chỉ nhận ra cốc nếu ảnh được chụp trên nền trắng, nhưng lại nhận sai nếu ảnh chụp ngoài trời hoặc trong điều kiện ánh sáng yếu.
+Để kiểm tra nguyên nhân của lỗi, cần so sánh ảnh thử nghiệm với các ảnh trong tập huấn luyện. Nếu ảnh mới có quá nhiều khác biệt về góc chụp, độ sáng, phông nền, độ nét,... thì khả năng nhận sai là rất cao. Ngoài ra, cần kiểm tra lại dữ liệu huấn luyện xem có bị thiếu hụt số lượng ảnh, mất cân bằng giữa các lớp hoặc gán nhãn sai hay không.
+Khi  đã  phát  hiện  lỗi,  người  dùng  có  thể  điều  chỉnh  lại  mô  hình  bằng  một  số cách sau:
+- -bổ sung thêm hình ảnh cho mỗi lớp (class): Đặc biệt chú ý đến các lớp có số lượng hình ảnh ít hoặc thường xuyên bị nhận sai. Việc này giúp mô hình có thêm cơ hội học hỏi các đặc điểm đa dạng của từng loại đồ vật.
+- -đa dạng hoá hình ảnh trong từng lớp: Thay đổi góc chụp (nghiêng, chính diện, từ trên xuống), điều kiện ánh sáng (ban ngày, ánh đèn), phông nền (trắng, nền gỗ, ngoài trời), và các biến thể của cùng một loại đồ vật (ví dụ: cốc nhựa, cốc thuỷ tinh; sách bìa mềm, sách bìa cứng).
+- -xoá bỏ các ảnh lỗi: Loại bỏ các hình ảnh bị mờ, nhoè, gán nhãn sai, trùng lặp, hoặc chất lượng kém, vì những hình ảnh này có thể gây nhầm lẫn cho mô hình trong quá trình mô hình học.
+- -cân bằng số lượng ảnh giữa các nhóm: Tránh để một nhóm có quá nhiều hình ảnh còn nhóm khác lại quá ít. Dữ liệu mất cân bằng sẽ khiến mô hình học lệch và ưu tiên nhận dạng tốt hơn ở nhóm có nhiều dữ liệu hơn.
+- -tăng cường dữ liệu bằng kĩ thuật biến đổi ảnh (data augmentation): Có thể tạo thêm ảnh mới bằng cách xoay, lật, cắt, đổi kích thước hoặc thay đổi màu sắc từ các hình ảnh gốc. Đây là cách hiệu quả để mở rộng dữ liệu mà không cần chụp thêm hình ảnh mới.
+Lưu ý: Việc cải thiện dữ liệu là quá trình lặp lại nhiều lần. Mỗi lần mô hình được thử nghiệm - phát hiện lỗi - chỉnh sửa - huấn luyện lại, là một bước giúp mô hình tiến gần hơn tới độ chính xác cao hơn và hoạt động ổn định hơn trong nhiều tình huống thực tế.
+
+## Heading: Ghi nhớ
+
+Khi mô hình phân loại hình ảnh hoạt động chưa chính xác, cần tập trung cải thiện dữ liệu bằng cách bổ sung hình ảnh, tăng tính đa dạng, loại bỏ hình ảnh lỗi và cân bằng giữa các nhóm. Chất lượng dữ liệu chính là yếu tố quyết định độ chính xác của mô hình Học máy.
+
+## Heading: Luyện tập
+
+1. Dữ  liệu  hình  ảnh  để  huấn  luyện  máy  học  phân  loại  cần  có  đặc  điểm  nào sau đây?
+- A. Chụp cùng một góc và nền giống nhau để đồng nhất.
+- B. Chụp hình ảnh càng to càng tốt, không cần gán nhãn.
+- C. Gồm nhiều hình ảnh rõ nét, đa dạng và đã gán nhãn chính xác.
+- D. Gộp tất cả hình ảnh vào một lớp để dễ quản lí.
+2. Dấu hiệu nào cho thấy mô hình phân loại hình ảnh đang phân loại sai?
+- A. Mô hình hiện tên lớp chính xác với độ tin cậy cao.
+- B. Máy không trả về kết quả.
+- C. Hình ảnh được dự đoán sai nhãn hoặc nhãn đúng nhưng độ tin cậy thấp.
+- D. Máy phát ra âm thanh cảnh báo.
+3. Giả sử có mô hình phân loại hình ảnh ba loại đồ vật: giày, cặp sách, mũ. Trong đó, lớp Giày có 50 hình ảnh, lớp Cặp sách có 10 hình ảnh, lớp Mũ có 30 hình ảnh. Em hãy đề xuất hai cách để cải thiện bộ dữ liệu này sao cho mô hình hoạt động chính xác hơn.
+
+## Heading: Vận dụng
+
+## Heading: Thực hành
+
+Nhiệm vụ: Thực hiện dự án huấn luyện mô hình phân loại ba nhóm đồ dùng học tập.
+Hướng dẫn:
+Bước 1. Lên kế hoạch. Chọn ba lớp đồ dùng khác nhau mà em có thể chụp hình ảnh (gợi ý: thước kẻ, tẩy, hộp bút). Vẽ sơ đồ hoặc bảng kế hoạch gồm: tên lớp, số hình ảnh dự kiến, cách chụp hình ảnh.
+Bước 2. Thu thập dữ liệu. Chụp hình ảnh theo từng lớp. Đảm bảo hình ảnh đa dạng (góc chụp, ánh sáng, bối cảnh khác nhau). Mỗi lớp ít nhất 20 hình ảnh.
+Bước 3. Huấn luyện mô hình. Sử dụng một phần mềm Học máy để tạo mô hình phân loại. Gán nhãn chính xác. Huấn luyện và kiểm tra mô hình.
+Bước 4. Đánh giá và cải thiện. Kiểm tra xem mô hình có phản hồi sai không. Nếu có, xác định nguyên nhân và thêm hình ảnh, sửa dữ liệu nếu cần. Ghi lại quá trình cải thiện.
+Bước 5. Trình bày sản phẩm. Viết báo cáo ngắn hoặc quay video mô tả toàn bộ quá trình làm việc. Ghi rõ kết quả mô hình đoán đúng/sai, cách điều chỉnh, đúc rút kinh nghiệm.
+Lưu ý: Dự án này có thể làm theo nhóm từ 2 đến 3 học sinh. Sản phẩm được chấm dựa trên tính sáng tạo, sự rõ ràng trong trình bày và khả năng đánh giá, cải tiến mô hình.

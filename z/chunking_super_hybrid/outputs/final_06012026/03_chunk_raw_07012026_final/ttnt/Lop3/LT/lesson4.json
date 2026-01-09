@@ -1,0 +1,151 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0c5bd2a299aafd090a5f5363baec30ef771ef910",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 584,
+      "length_token": 311,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nHôm nay đi học về, Lan gặp bố ở cửa. Lan hào hứng nói: 'bố ơi, hôm nay trời mưa. May mà bà đoán đúng và nhắc con mang áo mưa'. Lan vui vẻ hỏi bố: 'bố có đoán được trời mưa giống bà không ạ?'. Bố suy nghĩ rồi nói: 'bố cũng dự đoán được trời mưa nhưng theo cách khác. Hằng ngày, bố xem nhiệt độ và độ ẩm rồi dự đoán xem trời có mưa hay không.\".\nHình 1. Bố Lan chỉ cho bạn ấy máy đo nhiệt độ và độ ẩm trong nhà.\n\n## Câu hỏi:\n\nĐể dự đoán trời có mưa hay không, bố bạn Lan dựa vào những yếu tố nào?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "02bd998a47ce78e19ad4591fc706cedc1b1c1aab",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 230,
+      "length_token": 123,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\n26\n156\n23\nBÀI 4. BẢNG GHIM DỰ ĐOÁN\n550\n\n\n\nSau bài học này, em sẽ:\n- Làm được biểu đồ từ dữ liệu cho trước.\n- Biết đưa ra dự đoán đơn giản dựa vào biểu đồ.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a17bda96b248ed170c92a4c2e84495b21d85df82",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1274,
+      "length_token": 629,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "### Khám phá:\n1. Làm biểu đồ từ dữ liệu cho trước\na) Thực hành thu thập dữ liệu\nĐể dự đoán được ngày mai trời có mưa hay không, bố và Lan đã đi tìm thông tin về nhiệt độ và độ ẩm của những ngày trước đây. Bố Lan khuyến khích bạn ấy tìm thật nhiều thông tin như vậy, nhất là thông tin của những ngày vừa qua để dự đoán chính xác hơn.\nHình 2. Lan đang cùng bố tìm thông tin trên điện thoại.\nQuan sát hình 1 và hình 2, cho biết:\n- Nhiệt độ và độ ẩm hiển thị trên máy là bao nhiêu?\n- Lan tìm thông tin về nhiệt độ và độ ẩm bằng cách nào?\n- Lan ghi lại thông tin bằng cách nào?\nLan ghi lại dữ liệu theo 2 cách:\nCách 1: Trình bày trên giấy, mỗi nơi một ngày và không ngay ngắn (hình 3).\nCách 2: Lập bảng theo từng ngày (bảng 1).\n\n## Câu hỏi:\n\n30°℃\n55%\n<!-- formula-not-decoded -->\nHình 3. Cách 1\nBảng 1. Bảng ghi chép về các thông tin nhiệt độ và độ ẩm\n| Ngày | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|----------------|-----|------|-----|------|-----|------|-----|------|------|------|\n| Nhiệt độ (0 C) | 30 | 32 | 28 | 35 | 29 | 31 | 27 | 34 | 33 | 26 |\n| Nhiệt độ (0 C) | 70 | 60 | 80 | 55 | 85 | 65 | 90 | 58 | 62 | 88 |\n| Tình trạng | Mưa | Nắng | Mưa | Nắng | Mưa | Nắng | Mưa | Nắng | Nắng | Mưa |\n\n## Câu hỏi:\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "28fed075a18597d853195115164b5633dba036e9",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1852,
+      "length_token": 963,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nDữ liệu, thông tin có thể được tìm theo nhiều cách, ví dụ: tìm trên mạng Internet, đo đạc trực tiếp, ... Khi thu thập dữ liệu, cần ghi chép lại dữ liệu một cách cẩn thận.\nb) Làm biểu đồ từ dữ liệu đã thu thập\nBố hướng dẫn Lan mô tả dữ liệu bằng các chiếc ghim màu sắc trên bảng. Mỗi ngày mưa được biểu diễn bởi một ghim màu xanh. Mỗi ngày nắng được biểu diễn bởi một ghim màu đỏ.\nHình 4. Bố hướng dẫn Lan đánh dấu trên biểu đồ.\nHãy nhận xét và thảo luận về hai cách ghi chép dữ liệu trên. Em thấy nên sử dụng cách nào? Vì sao?\nKhi cần ghi lại dữ liệu, em có thể dùng nhiều cách. Em nên chọn cách ghi dữ liệu rõ ràng, dễ quan sát và dễ hiểu.\n\n## Câu hỏi:\n\nQuan sát hình 4 và cho biết, với chiếc ghim trên bảng, làm thế nào để em biết nhiệt độ và độ ẩm của ngày thứ nhất là bao nhiêu?\nCách xác định nhiệt độ và độ ẩm qua bảng ghim\nNhiệm vụ: Đặt chiếc ghim thứ 2 vào vị trí thích hợp trên bảng.\nBước 1: Quan sát thông tin về nhiệt độ, độ ẩm và trình trạng mưa hay nắng của ngày thứ 2 và chọn màu ghim thích hợp.\nVí dụ: Ngày thứ hai có nhiệt độ 32 0 C, độ ẩm 60%, tình trạng là nắng. Chọn màu đỏ.\nBước 2: Quan sát đường dọc tương ứng với độ ẩm 60% (hình 5).\nBước 3: Quan sát đường ngang tương ứng với nhiệt độ 32 0 C (hình 6).\nHình 5. Đường dọc tương ứng với độ ẩm 60%.\nHình 6. Đường dọc tương ứng với nhiệt độ 32 0 C.\nBước 4: Đặt chiếc ghim thứ 2 vào vị trí tương ứng như Hình 7.\nLan tiếp tục ghim các chiếc ghim còn lại lên bảng như cách trên thì được được kết quả như hình dưới đây. Bố nói với Lan rằng bạn ấy vừa làm xong một biểu đồ dữ liệu.\nHình 7. Đặt chiếc ghim thứ 2 vào vị trí tương ưng.\nHình 8. Biều đồ dữ liệu của Lan.\n\n## Câu hỏi:\n\n- Quan sát biểu đồ (hình 8), em thấy các chiếc ghim chia thành mấy nhóm? Đó là những nhóm gì?\n- Em có thể rút ra nhận xét gì từ biểu đồ?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "877d0034e329036093d513309cd003fe1cb35bc2",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 753,
+      "length_token": 378,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nDữ liệu có thể được biểu diễn bằng biểu đồ. Nhìn vào biểu đồ, chúng ta có thể thấy dữ liệu được phân tách theo nhóm rõ ràng.\n2. Dự đoán dựa vào biểu đồ\nSáng hôm sau, bố và Lan quan sát được nhiệt độ và độ ẩm lần lượt là 28 0 C và 85%. Bố đã đưa chiếc ghim màu xám và yêu cầu ghim chiếc ghim này lên bảng vào vị trí phù hợp với nhiệt độ và độ ẩm đã đo được.\n\n## Câu hỏi:\n\n- Quan sát hình vẽ, em cho biết chiếc ghim màu xám sẽ thuộc nhóm ghim màu đỏ hay thuộc nhóm ghim màu xanh.\n- Bố và Lan dự đoán thời gian còn lại trong ngày trời sẽ mưa. Em có đồng ý như vậy không? Vì sao?\n- Theo em dự đoán dựa vào biểu đồ như thế này có luôn chính xác không?\nHình 8. Biều đồ dữ liệu của Lan\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "006001b9f54f6121cba89801f763527eb09e204d",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 634,
+      "length_token": 313,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Dưới đây là bảng ghi dữ liệu về nhiệt độ, độ ẩm và tình trạng nắng mưa của một số ngày khác, em hãy biểu diễn các thông tin đó theo Hình 9.\n- Hãy tìm thông tin về nhiệt độ và độ ẩm của ngày hôm nay và biểu diễn theo Hình 9.\n- Hãy dự đoán xem trời có mưa hay không và kiểm tra lại dự đoán đó đúng hay sai vào cuối ngày.\n| Ngày | 11 | 12 | 13 | 14 | 15 |\n|----------------|------|------|------|------|------|\n| Nhiệt độ (0 C) | 28 | 30 | 34 | 28 | 30 |\n| Nhiệt độ (0 C) | 85 | 85 | 60 | 55 | 60 |\n| Tình trạng | Mưa | Mưa | Nắng | Nắng | Mưa |\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "28c1c3e3e319c3fb6c900f378617c20acb643425",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 146,
+      "length_token": 74,
+      "source_file": "ttnt\\Lop3\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/LT/lesson4/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nDựa vào biểu đồ, em có thể đưa ra nhận xét hoặc những dự đoán đơn giản.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 4\"]"
+  }
+]

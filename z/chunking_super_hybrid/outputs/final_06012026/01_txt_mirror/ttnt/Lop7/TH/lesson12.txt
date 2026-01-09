@@ -1,0 +1,191 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nhận biết được sự khác nhau giữa Học có giám sát và Học không giám sát.
+- Thực hiện được hoạt động mô phỏng nhóm dữ liệu theo đặc điểm giống nhau (mà không cần nhãn trước).
+- Biết tư duy phân loại theo đặc điểm mà không cần hướng dẫn cụ thể.
+- Giải thích được tại sao Học không giám sát hữu ích khi không có nhãn dữ liệu.
+- Học không giám sát là cách máy quan sát dữ liệu chưa gán nhãn, tự tìm điểm giống nhau và nhóm lại. Đây là phương pháp hữu ích khi dữ liệu nhiều, chưa phân loại hoặc không có người gán nhãn.
+- Học không giám sát là cách máy tính tự tìm ra những điểm giống nhau trong dữ liệu chưa được gán nhãn, để chia chúng thành các nhóm phù hợp.
+- Phân loại khách hàng, gợi ý sản phẩm hay phát hiện bất thường trong dữ liệu,... là những ứng dụng của Học không giám sát.
+- Học không giám sát không chỉ giúp máy chia nhóm, mà còn cho phép phát hiện các mẫu ẩn và quy luật trong dữ liệu, đặc biệt hữu ích khi không có sẵn nhãn hoặc hướng dẫn cụ thể từ con người.
+
+## Heading: Tóm tắt kiến thức
+
+## Heading: Câu hỏi và bài tập
+
+- 12.1. Trong Học có giám sát, dữ liệu huấn luyện sẽ:
+- A. Không có nhãn, máy tự phân nhóm.
+- B. Không cần dữ liệu đầu vào.
+- C. Được máy tạo ngẫu nhiên.
+- D. Có sẵn nhãn đúng để máy học.
+- Trong Học không giám sát, máy sẽ:
+- 12.2.
+- A. So sánh dữ liệu với nhãn có sẵn.
+- B. Phân nhóm dựa vào giá trị.
+- C. Phân nhóm dựa vào đặc điểm giống nhau.
+- D. Hỏi con người để biết nhóm nào đúng.
+- Học có giám sát và Học không giám sát khác nhau ở đặc điểm nào sau đây?
+- 12.3.
+- A. Học có giám sát cần dữ liệu có nhãn, Học không giám sát thì không cần.
+- B. Học không giám sát nhanh hơn và dễ hơn.
+- C. Học có giám sát thường dùng cho việc nhóm các dữ liệu giống nhau.
+- D. Học không giám sát chỉ dành cho máy móc cao cấp.
+- 12.4. Nếu được giao phân nhóm các hình ảnh mà không biết nhãn trước, em nên
+- thực hiện như thế nào?
+- A. Dự đoán tên từng nhóm dựa vào dữ liệu có sẵn.
+- B. Nhóm lại các hình theo đặc điểm giống nhau như hình dáng, màu sắc.
+- C. Chọn ngẫu nhiên cho mỗi hình một nhóm.
+- D. Đợi người khác chia giúp.
+- 12.5. Trong một hoạt động chia nhóm các loại trái cây dựa vào đặc điểm (như màu
+- sắc, kích thước), em đang sử dụng cách học nào?
+- A. Học có giám sát.
+- B. Học không giám sát.
+- C. Học theo thầy cô giáo.
+- D. Học máy tự động.
+- đúng với Học không giám sát?
+- 12.6. Phát biểu nào sau đây không
+- A. Không cần nhãn dữ liệu.
+- B. Dùng để phân nhóm dữ liệu giống nhau.
+- C. Máy được biết kết quả đúng từ trước.
+- D. Có thể dùng để khám phá mẫu dữ liệu mới.
+- 12.7. Em có 10 hình ảnh về hoa nhưng không gán nhãn ảnh nào là 'hoa hồng', 'hoa lan',... Cách nào sau đây phù hợp nhất để máy phân loại các ảnh đó?
+- A. Cho máy tự nhóm các ảnh giống nhau.
+- B. Gán nhãn cho từng bức ảnh rồi cho máy học.
+- C. Dùng Học có giám sát.
+- D. Không làm gì cả.
+- 12.8. Cụm từ nào sau đây là thích hợp để điền vào chỗ trống trong câu ' Trong Học có giám sát, mỗi dữ liệu đều có \_\_\_\_\_\_\_\_\_\_ kèm theo để hướng dẫn máy học. '?
+- A. kết quả sai.
+- B. nhóm tự chọn.
+- C. số lượng lớn dữ liệu.
+- D. nhãn đúng.
+- 12.9. Cụm từ nào sau đây là thích hợp để điền vào chỗ trống trong câu ' Khi phân nhóm trái cây mà không ai nói nhóm nào là 'cam', 'chuối', 'nho', ta đang dùng cách học \_\_\_\_\_\_\_\_\_\_\_\_\_. '?
+- A. có giám sát.
+- B. theo từ khoá.
+- C. không giám sát.
+- D. bằng thử và sai.
+- 12.10. Ghép mỗi khái niệm với một mô tả đúng.
+Khái niệm
+Mô tả
+- a) Học có giám sát
+1. Tự tìm nhóm dữ liệu giống nhau.
+- b) Học không giám sát
+2. Học từ dữ liệu có nhãn đúng.
+- c) Nhãn dữ liệu
+3. Là thông tin giúp máy biết kết quả cần học.
+- 12.11. Giả sử em có bảng ghi chiều cao và sở thích của các bạn trong lớp. Em sẽ phân nhóm như thế nào?
+- 12.12. Tại sao Học không giám sát có thể hữu ích khi không có ai biết nhãn đúng?
+- 12.13. Em hãy tưởng tượng một tình huống trong đời sống mà Học không giám sát được sử dụng.
+
+## Heading: Thực hành
+
+Sử dụng phần mềm Chatgpt (https://chatgpt.com/) để thực hành.
+Nhiệm vụ 12.1. Dự đoán nhóm sở thích chính - Học có giám sát
+Dự đoán nhóm sở thích chính của một số bạn trong lớp dựa trên đặc điểm sở thích đã phân nhóm của bốn bạn khác (bảng 12.1). Sau đó, sử dụng Chatgpt để kiểm tra xem mô hình dự đoán có giống với dự đoán của em không.
+Bảng 12.1. Bảng dữ liệu đã phân nhóm về thông tin đặc điểm sở thích
+| Tên học sinh   | Thích hội hoạ   | Thích đọc sách   | Thích ca nhạc   | Nhóm sở thích chính (nhãn)   |
+|----------------|-----------------|------------------|-----------------|------------------------------|
+| An             | Có              | Có               | Không           | Nghệ thuật - Học thuật       |
+| Bình           | Không           | Có               | Có              | Học thuật - Giải trí         |
+| Chi            | Có              | Không            | Có              | Nghệ thuật - Giải trí        |
+| Hoa            | Không           | Có               | Không           | Học thuật                    |
+Yêu cầu:
+Dự đoán nhóm sở thích cho các học sinh theo bảng dữ liệu sau:
+Bảng 12.2. Bảng dữ liệu cần dự đoán nhóm theo thông tin đặc điểm sở thích
+| Tên học sinh   | Thích hội hoạ   | Thích đọc sách   | Thích ca nhạc   |
+|----------------|-----------------|------------------|-----------------|
+| Dương          | Có              | Có               | Có              |
+| Minh           | Có              | Có               | Không           |
+| Huy            | Có              | Không            | Không           |
+| Lan            | Không           | Không            | Có              |
+Hướng dẫn:
+Bước 1. Quan sát bảng dữ liệu đã có nhãn (bảng 12.1). Gạch chân những đặc điểm giống nhau giữa các học sinh cần dự đoán nhóm và học sinh đã được gán nhãn.
+Bước 2. Viết vào vở hoặc bảng dự đoán của em, ví dụ:
+| Tên   | Dự đoán                           | Lí do                                                                                                                                          |
+|-------|-----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| Dương | Nghệ thuật - Học thuật - Giải trí | Vì Dương thích cả hội hoạ, đọc sách và ca nhạc giống với các bạn An (hội hoạ + đọc sách), Bình (đọc sách + ca nhạc) và Chi (hội hoạ + ca nhạc) |
+| Minh  | Nghệ thuật - Học thuật            | Giống An                                                                                                                                       |
+| Huy   | Nghệ thuật                        | Chỉ thích hội hoạ                                                                                                                              |
+| Lan   | Giải trí                          | Chỉ thích âm nhạc                                                                                                                              |
+Bước 3. Mở Chatgpt và nhập yêu cầu sau:
+-  Em hãy mở Chatgpt trên máy tính (hoặc điện thoại), rồi nhập nội dung dưới đây để Chatgpt giúp em suy luận:
+Bước 4. So sánh kết quả của em với Chatgpt. Ghi lại câu trả lời giống và khác ở điểm nào.
+Dưới đây là dữ liệu của 4 học sinh đã biết nhóm sở thích chính:
+-  An: thích hội hoạ, thích đọc sách, không thích ca nhạc → nhóm sở thích: Nghệ thuật - Học thuật.
+-  Bình: không thích hội hoạ, thích đọc sách, thích ca nhạc → nhóm sở thích: Học thuật - Giải trí.
+-  Chi: thích hội hoạ, không thích đọc sách, thích ca nhạc → nhóm sở thích: Nghệ thuật - Giải trí.
+-  Hoa: không thích hội hoạ, thích đọc sách, không thích ca nhạc → nhóm sở thích: Học thuật.
+Dựa vào thông tin trên, hãy dự đoán nhóm sở thích chính cho các học sinh sau:
+-  Dương: thích hội hoạ, thích đọc sách, thích ca nhạc.
+-  Minh: thích hội hoạ, thích đọc sách, không thích ca nhạc.
+-  Huy: thích hội hoạ, không thích đọc sách, không thích ca nhạc.
+-  Lan: không thích hội hoạ, không thích đọc sách, thích ca nhạc.
+Lưu ý: Mỗi học sinh có thể thuộc 1, 2 hoặc 3 nhóm sở thích: Nghệ thuật, Học thuật, Giải trí. Hãy giải thích lí do lựa chọn của bạn.
+Câu hỏi gợi ý:
+-  Em dựa vào đặc điểm nào để suy luận?
+-  Em thấy Chatgpt có lí do tương tự hay khác?
+-  Nếu được huấn luyện thêm ví dụ, em có làm tốt hơn không?
+Kết luận:
+-  Học có giám sát là quá trình sử dụng dữ liệu có nhãn để huấn luyện mô hình và dự đoán nhãn cho dữ liệu mới.
+-  Khi đã có ví dụ rõ ràng (có nhãn), ta dễ dàng học được cách phân loại.
+-  Chatgpt có thể đóng vai một 'mô hình' Học có giám sát vì nó dựa vào dữ liệu đã biết để đưa ra suy luận.
+Nhiệm vụ 12.2. Tự nhóm theo đặc điểm giống nhau - Học không giám sát
+Em chia nhóm các bạn trong lớp theo đặc điểm giống nhau về sở thích (không được dùng nhãn 'nghệ thuật', 'học thuật',...). Sau đó, dùng Chatgpt để thực hiện lại và so sánh cách nhóm.
+Dữ liệu có sẵn:
+Bảng 12.3. Bảng dữ liệu thông tin đặc điểm sở thích
+| Tên   | Thích hội hoạ   | Thích đọc sách   | Thích ca nhạc   |
+|-------|-----------------|------------------|-----------------|
+| An    | Có              | Có               | Không           |
+| Bình  | Không           | Có               | Có              |
+| Chi   | Có              | Không            | Có              |
+| Dương | Có              | Có               | Có              |
+| Hoa   | Không           | Có               | Không           |
+| Huy   | Có              | Không            | Không           |
+| Lan   | Không           | Không            | Có              |
+| Minh  | Có              | Có               | Không           |
+Hướng dẫn:
+Bước 1. Quan sát bảng và gạch chân những bạn có sở thích giống nhau.
+Bước 2. Chia thành 2 hoặc 3 nhóm theo các tiêu chí em tự chọn, ví dụ:
+| Tên nhóm   | Tiêu chí                     | Các bạn trong nhóm    |
+|------------|------------------------------|-----------------------|
+| Nhóm 1     | Thích hội hoạ và đọc sách    | An, Minh, Dương       |
+| Nhóm 2     | Thích ca nhạc                | Bình, Chi, Lan, Dương |
+| Nhóm 3     | Không giống nhóm nào rõ ràng | Huy, Hoa              |
+Bước 3. Mở Chatgpt và nhập nội dung sau:
+Hãy dự đoán nhóm sở thích chính cho các học sinh sau:
+An: có hội hoạ, có đọc sách, không ca nhạc;
+Bình: không hội hoạ, có đọc sách, có ca nhạc;
+Chi: có hội hoạ, không đọc sách, có ca nhạc;
+Dương: có cả ba;
+Hoa: không hội hoạ, có đọc sách, không ca nhạc;
+Huy: có hội hoạ, không đọc sách, không ca nhạc;
+Lan: không hội hoạ, không đọc sách, có ca nhạc;
+Minh: có hội hoạ, có đọc sách, không ca nhạc.
+Bước 4. So sánh nhóm của em với nhóm của Chatgpt. Ghi lại điểm giống nhau và khác nhau.
+Câu hỏi gợi ý:
+-  Em đã dùng tiêu chí gì để chia nhóm?
+-  Chatgpt có nhóm giống em không? Vì sao khác?
+-  Nếu không có ai đặt tên cho nhóm, việc chia nhóm có ích gì?
+Kết luận:
+-  Học không giám sát không cần nhãn trước, mà dựa vào đặc điểm giống nhau để chia nhóm.
+-  Phù hợp khi không có người dán nhãn hoặc muốn khám phá cấu trúc dữ liệu ẩn bên trong.
+-  Khác với Học có giám sát, ở đây em không biết trước đáp án đúng, nhưng vẫn tìm ra các nhóm hợp lí.
+Nhiệm vụ 12.3. So sánh Học có giám sát và Học không giám sát
+Tổng hợp và so sánh hai cách Học máy đã thực hành. Từ đó, em sẽ rút ra điểm khác biệt và ứng dụng của Học có giám sát và Học không giám sát.
+Hướng dẫn:
+Bước 1. Trả lời các câu hỏi sau vào vở:
+-  Nhiệm vụ nào có nhãn?
+-  Nhiệm vụ nào không có nhãn?
+-  Khi nào nên dùng học có giám sát?
+-  Khi nào dùng học không giám sát?
+-  Cách học nào khó hơn? Vì sao?
+Bước 2. Mở Chatgpt và nhập nội dung sau:
+Em vừa thực hành hai nhiệm vụ:
+Một là dùng dữ liệu có nhãn để phân loại sở thích.
+Hai là dùng dữ liệu không có nhãn để nhóm theo đặc điểm.
+Hãy giúp em so sánh Học có giám sát và Học không giám sát.
+Lưu ý: Ghi lại những điểm giống và khác nhau mà Chatgpt trả lời. Đối chiếu với suy nghĩ của em.
+Kết luận:
+-  Học có giám sát cần dữ liệu có nhãn và phù hợp khi ta muốn dự đoán rõ ràng điều gì đó.
+-  Học không giám sát giúp khám phá các nhóm tiềm ẩn mà không cần nhãn trước.
+-  Hai cách học phục vụ mục đích khác nhau nhưng đều cần khả năng phân tích đặc điểm.

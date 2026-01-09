@@ -1,0 +1,80 @@
+BÀI 5. AI TRONG TƯƠNG LAI
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Biết được những dự đoán về AI trong tương lai.
+- Nêu được ý kiến của mình về việc nên hay không nên sử dụng AI trong một tình huống cụ thể.
+
+## Heading: Khởi động
+
+Trường Lan phát động cuộc thi vẽ tranh với chủ đề 'thành phố thông minh'. Các bạn học sinh được thoả sức tưởng tượng và vẽ những điều mình mong muốn trong một thành phố thông minh. Các bạn đều hào hứng với cuộc thi. Lan vẽ rô-bốt dọn dẹp đường phố. Hùng vẽ những ngôi nhà thông minh điều khiển bằng giọng nói. Hà vẽ đèn giao thông tự điều chỉnh hiệu lệnh tuỳ vào lượng xe trên đường phố,…
+Hình 1. Cuộc thi vẽ tranh 'thành phố thông minh'
+
+## Heading: Câu hỏi
+
+Nếu  tham  gia  cuộc  thi vẽ  ở  trường  Lan,  em  sẽ vẽ  thiết  bị  thông  minh  gì trong thành phố?
+
+## Heading: Khám phá
+
+1. AI trong tương lai
+Các chuyên gia dự đoán rằng, trong tương lai, AI sẽ xuất hiện ở nhiều lĩnh vực của cuộc sống:
+-  Trên đường phố, AI giúp đèn giao thông điều chỉnh linh hoạt theo lượng xe, giảm thời gian chờ đợi.
+-  Trong lớp học, AI giúp gợi ý bài học phù hợp với từng học sinh, hỗ trợ giáo viên giảng dạy hiệu quả hơn.
+-  AI dự đoán lũ lụt, động đất, dịch bệnh sớm,...
+Nhờ AI, cuộc sống của con người sẽ an toàn và tiện lợi hơn.
+Một số sản phẩm AI khác được dự đoán sẽ xuất hiện trong tương lai:
+Hình 2. Rô-bốt hỗ trợ người cao tuổi trong bệnh viện.
+Hình 4. Rô-bốt giúp bác nông dân tưới nước và phát hiện sâu bệnh.
+
+## Heading: Câu hỏi
+
+Hình 3. Rô-bốt nấu ăn theo khẩu vị riêng từng người.
+Hình 5. Rô-bốt làm hướng dẫn viên du lịch.
+Theo em, những dự đoán về AI có trở thành sự thật trong tương lai không?
+
+## Heading: Ghi nhớ
+
+-  Các chuyên gia dự đoán, trong tương lai, AI có thể trở thành trợ lí thông minh, hỗ trợ con người ở nhiều lĩnh vực.
+-  Những ý tưởng và dự đoán về AI trong tương lai có thể trở thành sự thật nhờ trí tuệ và sự sáng tạo của con người.
+2. Sử dụng AI trong tương lai
+Đọc các tình huống sau, cùng bạn thảo luận và trả lời câu hỏi:
+Việc sử dụng AI ở tình huống nào là NÊN, tình huống nào là KHÔNG NÊN? Vì sao?
+Tình huống 1: Mỗi chiều, sau giờ  học,  Linh  được  rô-bốt AI nhắc tập thể dục và gợi ý bài tập  phù  hợp  với  sức  khoẻ. Linh chọn bài, tập theo hướng dẫn của rô-bốt AI.
+Tình huống 2: Mỗi buổi sáng, Hùng đều nhờ trợ lí AI đánh răng, thay quần áo, chuẩn bị đồ  ăn  sáng  cho  mình.  Hùng gần như không cần động tay vào việc gì.
+Hình 6. Linh tập thể dục theo hướng dẫn của rô-bốt AI.
+Hình 7. Rô-bốt AI thay Hùng làm mọi việc.
+Trong tương lai, AI có thể giúp con người làm nhiều việc như: nhắc lịch, gợi ý bài học, hỗ trợ việc nấu ăn,... Nhờ đó, mọi người có thêm thời gian để nghỉ ngơi hoặc làm việc khác.
+Tuy nhiên, nếu chúng ta để AI làm thay mình mọi việc như làm bài tập, hoặc những việc đơn giản trong cuộc sống hằng ngày, chúng ta sẽ không có kiến thức và kĩ năng. Vì thế, chúng ta chỉ nên coi AI là người bạn hỗ trợ để học tập, làm việc hiệu quả hơn.
+
+## Heading: Ghi nhớ
+
+Sử dụng AI như một công cụ hỗ trợ học tập và làm việc hiệu quả.
+3. Trò chơi: "nhà sáng chế AI tí hon'
+Hình 8. Trò chơi 'nhà sáng chế AI tí hon'
+Bước 1: Giáo viên chia lớp thành 4 nhóm, mỗi nhóm sẽ đóng vai những 'nhà sáng chế AI' trong một lĩnh vực cụ thể.
+Ví dụ:
+Bước 2: Mỗi nhóm thảo luận và chọn một ý tưởng AI phù hợp.
+Bước 3: Từng  nhóm  trình  bày  ý  tưởng  trước  lớp (bằng lời, viết ra giấy hoặc tranh vẽ).
+Ví dụ: Tại nhà, rô-bốt AI sẽ mở cửa tự động khi em về nhà, giúp mẹ nấu bữa sáng, nhắc bố uống thuốc sau khi ăn,…
+
+## Heading: Luyện tập
+
+1. Dự đoán nào về AI trong tương lai KHÔNG được nhắc tới trong bài học?
+- A. AI hỗ trợ giáo viên gợi ý bài học phù hợp với từng học sinh.
+- B. AI trở thành vệ sĩ, bảo vệ con người.
+- C. AI dự đoán lũ lụt, động đất, dịch bệnh sớm.
+- D. AI giúp đèn giao thông điều chỉnh linh hoạt theo lượng xe trên đường.
+2. Hãy quan sát các tranh sau và cho biết:
+- Cách sử dụng AI trong tranh nào có hiệu quả?
+- Cách sử dụng AI trong tranh nào là không nên? Vì sao?
+Hình 9. Rô-bốt nhắc uống thuốc và chăm sóc người ốm.
+Hình 10. Đồng hồ thông minh nhắc lịch.
+Hình 11. Rô-bốt làm mọi việc chăm sóc thú cưng thay Minh: cho chó ăn, dắt đi dạo và chơi cùng chó.
+
+## Heading: Vận dụng
+
+Nếu em là một nhà sáng chế, em sẽ tạo ra một rô-bốt AI để giúp con người làm công việc gì?
+-  Hãy mô tả về rô-bốt AI đó bằng lời hoặc bằng tranh vẽ.
+-  Em sẽ dùng rô-bốt đó như thế nào cho hiệu quả và không bị lệ thuộc vào rô-bốt.
+Hình 12. Rô-bốt đọc được suy nghĩ của con người.

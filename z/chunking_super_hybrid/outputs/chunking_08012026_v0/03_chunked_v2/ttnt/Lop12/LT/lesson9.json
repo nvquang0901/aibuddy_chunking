@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "d7ac2163ceb457cfba0ea253f1cc816524186003",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 678,
+      "length_token": 336,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Mục tiêu:\n\n## Khởi động:\nAI đang thay đổi cách chúng ta học tập, làm việc và sáng tạo. Các công cụ AI ngày càng thể hiện sức mạnh vượt trội trong nhiều lĩnh vực như giáo dục, y tế, giao thông và cả việc tạo ra nội dung - dựa trên những dữ liệu khổng lồ mà AI được học. Tuy nhiên, chính sức mạnh này cũng tiềm ẩn nhiều rủi ro.\nTheo em:\n1. Liệu AI có thể bị lạm dụng hoặc thiếu kiểm soát?\n2. Làm thế nào để đảm bảo công nghệ AI phục vụ con người một cách an toàn, công bằng và bền vững, thay vì tạo ra những phiên bản không mong muốn hoặc gây hại?\nHình 9.1. Cảnh báo sự thiên vị trong việc đưa ra quyết định của AI"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "de3efc263bc878feea8c87558c28794424656693",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 349,
+      "length_token": 163,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được các nguyên tắc để phát triển AI có trách nhiệm.\n- Giải thích được khó khăn khi đưa các nguyên tắc phát triển AI có trách nhiệm vào ứng dụng thực tế.\n- Nêu được tầm quan trọng của việc học tập liên tục để thích nghi với công nghệ AI."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5c2145a78ffe554a262201075d0e9ca3721ada64",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1039,
+      "length_token": 510,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Khám phá",
+      "parent_chunk_id": "de6b26e7cc5c9eac080b7e05aa88a1c6ec09b98f",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Khám phá:\n1. Các nguyên tắc phát triển AI có trách nhiệm\nĐể đảm bảo AI phục vụ con người một cách tốt đẹp và giảm thiểu rủi ro, các chuyên gia đã đề ra nhiều nguyên tắc quan trọng. Những nguyên tắc này đóng vai trò định hướng cho các nhà phát triển, công ty và Chính phủ khi xây dựng và triển khai AI.\nHình 9.2. Bánh xe 7 nguyên tắc phát triển AI có trách nhiệm\nCó thể chia các nguyên tắc phát triển AI có trách nhiệm thành hai nhóm chính:\na) Nhóm 1. Nguyên tắc liên quan đến kĩ thuật và hệ thống\nNhóm này tập trung vào cách AI được thiết kế, vận hành và kiểm tra, nhằm đảm bảo hệ thống hoạt động ổn định, có thể giải thích được và không gây rủi ro kĩ thuật.\n- An toàn và bảo mật: AI phải hoạt động đáng tin cậy, không gây hại ngoài ý muốn và phải được bảo vệ khỏi các cuộc tấn công mạng hoặc việc bị lợi dụng để làm điều xấu. Ví dụ, hệ thống AI điều khiển xe tự lái phải đảm bảo an toàn tuyệt đối, không gây tai nạn. Dữ liệu mà AI xử lí phải được bảo mật, tránh rò rỉ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "58fff00dbae4e1f0bb9776b341e8247cde68fd19",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1296,
+      "length_token": 626,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Khám phá",
+      "parent_chunk_id": "de6b26e7cc5c9eac080b7e05aa88a1c6ec09b98f",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Khám phá:\n...\nVí dụ, hệ thống AI điều khiển xe tự lái phải đảm bảo an toàn tuyệt đối, không gây tai nạn. Dữ liệu mà AI xử lí phải được bảo mật, tránh rò rỉ.\n- Bảo vệ quyền riêng tư: AI thường xử lí rất nhiều dữ liệu cá nhân. Do đó, việc thu thập, lưu trữ và sử dụng dữ liệu này phải được thực hiện một cách cẩn trọng, tôn trọng quyền riêng tư của người dùng. Ví dụ, một ứng dụng AI phân tích thói quen học tập của em không được chia sẻ thông tin cá nhân của em cho bên thứ ba mà không có sự đồng ý.\n- Đáng tin cậy và mạnh mẽ: AI cần hoạt động ổn định, chính xác và có khả năng chống chịu tốt trước các lỗi nhỏ hoặc những điều kiện bất thường. Ví dụ, một hệ thống AI quản lí điểm học bạ cần đảm bảo hoạt động liên tục, không bị sập hay lỗi khi có quá nhiều học sinh truy cập cùng lúc.\n- Minh bạch và giải trình được: AI không nên là 'hộp đen' mà chúng ta không hiểu gì. Cần cung cấp thông tin rõ ràng về cách AI hoạt động, dữ liệu nào đã được dùng để huấn luyện và giải thích được lí do AI đưa ra một quyết định hoặc kết quả cụ thể. Ví dụ, khi một ứng dụng AI gợi ý khoá học ngoại khoá cho em, ứng dụng đó nên giải thích tại sao lại gợi ý những khoá học đó (ví dụ: Vì bạn đã đạt điểm cao môn Toán và có hứng thú với lập trình).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "0ea5d0c4cc9d43bd373932b24f0fc2f2f5bc9efb",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1197,
+      "length_token": 579,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Khám phá",
+      "parent_chunk_id": "de6b26e7cc5c9eac080b7e05aa88a1c6ec09b98f",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Khám phá:\n...\nquyết định hoặc kết quả cụ thể. Ví dụ, khi một ứng dụng AI gợi ý khoá học ngoại khoá cho em, ứng dụng đó nên giải thích tại sao lại gợi ý những khoá học đó (ví dụ: Vì bạn đã đạt điểm cao môn Toán và có hứng thú với lập trình).\nb) Nhóm 2. Nguyên tắc liên quan đến đạo đức và xã hội\nNhóm này nhấn mạnh yếu tố đạo đức, quyền con người và vai trò kiểm soát của con người, đảm bảo AI không gây thiên vị, sai lệch và luôn được quản lí đúng đắn.\n- Công bằng: Đảm bảo AI không phân biệt đối xử với bất kì nhóm người nào. AI phải đưa ra kết quả công bằng, không thiên vị dựa trên chủng tộc, giới tính, tuổi tác, hay bất kì đặc điểm cá nhân nào. Ví dụ, hệ thống AI chấm điểm học sinh không được ưu tiên hay hạ điểm dựa trên trường học hay khu vực sống của học sinh.\n- Trách nhiệm giải trình: Cần xác định rõ ràng ai là người chịu trách nhiệm khi AI gây ra lỗi, thiệt hại hoặc hậu quả tiêu cực. Phải có cơ chế để người bị ảnh hưởng có thể khiếu nại và được giải quyết. Ví dụ, nếu một hệ thống AI bị lỗi trong việc phân loại bài thi, người phát triển hoặc tổ chức sử dụng AI phải chịu trách nhiệm và có cách sửa chữa sai sót.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "aab97713d1829cf1bca8c0a692d72502eb9a9c00",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 652,
+      "length_token": 311,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Khám phá",
+      "parent_chunk_id": "de6b26e7cc5c9eac080b7e05aa88a1c6ec09b98f",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Khám phá:\n...\nPhải có cơ chế để người bị ảnh hưởng có thể khiếu nại và được giải quyết. Ví dụ, nếu một hệ thống AI bị lỗi trong việc phân loại bài thi, người phát triển hoặc tổ chức sử dụng AI phải chịu trách nhiệm và có cách sửa chữa sai sót.\n- Chịu sự giám sát của con người: Con người phải luôn giữ vai trò kiểm soát cuối cùng đối với AI, đặc biệt trong các ứng dụng có rủi ro cao hoặc ảnh hưởng trực tiếp đến cuộc sống. AI là công cụ hỗ trợ, không được phép ra các quyết định tối cao. Ví dụ, dù AI có thể gợi ý phương án điều trị, quyết định cuối cùng vẫn thuộc về bác sĩ con người."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "af74460c9ed911134bc223e9d662a17a215dbedc",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1856,
+      "length_token": 922,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Ghi nhớ:\nCác nguyên tắc phát triển AI có trách nhiệm bao gồm nhóm các nguyên tắc liên quan đến kĩ thuật và hệ thống (an toàn và bảo mật; bảo vệ quyền riêng tư; đáng tin cậy và mạnh mẽ; minh bạch và giải trình được) và nhóm các nguyên tắc liên quan đến đạo đức và xã hội (công bằng; trách nhiệm giải trình; giám sát của con người). Đây là những yếu tố then chốt để AI phục vụ con người một cách tích cực và an toàn.\n2. Khó khăn khi áp dụng các nguyên tắc phát triển AI có trách nhiệm vào thực tế\nViệc đưa các nguyên tắc phát triển AI có trách nhiệm vào thực tế không hề dễ dàng và thường gặp nhiều thách thức phức tạp, đặc biệt là nhóm các nguyên tắc liên quan đến đạo đức.\na) Tính mơ hồ của nguyên tắc\nCác nguyên tắc đạo đức đôi khi mang tính chung chung, khó định lượng và áp dụng cụ thể. Ví dụ: 'công bằng' nghĩa là gì trong mọi trường hợp? Công bằng là đối xử như nhau, hay đối xử khác nhau để đạt kết quả công bằng?\nHình 9.3. Tính mơ hồ của nguyên tắc\nb) Mâu thuẫn giữa các nguyên tắc\nĐôi khi, việc tuân thủ một nguyên tắc lại có thể mâu thuẫn với một nguyên tắc khác. Ví dụ, tăng cường minh bạch (công khai cách AI hoạt động) có thể đụng chạm đến vấn đề bảo mật của dữ liệu nhạy cảm hoặc bí quyết công nghệ của công ty.\nHình 9.4. Cân bằng trong nguyên tắc\nc) Khó khăn trong việc xác định trách nhiệm giải trình\nKhi một AI gây lỗi, rất khó để chỉ ra chính xác bên chịu trách nhiệm (nhà khoa học huấn luyện, công ty phát triển, người dùng hoặc có thể chính AI).\nd) Sự phát triển nhanh chóng của công nghệ\nAI phát triển quá nhanh do đó các quy định và nguyên tắc thường không theo kịp tốc độ phát triển của nó, dẫn đến việc áp dụng các nguyên tắc luôn phải chạy theo.\ne) Chi phí và nguồn lực\nViệc phát triển AI có trách nhiệm đòi hỏi phải đầu tư lớn về thời gian, nguồn lực và chuyên môn."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "60735204ad1990fc2ffcc44854d6082d0ce19324",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1715,
+      "length_token": 835,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Ghi nhớ:\nÁp dụng các nguyên tắc AI có trách nhiệm gặp khó khăn do tính mơ hồ của nguyên tắc, sự mâu thuẫn giữa chúng, khó xác định trách nhiệm khi lỗi xảy ra và tốc độ phát triển quá nhanh của công nghệ.\n3. Tầm quan trọng của việc học tập liên tục để thích nghi với công nghệ AI\nNhững thách thức trong việc phát triển AI có trách nhiệm cho thấy AI là một lĩnh vực luôn thay đổi và đòi hỏi sự hiểu biết sâu sắc của người dùng. Đối với các em, việc học tập liên tục không chỉ giúp em thích nghi với những biến đổi của thế giới nghề nghiệp mà còn trang bị cho em khả năng phát triển và sử dụng AI một cách có trách nhiệm, đặc biệt là nhóm vấn đề về đạo đức.\n- Công nghệ luôn phát triển: Các khái niệm, công cụ và ứng dụng AI mới liên tục xuất hiện. Nếu không học tập liên tục thì kiến thức của em sẽ nhanh chóng lỗi thời.\n- Thách thức đạo đức ngày càng phức tạp: Khi AI được ứng dụng rộng rãi hơn trong đời sống, các tình huống khó xử về đạo đức cũng sẽ phức tạp hơn. Em cần liên tục cập nhật kiến thức để có thể đánh giá, phân tích và đưa ra ý kiến một cách có trách nhiệm về những vấn đề này.\n- Cơ hội học hỏi không giới hạn: Internet và các nền tảng học tập trực tuyến cung cấp vô số tài liệu, khoá học về AI và đạo đức AI. Em có thể chủ động tìm hiểu để trang bị kiến thức vững chắc cho mình, dù em chọn ngành nghề nào.\n- Xây dựng tương lai có trách nhiệm: Việc các em chủ động học hỏi về AI và đạo đức AI sẽ góp phần hình thành một thế hệ có khả năng xây dựng và sử dụng công nghệ một cách thông minh, nhân văn và có trách nhiệm, định hình tương lai tốt đẹp hơn cho xã hội.\nHình 9.5. Hành trình 5 bước để thích nghi và phát triển trong thời đại AI"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "dcc52efafcf0e2ac89eb148e713c0aab1a375f8c",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 763,
+      "length_token": 380,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Nguyên tắc nào của phát triển AI có trách nhiệm giúp đảm bảo AI không đưa ra quyết định ưu tiên một nhóm người cụ thể?\n- A. Minh bạch.\n- B. Công bằng.\n- C. An toàn.\n- D. Bảo vệ quyền riêng tư.\n2. Khi một ứng dụng AI tự động từ chối đơn xin việc của một người mà không có lời giải thích rõ ràng, nguyên tắc đạo đức nào đang bị vi phạm?\n- A. Công bằng.\n- B. Bảo mật.\n- C. Minh bạch và giải trình được.\n- D. Chịu sự giám sát của con người.\n3. Hãy giải thích tại sao việc cân bằng giữa nguyên tắc 'minh bạch' và 'bảo mật' trong phát triển AI có trách nhiệm là một thách thức.\n4. Tại sao việc học tập liên tục lại quan trọng đối với các em khi AI đang phát triển nhanh chóng?"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "e686b23b20c02e7d850fc2dbff18229509080e68",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 280,
+      "length_token": 130,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Ghi nhớ:\nHọc tập liên tục là cần thiết vì công nghệ AI không ngừng phát triển, các thách thức đạo đức ngày càng phức tạp và để xây dựng một thế hệ sử dụng AI có trách nhiệm trong tương lai nghề nghiệp của chính em."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "380b5c6fe76b189a3ed807551ffc6b9dcf54b340",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 395,
+      "length_token": 190,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop12/LT/lesson9/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 9\"]\n### Vận dụng:\nEm hãy tìm kiếm một ví dụ thực tế về một hệ thống AI đã gặp vấn đề liên quan đến đạo đức trong phát triển AI có trách nhiệm (ví dụ: AI nhận diện sai, AI tạo tin giả,...). Sau đó, hãy thảo luận theo nhóm xem nguyên tắc đạo đức nào đã bị vi phạm và đề xuất cách khắc phục từ góc độ của người phát triển AI có trách nhiệm."
+  }
+]

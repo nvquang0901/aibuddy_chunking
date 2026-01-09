@@ -1,0 +1,85 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Thêm và dùng được nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan.
+- Lập trình được nhân vật dịch câu đơn giản từ tiếng Việt sang tiếng Anh và ngược lại.
+- Tạo được sản phẩm nhỏ có chức năng dịch.
+
+## Heading: Khởi động
+
+Nam đang học tiếng Anh và gặp từ mới environment. Nam chưa biết nghĩa và cách đọc từ này. Mẹ Nam gợi ý dùng Google Dịch (google Translate) để tra cứu. Nam mở ứng dụng trong điện thoại, nhập từ và bấm nút loa. Ngay lập tức, điện thoại phát ra giọng đọc tiếng Anh và hiển thị nghĩa tiếng Việt là môi trường khiến Nam rất thích thú.
+Hình 8.1. Google Dịch (google Translate) dịch tiếng Anh sang tiếng Việt
+Theo em, máy tính có thực sự "hiểu" và "dịch" được như con người không?
+
+## Heading: Khám phá
+
+1. Nhóm lệnh Dịch trong phần mềm lập trình trực quan
+Phần mềm máy tính có thể giúp người dùng dịch văn bản sang nhiều ngôn ngữ khác  nhau,  chẳng  hạn  như  Google  Dịch.  Khi  người  dùng  nhập  một  câu  vào Google Dịch, hệ thống sẽ tự động xác định ngôn ngữ đầu vào, phân tích và tách câu thành các thành phần như từ hoặc cụm từ. Sau đó, Google Dịch sử dụng mô hình dịch theo ngữ cảnh để tìm bản dịch phù hợp nhất, rồi sắp xếp lại thành một câu hoàn chỉnh ở ngôn ngữ đích. Nhờ đó, kết quả dịch thường đảm bảo đúng nghĩa và đúng ngữ pháp.
+Trong phần mềm lập trình trực quan, có nhóm lệnh mở rộng tên là Dịch .  Các lệnh thuộc nhóm này cho phép lập trình để nhân vật dịch văn bản sang một số ngôn ngữ.
+Các lệnh trong nhóm lệnh Dịch (hình 8.2) bao gồm:
+Hình 8.2. Các lệnh trong nhóm lệnh Dịch
+Dùng để dịch từ xin chào sang tiếng Anh. Em có thể thay từ xin chào bản khác và tiếng Anh bằng tên ngôn ngữ khác.
+-  Lệnh dịch...sang ngôn ngữ... thành văn + A dich xin chao sang ngon ngup Anh
+Dùng để chọn tên ngôn ngữ như Anh, Pháp, … và dùng trong lệnh ngôn ngữ... .
+-  Lệnh language dịch...sang language
+
+## Heading: Ghi nhớ
+
+Nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan dùng để dịch văn bản giữa các ngôn ngữ khác nhau.
+2. Lập trình dịch văn bản bằng phần mềm lập trình trực quan
+
+## Heading: Thực hành
+
+- Nhiệm vụ 1. Lập trình nhân vật nói một đoạn văn bản bằng tiếng Anh.
+Hướng dẫn
+(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch.)
+- Bước 1. Nháy chuột vào nút thêm phần mở rộng . 1
+- Bước 2. Chọn Dịch
+- Bước 3. Nhóm lệnh Dịch và các lệnh xuất hiện.
+Hình 8.3. Hiển thị nhóm lệnh Dịch
+Bước 4. Sử dụng các lệnh như Hình 8.4.
+- -: bắt đầu chương trình Khibamvao
+-  Sử  dụng  lệnh Nói… để  dịch  một  đoạn văn bản (ví dụ: Chào các bạn, mình là học sinh lớp 6 ) sang tiếng Anh. noi dich Chaocacban,minhlahocsinhlop6 sang ngonngu Anh
+-  Sử dụng lệnh sau mỗi lệnh Nói… để nhân vật nói (hiển thị) văn bản một lát (đủ thời gian người dùng đọc hết). !op 3 giay
+Hãy viết đoạn chương trình dịch từng câu trong đoạn văn bản sau:
+'chào các bạn, mình là học sinh lớp 6. Mình rất thích khám phá những điều mới mẻ về công nghệ. Hôm nay mình học về nhóm lệnh mở rộng 'dịch'. Những lời mình nói bằng tiếng Việt có thể chuyển thành tiếng Anh.'
+Hình 8.4. Các lệnh dịch tiếng Việt sang tiếng Anh
+Bước 5. Chạy chương trình và xem kết quả (hình 8.5).
+Hình 8.5. Dịch sang tiếng Anh trong phần mềm lập trình trực quan
+
+## Heading: Thực hành
+
+Nhiệm vụ 2. Tạo đoạn chương trình dịch một từ hoặc cụm từ tiếng Anh được nhập từ bàn phím (chẳng hạn school ) sang tiếng Việt.
+Hướng dẫn
+Bước 1. Mở nhóm lệnh Dịch (hình 8.3).
+Bước 2. Sử dụng lệnh Hỏi... và đợi để người dùng nhập từ tiếng Anh. Sử dụng lệnh nói... kết hợp với lệnh dịch trả lời sang ngôn ngữ Việt để dịch và hiển thị văn bản dịch. Đoạn chương trình có thể như Hình 8.6:
+Hình 8.6. Đoạn chương trình dịch tiếng Anh sang tiếng Việt
+Bước 3. Chạy chương trình, nhập từ tiếng Anh và xem kết quả (hình 8.7).
+Hình 8.7. Chương trình dịch tiếng Anh sang tiếng Việt
+Nhiệm  vụ  3. Tạo  chương  trình  có  lời  chúc  mừng  sinh  nhật  bằng  nhiều ngôn ngữ.
+
+## Heading: Thực hành
+
+Hướng dẫn
+Bước 1. Thêm nhân vật Cake (hình 8.8).
+Hình 8.8. Thêm nhân vật Cake
+Bước 2. Thêm các nhân vật nút (hình 8.9).
+Hình 8.9. Thêm nhân vật nút (button3)
+Bước 3. Thêm kí tự Tiếng Việt, Tiếng Anh cho các nhân vật nút và đặt vào phía trên (hình 8.10).
+Hình 8.10. Minh hoạ các nút bấm chọn ngôn ngữ
+Bước 4. Tạo biến Ngôn ngữ và lập trình cho các nhân vật nút Tiếng Việt và Tiếng Anh (hình 8.11).
+Hình 8.11. Lập trình cho các nút ngôn ngữ
+Bước 5. Lập trình nhân vật nói câu dịch lời chúc Chúc mừng sinh nhật! (hình 8.12).
+Hình 8.12. Lập trình nhân vật nói Chúc mừng sinh nhật!
+Bước 6. Chạy chương trình. Thay đổi ngôn ngữ và quan sát (hình 8.13).
+Hình 8.13. Hiển thị lời chúc bằng tiếng Anh khi nháy chuột chọn nút Tiếng Anh .
+
+## Heading: Luyện tập
+
+Em hãy liệt kê một số câu được sử dụng hằng ngày. Tạo chương trình dịch bằng ngôn ngữ lập trình trực quan để dịch từng văn bản sang tiếng Anh. Chạy chương trình và quan sát kết quả dịch rồi ghi vào bảng theo mẫu sau đây:
+| Câu tiếng Việt   | Kết quả dịch sang tiếng Anh   | Nhận xét   |
+|------------------|-------------------------------|------------|
+
+## Heading: Vận dụng
+
+Sử dụng nhóm lệnh mở rộng Dịch trong phần mềm lập trình trực quan để xây dựng một chương trình dịch thuật đơn giản. Khi nhập vào một câu bằng tiếng Việt thì có thể dịch ra một số ngôn ngữ khác nhau.

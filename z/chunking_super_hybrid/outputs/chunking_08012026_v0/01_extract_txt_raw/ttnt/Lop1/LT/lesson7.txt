@@ -1,0 +1,86 @@
+1000:
+BÀI 7. NÓI CHO MÁY HIỂU
+13:54
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận ra được cần phải nói rõ ràng, ngắn gọn để máy hiểu và làm theo.
+- Nói được lệnh để máy thực hiện đúng yêu cầu.
+
+## Heading: Khởi động
+
+Sáng nay, Minh dậy sớm để tập thể dục. Minh nói với máy chạy bộ thông minh: 'máy ơi, cho mình bài tập giống hôm qua nhưng nhẹ hơn một chút!'.
+Chiếc máy vẫn đứng yên. Minh băn khoăn tự hỏi: 'máy làm sao thế nhỉ?'.
+Hình 1. Minh nói nhưng máy không hoạt động.
+
+## Heading: Câu hỏi
+
+-  Vì sao chiếc máy không hoạt động?
+-  Nếu là Minh, em sẽ nói gì để máy hiểu và thực hiện đúng yêu cầu?
+
+## Heading: Khám phá
+
+1. Cách để máy hiểu yêu cầu
+Minh nói dài,
+Máy không hiểu.
+Minh ra lệnh,
+Máy làm ngay.
+Hình 2. Máy thực hiện theo yêu cầu của Minh.
+
+## Heading: Câu hỏi
+
+- a) b) Hình 3. Thu ra lệnh cho nồi cơm thông minh nấu cơm.
+- Trong hình 3 a), vì sao nồi cơm không nấu?
+- Trong hình 3 b), vì sao nồi cơm tự động nấu?
+Hình 4. Giường thông minh thực hiện yêu cầu của Vũ.
+
+## Heading: Câu hỏi
+
+- Bạn Vũ yêu cầu giường thông minh làm gì?
+- Giường thông minh đã làm gì khi nghe Vũ yêu cầu?
+- Vì sao giường thông minh làm được theo lệnh của Vũ?
+Hình 5. Bạn Khoa hỏi điện thoại thông minh về thời tiết.
+
+## Heading: Câu hỏi
+
+- Bạn Khoa hỏi điện thoại thông minh câu gì?
+- Điện thoại đã trả lời Khoa thế nào?
+- Điện thoại trả lời có đúng với câu hỏi của Khoa không? Vì sao?
+
+## Heading: Ghi nhớ
+
+Em cần nói rõ ràng, ngắn gọn để máy hiểu và làm theo.
+2. Trò chơi 'hỏi sao cho đúng?'
+Cách chơi:
+Người  chơi  1: Rút  1  thẻ  hình,  nhìn hình và đặt câu hỏi.
+Người chơi 2: Trả lời nếu câu hỏi phù hợp, còn không, nói "lệnh sai".
+Hình 6. Trò chơi 'hỏi sao cho đúng?'
+
+## Heading: Luyện tập
+
+1. Chọn  phương  án  đúng cho các câu hỏi dưới đây:
+Câu 1: Để máy tính tự động tắt, em cần nói câu lệnh gì?
+- A. Tắt máy đi!
+- B. Đóng lại nhé!
+- C. Máy ơi, sáng quá!
+- A. Hỏi một câu thật dài.
+- B. Hỏi rõ ràng, đơn giản.
+- C. Hỏi nhiều câu liên tục cùng một lúc.
+Hình 7. Bạn Nam yêu cầu tắt máy tính.
+Câu 2: Để máy hiểu, em cần hỏi như thế nào?
+Hình 9. Cách hỏi máy ngày mai là thứ mấy
+2. Trò chơi 'nói cho máy hiểu'.
+Cách chơi:
+Bước 1: Một bạn đặt câu hỏi về câu lệnh cho máy. Các bạn dưới lớp giơ tay phát biểu.
+Bước 2: Bạn nào giơ tay và trả lời đúng sẽ được lên trước lớp đặt câu hỏi tiếp theo.
+Hình 8. Hỏi đơn giản, rõ ràng để máy hiểu
+Câu 3: Muốn biết ngày mai là thứ mấy, em sẽ hỏi thế nào?
+- A. Ngày mai là ngày gì?
+- B. Ngày mai là thứ mấy?
+- C. Mai có phải là ngày đi học không?
+Hình 10. Trò chơi 'nói cho máy hiểu'
+
+## Heading: Vận dụng
+
+Ở nhà, em có một chiếc máy biết nghe và trả lời. Em sẽ hỏi máy điều gì?

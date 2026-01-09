@@ -1,0 +1,216 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "307efdcf0e337e2ee8231b263b765a6ff421964a",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 847,
+      "length_token": 418,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Mục tiêu:\n\n## Khởi động:\nTại một vùng nông nghiệp ở Mỹ, nhiều nông dân đã ứng dụng Climateai - một nền tảng AI có khả năng dự báo khí hậu chính xác. Thông tin từ Climateai giúp người nông dân có thể sử dụng phân bón và nước tưới đúng thời điểm, đúng vị trí, tránh lãng phí và hạn chế ô nhiễm đất, nước. Nhờ dự báo chi tiết theo khu vực, người nông dân cũng chủ động hơn trong sản xuất nông nghiệp, sắp xếp thời gian gieo trồng, tưới tiêu và thu hoạch hợp lí khi biết trước các hiện tượng như mưa lớn, hạn hán hay sương giá. Nhờ vậy, thiệt hại giảm đi, năng suất tăng lên và môi trường được bảo vệ tốt hơn.\n1. Trong tình huống trên, AI đã hỗ trợ người nông dân như nào trong việc bảo vệ môi trường?\n2. Hãy thảo luận về vai trò của AI trong ứng phó biến đổi khí hậu trong nông nghiệp."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "0c569c21548fa136b12da90a778d51f5e76af400",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 294,
+      "length_token": 148,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Mục tiêu:\nBÀI 5. AI VÀ MÔI TRƯỜNG BỀN VỮNG\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được vai trò và một số ứng dụng của AI trong việc giải quyết các vấn đề môi trường.\n- Thảo luận được vai trò của AI trong ứng phó biến đổi khí hậu."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c4cba10937dad55bea2861d9d363f47edecd590b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1350,
+      "length_token": 654,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Khám phá",
+      "parent_chunk_id": "8c3398681389584026d67aaba67c8a568a241d8f",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Khám phá:\n1. Vai trò của AI trong bảo vệ môi trường\nTrong tình huống Khởi động, ứng dụng AI đã giúp người nông dân tiết kiệm chi phí sản xuất và bảo vệ môi trường.\nAI đóng vai trò quan trọng trong việc bảo vệ môi trường bằng cách giám sát và cảnh báo sớm các vấn đề: ô nhiễm không khí, ô nhiễm nguồn nước, cháy rừng,… nhờ phân tích dữ liệu từ cảm biến, camera hoặc ảnh vệ tinh. Ví dụ, ở Trung Quốc có dự án IBM Green Horizons sử dụng AI để dự báo mức độ ô nhiễm và đề xuất giải pháp giảm khí thải tại các thành phố lớn,...\nAI còn hỗ trợ dự đoán xu hướng biến đổi khí hậu hay mức độ ô nhiễm, giúp các nhà quản lí đưa ra quyết định nhanh và chính xác. Ví dụ, Climateai là nền tảng AI tiên phong trong dự báo khí hậu cho nông nghiệp, cung cấp dự báo chi tiết, chính xác đến từng kilômét để tối ưu hoá hoạt động gieo trồng, chuỗi cung ứng, giảm thiểu rủi ro thiên tai,...\nNgoài ra, AI được sử dụng để tự động hoá các hoạt động như: phân loại rác, lọc không khí, thu gom rác thải,… giúp tiết kiệm công sức và thời gian. Ví dụ, công ty Recycleye (anh) sử dụng AI kết hợp với robot để phân loại rác tự động trong các nhà máy tái chế, tăng hiệu quả xử lí rác thải; dự án The Ocean Cleanup (hà Lan) ứng dụng AI để theo dõi và thu gom rác thải nhựa trên các sông, ngăn chúng trôi ra biển,...\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "cff6471eadd36b2247cd57a5957601bb0a9f560d",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 990,
+      "length_token": 473,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Khám phá",
+      "parent_chunk_id": "8c3398681389584026d67aaba67c8a568a241d8f",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Khám phá:\n...\nVí dụ, công ty Recycleye (anh) sử dụng AI kết hợp với robot để phân loại rác tự động trong các nhà máy tái chế, tăng hiệu quả xử lí rác thải; dự án The Ocean Cleanup (hà Lan) ứng dụng AI để theo dõi và thu gom rác thải nhựa trên các sông, ngăn chúng trôi ra biển,...\na) Phân loại rác với robot\nb) Tàu sử dụng AI hỗ trợ thu gom rác thải nhựa trên sông\nHình 5.1. Ứng dụng AI trong bảo vệ môi trường\nTại Việt Nam, Vinai (một đơn vị thuộc tập đoàn Vingroup) đang mở rộng nghiên cứu AI vào các lĩnh vực phát triển bền vững như giám sát môi trường và tối ưu hoá năng lượng. FPT.AI (thuộc tập đoàn FPT) là một ứng dụng AI để phân tích dữ liệu môi trường, hỗ trợ dự báo thời tiết và quản lí tài nguyên. Tổ chức phi lợi nhuận quốc tế Rainforest Connection cũng triển khai hoạt động tại Việt Nam, sử dụng AI phát hiện âm thanh cưa gỗ trái phép trong rừng, hỗ trợ lực lượng kiểm lâm trong việc bảo vệ hệ sinh thái rừng,..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "eddb795cd20f9e2c3d0f0a5f0915c5318e4f0490",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1735,
+      "length_token": 836,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Ghi nhớ:\n- AI hỗ trợ các nhà quản lí giám sát và cảnh báo ô nhiễm môi trường một cách nhanh chóng.\n- AI đang được ứng dụng ngày càng rộng rãi và hiệu quả trong nhiều lĩnh vực để góp phần bảo vệ môi trường trên toàn cầu.\n2. Vai trò của AI trong ứng phó biến đổi khí hậu\nTrong tình huống Khởi động, AI được ứng dụng để phân tích dữ liệu thời tiết và khí hậu, giúp người nông dân có kế hoạch sản xuất phù hợp và có thể giảm thiệt hại do thiên tai gây ra, nâng cao hiệu quả mùa vụ. Đồng thời, AI hỗ trợ tối ưu hoá việc tưới tiêu và bón phân, giúp tiết kiệm tài nguyên, giảm tác động xấu đến môi trường và góp phần hạn chế phát thải. Điều này cho thấy AI không chỉ hỗ trợ con người thích nghi với biến đổi khí hậu mà còn góp phần làm chậm lại quá trình này.\nKhông chỉ trong lĩnh vực nông nghiệp, AI còn được ứng dụng để dự báo nhu cầu năng lượng và tự động điều chỉnh hệ thống điện mặt trời, điện gió nhằm giảm phát thải. Chẳng hạn, Google Deepmind đã giúp trung tâm dữ liệu tiết kiệm tới 40% điện năng. Trong lĩnh vực giao thông, AI hỗ trợ phát triển giao thông xanh, điển hình là hệ thống logistics thông minh của IBM. Những ứng dụng này góp phần tiết kiệm năng lượng, bảo vệ môi trường và thúc đẩy phát triển bền vững.\nHình 5.2. Sử dụng AI để giảm chi phí điện năng tại các công ty\nNgoài những lợi ích trên, việc ứng dụng AI cũng gặp một số khó khăn như cần lượng dữ liệu lớn và chính xác, nhưng nhiều khu vực còn thiếu dữ liệu hoặc thông tin chưa được cập nhật kịp thời. Chi phí triển khai hệ thống AI khá cao và đòi hỏi đội ngũ kĩ thuật có chuyên môn cao. Mặt khác, nếu quá phụ thuộc vào AI thì con người bị giảm khả năng quan sát, phân tích và xử lí tình huống thực tế."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "c4882433e50d5740c9b1af3dec86aa1e5bf46f37",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 184,
+      "length_token": 92,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Ghi nhớ:\nAI hỗ trợ trong việc ứng phó biến đổi khí hậu, tạo sự cân bằng và phát triển môi trường bền vững.\n3. Thực hành"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "db7769f5fd6e2b2993cd9558b5f150236eec2d69",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1014,
+      "length_token": 502,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Thực hành",
+      "parent_chunk_id": "2d600e79db1497bee05391d4c6f1aeac8ba381ab",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Thực hành:\nNhiệm vụ: Thảo luận nhóm về những công việc mà AI có thể thực hiện hoặc những việc mà em mong muốn AI có thể làm trong tương lai để giúp bảo vệ môi trường.\nHướng dẫn:\n- Làm việc theo nhóm (3 - 5 bạn).\n- Trao đổi và chọn một số việc có sử dụng AI liên quan đến bảo vệ môi trường như:\n+ Thu gom, hỗ trợ tái chế và phân loại rác thải, chẳng hạn một số loại thùng rác thông minh điều khiển bằng AI có thể tự phân loại rác tái chế và không tái chế, giúp giảm ô nhiễm và tăng khả năng tái sử dụng.\n+ Giám sát chất lượng không khí, nước, giảm khí thải, chẳng hạn AI giúp tối ưu hoá hoạt động của thiết bị điện (như máy lạnh, tủ lạnh, nồi cơm điện,...), từ đó giảm tiêu thụ năng lượng, đồng nghĩa với giảm lượng khí carbon dioxide (CO 2 ) phát thải.\n+ Phát hiện cháy rừng sớm.\n+ Theo dõi biến đổi khí hậu.\n+ Tiết kiệm năng lượng, điện năng, ví dụ AI có thể tự động tắt đèn, điều hoà, máy tính,... khi không sử dụng, tránh lãng phí năng lượng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "68e96765a3b4551c90791e77ba380c66e156c522",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 876,
+      "length_token": 426,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Thực hành",
+      "parent_chunk_id": "2d600e79db1497bee05391d4c6f1aeac8ba381ab",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Thực hành:\n...\n+ Tiết kiệm năng lượng, điện năng, ví dụ AI có thể tự động tắt đèn, điều hoà, máy tính,... khi không sử dụng, tránh lãng phí năng lượng.\n+ Tiết kiệm nước: Hệ thống tưới cây thông minh có thể dùng AI để tưới đúng lúc, đúng lượng, tránh lãng phí nước. Thiết bị cảm biến có thể phát hiện rò rỉ nước và báo về trung tâm điều khiển.\n- Thảo luận thêm: Em muốn AI làm thêm những việc gì khác để giúp bảo vệ môi trường?\n- Ghi lại ý tưởng: Một bạn trong nhóm viết lại các ý tưởng của nhóm vào giấy hoặc bảng.\n- Trình bày kết quả: Một bạn đại diện nhóm trình bày trước lớp (2 - 3 phút).\n1. AI hỗ trợ giám sát chất lượng không khí bằng cách nào?\n- A. Sử dụng cảm biến và phân tích dữ liệu thời gian thực.\n- B. Dự đoán chiều cao sóng biển.\n- C. Phát video tuyên truyền.\n- D. Tăng tốc độ lưu thông giao thông."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "766b193d2f3da3d8be180e4b0def6bff4042341f",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 818,
+      "length_token": 408,
+      "title": "",
+      "heading_join": "Thực hành + Luyện tập",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Thực hành + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Thực hành:\n\n## Luyện tập:\n2. Khi áp dụng AI vào ứng phó biến đổi khí hậu có thể gặp khó khăn gì?\n- A. AI không thể xử lí hình ảnh vệ tinh.\n- B. Dữ liệu môi trường còn thiếu và không đồng bộ.\n- C. AI luôn đưa ra kết quả sai.\n- D. Không có phần mềm AI phù hợp cho lĩnh vực môi trường.\n3. Chọn từ/cụm từ ( cảm biến, AI, phân loại, ô nhiễm ) thích hợp thay vào chỗ trống để hoàn thành đoạn văn sau:\nHệ thống \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (1) giúp thu thập và xử lí dữ liệu môi trường như chất lượng không khí hoặc tiếng ồn. Nhờ đó, các cơ quan chức năng có thể phát hiện sớm tình trạng \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (2) và đưa ra giải pháp phù hợp. Trong các nhà máy tái chế, AI còn hỗ trợ \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (3) rác thải tự động bằng cách sử dụng \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (4)."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 5,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "b1df5e1778ddd78ea339292c68cfacf4f633fc7d",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 306,
+      "length_token": 145,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop9/LT/lesson5/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 5\"]\n### Vận dụng:\nMột thành phố ứng dụng hệ thống AI để nhận dạng người xả rác ở nơi công cộng thông qua camera.\n- a) Em hãy nêu hai lợi ích của giải pháp này.\n- b) Em hãy nêu một số hạn chế có thể xảy ra nếu triển khai hệ thống AI thiếu thận trọng."
+  }
+]

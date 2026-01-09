@@ -1,0 +1,1722 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c518cdda9b295891f72b8233dc46e7770f63df49",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 350,
+      "length_token": 164,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 1
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận ra máy thông minh có thể hiểu và tự động làm theo yêu cầu của con người.\n- Tương tác được với phần mềm AI để khám phá kiến thức AI qua hội thoại tự nhiên.\n- Đặt được câu hỏi và hiểu phản hồi từ AI ở mức độ rất đơn giản.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3820d04e7a5fcf45614af2decb65458ea9c60b57",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 231,
+      "length_token": 103,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 2
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nMột số máy thông minh như loa thông minh, đèn thông minh, điện thoại thông minh,... có thể hiểu và làm theo yêu cầu của con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c9faa5f8617bbd133a000cfebfabe8dcbfe2144a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 465,
+      "length_token": 227,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Quan sát các hình ảnh sau và cho biết máy đang làm gì theo yêu cầu của con người. Mở bài hát\na)\nb)\nHình 1. Máy làm theo yêu cầu của con người.\nc)\n2. Quan sát các hình ảnh sau và cho biết máy đang giúp con người làm gì.\n3. Vẽ một chiếc máy thông minh, sau đó trả lời các câu hỏi:\n- Máy thông minh của em tên là gì?\n- Máy thông minh giúp em việc gì?\nHình 2. Máy giúp đỡ con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c582fa1bc7c718dfa4db9dea1bbe600e68b7e86e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 950,
+      "length_token": 452,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "bd4cee72df349d12eb0e2fa96af2a9afa194247e",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Đăng nhập phần mềm\nAI Buddy\nThực hiện đăng nhập tài khoản để sử dụng AI Buddy .\nHướng dẫn\n: Sử dụng máy tính có kết nối Internet để đăng nhập vào AI Buddy .\nBước 1: Truy cập vào link https://aibuddy.vn/.\nBước 2: Nhập tên tài khoản và mật khẩu em được cấp. Nhấn nút Đăng nhập để vào tài khoản (hình 3).\nHình 3. Đăng nhập tài khoản AI Buddy\nBước 3: Nhấn Ghi âm , nói: Lớp 1 bài 1 thực hành để bắt đầu. Màn hình hiển thị thứ tự nhiệm vụ để học sinh bấm vào từng nhiệm vụ và thực hiện (hình 4).\nHình 4. Nhiệm vụ thực hành của học sinh trên AI Buddy\nNhiệm vụ 2: Đặt tên cho tài khoản AI Buddy\nHướng dẫn\n: Đăng nhập vào AI Buddy để đặt tên cho tài khoản của mình.\n- Bước 1: Trong màn hình của AI Buddy , em chọn nút ở góc trên cùng bên trái để vào màn hình đặt tên cho tài khoản. 三\n- Bước 2: Nhập tên và tuổi của em.\n- Bước 3: Chụp ảnh đại diện hoặc tải ảnh có sẵn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "19746bba14b775ac3ed7b46b22b553a6ee51dceb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 948,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "bd4cee72df349d12eb0e2fa96af2a9afa194247e",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Bước 3: Chụp ảnh đại diện hoặc tải ảnh có sẵn.\nHình 5. Thay đổi thông tin cho tài khoản AI Buddy\nNhiệm vụ 3: Trò chuyện cùng AI Buddy\nHướng dẫn\n: Nhập thông tin trao đổi với AI Buddy .\nBước 1: Nhấn chọn Nhiệm vụ 3 (hình 6).\nHình 6. Nhấn chọn Nhiệm vụ 3\nBước 2: Nhấn nút Ghi âm và nói: Xin chào bạn.\nQuan sát kết quả AI Buddy trả lời.\nBước 3: Nhấn nút Ghi âm và nói câu: Mình tên là Hùng Anh. Bạn tên là gì?. (học sinh thay đổi tên gọi theo tên của mình.)\nQuan sát kết quả AI Buddy trả lời.\nBước 4: Nhấn nút Ghi âm và nói: Mình gọi bạn là Tí được không?. (học sinh thay đổi tên gọi AI Buddy theo ý thích.)\nBước 5: Nhập câu hỏi: Bạn học lớp mấy? và quan sát kết quả AI Buddy trả lời.\nHình 7. Trò chuyện cùng AI Buddy\nNhiệm vụ 4: Học từ vựng cùng AI Buddy\nHọc từ vựng tiếng Anh cùng người bạn AI Buddy bằng cách nhập từ tiếng Việt, AI Buddy hiển thị (đọc) tiếng Anh.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a92f325b11d2e93a28892511996d47efd48b3ff0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 514,
+      "length_token": 255,
+      "source_file": "ttnt\\Lop1\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "bd4cee72df349d12eb0e2fa96af2a9afa194247e",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 6
+    },
+    "page_content": "### Thực hành:\n...\nHọc từ vựng tiếng Anh cùng người bạn AI Buddy bằng cách nhập từ tiếng Việt, AI Buddy hiển thị (đọc) tiếng Anh.\nHướng dẫn:\nBước 1: Nhấn chọn Nhiệm vụ 4 (hình 8).\nHình 8 . Nhấn chọn Nhiệm vụ 4\nBước 2: Nhập từ Chó và quan sát AI Buddy trả lời (hình 9).\nBước 3: Nhập từ Mèo và quan sát AI Buddy trả lời.\nBước 4: Nhập từ Sách và quan sát AI Buddy trả lời.\nBước 5: Nhập từ Bàn và quan sát AI Buddy trả lời.\nHình 9 . Học từ vựng cùng AI Buddy\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9a0abeecda395a464028bdc330246794d97e8723",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 296,
+      "length_token": 139,
+      "source_file": "ttnt\\Lop1\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 7
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được máy có thể nhìn đồ vật giống như mắt người.\n- Kể được tên một số máy có thể nhìn thấy đồ vật.\n- Thực hiện được một số thao tác nhận dạng hình ảnh đơn giản.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "63e5f5534281e097a132865b654decb8497469ff",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 173,
+      "length_token": 84,
+      "source_file": "ttnt\\Lop1\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson2/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 8
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nMột số máy có thể nhận biết đồ vật giống như con người dùng mắt để nhìn.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ccda2e6a27af6999b6d0a905022ebd3c932d42f8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1036,
+      "length_token": 511,
+      "source_file": "ttnt\\Lop1\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 9
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Quan sát các hình sau và cho biết thiết bị trong hình nào có thể nhìn được.\nHình 1 . Ca-mê-ra thông minh\nHình 2. Máy lọc không khí\nHình 3. Điện thoại thông minh\n2. Máy nào dưới đây có thể nhận dạng hình ảnh?\n- A. Ca-mê-ra.\n- B. Tủ lạnh.\n- C. Lò vi sóng.\n3. Linh đi học về. Khi Linh đứng trước máy quét gương mặt ở cửa căn hộ của mình, cánh cửa tự động mở ra. Vì sao cửa tự động mở ra?\n- A. Vì cửa nghe thấy tiếng bước chân của Linh.\n- B. Vì máy nhận ra khuôn mặt của Linh.\n- C. Vì cửa tự biết Linh đã về đến nhà.\n4. Mẹ Lan có một chiếc điện thoại thông minh. Vì sao điện thoại mở khoá màn hình khi mẹ Lan nhìn vào máy?\n- A. Vì điện thoại nhận ra khuôn mặt của mẹ Lan.\n- B. Vì điện thoại nghe thấy tiếng mẹ Lan gọi con.\n- C. Vì mẹ Lan chạm vào màn hình điện thoại rất mạnh.\n5. Chọn từ thích hợp ( đồ vật, nhìn, máy) thay cho chỗ trống để hoàn thành câu sau:\nMột số \\_\\_(1)\\_\\_ có thể nhận biết \\_\\_(2)\\_\\_ giống như con người dùng mắt để \\_\\_(3)\\_\\_.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5a329e35793ed9573bf68192e4b9563e268c3b53",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 898,
+      "length_token": 454,
+      "source_file": "ttnt\\Lop1\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9745feead33aa3035aeab99b3dbac3bded0ee82a",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 10
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Quan sát cách máy thông minh hoạt động\nHướng dẫn:\nBước 1 : Quan sát Hình 4.\nHình 4. Máy thông báo Lan đã đến lớp.\nBước 2: Trả lời các câu hỏi.\n- -máy nhìn bằng gì?\n- Máy nhìn thấy ai?\n- Máy đã làm gì sau khi nhìn thấy Lan?\nNhiệm vụ 2: Nhận dạng hình ảnh bằng AI Buddy\nQuan sát thầy cô hoặc cha mẹ thực hiện các bước thực hành sau đây để biết được máy có thể nhìn và nhận ra các đồ vật quen thuộc.\nHướng dẫn:\nCác bước dưới đây sử dụng điện thoại thông minh có kết nối Internet để thực hành.\nBước 1: Chọn đồ vật để máy nhìn: quyển sách, bút chì.\nBước 2:\n- Truy cập vào link\nHttps://drive.google.com/file/d/1q2gpvdkm1m8fxn2r7lpsoswif Wgyztsu/view?usp=drive link hoặc quét mã QR để tải mô hình Đồ dùng học tập đã huấn luyện và lưu về bộ nhớ điện thoại (hình 5).\nHình 5. Thao tác tải mô hình đã huấn luyện về máy\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "659d5d3d7a68d4bcbc8c61d893a106896bc0dca9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 942,
+      "length_token": 435,
+      "source_file": "ttnt\\Lop1\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "9745feead33aa3035aeab99b3dbac3bded0ee82a",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 11
+    },
+    "page_content": "### Thực hành:\n...\nHình 5. Thao tác tải mô hình đã huấn luyện về máy\n- -truy cập vào đường link https://aibuddy.vn/, chọn mô-đun Sense Learner (học AI qua huấn luyện mô hình) (hình 6).\n- -khi màn hình Sense Learner hiển thị như Hình 7, nhấn Tiếp để bỏ qua cho đến khi thấy chế độ Xem trước (hình 8).\nHình 6. Giao diện chương trình Sense Learner\nHình 7. Màn hình hiển thị Sense Learner\nHình 8. Chế độ Xem trước để nhận dạng hình ảnh mới\n- Ở chế độ Xem trước trong Hình 8, nhấn Nhập mô hình . Thực hiện theo các bước minh hoạ ở Hình 9 để nhập mô hình đã lưu trong bộ nhớ vào AI Buddy .\nHình 9. Các bước nhập mô hình huấn luyện\nBước 3: Sau khi tải xong mô hình, màn hình Sense Learner hiển thị như Hình 10. Nhấn Bật camera , đưa đồ vật ra trước ca-mê-ra để máy nhận biết. Quan sát kết quả AI Buddy nhận dạng (hình 11).\nHình 10. Màn hình có nút Bật camera\nHình 11. Kết quả máy nhận dạng\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6ea9dbad19195ab2c4a0375051595ba1333dec2c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 355,
+      "length_token": 169,
+      "source_file": "ttnt\\Lop1\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 12
+    },
+    "page_content": "### Mục tiêu:\nBài 3. máy Nhìn Được Những Gì?\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được ca-mê-ra giống như mắt của máy, giúp máy nhìn được.\n- Nhận biết được máy có thể nhìn thấy cả những vật đang chuyển động.\n- Kể được những gì máy nhìn thấy trong cuộc sống hằng ngày.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a80207f53502c1f3801c4e4845dcc82b572df16d",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 215,
+      "length_token": 106,
+      "source_file": "ttnt\\Lop1\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 13
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\n- Ca-mê-ra giống như mắt của máy, giúp máy nhìn được.\n- Một số máy có thể nhìn được cả những vật đang chuyển động.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bade6c8aa4c61182f9668d5da0f960f8bdc45f00",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1087,
+      "length_token": 573,
+      "source_file": "ttnt\\Lop1\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 14
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU Hỏi VÀ BÀI TẬP\n1. Máy 'nhìn' bằng gì?\n- A. Ca-mê-ra.\n- B. Mi-crô.\n2. Ca-mê-ra giống như bộ phận nào của con người? A. Tay. B. Tai.\n3. Máy nào dưới đây có ca-mê-ra để nhìn?\n- A. Loa thông minh.\n- B. Máy ảnh.\n- C. Màn hình.\n- C. Mắt.\n- C. Lò vi sóng.\n4. Ca-mê-ra giúp máy làm gì?\n- A. Nghe tiếng người nói.\n- B. Nhìn hình ảnh xung quanh.\n- C. Di chuyển.\n5. Ca-mê-ra ở bãi đỗ xe không thể nhận thấy điều gì?\n- A. Ô tô đang ra vào bãi.\n- B. Biển số của các xe đang đỗ.\n- C. Mùi xăng xe.\n6. Khi em vẫy tay trước ca-mê-ra, máy có thể thấy điều gì?\n- A. Thấy em đang đứng yên, không cử động.\n- B. Thấy tay em đang chuyển động.\n- C. Thấy em đang giấu tay sau lưng.\n7. Ca-mê-ra gắn trên rô-bốt hút bụi thông minh giúp rô-bốt làm gì?\n- A. Đếm số bước chân.\n- B. Nhìn đường đi và tránh vật cản khi đang hút bụi.\n- C. Chụp ảnh quanh ngôi nhà.\n8. Khi không có ca-mê-ra, điều gì sẽ xảy ra với máy thông minh?\n- A. Máy không thể nhìn được hình ảnh.\n- B. Máy không thể nói chuyện với em.\n- C. Máy không thể sạc pin.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ceee2b74570f3bc079efa3f83af17bb56a3a6378",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1250,
+      "length_token": 646,
+      "source_file": "ttnt\\Lop1\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "global_order": 15
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Đoán đồ vật cùng\nAI Buddy\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn nút Chụp ảnh (hình 1). Chọn một hình ảnh có sẵn trong máy tính (ví dụ: quả chuối, con gấu bông, chiếc bút chì,…) và nhấn Mở để mở ảnh trong AI Buddy (hình 2).\nHình 1. Nút Chụp ảnh trên màn hình\nHình 2. Nút Mở trên màn hình\nBước 3 : Nhấn Ghi âm (hình 3) và nói: Bạn nhìn thấy gì trong ảnh này?.\nHình 3. Nút Ghi âm trên màn hình\nBước 4 : Quan sát hoặc nghe kết quả AI Buddy trả lời (hình 4). So sánh với câu trả lời của em và cho biết AI Buddy trả lời đúng hay sai.\nHình 4. Kết quả AI Buddy trả lời\nNhiệm vụ 2: Hướng dẫn máy nhìn kĩ hơn\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn nút Chụp ảnh và chọn một hình ảnh đồ vật có sẵn trong máy tính. Đồ vật này có chi tiết đặc biệt ( ví dụ: quyển sách có hoa văn, hộp sữa có chữ,…). Nhấn Mở để mở ảnh trong AI Buddy (hình 5).\nHình 5. Nút Mở trên màn hình\n- Bước 3 : Nhấn Ghi âm và hỏi: Bạn thấy gì đặc biệt trên vật này?.\n- Bước 4 : Quan sát kết quả AI Buddy trả lời (hình 6) và cho biết AI Buddy có mô tả được chi tiết đặc biệt trên đồ vật không.\nHình 6. Kết quả AI Buddy trả lời\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19ffdb1baf5f95b5faf6a91ee924e8efef9e0bad",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 279,
+      "length_token": 124,
+      "source_file": "ttnt\\Lop1\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 16
+    },
+    "page_content": "### Mục tiêu:\nBài 4. máy có Nghe Được Không?\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Kể tên một số máy thông minh có thể nghe được.\n- Nhận ra được máy thông minh có thể phân biệt các tiếng động khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dffaa89dc205c230109eea4ad63a45a6631b7232",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 219,
+      "length_token": 111,
+      "source_file": "ttnt\\Lop1\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 17
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\n- Máy có thể nghe được các tiếng động xung quanh nó.\n- Máy có thể phân biệt được tiếng nói, tiếng nhạc, tiếng còi xe,…\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "31350e6f63a56d9dcafa5c109e29a10a7f16eb23",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1183,
+      "length_token": 564,
+      "source_file": "ttnt\\Lop1\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 18
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU Hỏi VÀ BÀI TẬP\n1. Máy nào dưới đây có thể nghe yêu cầu của em và phát bài hát mà em yêu thích?\n- A. Quạt máy.\n- B. Loa thông minh.\n- C. Đồng hồ treo tường.\n2. Khi em nói: 'xin chào', điện thoại thông minh nghe thấy và có thể làm gì?\n- A. Tắt máy.\n- B. Hiển thị màn hình đen.\n- C. Trả lời hoặc ghi nhớ câu nói.\n3. Loa thông minh có thể phân biệt được những gì?\n- A. Tiếng nói và tiếng nhạc.\n- B. Màu đen và màu trắng.\n- C. Hình tròn và hình vuông.\n4. Em nói chuyện với AI Buddy bằng cách nào?\n- A. Viết ra giấy.\n- B. Nhấn nút và nói vào mi-crô.\n- C. Vẽ tranh.\n5. Khi em nói: \"mình muốn nghe nhạc thiếu nhi.\", máy nào dưới đây có thể nghe và làm theo lời em?\n- A. Điều hoà.\n- B. Điện thoại thông minh.\n- C. Máy hút bụi.\n6. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu sau:\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------|--------|-------|\n| a) Điện thoại thông minh không thể nghe được tiếng người nói. | | |\n| b) AI Buddy có thể nghe em nói và trả lời lại. | | |\n| c) Loa thông minh có thể nghe em nói: 'bật nhạc lên nhé!' và bật nhạc. | | |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0566cb0298ae2c9836bc10c0bf4896d93fc323cf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 841,
+      "length_token": 444,
+      "source_file": "ttnt\\Lop1\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "00fd3974475d0bd2c56998e293b134a04ed98613",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 19
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Chơi trò chơi \"bạn nghe thấy gì?\"\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 4 thực hành để kích hoạt chế độ thực hành. Nhấn Nhiệm vụ 1.\nBước 3: Nhấn nút Ghi âm . Nói từng câu sau theo thứ tự và quan sát cách AI Buddy trả lời:\n- Chào bạn!\n- Bạn có nghe thấy mình không?\n- Bạn tên là gì?\n- Bạn thích ăn gì?\nNếu AI Buddy không trả lời, em thử nói lại rõ ràng hơn, hoặc đổi cách hỏi.\nHình 1. Kết quả AI Buddy trả lời\nNhiệm vụ 2: Thử thách 'nói đúng lệnh'\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm, nói: Lớp 1 bài 4 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 2.\nBước 3: Nhấn nút Ghi âm . Nói lần lượt từng câu sau:\n| Câu em nói | Kết quả mong đợi |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a0d593b9a2be768edcc80d973a1e47aca1f134d7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 858,
+      "length_token": 388,
+      "source_file": "ttnt\\Lop1\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "00fd3974475d0bd2c56998e293b134a04ed98613",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 20
+    },
+    "page_content": "### Thực hành:\n...\n| Câu em nói | Kết quả mong đợi |\n|--------------|----------------------------------------------------------------------------------|\n| Bật nhạc! | Máy bật ngẫu nhiên một trong ba bài: Em yêu trường em/ Bắc kim Thang/trống cơm . |\n| Kể chuyện! | Máy hiển thị/đọc truyện Cô bé quàng khăn đỏ . |\n| Làm toán! | Máy hiển thị phép toán cộng đơn giản (ví dụ: 3 + 2 = ?). |\nBước 4: Quan sát và cho biết AI Buddy thực hiện đúng hay không. Nếu máy không hiểu, em thử nói lại với tốc độ chậm hơn.\nHình 2. Kết quả AI Buddy thực hiện yêu cầu\nNhiệm vụ 3: Nhận biết thiết bị có thể nghe\nHướng dẫn:\n- Bước 1: Quan sát các hình ảnh: điện thoại, loa, sách, ghế, máy tính bảng,…\n- Bước 2 : Chỉ vào thiết bị em nghĩ có thể 'nghe'.\n- Bước 3 : Cho biết những âm thanh mà thiết bị đó có thể nghe được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c8a2df8fe96bcb3a23430db94d1515570529008a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 241,
+      "length_token": 108,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 21
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được mi-crô giống như tai của máy, giúp máy nghe được.\n- Kể về một chiếc máy thông minh có thể nghe được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19337feab1898b1ad7815fbe720340618896874d",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 152,
+      "length_token": 75,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 22
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nMi-crô giống như 'tai' của máy, giúp máy nghe được.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "98a079252f49dcf5051f849840993caeaa0932ca",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1063,
+      "length_token": 558,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "global_order": 23
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Quan sát phản ứng của máy khi nghe thấy giọng nói to, nhỏ khác nhau\nHướng dẫn:\n- Bước 1 : Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 5 thực hành để mở chế độ thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm , nói thì thầm: Chào bạn! và quan sát xem AI Buddy trả lời thế nào.\n- Bước 4: Nhấn nút Ghi âm , nói to, rõ ràng: Chào bạn! và quan sát xem AI Buddy trả lời thế nào.\nHình 1. Kết quả AI Buddy trả lời\nNhiệm vụ 2: Thử nói các câu khác nhau và quan sát phản ứng của máy Hướng dẫn:\n- Bước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 5 thực hành để mở chế độ thực hành. Nhấn Nhiệm vụ 2.\n- Bước 3: Nhấn nút Ghi âm , nói một câu rõ ràng, bình thường (không nói nhỏ quá, không nói to quá).\nVí dụ: 'bạn có nghe thấy mình không?'\n- Bước 4 : Quan sát xem AI Buddy phản hồi thế nào.\n- Bước 5: Nói câu khác và chia sẻ kết quả AI Buddy trả lời với bạn bên cạnh.\nHình 2. Kết quả AI Buddy trả lời\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "002c8fbc110541106d3bb82aed7a53b8a15e3a22",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 855,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "899a7120c3e432a5fe694aa89a94e4979ffeffab",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 24
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Bộ phận nào giúp máy nghe được tiếng động? A. Màn hình. B. Mi-crô.\n2. Mi-crô giống với bộ phận nào của con người? A. Mắt. B. Mũi.\n3. Máy nào dưới đây có thể nghe được giọng nói?\n- A. Đồng hồ treo tường.\n- B. Máy hút bụi thông minh.\n- C. Bàn là.\n- C. Bánh xe.\n- C. Tai.\n4. Sắp xếp các bước sau theo đúng thứ tự việc máy làm khi em vỗ tay.\n- A. Máy bật nhạc.\n- B. Máy hiểu là 'bật nhạc'.\n- C. Máy nghe thấy tiếng em vỗ tay.\n5. Thuỷ nói: 'loa ơi, bật nhạc thiếu nhi!', loa tự động bật bài Con cò bé bé . Vì sao loa làm được như vậy?\n- A. Vì loa nghe thấy và hiểu yêu cầu của Thuỷ là 'bật nhạc thiếu nhi'.\n- B. Vì loa thích nhạc thiếu nhi.\n- C. Vì loa tự biết Thuỷ thích nghe nhạc.\n6. Chiếc máy ảnh của Lan không có mi-crô. Khi Lan nói: 'chụp ảnh!', điều gì sẽ xảy ra?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3c215cc44112b0bc418888209b1c9b85a3a9a1c3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 898,
+      "length_token": 453,
+      "source_file": "ttnt\\Lop1\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "899a7120c3e432a5fe694aa89a94e4979ffeffab",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 25
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n6. Chiếc máy ảnh của Lan không có mi-crô. Khi Lan nói: 'chụp ảnh!', điều gì sẽ xảy ra?\n- A. Máy nghe thấy và chụp ảnh.\n- B. Máy không làm gì vì nó không thể nghe thấy Lan nói.\n- C. Máy hiện các ảnh đã chụp.\n7. Điện thoại thông minh đang bật nhạc. Khi em nói: 'tắt nhạc đi nhé!', điều gì xảy ra nếu máy có thể nghe được?\n- A. Máy tiếp tục phát nhạc.\n- B. Máy tắt nhạc theo lời em.\n- C. Máy chuyển sang bài hát khác.\n8. Chọn từ thích hợp ( nghe, tai ) thay cho chỗ trống để hoàn thành câu sau: Mi-crô giống như \\_\\_(1)\\_\\_ của máy, giúp máy \\_\\_(2)\\_\\_ được.\n9. Chỉ ra chiếc máy có thể nghe giọng nói của con người.\nA. Lò vi sóng.\nB. Quạt.\nC. Điện thoại thông minh.\n10. Tưởng tượng ở lớp em có một chiếc máy có thể nghe giọng nói.\n- Máy giúp thầy cô và các em việc gì?\n- Máy có thể nghe được những tiếng động gì?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1ded5bf1f301de73d7f1ecda1e17a4759dd19345",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 342,
+      "length_token": 159,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 26
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhớ lại được những điều đã học về cách máy nghe và nhìn giống như con người.\n- Nêu được những việc máy thông minh có thể làm theo yêu cầu.\n- Vẽ được máy thông mình bằng công cụ vẽ hình có ứng dụng AI (như Autodraw ).\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ff93fa37ccd901c1198ad5a4783e4961d8294416",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 154,
+      "length_token": 74,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 27
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nMáy thông minh có thể làm theo yêu cầu của con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8b3f281933a335d8e2471d22c410eb8538c105da",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1071,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2bc15e0e43473c25f23c456d451b805f8898d0bb",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 28
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n2. Nhà Lan có một chiếc quạt thông minh. Khi Lan nói: 'quạt ơi, thổi mạnh hơn!', quạt thông minh tự động thổi mạnh hơn. Vì sao?\n- A. Vì quạt biết Lan đang nóng.\n- B. Vì quạt có mi-crô nghe được yêu cầu của Lan và thực hiện theo.\n- C. Vì quạt tự suy nghĩ là đã đến giờ thổi mạnh hơn.\n| Phát bi ể u | Đúng | Sai |\n|-------------------------------------------------------------------|--------|-------|\n| a) Một số máy thông minh có thể nghe được tiếng động. | | |\n| b) Ti vi thông minh có thể bật - tắt khi nhìn thấy cử chỉ của em. | | |\n| c) Máy thông minh không thể làm theo lời nói của con người. | | |\n3. Chọn từ thích hợp ( Ca-mê-ra, tai, mắt) thay cho mỗi chỗ trống để hoàn thành câu sau:\n2. \\_\\_(1)\\_\\_ giống như \\_\\_(2)\\_\\_ của máy, giúp máy nhìn được. Mi-crô giống như\n3. \\_\\_(3)\\_\\_ của máy, giúp máy nghe được.\n4. Chiếc loa thông minh đang phát nhạc rất to. Nếu Nam muốn loa phát tiếng nhỏ đi thì bạn ấy cần làm gì?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4369170ec57087b90ac1a33e14063b6d0885a3c6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 920,
+      "length_token": 453,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f99b41b570e046c6a28b901c2a5a70d7fe60b92c",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 29
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Vẽ một chiếc máy thông minh trên công cụ Autodraw\nVẽ một chiếc máy thông minh mà em muốn có trên công cụ Autodraw của Google.\nHướng dẫn:\nBước 1:\n- -mở trang web Autodraw.com (hình 1).\n- -chọn để bắt đầu vẽ (hình 2). Start Drawing\nAutodraw\nFastdrawingforeveryone.\nStartdrawing\nFast How-to\nHình 1. Màn hình khi mở trang web Autodraw.com\nHình 2. Màn hình để thực hiện thao tác vẽ\nBước 2: Chọn bút vẽ thông minh và vẽ một chiếc máy thông minh theo cách của em (ví dụ: máy giặt thông minh, cửa thông minh,…) (hình 3).\nHình 3. Hình vẽ máy giặt thông minh\nBước 3:\n- -nhìn lên dãy các hình do máy gợi ý phía trên xem máy đoán em vẽ gì (hình 4).\n- -chọn một hình được gợi ý và máy sẽ hiển thị hình mà em chọn (hình 5).\nHình 4. Dãy các hình do máy gợi ý\nHình 5. Hình gợi ý mà em chọn\nBước 4: Tô màu cho máy (hình 6).\nHình 6. Tô màu cho máy\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f51671121ea41a776558e1f8801b3c8596a7f28e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 832,
+      "length_token": 432,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "2bc15e0e43473c25f23c456d451b805f8898d0bb",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 30
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n4. Chiếc loa thông minh đang phát nhạc rất to. Nếu Nam muốn loa phát tiếng nhỏ đi thì bạn ấy cần làm gì?\n- A. Không nói gì cả, loa thông minh tự hiểu.\n- B. Nói: 'tắt nhạc đi loa ơi!'.\n- C. Nói: 'loa ơi, mở nhỏ tiếng thôi!'.\n5. Máy giặt thông minh sẽ làm gì khi nghe thấy em nói: 'bắt đầu giặt quần áo!'? A. Máy sẽ giặt quần áo.\n- B. Máy sẽ tắt.\n- C. Máy không làm gì cả.\n6. Ghép tên máy thông minh với hành động của máy cho phù hợp.\nMáy thông minh\n1. Đèn thông minh\n2. Máy quét khuôn mặt\n3. Loa thông minh\nHành động của máy\n- a) Nhận ra gương mặt học sinh và thông báo học sinh đã đến lớp\n- b) Bật nhạc theo yêu cầu\n- c) Tự động bật khi có người đi đến\n7. Kể tên một chiếc máy thông minh mà em biết. Chiếc máy thông minh đó có thể giúp việc gì?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "661aceb3ac545e0c03592f28eef002c60c3ef29d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 692,
+      "length_token": 334,
+      "source_file": "ttnt\\Lop1\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "f99b41b570e046c6a28b901c2a5a70d7fe60b92c",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 31
+    },
+    "page_content": "### Thực hành:\n...\nHình 6. Tô màu cho máy\nNhiệm vụ 2: Yêu cầu AI Buddy thực hiện theo lời em nói\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 6 thực hành\nđể mở bài thực hành.\n- Bước 3: Nhấn Ghi âm và nói lần lượt các yêu cầu sau:\n| Câu em nói | Kết quả mong đợi |\n|---------------------|---------------------------------------------|\n| Làm toán! | Máy hiển thị các câu hỏi ôn tập Toán lớp 1. |\n| Kể chuyện cổ tích! | Máy hiển thị hoặc phát truyện Tấm Cám . |\n| Bật nhạc thiếu nhi! | Máy phát một bài hát thiếu nhi bất kì. |\nHình 7. Kết quả AI Buddy làm theo yêu cầu của em\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "115b2c918a13c282739a45e874b7817578e4da35",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 320,
+      "length_token": 142,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 32
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được máy hiểu em qua những từ em nói.\n- Sử dụng được đúng từ khoá trong câu hỏi để máy trả lời.\n- Tương tác được với AI Buddy để thử nghiệm máy có hiểu được mình hay không qua từ khoá.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "aef6439d60781febc4c00d94655110b3fc94f564",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 365,
+      "length_token": 198,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 33
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\n- Máy hiểu em qua những từ quan trọng trong câu nói.\n1. Khi em nói: 'bật đèn!', máy thông minh sẽ:\n- A. Không làm gì cả.\n- B. Bật đèn.\n2. Máy hiểu được em nhờ vào những từ như thế nào?\n- A. Từ quan trọng.\n- B. Từ chỉ hoạt động.\n- C. Từ nào cũng được.\n- C. Tắt đèn.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6ff71de6ed1e90f4be22e78fdfc79ba9ecaedca7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 990,
+      "length_token": 480,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 34
+    },
+    "page_content": "### Câu hỏi và bài tập:\n3. Bạn An muốn máy thông minh bật nhạc. Câu nói nào của An giúp máy hiểu và làm theo?\n- A. Mở nhạc lên!\n- B. Tớ muốn căn phòng sáng.\n- C. Cho tớ ánh sáng.\n4. Ghép các từ khoá với hành động của máy cho phù hợp.\n5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n6. Em hãy nói câu lệnh để máy thông minh hiểu và thực hiện hành động sau:\n- a) Quạt thông minh tăng tốc.\n- b) Rô-bốt thông minh hút bụi.\n- c) Điều hoà thông minh bật lên.\n| Từ khoá | Hành động của máy |\n|--------------|---------------------|\n| 1. Bật đèn! | a) Loa phát nhạc |\n| 2. Chụp ảnh! | b) Đèn sáng lên |\n| 3. Mở nhạc! | c) Máy ảnh chụp |\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------------|--------|-------|\n| a) Máy hiểu tất cả những gì em nói, kể cả không có từ khoá. | | |\n| b) Nếu em nói: 'tớ muốn sáng.', đèn sẽ tự bật. | | |\n| c) Nếu em nói: \"bật đèn!\", máy sẽ hiểu và làm theo. | | |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5761d57ebd3777ae5b51d8ed9aa21972d2bea100",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 974,
+      "length_token": 439,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5f0f8ac41846b6db8c4bbb44faebcfa8eb5c0c22",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 35
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Dùng từ khoá thông minh\nDùng giọng nói để ra lệnh cho AI Buddy bật bài hát yêu thích. Sau đó, quan sát xem máy có hiểu từ khoá không.\nHướng dẫn:\n- Bước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 7 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\n- Bước 3: Nhấn nút Ghi âm và nói lần lượt từng câu sau:\n| Câu lệnh của em | Kết quả mong đợi |\n|----------------------------|-------------------------------------------------------------------------------------|\n| Bật nhạc đi! | Máy sẽ bật ngẫu nhiên 1 trong 3 bài: Em yêu trường em / Trống cơm / Bắc kim thang . |\n| Bật bài Em yêu trường em ! | Máy sẽ bật đúng bài Em yêu trường em . |\n| Bật bài Trống cơm ! | Máy sẽ bật đúng bài Trống cơm . |\n| Tớ thích hát quá! | Máy không hiểu rõ, có thể hỏi lại hoặc không phản hồi. |\nMàn hình AI Buddy phát nhạc (hình 1).\nHình 1. Màn hình AI Buddy phát nhạc\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ab9766fbf9cad41edb19638fc9029de85dc80b5e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 956,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5f0f8ac41846b6db8c4bbb44faebcfa8eb5c0c22",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 36
+    },
+    "page_content": "### Thực hành:\n...\nHình 1. Màn hình AI Buddy phát nhạc\nBước 4: Tổng kết.\nTrả lời những câu hỏi sau:\n- -máy hiểu câu nào mà em nói? Vì sao?\n- -máy không hiểu câu nào? Vì sao?\n- -nhấn nút Ghi âm và nói: Tớ muốn sáng!. Theo em, máy có hiểu không?\nNhiệm vụ 2: Dạy em học Toán\nKiểm tra xem AI Buddy có thể dạy Toán khi sử dụng đúng từ khoá không.\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 7 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn nút Ghi âm . Nói lần lượt từng câu sau:\nHình 2. Màn hình AI Buddy dạy em học Toán\n| Câu lệnh của em | Kết quả mong đợi |\n|-------------------|-----------------------------------------------------|\n| Dạy Toán! | Máy hiển thị bài toán đơn giản: 3 + 4 = ? (hình 2). |\n| Dạy phép cộng! | Máy hỏi: 'em thử tính 4 + 1 bằng mấy?'. |\n| Em muốn Toán! | Máy không trả lời hoặc yêu cầu nói rõ hơn. |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "b801abdeeda5107309dddd9e33b949fc248ef9f0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 363,
+      "length_token": 197,
+      "source_file": "ttnt\\Lop1\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "5f0f8ac41846b6db8c4bbb44faebcfa8eb5c0c22",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 37
+    },
+    "page_content": "### Thực hành:\n...\n| Em muốn Toán! | Máy không trả lời hoặc yêu cầu nói rõ hơn. |\n| Toán đi! | Không rõ ràng, máy có thể không hiểu. |\nBước 4: Tổng kết.\nTrả lời những câu hỏi sau:\n- -máy hiểu câu nào mà em nói? Máy phản hồi câu đó như thế nào?\n- -máy không hiểu câu nào? Máy phản hồi câu đó như thế nào?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7f86dcd987a013fd43b5baf8ae6d945c4a03006d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 316,
+      "length_token": 158,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 38
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận ra rằng cần nói rõ ràng để máy hiểu và làm theo.\n- Nói được lệnh để máy thực hiện đúng yêu cầu.\n- Sử dụng công cụ AI Buddy để luyện kĩ năng nói rõ ràng, giúp máy thực hiện đúng yêu cầu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "eaf24d8b28ade8b4d077980c037add8e1d06b14f",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 165,
+      "length_token": 84,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 39
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nEm cần nói từ đúng, rõ ràng và ngắn gọn để máy hiểu và làm theo.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "23c47350c65218466024e53e43e7d49676764c9f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 863,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "d7f2aebda938901d66d417474e59cc46e65596f7",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 40
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Khi em nói: 'cho em bài tập về phép cộng, nhưng đừng khó quá!', máy sẽ:\n- A. Đưa em bài tập về phép cộng dễ.\n- B. Không hiểu rõ yêu cầu.\n- C. Tắt máy.\n2. Câu nào sau đây có thể giúp máy hiểu đúng yêu cầu của em?\n- A. Em muốn nghe bài hát giống trên ti vi hôm qua.\n- B. Bật bài Một con vịt cho em.\n- C. Cậu cho tớ bài tập dễ thôi.\n3. Máy có thể hiểu khi em nói yêu cầu như thế nào?\n- A. Nói không có từ khoá.\n- B. Nói dài dòng.\n- C. Nói ngắn gọn, rõ ràng.\n4. Khi em nói: 'bật bài hát Rửa mặt như mèo! ', loa thông minh có thể thực hiện như thế nào?\n- A. Mở chính xác bài hát đó.\n- B. Không hiểu vì không có từ khoá.\n- C. Phát bài hát bất kì.\n5. Em nói: 'đọc truyện có nhân vật vui tính!', máy sẽ phản hồi như thế nào?\n- A. Tự chọn truyện có nhân vật vui tính và đọc cho em.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "322e2f39b6cb0d1aab88c5da2cb647d1a1a33dc3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1082,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "398b6bd07ad2dfbaeb2ea9fa97b50119284deddb",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 41
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Bật nhạc bằng câu lệnh\nKiểm tra xem AI Buddy có hiểu yêu cầu của em khi em nói câu ngắn gọn, có từ khoá hay không.\nHướng dẫn:\nBước 1: Truy cập vào link https://aibuddy.vn/.\n- Bước 2: Nhấn vào Ghi âm , nói: Lớp 1 bài 8 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\nBước 3: Nhấn vào Ghi âm và nói lần lượt từng câu lệnh sau:\n| Câu lệnh của em | Kết quả mong đợi |\n|----------------------------------------------------|--------------------------------------------------------------------------------|\n| Bật bài hát thiếu nhi cho mình đi! | Máy bật ngẫu nhiên 1 trong 3 bài: Em yêu trường em; Bắc kim thang; Trống cơm . |\n| Cho em nghe bài Em yêu trường em ! | Máy bật đúng bài Em yêu trường em . |\n| Em muốn nghe bài Con cò bé bé do chị Xuân Mai hát. | Máy bật đúng bài Con cò bé bé do Xuân Mai hát. |\n| Tớ muốn nghe nhạc nhẹ hôm qua. | Máy không hiểu yêu cầu. |\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\nEm kiểm tra lại kết quả phản hồi của AI Buddy bằng cách trả lời các câu hỏi sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ee531cc5ac6556ccaa415cd5bc4e0e066b9a4f07",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1031,
+      "length_token": 473,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "d7f2aebda938901d66d417474e59cc46e65596f7",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 42
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- A. Tự chọn truyện có nhân vật vui tính và đọc cho em.\n- B. Không có phản hồi nào.\n- C. Hỏi lại em cụ thể hơn.\n6. Linh nói với máy: 'kể chuyện Cô bé quàng khăn đỏ! '. Từ khoá nào giúp máy mở đúng truyện Linh muốn nghe?\n- A. Kể chuyện.\n- B. Khăn đỏ.\n- C. Cô bé quàng khăn đỏ.\n7. Ghép mỗi câu lệnh với một hành động của máy cho phù hợp.\n8. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n| Câu lệnh | Hành động của máy |\n|---------------------------------------|------------------------------------|\n| 1. Bật bài Em yêu trường em! | a) Hiển thị bài toán cộng đơn giản |\n| 2. Cho mình bài dễ như hôm trước nhé! | b) Chọn một truyện hài hước |\n| 3. Em muốn ôn tập Toán lớp 1! | c) Không hiểu yêu cầu |\n| 4. Kể chuyện vui đi! | d) Phát bài hát Em yêu trường em |\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------|--------|-------|\n| a) Máy có thể hiểu mọi câu nói, kể cả câu không rõ nghĩa. | | |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "0f4a2e67a3da6e90a5dee51e87e8ac4fd701c689",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1032,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "398b6bd07ad2dfbaeb2ea9fa97b50119284deddb",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 43
+    },
+    "page_content": "### Thực hành:\n...\nEm kiểm tra lại kết quả phản hồi của AI Buddy bằng cách trả lời các câu hỏi sau:\n- -máy hiểu câu lệnh nào của em? Vì sao?\n- -máy không hiểu câu lệnh nào? Vì sao?\n- -nhấn vào Ghi âm và nói: Tớ yêu âm nhạc!. Máy trả lời thế nào?\n- -em sẽ nói gì để máy bật bài Tạm biệt búp bê thân yêu ?\nNhiệm vụ 2: Học toán bằng câu lệnh\nNói câu lệnh đúng để AI Buddy đưa ra bài toán phù hợp.\nHướng dẫn:\nBước 1: Truy cập vào link https://aibuddy.vn/.\nBước 2: Nhấn vào Ghi âm , nói: Lớp 1 bài 8 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn vào nút Ghi âm và nói lần lượt từng câu sau:\n| Câu lệnh của em | Kết quả mong đợi |\n|------------------------------------|-------------------------------------------------------------------------|\n| Em muốn luyện tập phép cộng. | Máy hiển thị các bài toán đơn giản: '1 + 4 = ?' '4 + 3 = ?' '6 + 2 = ?' |\n| Cho em làm bài toán cộng với số 3. | Máy hiển thị các bài toán với số 3: '3 + 4 = ?' '3 + 1 = ?' '3 + 2 = ?' |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "9230ac132fe656768b39c912528a457fc03ea1df",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 685,
+      "length_token": 357,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "d7f2aebda938901d66d417474e59cc46e65596f7",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 44
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| a) Máy có thể hiểu mọi câu nói, kể cả câu không rõ nghĩa. | | |\n| b) Nói có từ khoá giúp máy hiểu dễ hơn. | | |\n| c) Càng nói dài, máy càng hiểu đúng. | | |\n| d) Câu ngắn gọn, rõ ràng giúp máy dễ hiểu hơn. | | |\n9. Em chọn từ khoá Bật hoặc Kể và thay vào chỗ trống phù hợp:\n- \\_\\_(1)\\_\\_ bài Trống cơm !\n- \\_\\_(2)\\_\\_ truyện cổ tích đi!\n- \\_\\_(3)\\_\\_ về một loài vật đáng yêu!\n- \\_\\_(4)\\_\\_ ti vi cho em!\n10. a) Em hãy kể về một lần em nói chuyện với AI Buddy hoặc máy thông minh trong nhà mà máy không hiểu.\n- b) Theo em, vì sao máy không hiểu? Em sẽ sửa lại câu nói đó như thế nào để máy hiểu?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7e46316c9486f2aa1538cafcf97fd2cc767f824d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 577,
+      "length_token": 304,
+      "source_file": "ttnt\\Lop1\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "398b6bd07ad2dfbaeb2ea9fa97b50119284deddb",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 45
+    },
+    "page_content": "### Thực hành:\n...\n| Cho em làm bài toán cộng với số 3. | Máy hiển thị các bài toán với số 3: '3 + 4 = ?' '3 + 1 = ?' '3 + 2 = ?' |\n| Em thích số 5 nhất. | Không rõ ràng, máy có thể không hiểu. |\n| 2 + 3 = 5 đúng không? | Máy trả lời: 'đúng rồi. 2 + 3 = 5'. |\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\nEm kiểm tra lại kết quả phản hồi của AI Buddy bằng cách trả lời các câu hỏi sau:\n- -máy hiểu câu nào mà em nói? Máy phản hồi câu đó như thế nào?\n- -máy không hiểu câu nào? Máy phản hồi câu đó như thế nào?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "418df494ad4d2c2c8faf1ee4d4f7dd5db864cab3",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 360,
+      "length_token": 169,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 46
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nêu được lí do cần nói đúng và rõ ràng thì máy mới hiểu được.\n- Trình bày được cách em trò chuyện với máy để máy hiểu được yêu cầu và phản hồi lại.\n- Sử dụng công cụ AI Buddy để luyện tập nói chuyện, nhận diện phản hồi phù hợp từ máy.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7c41a2aa63791c8cdb35909585433613a00775f7",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 142,
+      "length_token": 74,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 47
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\nEm cần nói rõ ràng, ngắn gọn để máy hiểu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c9ec285027211eeb957ce6d4cad502cfaac9a1be",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1260,
+      "length_token": 689,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 48
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Vì sao khi dạy máy, cần lặp lại các câu nói nhiều lần?\n- A. Vì máy dễ bị mất tập trung.\n- B. Vì việc lặp lại giúp máy hiểu rõ hơn.\n- C. Vì máy cần nghỉ giải lao.\n2. Nếu máy trả lời không đúng, em sẽ làm gì?\n- A. Em lặp lại câu nói rõ ràng, dễ hiểu hơn.\n- B. Em kể chuyện cho máy nghe.\n4. C . Em ghi âm một bài hát.\n3. Cách nào sau đây giúp máy hiểu em hơn?\n- A. Nói thật nhanh và to.\n- B. Nói rõ ràng, dễ hiểu.\n- C. Nói tiếng nước ngoài bất kì.\n4. Vì sao máy trả lời sai?\n- A. Vì máy chưa hiểu em nói.\n- B. Vì máy đang buồn.\n- C. Vì máy bị ốm.\n5. Máy cần gì để hiểu em?\n- A. Tai nghe to.\n- B. Câu lệnh rõ ràng từ em.\n- C. Bạn cùng lớp giúp.\n6. Ghép câu hỏi mà máy có thể hiểu và câu trả lời tương ứng.\n7. Khi em muốn máy bật một bài hát, em sẽ nói câu nào dưới đây để máy hiểu và làm theo?\n- A. Bật bài hát 'con cò bé bé' giúp em nhé!\n- B. Trời hôm nay thật đẹp, em thích trời xanh.\n- C. Em đang buồn ngủ, muốn nghỉ ngơi.\n8. Theo em, cách nói nào dưới đây giúp máy hiểu và làm đúng yêu cầu nhất?\n- A. Em muốn nghe nhạc.\n- B. Hãy bật nhạc.\n- C. Nhạc hay quá!\n| Câu hỏi |\n|--------------------------|\n| 1. Bạn tên là gì? |\n| 2. Bạn học lớp mấy? |\n| 3. Bạn có thể hát không? |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cb4aa3a627425af2764c92f4fd0a99278fb22afc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 873,
+      "length_token": 454,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4b1324dfe4bbd4d3c007d4c457ccb1988eca3489",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 49
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Trò chuyện khởi động cùng AI Buddy\nThực hiện các bước chào hỏi đơn giản cùng AI Buddy .\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\nHình 1. Kích hoạt nhiệm vụ thực hành\nBước 3: Nhấn nút Ghi âm . Nói lần lượt từng câu sau theo thứ tự:\n- -mình tên là [tên của em], còn bạn?\n- -bạn học lớp mấy?\n- -bạn khoẻ không?\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\nHình 2. Trò chuyện cùng AI Buddy\nNhiệm vụ 2: Nói chuyện về học tập\nDùng AI Buddy để ôn tập một nội dung đơn giản.\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn nút Ghi âm và nói lần lượt từng câu sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a4425d81026dff5a466a1cd0232f7089df43a4e1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1034,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4b1324dfe4bbd4d3c007d4c457ccb1988eca3489",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 50
+    },
+    "page_content": "### Thực hành:\n...\nBước 3: Nhấn nút Ghi âm và nói lần lượt từng câu sau:\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\n| Câu lệnh của em | Kết quả mong đợi |\n|-----------------------|---------------------------------------------------------------------------------------|\n| Mình muốn ôn bài. | Bạn muốn ôn bài môn gì? |\n| Mình ôn bài môn Toán. | Bạn học phép cộng hay phép trừ? |\n| Mình học phép cộng. | AI Buddy hiển thị các phép toán cộng đơn giản như: '1 + 4 = ?' '2 + 3 = ?' '3 + 5 =?' |\nNhiệm vụ 3: Dạy máy hiểu các câu chào\nDạy máy các cách chào khác như: 'chào buổi sáng!', 'xin chào bạn nhỏ!',...\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 3 .\nBước 3: Nhấn nút Ghi âm và nói lần lượt từng câu như sau:\n| Câu của em | Kết quả mong đợi |\n|-----------------|------------------------|\n| Chào buổi sáng! | Chào buổi sáng! |\n| Chào buổi tối! | Chào buổi tối! |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "54db355e562cfabdbf58184685ad7c1bfe13f183",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 571,
+      "length_token": 296,
+      "source_file": "ttnt\\Lop1\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "4b1324dfe4bbd4d3c007d4c457ccb1988eca3489",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 51
+    },
+    "page_content": "### Thực hành:\n...\n| Tạm biệt nhé! | Tạm biệt! Hẹn gặp lại! |\nNhiệm vụ 4: Trò chuyện sáng tạo với AI Buddy\nTạo một đoạn đối thoại vui vẻ với AI Buddy .\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 9 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 4 .\nBước 3: Nhấn Ghi âm . Nói các câu mà em muốn giao tiếp với AI Buddy .\nGợi ý:\n- -bạn thích ăn gì?\n- -bạn biết hát bài gì không?\n- -bạn có thích vẽ tranh không?\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy .\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fa3e66b08a288f4c166b3e775c4018b8132e5a5b",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 398,
+      "length_token": 192,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 52
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết máy có thể hiểu được cách em nói chuyện nếu nói ngắn gọn, rõ ràng và lặp lại.\n- Giải thích được rằng để máy hiểu đúng, em cần điều chỉnh cách nói của mình.\n- Sử dụng AI Buddy để thực hành trò chuyện với máy bằng cách đơn giản, phù hợp với khả năng hiểu của máy.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a9c8e07fd5622192109f545cd3e6bd4f2e52a1c1",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 326,
+      "length_token": 173,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 53
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\n- Máy hiểu và thực hiện đúng yêu cầu khi em ra lệnh rõ ràng.\n1. Khi dạy máy trả lời câu hỏi 'bạn tên là gì?', em cần:\n- A. Cho máy nghe nhiều lần câu hỏi 'bạn tên là gì?'.\n- B. Nói nhiều câu khác nhau.\n- C. Không cần nói gì.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b36a923a21ded286caa3ee7286c05eaf9e8e62bb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 739,
+      "length_token": 385,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 54
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Em muốn dạy máy cách hỏi tên. Câu nào dưới đây là tốt nhất để dạy cho máy học?\n- A. Bạn ơi, tên gì đó?\n- B. Mình hỏi tên bạn đó nha!\n- C. Bạn tên là gì?\n3. Khi máy không hiểu câu hỏi của em, em nên:\n- A. Bỏ đi, không hỏi nữa.\n- B. Hỏi lại rõ ràng hơn.\n- C. Hỏi bạn khác.\n4. Chọn câu đúng trong các câu dưới đây:\n- A. Máy không thể học từ con người.\n- B. Máy cần nghe các câu lệnh rõ ràng và được lặp lại.\n- C. Máy hiểu mọi thứ em nói mà không cần dạy.\n5. Bạn An đang trò chuyện với máy. Em hãy chọn câu hỏi của bạn An phù hợp với câu trả lời của máy: 'mình thích học môn Toán'.\n- A. Bạn có khoẻ không?\n- B. Bạn thích màu gì?\n- C. Bạn thích học môn gì?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "afd46cf3a5608a6de61b67fca7b7e2dfa54f68d2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 922,
+      "length_token": 446,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 55
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Dạy\nAI Buddy hiểu điều em nói\nTrò chuyện với AI Buddy bằng cách lặp lại câu nói nhiều lần.\nHướng dẫn:\n- Bước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2: Nhấn Ghi âm , nói: Lớp 1 bài 10 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\n- Bước 3: Nhấn nút Ghi âm . Em nói lần lượt từng câu sau, mỗi câu lặp lại 3 lần để dạy máy học:\n| Câu lệnh của em | Kết quả mong đợi |\n|---------------------------------------------|-------------------------|\n| Lặp lại theo mình: 'bạn có khoẻ không?'. | 'bạn có khoẻ không?' |\n| Lặp lại theo mình: 'bạn học lớp mấy?'. | 'bạn học lớp mấy?' |\n| Lặp lại theo mình: 'bạn thích học môn gì?'. | 'bạn thích học môn gì?' |\nBước 4: Kiểm tra lại kết quả phản hồi của AI Buddy (hình 1).\nHình 1. Kết quả AI Buddy học\nNhiệm vụ 2: Tập nói ngắn gọn, rõ ràng với máy\nDùng AI Buddy để giao tiếp đơn giản.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3e80002a1f0845ed07ec37792dea899db9836e77",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 950,
+      "length_token": 462,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 56
+    },
+    "page_content": "### Thực hành:\n...\nDùng AI Buddy để giao tiếp đơn giản.\nHướng dẫn:\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 10 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn nút Ghi âm . Hỏi lần lượt từng câu sau:\n| Câu lệnh của em | Kết quả mong đợi |\n|---------------------------|---------------------------------------------------------------|\n| Màu đỏ trông như thế nào? | Hiển thị màu đỏ và nói: 'đây là màu đỏ'. (hình 2) |\n| Con mèo kêu thế nào? | Con mèo kêu 'meo meo'. |\n| Mình thích chơi gì? | Hỏi lại 'mình chưa biết bạn thích gì, hãy cho mình biết nhé'. |\nHình 2. Kết quả AI Buddy trả lời\nBước 4: Ở bước 3, máy chưa biết em thích chơi gì. Em hãy trả lời máy, ví dụ: 'mình thích chơi bóng đá'. Sau đó, em hỏi lại máy: 'mình thích chơi gì?' và quan sát xem AI Buddy trả lời có đúng hay không.\nNhiệm vụ 3: Dạy máy theo mẫu hỏi - đáp\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "15d945b3a29a60591d23f03f6b4023a77b803a5b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 782,
+      "length_token": 409,
+      "source_file": "ttnt\\Lop1\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 57
+    },
+    "page_content": "### Thực hành:\n...\nNhiệm vụ 3: Dạy máy theo mẫu hỏi - đáp\nDùng AI Buddy để hỏi - đáp đơn giản.\nHướng dẫn :\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 10 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 3 .\nBước 3: Nhấn nút Ghi âm . Hỏi và dạy máy lần lượt từng câu sau:\nEm hỏi: 'cây bút để làm gì?'. AI Buddy trả lời: 'cây bút để viết.'.\nĐể dạy máy biết thêm, em nói: 'cây bút để viết và vẽ.'. AI Buddy học bằng cách lặp lại câu nói của em là 'cây bút để viết và vẽ.'.\nAI Buddy đã học được thêm điều mới. Em kiểm tra bằng cách lặp lại câu hỏi: 'cây bút để làm gì?' và quan sát xem AI Buddy có trả lời là 'cây bút để viết và vẽ.' hay không (hình 3).\nHình 3. Kết quả AI Buddy trả lời\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1b7af167970cc39794b3da20dac4adff842d5a98",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 270,
+      "length_token": 129,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 58
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Dạy được cho máy trả lời các câu hỏi đơn giản theo một kịch bản định sẵn.\n- Sử dụng công cụ AI Buddy để tạo các đoạn hội thoại theo tình huống.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "599f52ae71023cf2e83f03246d33e108dfdb3824",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 161,
+      "length_token": 82,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 59
+    },
+    "page_content": "### Tóm tắt kiến thức:\nMáy cần được dạy bằng những câu mẫu thì mới biết cách trả lời câu hỏi của em.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "086621a1305d6e7501c63e28d011bbeae7fb7b6a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 891,
+      "length_token": 482,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9e5bc430781e66980c01deb1ed424f6c5e3613c1",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 60
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Chọn câu trả lời phù hợp để đáp lại lời chào: \"chào buổi sáng!\".\n- A. Bạn ăn sáng chưa?\n- B. Chào bạn. Chúc buổi sáng vui vẻ!\n- C. Tạm biệt nhé!\n2. Muốn máy trả lời: \"tôi tên là Máy học nhỏ!\", em dùng câu hỏi gì?\n- A. Bạn tên là gì?\n- B. Nhà bạn ở đâu?\n- C. Bạn có vui không?\n3. Máy sẽ trả lời: \"chúc bạn ngủ ngon!\" khi em nói câu nào sau đây?\n- A. Mình đi học về rồi!\n- B. Chào buổi sáng!\n- C. Mình đi ngủ đây!\n4. Sắp xếp các câu dưới đây thành đoạn hội thoại hợp lí để dạy cho máy.\n- A. Chào buổi sáng!\n- B. Bạn đang đi đâu đấy?\n- C. Chúc bạn học tốt nhé!\n- D. Chào bạn!\n- E. Mình đang đi học!\n- G. Cảm ơn bạn!\n5. Chọn từ ngữ thích hợp ( câu mẫu , trả lời, dạy) thay cho chỗ trống để hoàn thành câu sau:\nMáy cần được \\_\\_(1)\\_\\_ bằng những \\_\\_(2)\\_\\_ thì mới biết cách \\_\\_(3)\\_\\_ câu hỏi của em.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f87808583cf3159c4174bd76a130eafec889f0a5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 876,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d30807bffb6b4bad82681b601324194278b8c486",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 61
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Tạo kịch bản hội thoại với AI Buddy\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 11 thực hành để bắt đầu.\nNhấn vào Nhiệm vụ 1 .\nBước 3: Nhấn nút Ghi âm .\nNói và dạy máy lần lượt từng câu sau:\n: Mai tớ đi thi rồi.\n: Ồ vậy sao?\nĐể máy biết cách cổ vũ, em dạy máy:\n: Khi nghe: 'mai tớ đi thi rồi', hãy nói: 'chúc bạn làm bài tốt nhé!'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\n0.0\n0.0\nKiểm tra bằng cách lặp lại câu nói 'mai tớ đi thi rồi' và quan sát xem AI Buddy có trả lời là 'chúc bạn làm bài tốt nhé!' hay không (hình 1).\nHình 1.\nKết quả AI Buddy trả lời\nNhiệm vụ 2: Dạy máy hiểu các cách nói khác nhau\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/ .\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 11 thực hành để bắt đầu.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c03123241de0954d4e8468088ba22955443d2acb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 719,
+      "length_token": 378,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "9e5bc430781e66980c01deb1ed424f6c5e3613c1",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 62
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nMáy cần được \\_\\_(1)\\_\\_ bằng những \\_\\_(2)\\_\\_ thì mới biết cách \\_\\_(3)\\_\\_ câu hỏi của em.\n6. Ghép câu hỏi với câu trả lời đúng để dạy cho máy.\n7. Em dạy máy trả lời như thế nào khi nghe mỗi câu dưới đây?\n- a) Chào buổi sáng!\n- b) Tạm biệt!\n- c) Chúc ngủ ngon!\n8. Em hãy tự tạo một đoạn hỏi - đáp đơn giản với máy trong 3 câu.\n| Câu hỏi |\n|----------------------|\n| 1. Bạn có vui không? |\n| 2. Bạn mấy tuổi rồi? |\n| 3. Bạn thích màu gì? |\n| Câu trả lời |\n|-------------------------|\n| a) Mình 6 tuổi. |\n| b) Mình thích màu vàng. |\n| c) Mình rất vui. |\nVí dụ:\n- Bạn học lớp mấy?\n- Mình học lớp 1. Còn bạn?\n- Mình cũng học lớp 1.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "05ad667ab0132f3be9aa199c6d4129eb1fbb2088",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 973,
+      "length_token": 433,
+      "source_file": "ttnt\\Lop1\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d30807bffb6b4bad82681b601324194278b8c486",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 63
+    },
+    "page_content": "### Thực hành:\n...\nBước 2: Nhấn Ghi âm , nói: Lớp 1 bài 11 thực hành để bắt đầu.\nNhấn vào Nhiệm vụ 2 .\nBước 3: Nhấn nút Ghi âm .\nEm nói lần lượt từng câu sau và quan sát xem AI Buddy trả lời có đúng không.\nNếu không đúng, hãy dạy lại máy.\n| Câu em nói | AI Buddy trả lời đúng | Cách dạy lại khi AI Buddy trả lời sai |\n|---------------------------|---------------------------|------------------------------------------------------------------------------|\n| Ngày mai, tớ thi rồi.\n| Chúc bạn làm bài tốt nhé!\n| Khi nghe: 'ngày mai, tớ thi rồi.', hãy nói: 'chúc bạn làm bài tốt nhé!'.\n|\n| Sáng mai, tớ phải đi thi.\n| Chúc bạn làm bài tốt nhé!\n| Khi nghe: 'sáng mai, tớ phải đi thi.', hãy nói: 'chúc bạn làm bài tốt nhé!'.\n|\n| Tớ thi vào ngày mai.\n| Chúc bạn làm bài tốt nhé!\n| Khi nghe: 'tớ thi vào ngày mai.', hãy nói: 'chúc bạn làm bài tốt nhé!'.\n|\nKết quả phần trả lời đúng của AI Buddy được hiển thị như Hình 1.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2d5aca309e7ec626007ca585c8cfb62b53c281cf",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 725,
+      "length_token": 395,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 64
+    },
+    "page_content": "### Mục tiêu:\nBài 12. Dạy máy Trò Chuyện\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Dạy cho máy học bằng các câu hỏi - đáp.\n- Thực hiện kịch bản gồm một vài câu hỏi và câu trả lời khi trò chuyện với máy.\n- Máy học trò chuyện bằng câu hỏi và câu trả lời mẫu.\n- Em cần nói ngắn gọn, dễ hiểu, lặp lại nhiều lần để máy hiểu và học câu mới.\n1. Em dạy cho máy học bằng cách nào?\n- A. Để máy tự nghĩ ra câu trả lời.\n- B. Dạy bằng những câu hỏi - đáp.\n- C. Để máy tự đọc suy nghĩ của em.\n2. Khi dạy máy, để máy hiểu được, em phải nói các câu lệnh như thế nào?\n- A. Nói nhanh và chỉ nói một lần.\n- B. Nói thật to và nhanh.\n- C. Nói rõ ràng và lặp lại nhiều lần.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "87949fc44255aec471e60510a9327ea2624797b6",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1068,
+      "length_token": 538,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 65
+    },
+    "page_content": "### Câu hỏi và bài tập:\n3. Ghép câu hỏi với câu trả lời phù hợp để nói chuyện với máy.\n4. Để máy trả lời: 'con vịt kêu quạc quạc', khi trò chuyện với máy, em cần làm gì?\n- A. Kể một câu chuyện về con vịt.\n- B. Ghi âm bài hát 'một con vịt'.\n- C. Đặt cho máy câu hỏi: 'con vịt kêu thế nào?'.\n5. Sắp xếp các câu sau theo đúng thứ tự một cuộc trò chuyện.\n- A. Mình tên là Minh.\n- B. Mình cũng vậy.\n- C. Bạn tên là gì?\n- D. Rất vui được gặp bạn!\n6. Để dạy máy trả lời câu hỏi: 'quả dâu tây chín có màu gì?', em cần làm gì?\n- A. Nói với máy: 'khi nghe: Quả dâu tây chín có màu gì? , hãy trả lời: Màu đỏ. '.\n- B. Đưa hình ảnh quả dâu cho máy.\n- C. Vẽ hình quả dâu.\n| Câu hỏi | Câu trả lời |\n|---------------------------------------------------------------|---------------------------------------|\n| 1. Bạn tên là gì? | a) Mình cũng vậy! |\n| 2. Mình là Mai. Từ giờ, mình gọi bạn là 'máy thông minh' nhé? | b) Mình là AI Buddy. Còn bạn? |\n| 3. Rất vui được làm quen với bạn! | c) Được thôi. Mình rất thích tên này. |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c13528e3e651783174895f776d046fc4df38443d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 887,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c126774b62fdb8d0e690f8d1ffb514b0d5497614",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 66
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Dạy\nAI Buddy giới thiệu bản thân\nHướng dẫn :\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm, nói: Lớp 1 bài 12 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm . Hỏi và dạy máy lần lượt từng câu sau:\n: Mình tên là An. Bạn tên là gì?\n: Mình không biết.\n: Khi có người hỏi: \"bạn tên là gì?\", hãy trả lời: \"mình tên là AI Buddy \".\n: Đã rõ.\nHình 1. Kết quả AI Buddy trả lời\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn tên là gì?' và quan sát xem AI Buddy có trả lời 'mình tên là AI Buddy. ' không.\nNhiệm vụ 2: Dạy AI Buddy trò chuyện để làm quen\nHướng dẫn :\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 12 thực hành để bắt đầu. Nhấn Nhiệm vụ 2.\nBước 3: Nhấn nút Ghi âm . Dạy máy lần lượt từng câu sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "97c14df98ebf3ff0a2753f24a9f5b041af674d1c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1057,
+      "length_token": 522,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c126774b62fdb8d0e690f8d1ffb514b0d5497614",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 67
+    },
+    "page_content": "### Thực hành:\n...\nBước 3: Nhấn nút Ghi âm . Dạy máy lần lượt từng câu sau:\n: Khi có người nói: 'chào bạn!', hãy trả lời: 'xin chào!'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu nói: 'chào bạn!' và quan sát xem AI Buddy có trả lời là 'xin chào!' không.\nHình 2. Kết quả AI Buddy trả lời\n: Khi có người hỏi: 'bạn tên là gì?', hãy trả lời: 'mình là AI Buddy. '.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn tên là gì?' và quan sát xem AI Buddy có trả lời là 'mình là AI Buddy .' không.\n: Khi có người hỏi: 'bạn có khoẻ không?', hãy trả lời: 'mình khoẻ, còn bạn?'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu hỏi: 'bạn có khoẻ không?' và quan sát xem AI Buddy có trả lời là 'mình khoẻ, còn bạn?' không.\n: Khi có người nói: 'tạm biệt!', hãy trả lời: 'hẹn gặp lại!'.\nAI Buddy đã học xong và đáp:\n: Đã rõ.\nKiểm tra bằng cách lặp lại câu nói: 'tạm biệt!' và quan sát xem AI Buddy có trả lời là 'hẹn gặp lại!' không.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cd5e268ec0a026ddcf5c9c511d66b03e8080b152",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 742,
+      "length_token": 376,
+      "source_file": "ttnt\\Lop1\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "c126774b62fdb8d0e690f8d1ffb514b0d5497614",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 68
+    },
+    "page_content": "### Thực hành:\n...\nKiểm tra bằng cách lặp lại câu nói: 'tạm biệt!' và quan sát xem AI Buddy có trả lời là 'hẹn gặp lại!' không.\nNhiệm vụ 3: Tạo tình huống AI Buddy chưa trả lời được\nHướng dẫn :\nBước 1 : Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 12 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 3.\nBước 3: Nhấn nút Ghi âm . Hỏi và dạy máy lần lượt từng câu sau:\n- Em hỏi: 'mình thích bài hát nào?'. AI Buddy chưa biết bài hát yêu thích của em. Em hãy trả lời máy. Ví dụ: 'mình thích bài Cả nhà thương nhau. '.\n- Sau đó, em hỏi lại máy: 'mình thích bài hát nào?' và quan sát xem AI Buddy trả lời có đúng không.\nHình 3. Kết quả AI Buddy trả lời\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ec591cf770b459940461923536b8708d3b9bd76c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 743,
+      "length_token": 346,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 69
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết được những việc máy thông minh có thể giúp em trong học tập, sinh hoạt.\n- Trình bày được một hoạt động của máy thông minh dựa trên trải nghiệm thực tế cùng AI Buddy .\n- Sử dụng công cụ AI Buddy để đặt câu hỏi, ghi âm và đánh giá khả năng trả lời của máy.\n- Máy thông minh có thể giúp con người một số việc trong sinh hoạt hằng ngày.\n- Một số máy thông minh có thể giúp em trong học tập.\n1. Máy thông minh nào dưới đây giúp em học tập?\n- A. Đèn thông minh bật sáng khi em bước vào nhà.\n- B. Rô-bốt thông minh có thể nói chuyện và giúp em học chữ cái.\n- C. Điều hoà thông minh tự điều chỉnh nhiệt độ phù hợp.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d4886eae1644d7726508b1badf5087d389ba58d2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1162,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 70
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Máy lọc không khí sẽ trả lời thế nào khi Dương hỏi: 'bây giờ, không khí trong phòng có sạch không?'?\n- A. Mình tắt đây.\n- B. Tăng tốc.\n- C. Chất lượng không khí: Tốt.\n3. Ghép mỗi loại máy thông minh với việc máy làm được.\n4. Chọn từ thích hợp ( sinh hoạt , thông minh) thay cho chỗ trống trong câu sau: Máy \\_\\_(1)\\_\\_ có thể giúp con người một số việc trong \\_\\_(2)\\_\\_ hằng ngày.\n5. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu sau:\n6. Tưởng tượng em có một bạn rô-bốt. Nói 2 - 3 câu kể về những việc em muốn rô-bốt giúp mình mỗi ngày.\n| Máy thông minh | Việc máy làm được |\n|---------------------------|---------------------------------|\n| 1. Đèn thông minh | a) Giúp em học toán |\n| 2. Rô-bốt dạy học | b) Tự dọn sàn nhà |\n| 3. Máy hút bụi thông minh | c) Tự bật sáng khi có người vào |\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------|--------|-------|\n| a) Máy thông minh cần con người điều khiển bằng tay. | | |\n| b) Một số máy thông minh có thể giúp em học bài. | | |\n| c) Máy thông minh không thể nói chuyện với con người. | | |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7efa0904151aa63a94ae2267b850f6f37fccc23e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 871,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 71
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Học tiếng Anh cùng AI Buddy\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2 : Nhấn Ghi âm , nói: Lớp 1 bài 13 thực hành để kích hoạt chế độ thực hành. Nhấn Nhiệm vụ 1.\n- Bước 3: Nhấn nút Ghi âm , nói: Từ quả táo trong tiếng Anh là gì? và quan sát kết quả máy phản hồi.\nHình 1. Kết quả AI Buddy trả lời\nBước 4: Nhấn nút Ghi âm , nói: Bạn đọc từ bàn bằng tiếng Anh được không? và quan sát kết quả máy phản hồi.\nNhiệm vụ 2: Đặt yêu cầu cho máy\nHướng dẫn:\nBước 1: Truy cập vào đường link https://aibuddy.vn/.\nBước 2 : Nhấn Ghi âm, nói: Lớp 1 bài 13 thực hành để mở bài thực hành. Nhấn Nhiệm vụ 2.\nBước 3: Nghĩ về một công việc em cần máy làm giúp. Nhấn nút Ghi âm và nói yêu cầu đó với AI Buddy .\nVí dụ: Sắp xếp các số theo thứ tự từ nhỏ đến lớn: 8, 1, 3, 5.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d10d99916615e64922df42680b46eccaa2ab3c47",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1115,
+      "length_token": 566,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 72
+    },
+    "page_content": "### Thực hành:\n...\nVí dụ: Sắp xếp các số theo thứ tự từ nhỏ đến lớn: 8, 1, 3, 5.\nHình 2. Kết quả AI Buddy trả lời\nBước 4: Quan sát kết quả và đánh giá: Máy có làm được không? Máy cần học thêm điều gì?\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: NGUYỄN Thị THANH Loan - LÊ Hoài THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: NGUYỄN Thị THANH Loan - LÊ Hoài THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam. Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "2f6d25298df08a60e4a28d0807f932c92abdc689",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 748,
+      "length_token": 356,
+      "source_file": "ttnt\\Lop1\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "046e4f737cc24a9479a8db0d93f4df24a373b466",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 73
+    },
+    "page_content": "### Thực hành:\n...\nNhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty CP Công nghệ Giáo dục AI Việt Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 1\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 13]"
+  }
+]

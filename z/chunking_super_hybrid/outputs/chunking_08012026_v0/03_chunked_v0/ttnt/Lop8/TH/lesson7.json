@@ -1,0 +1,272 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d08d291a05e1e93e71e6110e427a4d7165b6ab71",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 383,
+      "length_token": 190,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Mục tiêu:\nBÀI 7. THIẾT KẾ KỊCH BẢN HỘI THOẠI VÀ TÍNH CÁCH CHATBOT\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận dạng và phân biệt được luồng hội thoại và kịch bản hội thoại.\n- Xây dựng được kịch bản cho một chức năng cụ thể của chatbot.\n- Xác định được tính cách của chatbot thông qua nội dung phản hồi."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "27411098fe56ca1c910741c3acdb6c28505b2147",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 778,
+      "length_token": 394,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Luồng hội thoại là bản đồ tổng thể, trình bày dưới dạng sơ đồ hoặc biểu đồ, thể hiện trình tự các bước trong cuộc hội thoại.\n- Kịch bản hội thoại là nội dung chi tiết từng bước trong luồng, bao gồm lời thoại cụ thể, câu hỏi trắc nghiệm, phản hồi theo từng lựa chọn, được trình bày dưới dạng văn bản đối thoại.\n- Luồng và kịch bản khác nhau ở mức độ khái quát: luồng mang tính tổng thể, kịch bản tập trung vào chi tiết cụ thể.\n- Tính cách của chatbot là cách thể hiện lời nói, thái độ và hành vi giao tiếp để tạo cảm giác giống như con người khi trò chuyện.\n- Việc chọn phong cách lời thoại phù hợp giúp chatbot tạo cảm giác gần gũi hoặc chuyên nghiệp, tuỳ mục đích sử dụng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a73628625bf2ab67de6a4d97f08a28a1c3e84b56",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 919,
+      "length_token": 446,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dafd90930c5358dee9126574adbee03a8bfe0b3f",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Câu hỏi và bài tập:\n- 7.1. Trong chatbot, luồng hội thoại là gì?\n- A. Chuỗi các lệnh điều khiển chatbot hoạt động.\n- B. Một chuỗi các câu hỏi được sắp xếp ngẫu nhiên.\n- C. Chuỗi các bước trò chuyện theo thứ tự để đạt mục tiêu.\n- D. Tên gọi của một nhóm dữ liệu ngôn ngữ.\n- 7.2. Kịch bản hội thoại của chatbot thường được thiết kế với mục đích nào sau đây?\n- A. Lưu dữ liệu từ người dùng vào bộ nhớ.\n- B. Điều khiển giao diện người dùng.\n- C. Hướng dẫn chatbot phản hồi theo tình huống cụ thể.\n- D. Mô tả toàn bộ mã nguồn.\n- 7.3. Một chatbot được thiết kế tốt cần có phản hồi phù hợp trong các tình huống nào sau đây?\n- A. Khi người dùng viết sai chính tả.\n- B. Khi người dùng im lặng.\n- C. Khi người dùng đưa ra yêu cầu không có trong kịch bản.\n- D. Tất cả các phương án trên.\n- 7.4. Tại sao cần thiết kế luồng hội thoại trước khi lập trình chatbot?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "a0e0bfd74963ae753f5544111be1d225e02b1273",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1233,
+      "length_token": 567,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dafd90930c5358dee9126574adbee03a8bfe0b3f",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- 7.4. Tại sao cần thiết kế luồng hội thoại trước khi lập trình chatbot?\n- A. Giúp chatbot biết vẽ hình.\n- B. Tránh chatbot bị treo khi trả lời.\n- C. Đảm bảo phản hồi có logic và mạch lạc.\n- D. Rút ngắn thời gian tải ứng dụng.\n- 7.5. Mỗi phát biểu sau đây về một kịch bản hội thoại hiệu quả là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------|--------|-------|\n| a) Có thứ tự rõ ràng trong phản hồi. | | |\n| b) Phản hồi giống nhau cho mọi người dùng. | | |\n| c) Phản hồi dựa vào nội dung người dùng đưa ra. | | |\n| d) Phản hồi ngẫu nhiên để tạo bất ngờ. | | |\n7.6. Mỗi phát biểu sau đây về những yếu tố thể hiện tính cách của chatbot là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------|--------|-------|\n| a) Cách dùng từ trong phản hồi. | | |\n| b) Thời gian phản hồi tin nhắn. | | |\n| c) Loại phông chữ trong ứng dụng. | | |\n| d) Biểu tượng cảm xúc trong lời thoại. | | |\n7.7. Cho đoạn hội thoại:\nChatbot:\nXin chào, bạn cần tìm hiểu về chủ đề gì?\nNgười dùng:\nLịch sử.\nChatbot:\nBạn quan tâm tới thời kì nào: cổ đại, trung đại hay hiện đại?\nNgười dùng:\nTrung đại.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "022bccf87b898940c81af515adc59fd2288c60ed",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1156,
+      "length_token": 516,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dafd90930c5358dee9126574adbee03a8bfe0b3f",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Câu hỏi và bài tập:\n...\nChatbot:\nBạn quan tâm tới thời kì nào: cổ đại, trung đại hay hiện đại? Người dùng:\nTrung đại.\n- a) Chatbot cần xử lí bao nhiêu bước trong kịch bản?\n- b) Liệt kê nội dung cần kiểm tra ở mỗi bước.\n3. 7.8. Lan tạo chatbot cho thư viện trường. Một người dùng hỏi: 'bạn có biết hôm nay trường có tiết mục văn nghệ không?' nhưng chatbot không phản hồi vì chưa có trong kịch bản. Vậy Lan cần bổ sung nội dung gì để chatbot có thể trả lời câu hỏi này một cách thích hợp?\n4. 7.9. Ghép mỗi khái niệm với một định nghĩa tương ứng.\n| Khái niệm | Định nghĩa |\n|-----------------------|------------------------------------------------------------------------------------------------------|\n| a) Luồng hội thoại | 1) Trình tự các bước trò chuyện có mục tiêu rõ ràng. |\n| b) Kịch bản hội thoại | 2) Cách chatbot sử dụng ngôn ngữ, giọng điệu để tạo ấn tượng. |\n| c) Tính cách chatbot | 3) Kế hoạch các tình huống và phản hồi tương ứng đã được lập trình trước. |\n| d) Từ khoá | 4) Là từ hoặc cụm từ đặc biệt, xuất hiện trong câu trả lời, giúp chatbot xác định ý định người dùng. |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "4a7e9423ce0d5ce06d039b37b500932bb765fa3b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 858,
+      "length_token": 430,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dafd90930c5358dee9126574adbee03a8bfe0b3f",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n|\n| d) Từ khoá | 4) Là từ hoặc cụm từ đặc biệt, xuất hiện trong câu trả lời, giúp chatbot xác định ý định người dùng. |\n- 7.10. Ghép mỗi tương tác của người dùng với phản hồi tương ứng của chatbot.\nTương tác của người dùng\n- a) Người dùng gõ \"mình cần tư vấn chọn sách\".\n- b) Người dùng gõ sai từ: \"sao ban lac\".\n- c) Người dùng gõ: \"bạn bao nhiêu tuổi?\".\nPhản hồi của chatbot\n- 1) Phản hồi khéo léo vì đây không là yêu cầu chính.\n- 2) Chuyển sang nhánh giới thiệu sách.\n- 3) Gợi ý sửa lỗi chính tả.\n4. 7.11. Nếu thiết kế một chatbot tư vấn học tập cho học sinh lớp 8, em sẽ xây dựng lời thoại như thế nào để chatbot thân thiện và phù hợp với lứa tuổi người dùng?\n5. 7.12. Nêu điểm giống và khác nhau giữa 'luồng hội thoại' và 'kịch bản hội thoại'. Lấy ví dụ minh hoạ."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1a462adee7864fd3b66487466c76b07e606e63a2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 949,
+      "length_token": 441,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\nNhiệm vụ 7.1: So sánh chatbot có kịch bản và chatbot không có kịch bản\nKhi xây dựng chatbot hỗ trợ ôn tập môn Toán lớp 8 có phần quan trọng của chatbot là giúp học sinh lựa chọn chủ đề học tập (ví dụ: phương trình, bất phương trình, hình học,...). Em hãy tạo hai chatbot:\n- Chatbot 1: Không có kịch bản, chỉ dùng từ khoá để nhận biết chủ đề.\n- Chatbot 2: Có kịch bản, gồm luồng hội thoại có điều hướng và sử dụng biến để ghi nhớ tên người dùng.\nSau đó, em hãy thử nghiệm chatbot với nhiều câu hỏi và tình huống để so sánh hiệu quả giữa hai cách xây dựng chatbot.\nHướng dẫn:\nBước 1. Tạo chatbot 1 (không có kịch bản).\n- Thiết lập chatbot phản hồi theo từ khoá: Nếu phát hiện từ khoá 'phương trình' thì đưa ra nội dung ôn tập phương trình.\nTương tự cho từ khoá khác như 'bất phương trình', 'hình học',...\nNếu không có từ khoá thì chatbot nói: \" Em vui lòng hỏi rõ hơn! \"\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "edfe64a2acb9cc5f074cd9932ef1677e0c427394",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1219,
+      "length_token": 530,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\n...\nNếu không có từ khoá thì chatbot nói: \" Em vui lòng hỏi rõ hơn! \"\n- Trải nghiệm chatbot tương tự ở liên kết hoặc mã QR: https://scratch.mit.edu/projects/1201148148/fullscreen\nHình 7.1. Chương trình chatbot không có kịch bản\nBước 2. Tạo chatbot 2 (có kịch bản và biến).\n- Kịch bản:\n+ Bắt đầu bằng việc chatbot hỏi tên người dùng và lưu vào biến ten\\_hoc\\_sinh.\n+ Tiếp theo, chatbot hỏi: ' Chào [ten\\_hoc\\_sinh], em muốn ôn phần nào? '.\n+ Dựa vào lựa chọn, chatbot cung cấp nội dung phù hợp.\n+ Sau phần ôn tập, chatbot hỏi tiếp: ' Em có muốn làm một bài tập thử không? '.\n+ Nếu người dùng nhập câu không rõ, ví dụ: 'giải bài Này','tiếp theo đi',... thì chatbot phản hồi dựa vào trạng thái trước.\n- Các biến trạng thái trong hội thoại, ý nghĩa và giá trị có thể của biến như bảng sau:\n| Tên biến | Ý nghĩa | Giá trị có thể |\n|--------------|-----------------------------------------|--------------------------------------------------|\n| ten_hoc_sinh | Tên người dùng đang sử dụng hệ thống. | Tên riêng như 'an', 'minh', 'lan',... |\n| noi_dung | Nội dung cụ thể liên quan đến môn toán. | 'phương trình', 'hằng đẳng thức', 'hình học',... |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "86edd8ed0e9dac673f7bc6abbc298653b2917e17",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1603,
+      "length_token": 688,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\n...\n| 'phương trình', 'hằng đẳng thức', 'hình học',... |\n- Trải nghiệm chatbot tương tự ở liên kết hoặc mã QR: https://scratch.mit.edu/projects/1201144488/fullscreen\nHình 7.2. Đoạn chương trình hỏi tên và lưu biến\nHình 7.3. Đoạn chương trình hỏi tên, lưu biến và đưa gợi ý\nBước 3. Thử nghiệm và thu thập kết quả.\n- Em hãy sử dụng các đầu vào giống nhau cho cả hai chatbot. Ví dụ:\n+ 'tư vấn giúp em phần phương trình'.\n+ 'giải bài này giúp em với'.\n- Thu thập kết quả và điền vào bảng so sánh theo mẫu.\n| Câu nhập của người dùng | Chatbot 1 phản hồi (không kịch bản) | Chatbot 2 phản hồi (có kịch bản) |\n|------------------------------------|---------------------------------------|------------------------------------|\n| 'tư vấn giúp em phần phương trình' | Trả lời đúng | Trả lời đúng, chào tên học sinh |\n| … | … | … |\nBước 4. Đánh giá theo tiêu chí.\nDựa vào kết quả ở Bước 3, em hãy điền Có hoặc Không vào bảng trên phiếu so sánh đã chuẩn bị trước theo mẫu sau.\n| Tiêu chí | Chatbot 1 | Chatbot 2 |\n|-----------------------------------------------------------------------|-------------|-------------|\n| Có đưa ra gợi ý để điều hướng người dùng không? | … | … |\n| Có trả lời nhanh khi người dùng dùng đúng từ khoá không? | | |\n| Có ghi nhớ thông tin như tên hoặc chủ đề đã nói không? | … | … |\n| Có phản hồi phù hợp với từng người dùng và ngữ cảnh không? | … | … |\n| Có thể trả lời một nội dung cụ thể mà không cần qua nhiều bước không? | … | … |\n| Có dễ bị nhầm khi câu hỏi không rõ ràng không? | | |\nBước 5. Trình bày.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "9656d53cf93a106025e786e28d3045d0287c4ec0",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1279,
+      "length_token": 629,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\n...\n| | |\nBước 5. Trình bày.\n- Từ các bước trên, em hãy rút ra kết luận về kịch bản bằng cách trả lời các câu hỏi sau:\n+ Chatbot nào hiệu quả hơn?\n+ Vì sao kịch bản lại quan trọng trong việc thiết kế chatbot hỗ trợ học tập?\n- Trình bày kết quả và đánh giá trước lớp hoặc nhóm thảo luận.\nNhiệm vụ 7.2: So sánh chatbot có tính cách khác nhau\nEm đang phát triển một chatbot hỗ trợ ôn tập Toán lớp 8 cho học sinh trong trường. Để tạo cảm giác thân thiện và phù hợp với từng người dùng, em muốn thử nghiệm hai chatbot có tính cách khác nhau: một chatbot nghiêm túc, chuẩn mực và một chatbot vui vẻ, thân thiện.\nEm hãy lập trình và dùng thử để nhận xét về sự khác biệt trong trải nghiệm của người dùng khi sử dụng hai chatbot này.\nHướng dẫn:\nBước 1. Tạo chatbot 1 (lời chào nghiêm túc).\nSử dụng lời chào trang trọng, ngắn gọn, trung tính.\nVí dụ: ' Xin chào. Bạn vui lòng chọn phần kiến thức cần ôn tập. '\nHình 7.5. Đoạn chương trình khởi đầu của chatbot nghiêm túc ►\nBước 2. Tạo chatbot 2 (lời chào thân thiện).\nSử dụng lời chào vui vẻ, gần gũi, có cảm xúc.\nVí dụ: ' Hello! Mình cùng ôn toán siêu tốc nhé '.\nHình 7.6. Đoạn chương trình khởi đầu của chatbot thân thiện\nBước 3. Trải nghiệm và ghi cảm nhận.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "4488e7953d2a70cb98055450978e2e01e6ee1589",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1103,
+      "length_token": 499,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\n...\nĐoạn chương trình khởi đầu của chatbot thân thiện\nBước 3. Trải nghiệm và ghi cảm nhận.\n- Sau khi xây dựng hai chatbot, em hãy dùng thử phần chào hỏi và đánh giá nhanh qua các câu hỏi.\n- Ghi nhận cảm giác ban đầu bằng cách trả lời một số câu hỏi về cảm giác, trải nghiệm.\nVí dụ:\n+ Cảm thấy gần gũi/dễ chịu hay nghiêm túc/rõ ràng?\n+ Có muốn tiếp tục trò chuyện không?\n+ Phù hợp với môi trường học tập nào?\nBước 4. So sánh chatbot.\nĐưa ra nhận định của em bằng cách trả lời ngắn gọn các câu hỏi theo mẫu so sánh như sau:\n| Tiêu chí | Chatbot nghiêm túc | Chatbot thân thiện |\n|---------------------------------------------------------|----------------------|----------------------|\n| Chatbot sử dụng từ ngữ như thế nào? | … | … |\n| Cảm giác của người dùng khi sử dụng chatbot ra sao? | … | … |\n| Đối tượng nào phù hợp với chatbot này? | … | … |\n| Liệu người dùng có muốn tiếp tục sử dụng không? Vì sao? | … | … |\nBước 5. Trình bày kết luận.\nTrả lời câu hỏi và trình bày về ý kiến của em khi áp dụng tính cách cho chatbot:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "55d74d3987a1584cc5d1c2cb264616b4642acb06",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 303,
+      "length_token": 150,
+      "title": "",
+      "heading_path": "ttnt/Lop8/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b52ed5d90958ce7aa0ff20cb2e30bfbb682e6fe9",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 8 Bài 7\"]\n### Thực hành:\n...\nTrình bày kết luận. Trả lời câu hỏi và trình bày về ý kiến của em khi áp dụng tính cách cho chatbot:\n- Em cảm thấy lời chào nào phù hợp với em hơn? Vì sao?\n- Nếu thiết kế chatbot cho lớp mình, em sẽ chọn kiểu lời chào nào?"
+  }
+]

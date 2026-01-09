@@ -1,0 +1,111 @@
+BÀI 5. NHẬN DẠNG TƯ THẾ VÀ CHUYỂN ĐỘNG
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ phát triển khả năng:
+- Nhận biết được yếu tố ảnh hưởng như ánh sáng, khoảng cách, trang phục.
+- Tạo được mô hình nhận dạng tư thế và chuyển động cơ bản trên phần mềm học máy.
+- Cải thiện được mô hình bằng cách thêm dữ liệu đa dạng.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Để AI nhận dạng đúng tư thế và chuyển động cần đảm bảo: ánh sáng rõ;  khoảng cách phù hợp;  trang phục đơn giản khi thu thập dữ liệu.
+- Ba bước dạy máy tính nhận dạng tư thế và chuyển động:
+- Bước 1. Nhập hình ảnh mẫu;
+- Bước 2. Huấn luyện máy tính phân loại các đối tượng qua hình ảnh;
+- Bước 3. Thử nghiệm kiến thức máy tính đã học được.
+- 5.1. Yếu tố nào sau đây quan trọng nhất để AI nhận dạng chính xác tư thế?
+- A. Ánh sáng đầy đủ.
+- B. Số lượng màu của trang phục.
+- C. Màu nền sặc sỡ.
+- D. Tốc độ kết nối Internet.
+
+## Heading: Câu hỏi và bài tập
+
+- 5.2. Nếu hình ảnh tư thế bị mờ do thiếu ánh sáng, kết quả thử nghiệm mô hình thường là:
+- A. Nhận dạng chính xác hơn.
+- B. Nhận dạng sai hoặc không nhận dạng được.
+- C. Mô hình tự động điều chỉnh.
+- D. Không ảnh hưởng.
+- 5.3. Khi người mẫu đứng quá gần hoặc quá xa camera, AI dễ gặp vấn đề gì?
+- A. Nhận dạng sai tư thế.
+- B. Tăng tốc độ xử lí.
+- C. Tự động phóng to ảnh.
+- D. Hiển thị cảnh báo 'thành công'.
+- 5.4. Bạn Minh thấy AI nhầm tư thế 'giơ tay' khi mặc trang phục hoạ tiết phức tạp. Để khắc phục, em nên:
+- A. Thêm ảnh mẫu với trang phục đơn giản.
+- B. Giảm độ nhạy của camera.
+- C. Đổi tên lớp tư thế.
+- D. Tắt camera.
+- 5.5. Để tạo lớp mới Ngồi tập trung trong Teachable Machine, em chọn:
+- A. Add a class .
+- B. Train Model .
+- C. Preview .
+- D. Export Model .
+- 5.6. Sau khi đã thu thập đủ ảnh mẫu cho các lớp, em chọn nút nào để bắt đầu huấn luyện?
+- A. Preview .
+- B. Train Model
+- .
+- C. Add a class .
+- D. Clear Data .
+- 5.7. Muốn thử xem AI phân loại tư thế đúng hay không, em sử dụng tính năng:
+- A. Export Model .
+- B. Preview .
+- C. Add a class .
+- D. Clear Data .
+5.8. Em hãy ghép mỗi thao tác với bước tương ứng trong quy trình học máy:
+Thao tác
+- a) Chụp và tải 50 ảnh mẫu tư thế giơ tay trái.
+- b) Nháy nút Train Model .
+- c) Vào mục Preview và thử giơ tay.
+- d) Nháy nút Export Model để lấy link mô hình.
+Bước học máy
+1. Thu thập dữ liệu.
+2. Xuất mô hình.
+3. Thử nghiệm mô hình.
+4. Huấn luyện mô hình.
+5.9. Em hãy ghép mỗi yếu tố với tác dụng tương ứng khi quay video nhận dạng tư thế:
+Yếu tố
+- a) Ánh sáng đầy đủ.
+- b) Khoảng cách phù hợp.
+- c) Trang phục đơn giản.
+- d) Trang phục họa tiết rối.
+Tác dụng
+1. Tránh lẫn nền với người mẫu.
+2. AI thu đủ toàn bộ hình dáng cơ thể.
+3. Giúp AI dễ dàng nhận biết vị trí tay, chân và các bộ phận cơ thể.
+4. Gây nhầm lẫn khi phân tích hình dáng.
+Chọn từ/ cụm từ thích hợp thay vào chỗ trống trong các câu 5.10 và 5.11.
+- 5.10. Bước \_\_\_\_\_\_\_\_ giúp máy học cách phân biệt các tư thế dựa trên ảnh mẫu.
+- 5.11. Khi muốn đánh giá ngay khả năng phân loại tư thế của mô hình, em sử dụng chức năng \_\_\_\_\_\_\_\_.
+- 5.12. Em hãy liệt kê ba yếu tố quan trọng cần lưu ý khi thu thập ảnh mẫu cho mô hình nhận dạng tư thế (ánh sáng, khoảng cách, trang phục) và giải thích ngắn vì sao mỗi yếu tố đó lại quan trọng.
+
+## Heading: Thực hành
+
+Nhiệm vụ. Lớp học của em đang thử nghiệm một hệ thống hỗ trợ giáo viên quan sát học sinh bằng camera để nhận biết khi nào học sinh đang ngồi học tập trung và khi nào các bạn giơ tay xin phát biểu. Tuy nhiên, hệ thống gặp khó khăn khi ánh sáng trong lớp bị yếu, ví dụ như vào cuối buổi chiều hoặc khi có sự cố mất điện.
+Xây dựng mô hình nhận dạng hành động Ngồi tập trung và Giơ tay phát biểu trong điều kiện thiếu sáng .
+Hướng dẫn
+(phần hướng dẫn dưới đây sử dụng phần mềm học máy Teachable Machine.)
+Bước  1. Truy  cập  phần  mềm  học  máy Teachable  Machine tại  trang  web https://teachablemachine.withgoogle.com/.
+Chọn Get Started → Pose Project để  hiển  thị  các  bước  dạy  máy nhận dạng (hình 5.1).
+Hình 5.1. Ba bước dạy máy tính nhận dạng tư thế trên Teachable Machine
+Bước 2. Đặt tên cho lớp dữ liệu Class 1 thành Ngồi tập trung (thiếu sáng) và Class 2 thành Giơ tay phát biểu (thiếu sáng) (hình 5.2).
+Hình 5.2. Tạo các lớp nhận dạng tư thế
+Trong bài học này, chúng ta sẽ thực hành với việc nhập hình ảnh đã chụp sẵn từ ở nhà, do trên lớp học có thể không có sẵn các điều kiện thiếu sáng phù hợp (hình 5.3).
+a) Ngồi tập trung trong điều kiện thiếu sáng
+b) Giơ tay phát biểu trong điều kiện thiếu sáng
+Hình 5.3. Ảnh chuẩn bị sẵn cho các lớp dữ liệu
+Bước 3. Nháy nút Upload để tải lên ảnh đã chụp sẵn ở nhà với tư thế ngồi tập trung trong điều kiện thiếu sáng. Cần chuẩn bị từ 15 - 20 ảnh chụp ở nhà (hình 5.4).
+Hình 5.4. Tải hình ảnh lên
+Bước 4. Sau khi tải lên số lượng ảnh vừa đủ (15-20 mẫu ảnh), ta có lớp (class) đầu tiên Ngồi tập trung (thiếu sáng) (hình 5.5).
+Hình 5.5. Lớp đầu tiên Ngồi tập trung (thiếu sáng)
+Bước 5. Tương tự với lớp Giơ tay phát biểu (thiếu sáng) (hình 5.6).
+Hình 5.6. Tạo lớp thứ hai Giơ tay phát biểu (thiếu sáng)
+Bước 6. Nháy chuột vào nút Training Model để máy tính học và biết cách phân loại đối tượng qua hình ảnh của chúng (hình 5.7).
+Hình 5.7. Máy tính học để phân loại đối tượng
+Bước 7. Sau khi máy học xong, em thực hiện các tư thế trong các điều kiện ánh sáng bình thường để kiểm tra khả năng phân loại tư thế của máy, bằng cách bật Input từ OFF thành ON (hình 5.8).
+Ngoài việc tạo mô hình nhận dạng tư thế và chuyển động trong điều kiện thiếu sáng, em có thể thực hành tại nhà với các điều kiện khác như:
+Hình 5.8. Bật thiết bị nhập để kiểm thử khả năng nhận dạng tư thế của máy tính
+- 1) Trang phục phức tạp (trang phục nhiều màu sắc sặc sỡ).
+- 2) Khoảng cách không phù hợp (người ở rất gần hoặc rất xa góc camera).

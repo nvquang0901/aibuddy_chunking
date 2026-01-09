@@ -1,0 +1,380 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7253f76b3f7d6dc6411bd796db320b50e340569f",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 324,
+      "length_token": 151,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Kể tên được ít nhất hai việc trong đời sống có đặc điểm của Bài toán phân loại.\n- Nói được vai trò của Học có giám sát trong các ứng dụng đó.\n- Làm được mô hình đơn giản minh hoạ ứng dụng Học máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5f5d4ac59fceaebd1687f4d6247917f4d58d46f8",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 882,
+      "length_token": 444,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Bài toán phân loại là một trong hai bài toán chính của Học có giám sát trong Học máy. Bài toán phân loại xuất hiện rộng rãi trong các ứng dụng thực tế, từ những ứng dụng thông thường trong đời sống như nhận dạng khuôn mặt, phân loại sản phẩm,… đến những ứng dụng trong khoa học như chẩn đoán bệnh,…\n- Học có giám sát giúp máy tính phân loại hoặc dự đoán dựa trên dữ liệu đã gán nhãn. Đây là nền tảng của nhiều ứng dụng AI thực tế như nhận dạng hình ảnh, chẩn đoán bệnh, lọc thư điện tử, dự đoán giá cả,…\n- 7.1. Vì sao máy tính cần dựa vào dữ liệu đã gán nhãn để phân loại hình ảnh mới?\n- A. Để nhận dạng cảm xúc của người dùng.\n- B. Để tự động thu thập thêm hình ảnh mới.\n- C. Để học được các đặc điểm của từng loại dữ liệu.\n- D. Để xác định đâu là hình ảnh có màu sắc đẹp hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "72a0e60710c807778203c307fff299a0eea45e9f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 925,
+      "length_token": 461,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n- 7.2. Lợi ích của việc ứng dụng Học có giám sát trong đời sống là gì?\n- A. Giúp máy tính tự học mà không cần dữ liệu gán nhãn.\n- B. Giúp máy tự tạo ra các công thức học tập mới.\n- C. Giảm sai sót trong phân loại dữ liệu.\n- D. Cho phép máy hoạt động mà không cần dữ liệu.\n- 7.3. Khi mô hình đã được huấn luyện tốt, máy tính có thể làm gì?\n- A. Tự động phân loại hình ảnh mới theo các nhãn đã học.\n- B. Dự đoán giá bán của quả táo theo thời gian.\n- C. Nhận dạng ảnh bất kì dù không liên quan đến dữ liệu đã học.\n- D. Tạo biểu đồ để so sánh các loại quả.\n- 7.4. Mai đang xây dựng một mô hình để giúp máy tính tự động nhận dạng ảnh của hoa hồng, hoa cúc và hoa lan. Mai đã chuẩn bị nhiều ảnh, gán nhãn từng ảnh theo tên loài hoa, rồi đưa vào phần mềm để máy học cách phân biệt chúng. Theo em, Mai đang thực hiện dạng bài toán nào sau đây?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ffa537c1bcf5a0d47760647790572bad3c51c43f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1227,
+      "length_token": 610,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- 7.4. Mai đang xây dựng một mô hình để giúp máy tính tự động nhận dạng ảnh của hoa hồng, hoa cúc và hoa lan. Mai đã chuẩn bị nhiều ảnh, gán nhãn từng ảnh theo tên loài hoa, rồi đưa vào phần mềm để máy học cách phân biệt chúng. Theo em, Mai đang thực hiện dạng bài toán nào sau đây?\n- A. Bài toán dự đoán số lượng cánh hoa.\n- B. Bài toán phân loại hình ảnh theo nhãn đã biết.\n- C. Bài toán tính khoảng cách giữa các bông hoa.\n- D. Bài toán tạo hình ảnh mới từ dữ liệu cũ.\n- 7.5. Muốn cải thiện độ chính xác mô hình phân loại rau quả, bước nào sau đây là phù hợp nhất?\n- A. Thu thập thêm ảnh đa dạng của mỗi loại rau quả.\n- B. Giảm số nhãn phân loại.\n- C. Xoá hết nhãn khỏi dữ liệu huấn luyện.\n- D. Chỉ sử dụng ảnh chất lượng cao nhất.\n- 7.6. Chọn cụm từ thích hợp ( đánh giá, thu thập, gán nhãn, triển khai ) thay vào chỗ trống trong câu sau:\nTrong quy trình xây dựng mô hình phân loại đơn giản, bước cuối cùng thường là \\_\\_\\_\\_\\_\\_\\_\\_ để đánh giá hiệu suất.\n- 7.7. Vai trò chính của Học có giám sát trong bài toán phân loại là:\n- A. Phân loại dữ liệu mới dựa trên mô hình đã huấn luyện.\n- B. Tự động tạo nhãn cho dữ liệu chưa gán.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "78fd280c22d87ce32b03413c41d8c136bde189c7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 986,
+      "length_token": 484,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- B. Tự động tạo nhãn cho dữ liệu chưa gán.\n- C. Tăng dung lượng lưu trữ dữ liệu.\n- D. Tạo dữ liệu tổng hợp mới.\n- 7.8. Trong lĩnh vực công nghiệp, Học máy có giám sát có thể hỗ trợ gì?\n- A. Kiểm tra chất lượng sản phẩm theo tiêu chí 'đạt' hoặc 'lỗi'.\n- B. Dự đoán doanh thu tương lai.\n- C. Tự động tạo báo cáo tài chính.\n- D. Nâng cao hiệu quả việc vận chuyển hàng hoá.\n- 7.9. Phương án nào sau đây là ví dụ của bài toán phân loại trong lĩnh vực y tế?\n- A. Dự đoán số lượng bệnh nhân sẽ nhập viện.\n- B. Phân tích mức chi phí điều trị trung bình mỗi trường hợp.\n- C. Phân loại ảnh X-quang thành 'bình thường' hoặc 'viêm phổi'.\n- D. Tính toán thời gian nằm viện trung bình của bệnh nhân.\n- 7.10. Trong một thí nghiệm, mô hình phân loại được huấn luyện để nhận biết ba loại phương tiện là 'xe đạp', 'xe máy' và 'ô tô'. Nếu đưa vào một bức ảnh có hình 'xe buýt' thì mô hình sẽ xử lí như thế nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "0a79b1bcb8a87e3cee13cb4fc6a9732b0f3a10dd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1295,
+      "length_token": 603,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- 7.10. Trong một thí nghiệm, mô hình phân loại được huấn luyện để nhận biết ba loại phương tiện là 'xe đạp', 'xe máy' và 'ô tô'. Nếu đưa vào một bức ảnh có hình 'xe buýt' thì mô hình sẽ xử lí như thế nào?\n- A. Gán ảnh vào nhóm có đặc điểm gần giống nhất.\n- B. Thông báo lỗi do gặp dữ liệu lạ.\n- C. Bỏ qua ảnh không thuộc nhãn nào đã biết.\n- D. Tự động tạo ra một nhãn mới cho xe buýt.\n- 7.11. Các ví dụ sau đây thể hiện bài toán phân loại là đúng hay sai?\n- 7.12. Khi bắt đầu xây dựng một mô hình đơn giản để phân biệt giữa quả táo và quả chuối, bước nào sau đây cần được thực hiện trước tiên?\n- A. Thu thập hình ảnh các loại quả và gán nhãn tương ứng.\n- B. Triển khai mô hình lên ứng dụng.\n- C. Đánh giá độ chính xác của mô hình.\n- D. Xoá nhãn khỏi dữ liệu.\n| Ví dụ | Đúng | Sai |\n|-----------------------------------------------------------|--------|-------|\n| a) Phân loại email vào thư mục 'spam' hoặc 'hộp thư đến'. | | |\n| b) Dự đoán giá nhà trong tương lai. | | |\n| c) Phân loại trái cây chín hoặc chưa chín. | | |\n| d) Phân tích xu hướng thị trường chung. | | |\n- 7.13. Trong bài toán máy tính phân biệt quả táo và quả chuối bằng hình ảnh, thông tin nào sau đây thường được dùng để nhận biết?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "4c3bc9f365f4a8b8db59edab295acc61f49a80e3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1328,
+      "length_token": 603,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- 7.13. Trong bài toán máy tính phân biệt quả táo và quả chuối bằng hình ảnh, thông tin nào sau đây thường được dùng để nhận biết?\n- A. Màu sắc và hình dạng của quả.\n- B. Giá bán của quả.\n- C. Số lượng quả trong giỏ.\n- D. Độ ẩm của đất trồng quả.\n- 7.14. Chọn cụm từ thích hợp ( dữ liệu huấn luyện, dữ liệu ngẫu nhiên, siêu tham số ) thay vào chỗ trống trong câu sau:\nHệ thống Học máy có giám sát thường sử dụng \\_\\_\\_\\_\\_\\_\\_\\_ để huấn luyện mô hình phân loại.\n- 7.15. Dữ liệu huấn luyện trong Học có giám sát là:\n- A. Tập dữ liệu đã được gán nhãn.\n- B. Tập dữ liệu chưa gán nhãn.\n- C. Tập dữ liệu dùng để kiểm thử mô hình.\n- D. Tập dữ liệu dùng cho phân tích cụm.\n- 7.16. Mỗi phát biểu sau đây là đúng hay sai?\n- 7.17. Ghép mỗi ứng dụng của Học có giám sát ở cột A với một lĩnh vực tương ứng ở cột B.\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------|--------|-------|\n| a) Học có giám sát bao gồm cả bài toán phân loại và dự đoán. | | |\n| b) Dữ liệu huấn luyện phải được gán nhãn trước khi đưa vào mô hình. | | |\n| c) Kết quả đầu ra của bài toán phân loại luôn là một giá trị số thực liên tục. | | |\n| d) Học có giám sát không cần dữ liệu kiểm thử để đánh giá. | | |\nCột A\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "15ac025b930406f2eef2bdcd465a7f790ac79248",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1449,
+      "length_token": 677,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "38a86f2cd887d80220c1d87fcadfc76b65463068",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Câu hỏi và bài tập:\n...\n- 7.17. Ghép mỗi ứng dụng của Học có giám sát ở cột A với một lĩnh vực tương ứng ở cột B. | Phát biểu | Đúng | Sai | |--------------------------------------------------------------------------------|--------|-------| | a) Học có giám sát bao gồm cả bài toán phân loại và dự đoán. | | | | b) Dữ liệu huấn luyện phải được gán nhãn trước khi đưa vào mô hình. | | | | c) Kết quả đầu ra của bài toán phân loại luôn là một giá trị số thực liên tục. | | | | d) Học có giám sát không cần dữ liệu kiểm thử để đánh giá. | | | Cột A\n- a) Nhận dạng khuôn mặt\n- b) Phân loại chất lượng sản phẩm\n- c) Dự đoán giá cổ phiếu\n- d) Phân loại các loại phương tiện\nCột B\n- 1) Công nghiệp\n- 2) An ninh\n- 3) Tài chính\n- 4) Giao thông\n- 7.18. Trong các ví dụ sau, tình huống thuộc bài toán phân loại là:\n- A. Phân loại rau quả theo độ chín.\n- B. Dự đoán giá cổ phiếu ngày mai.\n- C. Dự đoán thời gian giao hàng.\n- D. Phân nhóm khách hàng theo thói quen mua sắm.\n- 7.19. Chọn cụm từ thích hợp ( phân loại, dự đoán, tuyến tính ) thay vào chỗ trống trong câu sau:\nBài toán \\_\\_\\_\\_\\_\\_\\_\\_ là một hình thức Học có giám sát, trong đó máy tính học từ dữ liệu đã gán nhãn để phân loại dữ liệu mới.\n- 7.20. Ghép các bước trong quy trình tạo mô hình phân loại ở cột A với mô tả tương ứng ở cột B.\nCột A\n- a) Thu thập ảnh mẫu\n- b) Gán nhãn dữ liệu\n- c) Huấn luyện mô hình\n- d) Đánh giá kết quả"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cbb24655a0d2082ab60b76c2a71f533a65b55c8a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 942,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\nNhiệm vụ 7.1. Khám phá bài toán phân loại qua tình huống thực tế\nTùng đăng một bức ảnh chụp lớp học lên Facebook và gắn thẻ (tag) bạn A trong ảnh. Vài ngày sau, khi Tùng đăng một bức ảnh khác, Facebook tự động gợi ý tên bạn A, mặc dù Tùng chưa từng gắn thẻ người này trong ảnh mới. Tùng thắc mắc: 'vì sao Facebook lại nhận ra bạn mình trong ảnh mới chỉ sau một lần gắn tên?'\nEm hãy thực hiện các yêu cầu sau:\n- Em có đồng ý rằng Facebook đã thực hiện một quá trình 'phân loại khuôn mặt' trong tình huống trên không? Vì sao?\n- Theo em, Facebook đã dùng dữ liệu nào để có thể nhận diện bạn A trong ảnh mới?\n- Hãy nêu thêm một ví dụ khác trong cuộc sống mà em cho là có sử dụng bài toán phân loại.\nCột B\n- 1) Sử dụng dữ liệu đã gán nhãn để đánh giá độ chính xác.\n- 2) Chụp hoặc thu thập hình ảnh cần phân loại.\n- 3) Cung cấp nhãn đúng cho ảnh trước khi huấn luyện.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "66b3e028115e4cbfdfebb743b2295361b35b73c3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 970,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n- 3) Cung cấp nhãn đúng cho ảnh trước khi huấn luyện.\n- 4) Sử dụng tập ảnh đã gán nhãn để điều chỉnh trọng số mô hình.\n- Em nghĩ việc sử dụng phân loại tự động trong tình huống trên mang lại lợi ích gì cho người dùng? Có thể có rủi ro gì không?\n- Hãy trình bày khái niệm bài toán phân loại theo cách hiểu của em để có thể phân biệt với các bài toán khác.\nHướng dẫn:\nBước 1. Phân tích tình huống.\nĐể hiểu Facebook đã làm gì trong tình huống đã cho, em hãy trả lời các câu hỏi sau:\n- Facebook đã sử dụng thông tin nào từ lần đăng ảnh trước?\n- Khi Facebook nhận ra khuôn mặt bạn A, đó có phải là hành động phân loại không? Vì sao?\nBước 2. Xác định dữ liệu liên quan.\nĐể nhận biết dữ liệu đầu vào và dữ liệu huấn luyện, em hãy trả lời các câu hỏi:\n- Dữ liệu nào đã có nhãn (ví dụ: ảnh đã gắn tên)? Dữ liệu nào là mới?\n- Facebook đã 'học' từ ảnh nào? Có điều gì đặc biệt ở bức ảnh đầu tiên?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "1d713d02f8ae8c042c3199da9358dbe177f5fea9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1061,
+      "length_token": 526,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n- Facebook đã 'học' từ ảnh nào? Có điều gì đặc biệt ở bức ảnh đầu tiên?\n- Ảnh mới có gì khác với ảnh trước?\nBước 3. Mở rộng liên hệ với cuộc sống.\nThực hiện những yêu cầu cụ thể và trả lời câu hỏi sau:\n- Tìm một tình huống khác em từng gặp hoặc biết đến có sử dụng phân loại tự động.\n- Ghi lại ví dụ đó và cho biết vì sao em nghĩ đó là bài toán phân loại.\n- Em đã từng thấy điện thoại tự nhận diện khuôn mặt chưa?\n- Có ứng dụng nào em dùng mà nó tự chia ảnh, thư, hay nhạc vào từng nhóm không?\nBước 4. Phân tích lợi ích và rủi ro.\nThực hiện những yêu cầu cụ thể và trả lời câu hỏi sau:\n- Ghi lại một lợi ích mà việc phân loại khuôn mặt mang lại cho người dùng.\n- Nêu một rủi ro hoặc bất tiện có thể xảy ra nếu máy phân loại sai.\n- Tùng được lợi gì khi Facebook gợi ý đúng tên bạn A?\n- Nếu Facebook nhận sai người, chuyện gì có thể xảy ra?\nBước 5. Rút ra khái niệm bài toán phân loại.\nHãy trả lời các câu hỏi sau để trình bày khái niệm bài toán phân loại theo cách hiểu của em:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "1083701c7a02776faedfd60d803b03150c3fbce8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1235,
+      "length_token": 599,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n- Nếu Facebook nhận sai người, chuyện gì có thể xảy ra?\nBước 5. Rút ra khái niệm bài toán phân loại.\nHãy trả lời các câu hỏi sau để trình bày khái niệm bài toán phân loại theo cách hiểu của em:\n- Trong bài toán phân loại, máy cần dự đoán điều gì từ dữ liệu đầu vào?\n- Kết quả đầu ra thường có dạng thế nào, nhãn đại diện cho một nhóm (lớp) đối tượng hay một giá trị liên tục?\n- Điều gì giúp em phân biệt bài toán phân loại với các loại bài toán khác trong học máy?\nNhiệm vụ 7.2. Ứng dụng Học có giám sát trong cuộc sống\nXét hai ví dụ sau:\nVí dụ 1. Nhà Nam có lắp camera thông minh ở cổng. Camera này có thể nhận diện khuôn mặt người đến gần và gửi thông báo về điện thoại. Ba của Nam đã dạy máy bằng cách đưa vào nhiều ảnh người thân kèm theo tên, nhờ đó camera có thể phân biệt người quen và khách lạ.\nVí dụ 2. Nam thích xem ứng dụng dự báo thời tiết. Khi hỏi vì sao phần mềm biết trước thời tiết, ba giải thích rằng nó đã học từ nhiều dữ liệu thời tiết cũ (như nhiệt độ, độ ẩm, gió,...) để dự đoán thời tiết ngày hôm sau.\nDựa trên hai ví dụ mà bạn Nam chia sẻ (camera nhận diện khuôn mặt và ứng dụng dự báo thời tiết), em hãy phân tích và cho biết:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "19de5ae1bdd1131814b07ce95d91cd49679f0c83",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1505,
+      "length_token": 708,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\nkhuôn mặt người đến gần và gửi thông báo về điện thoại. Ba của Nam đã dạy máy bằng cách đưa vào nhiều ảnh người thân kèm theo tên, nhờ đó camera có thể phân biệt người quen và khách lạ. Ví dụ 2. Nam thích xem ứng dụng dự báo thời tiết. Khi hỏi vì sao phần mềm biết trước thời tiết, ba giải thích rằng nó đã học từ nhiều dữ liệu thời tiết cũ (như nhiệt độ, độ ẩm, gió,...) để dự đoán thời tiết ngày hôm sau. Dựa trên hai ví dụ mà bạn Nam chia sẻ (camera nhận diện khuôn mặt và ứng dụng dự báo thời tiết), em hãy phân tích và cho biết:\n- Loại bài toán nào trong Học máy được sử dụng trong từng tình huống đã nêu?\n- Nêu vai trò của Học có giám sát trong những hoạt động thực tế.\n- Mô tả các thành phần dữ liệu đầu vào, dữ liệu huấn luyện và đầu ra.\nHướng dẫn:\nBước 1. Đọc kĩ yêu cầu và ví dụ.\n- Đọc lại hai ví dụ về:\n+ Camera thông minh nhận diện khuôn mặt;\n+ Ứng dụng dự báo thời tiết.\n- Chú ý xem cách máy học từ dữ liệu trong từng ví dụ như thế nào.\n+ Camera học từ ảnh gán nhãn tên người.\n+ Ứng dụng học từ dữ liệu thời tiết cũ.\nBước 2. Xác định loại bài toán học máy cho từng ví dụ.\n- Nhớ lại các loại bài toán học máy phổ biến:\n+ Học có giám sát (supervised learning): Có dữ liệu gán nhãn.\n+ Học không giám sát (unsupervised learning): Dữ liệu không có nhãn.\n+ Học tăng cường (reinforcement learning): Máy tự học qua thử-sai.\n- Đặt câu hỏi cho từng ví dụ:\n+ Camera nhận diện khuôn mặt có dùng ảnh gắn tên người không?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "9e492860d5a6f3d85ad78439074fe05653898d77",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1168,
+      "length_token": 524,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n+ Camera nhận diện khuôn mặt có dùng ảnh gắn tên người không?\n+ Ứng dụng dự báo thời tiết có dữ liệu kèm nhãn kết quả thực tế không?\n- Viết ra loại bài toán học máy phù hợp với từng ví dụ.\nBước 3. Phân tích vai trò của Học có giám sát trong thực tế.\n- Từ hai ví dụ, tự trả lời: Học có giám sát giúp máy dự đoán hoặc phân loại dựa trên dữ liệu đã biết.\n- Viết ra ít nhất hai vai trò em nhận thấy từ hai ví dụ trên, ví dụ:\n+ Hỗ trợ nhận diện, phân loại đối tượng (ví dụ: camera).\n+ Hỗ trợ dự đoán kết quả tương lai (ví dụ: dự báo thời tiết).\nBước 4. Xác định thành phần dữ liệu.\n- Lấy từng ví dụ và điền vào ba mục:\n+ Dữ liệu đầu vào: Thông tin máy nhận khi làm việc thực tế.\n+ Dữ liệu huấn luyện: Bộ dữ liệu dùng để dạy máy học trước khi sử dụng.\n+ Dữ liệu đầu ra: Kết quả máy trả về.\n- Hoàn thành bảng theo mẫu sau:\n| Ví dụ | Dữ liệu đầu vào | Dữ liệu huấn luyện | Dữ liệu đầu ra |\n|----------------------------|-------------------|----------------------|------------------|\n| Camera nhận diện khuôn mặt | | | |\n| Ứng dụng dự báo thời tiết | | | |\nBước 5. Kiểm tra và hoàn thiện bài.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "c9abbe2c147c4bb4f790cbd2be7fdd090ff18b35",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1518,
+      "length_token": 701,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n- Hoàn thành bảng theo mẫu sau:\n| Ví dụ | Dữ liệu đầu vào | Dữ liệu huấn luyện | Dữ liệu đầu ra |\n|----------------------------|-------------------|----------------------|------------------|\n| Camera nhận diện khuôn mặt | | | |\n| Ứng dụng dự báo thời tiết | | | |\nBước 5. Kiểm tra và hoàn thiện bài.\n- Kiểm tra những việc đã thực hiện:\n+ Đã trả lời đủ ba ý trong yêu cầu chưa?\n+ Từ ngữ em viết có rõ ràng, dễ hiểu không?\n- Em có thể bổ sung ví dụ minh hoạ thực tế khác mà em biết.\nNhiệm vụ 7.3. Dạy máy phân biệt trái cây và đồ ăn vặt\nBạn Trang muốn sử dụng công cụ Teachable Machine để huấn luyện máy tính phân loại đồ ăn vặt và trái cây, nhưng bạn không biết làm từ đâu. Em hãy giúp bạn Trang bằng cách thực hiện các yêu cầu sau:\n1. Tạo một mô hình học máy gồm hai lớp 'trái cây' và 'đồ ăn vặt' bằng công cụ Teachable Machine.\n2. Kiểm tra mô hình bằng ảnh mới, ghi lại kết quả và đưa ra nhận xét.\nHướng dẫn:\n( Hình ảnh và hướng dẫn sau đây sử dụng ứng dụng Teachable Machine của Google. Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự. )\n1. Tạo mô hình học máy gồm hai lớp 'trái cây' và 'đồ ăn vặt'.\nBước 1. Truy cập phần mềm Teachable Machine tại trang web:\nhttps://teachablemachine.withgoogle.com.\nChọn Get Started → Image Project (hình 7.1) để hiển thị các bước dạy máy nhận dạng hình ảnh.\nHình 7.1. Hướng dẫn truy cập phần dạy máy nhận dạng hình ảnh\nBước 2. Đổi tên các lớp mặc định:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "556e1187566092d0d93453e79b5ae04f63f238d6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1483,
+      "length_token": 731,
+      "source_file": "ttnt\\Lop7\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "890c0b0cd6fa0f465b5ccd3d08a117bde069bea3",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 7\"]\n### Thực hành:\n...\n1. Tạo mô hình học máy gồm hai lớp 'trái cây' và 'đồ ăn vặt'. Bước 1. Truy cập phần mềm Teachable Machine tại trang web: https://teachablemachine.withgoogle.com. Chọn Get Started → Image Project (hình 7.1) để hiển thị các bước dạy máy nhận dạng hình ảnh. Hình 7.1. Hướng dẫn truy cập phần dạy máy nhận dạng hình ảnh Bước 2. Đổi tên các lớp mặc định:\n- Lớp 1: 'trái cây'.\n- Lớp 2: 'đồ ăn vặt'.\nBước 3. Dùng Webcam hoặc Upload ảnh để thu thập dữ liệu huấn luyện cho từng lớp:\n- Lớp 'trái cây': ảnh chuối, táo, cam, xoài,… (khoảng 15 - 20 ảnh).\n- Lớp 'đồ ăn vặt': ảnh bim bim, bánh quy, kẹo,... (khoảng 15 - 20 ảnh).\nBước 4. Nhấn Train Model để huấn luyện mô hình.\n2. Kiểm tra mô hình và ghi lại kết quả.\n2. Bước 1. Chọn Preview sau khi huấn luyện xong.\n3. Bước 2. Sử dụng ảnh mới hoặc Webcam để kiểm tra mô hình: Dùng các hình ảnh không nằm trong dữ liệu huấn luyện.\nBước 3. Ghi lại kết quả kiểm tra vào bảng theo mẫu sau:\n| Ảnh kiểm tra | Máy đoán | Đúng/sai | Nhận xét |\n|-------------------|----------------|------------|------------------------------------|\n| (VD: Ảnh quả táo) | (VD: trái cây) | (VD: Đúng) | (VD: Ảnh rõ, nhận diện chính xác.) |\nBước 4. Viết kết luận ngắn (2 - 3 câu) về chất lượng mô hình, chẳng hạn như mẫu sau: Mô hình hoạt động tốt với ảnh rõ và đặc trưng. Một số ảnh bị nhầm khi ánh sáng yếu hoặc có nền rối. Do đó, nên thêm dữ liệu huấn luyện đa dạng hơn để tăng độ chính xác."
+  }
+]

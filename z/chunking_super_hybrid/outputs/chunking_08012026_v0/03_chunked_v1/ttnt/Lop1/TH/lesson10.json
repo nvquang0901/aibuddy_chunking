@@ -1,0 +1,131 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "14c1a904bee4911fbd11e3671c0b792be4512c6a",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 400,
+      "length_token": 193,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận biết máy có thể hiểu được cách em nói chuyện nếu nói ngắn gọn, rõ ràng và lặp lại.\n- Giải thích được rằng để máy hiểu đúng, em cần điều chỉnh cách nói của mình.\n- Sử dụng AI Buddy để thực hành trò chuyện với máy bằng cách đơn giản, phù hợp với khả năng hiểu của máy."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "386e172de234a10593bc143c70f513d8e6277d13",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 328,
+      "length_token": 174,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến Thức\n- Máy hiểu và thực hiện đúng yêu cầu khi em ra lệnh rõ ràng.\n1. Khi dạy máy trả lời câu hỏi 'bạn tên là gì?', em cần:\n- A. Cho máy nghe nhiều lần câu hỏi 'bạn tên là gì?'.\n- B. Nói nhiều câu khác nhau.\n- C. Không cần nói gì."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1932f21617e6ca88f66c6f86ecc23efac11332ae",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 741,
+      "length_token": 386,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Câu hỏi và bài tập:\n2. Em muốn dạy máy cách hỏi tên. Câu nào dưới đây là tốt nhất để dạy cho máy học?\n- A. Bạn ơi, tên gì đó?\n- B. Mình hỏi tên bạn đó nha!\n- C. Bạn tên là gì?\n3. Khi máy không hiểu câu hỏi của em, em nên:\n- A. Bỏ đi, không hỏi nữa.\n- B. Hỏi lại rõ ràng hơn.\n- C. Hỏi bạn khác.\n4. Chọn câu đúng trong các câu dưới đây:\n- A. Máy không thể học từ con người.\n- B. Máy cần nghe các câu lệnh rõ ràng và được lặp lại.\n- C. Máy hiểu mọi thứ em nói mà không cần dạy.\n5. Bạn An đang trò chuyện với máy. Em hãy chọn câu hỏi của bạn An phù hợp với câu trả lời của máy: 'mình thích học môn Toán'.\n- A. Bạn có khoẻ không?\n- B. Bạn thích màu gì?\n- C. Bạn thích học môn gì?"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cf3cbfaa7fbafcc75bfee7d2ce57b67532968251",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 336,
+      "length_token": 176,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Thực hành:\nNhiệm vụ 1: Dạy\nAI Buddy hiểu điều em nói\nTrò chuyện với AI Buddy bằng cách lặp lại câu nói nhiều lần.\nHướng dẫn:\n- Bước 1: Truy cập vào đường link https://aibuddy.vn/.\n- Bước 2: Nhấn Ghi âm , nói: Lớp 1 bài 10 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6f9bf77bd95251f8231dd038735860a33dbeaaa7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1550,
+      "length_token": 737,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Thực hành:\n...\n- Bước 2: Nhấn Ghi âm , nói: Lớp 1 bài 10 thực hành để bắt đầu. Nhấn vào Nhiệm vụ 1 .\n- Bước 3:\nNhấn nút Ghi âm .\nEm nói lần lượt từng câu sau, mỗi câu lặp lại 3 lần để dạy máy học:\n| Câu lệnh của em | Kết quả mong đợi |\n|---------------------------------------------|-------------------------|\n| Lặp lại theo mình:\n'bạn có khoẻ không?'.\n| 'bạn có khoẻ không?' |\n| Lặp lại theo mình:\n'bạn học lớp mấy?'.\n| 'bạn học lớp mấy?' |\n| Lặp lại theo mình:\n'bạn thích học môn gì?'.\n| 'bạn thích học môn gì?' |\nBước 4:\nKiểm tra lại kết quả phản hồi của AI Buddy (hình 1).\nHình 1.\nKết quả AI Buddy học\nNhiệm vụ 2:\nTập nói ngắn gọn, rõ ràng với máy\nDùng AI Buddy để giao tiếp đơn giản.\nHướng dẫn:\nBước 1 :\nTruy cập vào đường link https://aibuddy.vn/.\nBước 2 :\nNhấn Ghi âm , nói:\nLớp 1 bài 10 thực hành để bắt đầu.\nNhấn vào Nhiệm vụ 2 .\nBước 3:\nNhấn nút Ghi âm .\nHỏi lần lượt từng câu sau:\n| Câu lệnh của em | Kết quả mong đợi |\n|---------------------------|---------------------------------------------------------------|\n| Màu đỏ trông như thế nào?\n| Hiển thị màu đỏ và nói:\n'đây là màu đỏ'.\n(hình 2) |\n| Con mèo kêu thế nào?\n| Con mèo kêu 'meo meo'.\n|\n| Mình thích chơi gì?\n| Hỏi lại 'mình chưa biết bạn thích gì, hãy cho mình biết nhé'.\n|\nHình 2.\nKết quả AI Buddy trả lời\nBước 4:\nỞ bước 3, máy chưa biết em thích chơi gì.\nEm hãy trả lời máy, ví dụ:\n'mình thích chơi bóng đá'.\nSau đó, em hỏi lại máy:\n'mình thích chơi gì?' và quan sát xem AI Buddy trả lời có đúng hay không.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5f619bafa7f8e870c8df3323e6e6418a3894be57",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 882,
+      "length_token": 456,
+      "title": "",
+      "heading_path": "ttnt/Lop1/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "1400c3c32e63ec56346ae3149b65764cc1384338",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 1 Bài 10\"]\n### Thực hành:\n...\nSau đó, em hỏi lại máy: 'mình thích chơi gì?' và quan sát xem AI Buddy trả lời có đúng hay không.\nNhiệm vụ 3:\nDạy máy theo mẫu hỏi - đáp\nDùng AI Buddy để hỏi - đáp đơn giản.\nHướng dẫn :\nBước 1 :\nTruy cập vào đường link https://aibuddy.vn/.\nBước 2 :\nNhấn Ghi âm , nói:\nLớp 1 bài 10 thực hành để bắt đầu.\nNhấn vào Nhiệm vụ 3 .\nBước 3:\nNhấn nút Ghi âm .\nHỏi và dạy máy lần lượt từng câu sau:\nEm hỏi:\n'cây bút để làm gì?'.\nAI Buddy trả lời:\n'cây bút để viết.'.\nĐể dạy máy biết thêm, em nói:\n'cây bút để viết và vẽ.'.\nAI Buddy học bằng cách lặp lại câu nói của em là 'cây bút để viết và vẽ.'.\nAI Buddy đã học được thêm điều mới.\nEm kiểm tra bằng cách lặp lại câu hỏi:\n'cây bút để làm gì?' và quan sát xem AI Buddy có trả lời là 'cây bút để viết và vẽ.' hay không (hình 3).\nHình 3.\nKết quả AI Buddy trả lời"
+  }
+]

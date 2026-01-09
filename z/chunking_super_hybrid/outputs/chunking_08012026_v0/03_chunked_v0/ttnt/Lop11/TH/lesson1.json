@@ -1,0 +1,183 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "1a142bb1d19e981b31b9578da7191caef8930865",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 815,
+      "length_token": 374,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Viết được prompt không ví dụ và prompt có ví dụ, có ngữ cảnh cho LLM. Phân biệt được hai kiểu prompt.\n- Sử dụng được ngữ cảnh trong prompt cụ thể.\n- Prompt không ví dụ là cách viết prompt chỉ nêu yêu cầu chung, không có ví dụ. Máy chỉ dựa vào yêu cầu chung nên dễ hiểu sai hoặc trả lời không sát ý.\n- Prompt có ví dụ là cách viết prompt kèm một vài ví dụ để định hướng cho câu trả lời. Máy dựa vào các mẫu được cung cấp để hiểu cách trả lời và đáp ứng đúng hơn.\n- Ngữ cảnh trong prompt là thông tin thêm giúp AI hiểu rõ tình huống, đối tượng hoặc mục tiêu của câu hỏi.\n- Ngữ cảnh giúp AI trả lời chính xác hơn vì mô hình biết rõ người sử dụng đang cần gì và viết phù hợp với yêu cầu đó."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "10c96e8e0745e0c6b646005b1e31e983cb5f31fd",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 958,
+      "length_token": 458,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "0baeb313385c65065761c11e9d59fa1a43f18a24",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Câu hỏi và bài tập:\n- 1.1. Prompt không ví dụ là gì?\n- A. Là prompt có cung cấp ví dụ trước cho LLM.\n- B. Là prompt không cung cấp ví dụ nào trước cho LLM.\n- C. Là prompt có hướng dẫn chi tiết từng bước.\n- D. Là prompt có sử dụng nhiều mô hình LLM khác nhau.\n- 1.2. Prompt có ví dụ thường bao gồm yếu tố nào?\n- A. Nhiều kết quả khác nhau để LLM lựa chọn.\n- B. Hình ảnh minh hoạ cho LLM.\n- C. Một số ví dụ mẫu để LLM học theo.\n- D. Các từ khoá quan trọng để LLM tìm kiếm thông tin.\n- 1.3. Tại sao prompt có ví dụ có thể cho kết quả tốt hơn prompt không ví dụ trong một số trường hợp?\n- A. Vì prompt có ví dụ thường có độ dài câu hỏi dài hơn.\n- B. Vì LLM được cung cấp hướng dẫn rõ ràng hơn.\n- C. Vì LLM ít phải tính toán hơn khi xử lí prompt.\n- D. Vì prompt có ví dụ có thêm phần mô tả ngữ cảnh.\n- 1.4. Ngữ cảnh trong một prompt có vai trò gì?\n- A. Giúp giảm thời gian xử lí của máy tính.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "81df34f21c3ed2fefbd7a3e0ed68fd62e4a78511",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 932,
+      "length_token": 466,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "0baeb313385c65065761c11e9d59fa1a43f18a24",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Câu hỏi và bài tập:\n...\n- A. Giúp giảm thời gian xử lí của máy tính.\n- B. Là phần ví dụ trong prompt để định hướng cho câu trả lời.\n- C. Là phần dùng để kiểm tra độ chính xác của LLM.\n- D. Giúp LLM hiểu rõ yêu cầu và trả lời phù hợp hơn.\n- 1.5. Khi nào nên thêm ngữ cảnh vào prompt?\n- A. Khi muốn LLM hiểu rõ mục tiêu câu hỏi.\n- B. Khi yêu cầu LLM trả lời các câu hỏi về khoa học tự nhiên như Toán, Vật lí, Hoá học, Sinh học.\n- C. Khi cần LLM trả lời nhanh hơn.\n- D. Khi sử dụng dữ liệu bên ngoài hỗ trợ cho LLM.\n- 1.6. Em hãy viết prompt không ví dụ và prompt có ví dụ, yêu cầu LLM tạo ra 5 danh từ ghép (compound nouns) trong tiếng Anh.\n- 1.7. Em hãy viết prompt yêu cầu LLM gợi ý một số môn thể thao và thời gian luyện tập phù hợp. Trong prompt, em hãy cung cấp ví dụ về môn thể thao mà em yêu thích và ngữ cảnh như chiều cao, cân nặng, độ tuổi và giới tính.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d7c687715089154906e6d89729322a01ccf0bf50",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1720,
+      "length_token": 691,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "0baeb313385c65065761c11e9d59fa1a43f18a24",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Câu hỏi và bài tập:\n...\nEm hãy viết prompt yêu cầu LLM gợi ý một số môn thể thao và thời gian luyện tập phù hợp. Trong prompt, em hãy cung cấp ví dụ về môn thể thao mà em yêu thích và ngữ cảnh như chiều cao, cân nặng, độ tuổi và giới tính.\n- 1.8. Em hãy sử dụng các chỉ thị, ví dụ và ngữ cảnh trong bảng sau để tạo thành những prompt hoàn chỉnh.\n| Chỉ thị | Ví dụ | Ngữ cảnh |\n|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|---------------------------------------------|\n| Hãy lên kế hoạch du lịch Hà Nội trong ba ngày hai đêm. | Ví dụ: Hoàn cảnh sáng tác, chủ đề và tư tưởng. | Cho người mới sử dụng mô hình ngôn ngữ lớn. |\n| Hãy phân tích bài thơ Nhớ đồng của nhà thơ Tố Hữu theo các khía cạnh khác nhau. | Ví dụ: Chatgpt. | Cho một gia đình 4 người. |\n| Hãy đề xuất các mô hình ngôn ngữ lớn phục vụ cho học tập. | Ví dụ: Ngày đầu: tham quan lăng Bác, chùa Trấn Quốc, nghỉ tại khách sạn Mường Thanh. | Cho học sinh lớp 11. |\n1.9. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|--------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Khi sử dụng prompt không ví dụ, mô hình có thể vẫn hoạt động tốt nếu câu lệnh đủ rõ ràng và cụ thể. | | |\n| b) Trong prompt có ví dụ, việc chọn ví dụ không ảnh hưởng đến chất lượng đầu ra. | | |\n| c) Ngữ cảnh tốt trong prompt có thể giúp mô hình hoạt động như được huấn luyện cho một tác vụ cụ thể. | | |\n| d) Prompt không ví dụ không thể dùng cho các tác vụ sáng tạo như viết truyện hoặc làm thơ. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7caf9476538f8965ab0103588230705566330564",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1249,
+      "length_token": 585,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b3063101c1a3ed4082a3316bf966304e22053c33",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Thực hành:\nNhiệm vụ 1.1: Sử dụng prompt không ví dụ và prompt có ví dụ có ngữ cảnh để tìm hiểu thông tin về môn Lịch sử bằng LLM\nTrong giờ học Lịch sử, em cần làm bài thuyết trình về các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam từ thế kỉ III trước Công nguyên đến cuối thế kỉ XIX.\n- -sử dụng prompt không ví dụ và prompt có ví dụ, ngữ cảnh cung cấp thông tin về chủ đề trên.\n+ Sử dụng prompt không ví dụ liệt kê các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam.\n+ Sử dụng prompt có ví dụ, có ngữ cảnh liệt kê các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam.\n- -sau đó, em so sánh kết quả thu được khi sử dụng hai dạng prompt trên.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Gemini. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (chatgpt, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/app.\nHình 1.1. Giao diện ứng dụng Gemini\nBước 2. Nhập prompt: 'hãy liệt kê các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam'.\nHay liet ke cac cuoc khoi nghia va cac cuoc khang chien trong lich sur Viet Nam\n+\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5554528580edf5f85226ff1866592ef60daba9c2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1194,
+      "length_token": 554,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b3063101c1a3ed4082a3316bf966304e22053c33",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Thực hành:\n...\nNhập prompt: 'hãy liệt kê các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam'. Hay liet ke cac cuoc khoi nghia va cac cuoc khang chien trong lich sur Viet Nam\n+\n- [ ] Video\n- [x] Deep Research\n- [x] Canvas\n- [x] Hinh anh\nHình 1.2. Nhập prompt không ví dụ\nBước 3. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nBước 4. Nhập prompt:\n'hãy liệt kê các cuộc khởi nghĩa và các cuộc kháng chiến trong lịch sử Việt Nam từ thế kỉ III trước Công nguyên đến cuối thế kỉ XIX, ví dụ khởi nghĩa Hai Bà Trưng, kháng chiến chống quân Tống'.\nHay liet ke cac cuoc kh?i nghia va cac cuoc khang chien trong lich sur Viet Nam tu the ki ll truoc Cong nguyen den cuoi the ki Xix, vi dy kh?i nghia Hai Ba Trung, khang chien chong quan Tong\n- [x] +\n- [ ] Video\n- [x] Deepresearch\n- [x] Canvas\n- [x] Hinhanh\nHình 1.3. Nhập prompt có ví dụ, có ngữ cảnh cho môn Lịch sử\nBước 5. Xác định phần ví dụ và ngữ cảnh trong prompt ở Bước 4.\n- Bước 6. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nBước 7. So sánh kết quả thu được ở Bước 3 và Bước 6.\n## Câu hỏi:\nCÂU HỎI SAU THỰC HÀNH\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "8360e9ee15c53ff5af3abe9a16184105b5371e2c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1457,
+      "length_token": 705,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b3063101c1a3ed4082a3316bf966304e22053c33",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Thực hành:\n...\nSo sánh kết quả thu được ở Bước 3 và Bước 6. ## Câu hỏi:\nCÂU HỎI SAU THỰC HÀNH\n1. Khi sử dụng prompt không ví dụ, LLM cung cấp về thông tin và ngữ cảnh của những cuộc khởi nghĩa, kháng chiến nào?\n2. Khi sử dụng prompt có ví dụ, có ngữ cảnh LLM cung cấp về thông tin và ngữ cảnh của những cuộc khởi nghĩa, kháng chiến nào?\n3. Những cuộc kháng chiến, khởi nghĩa nào có trong Bước 3 mà không có trong Bước 6. Những cuộc kháng chiến, khởi nghĩa này diễn ra vào thời gian nào?\nNhiệm vụ 1.2: Sử dụng prompt có ví dụ có ngữ cảnh để giải thích phương trình dao động điều hoà bằng LLM\nTrong giờ học Vật lí, bài Dao động điều hoà, em chưa hiểu rõ ý nghĩa các đại lượng trong phương trình dao động điều hoà. Em sử dụng prompt có ví dụ, có ngữ cảnh yêu cầu LLM giải thích các đại lượng này.\n- -sử dụng prompt có ví dụ, có ngữ cảnh tìm hiểu về phương trình dao động điều hoà.\n- -so sánh kết quả thu được với lí thuyết trong sách Vật lí lớp 11.\nHướng dẫn\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Gemini:\nhttps://gemini.google.com/.\nBước 2. Nhập prompt: 'hãy giải thích ý nghĩa các đại lượng, ví dụ: biên độ, tần số góc, trong phương trình dao động điều hoà sau: x = 10*cos(2*pi*t + pi/2) (cm) cho học sinh lớp 11.'.\nHay giai thich y nghia cac dai lugng, vi dy: bien do, tan so goc, trong phuong trinh dao dong dieu hoa sau: x = 10*cos(2*pi*t + pi/2) (cm) cho hoc sinh lop 11.\n+\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "fa51d733f70f3c821464ce93df203ce77dfdc80c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 675,
+      "length_token": 308,
+      "title": "",
+      "heading_path": "ttnt/Lop11/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b3063101c1a3ed4082a3316bf966304e22053c33",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 11 Bài 1\"]\n### Thực hành:\n...\nHay giai thich y nghia cac dai lugng, vi dy: bien do, tan so goc, trong phuong trinh dao dong dieu hoa sau: x = 10*cos(2*pi*t + pi/2) (cm) cho hoc sinh lop 11. +\n- [ ] Video\n- [x] Deepresearch\n- [x] Canvas\n- [x] Hinhanh\nHình 1.4. Nhập prompt có ví dụ, có ngữ cảnh cho môn Vật lí\nBước 3. Sao chép văn bản phản hồi từ Gemini sang phần mềm soạn thảo văn bản.\nBước 4. So sánh kết quả thu được với lí thuyết trong sách Vật lí lớp 11.\n## Câu hỏi:\nCÂU HỎI SAU THỰC HÀNH\n1. LLM đã giải thích những đại lượng nào trong phương trình dao động điều hoà?\n2. Thành phần ví dụ và ngữ cảnh trong prompt là gì?"
+  }
+]

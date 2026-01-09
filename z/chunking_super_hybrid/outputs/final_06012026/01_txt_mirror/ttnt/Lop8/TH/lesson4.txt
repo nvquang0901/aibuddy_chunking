@@ -1,0 +1,124 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thiết kế được nhân vật chatbot có khả năng đặt câu hỏi và chờ người dùng trả lời.
+- Sử dụng được lệnh nếu…thì… để tạo phản hồi phù hợp theo câu hỏi.
+- Viết được đoạn hội thoại đơn giản cho chatbot, gồm các phần: chào hỏi, hỏi tên, giới thiệu bản thân.
+- Lệnh hỏi…và đợi giúp chatbot giống như đang hỏi và chờ người dùng trả lời.
+- Biến trả lời lưu nội dung người dùng nhập vào để sử dụng trong các lệnh tiếp theo.
+- Khi tạo chatbot, hãy nghĩ trước xem người dùng có thể nói gì và muốn chatbot làm gì. Việc phân chia rõ các bước trò chuyện giúp chatbot phản hồi đúng lúc, đúng nội dung.
+- Sử dụng linh hoạt các lệnh nếu…thì… sẽ giúp hội thoại linh hoạt hơn.
+- Tạo chatbot thực hiện được một hội thoại đơn giản giúp chatbot trở nên gần gũi và thân thiện hơn. Em có thể sáng tạo nhiều câu hỏi và câu trả lời khác nhau để giúp cuộc trò chuyện thú vị hơn.
+
+## Heading: Câu hỏi và bài tập
+
+- 4.1. Trong đoạn hội thoại cơ bản, chatbot thường bắt đầu bằng
+- A. hỏi tên người dùng.
+- B. lời chào.
+- C. giới thiệu bản thân.
+- D. đưa ra yêu cầu.
+- 4.2. Nội dung nào sau đây không nên xuất hiện đầu tiên trong hội thoại của chatbot?
+- A. Xin chào!
+- B. Tôi là chatbot AI.
+- C. Hello, bạn tên là gì?
+- D. Bạn ở đâu?
+- 4.3. Lệnh nếu...thì... dùng để
+- A. lặp lại đoạn lệnh theo điều kiện.
+- B. xác định từ khoá trong câu.
+- C. phản hồi theo điều kiện cụ thể.
+- D. tạo thêm nhân vật mới.
+- 4.4. Nếu người dùng trả lời 'tôi tên là An' thì chatbot nên phản hồi thế nào?
+- A. Tôi thích ăn.
+- B. Xin chào bạn An!
+- C. Tạm biệt An!
+- D. Tôi không hiểu.
+- 4.5. Chatbot hỏi 'bạn tên là gì?'. Người dùng không trả lời. Trong trường hợp này, chatbot nên
+- A. kết thúc hội thoại.
+- B. hỏi lại với lời gợi ý.
+- C. tự đoán tên người dùng.
+- D. tắt chương trình.
+- 4.6. Mỗi phát biểu sau đây về chatbot là đúng hay sai?
+| Phát biểu                                                | Đúng   | Sai   |
+|----------------------------------------------------------|--------|-------|
+| a) Chatbot luôn trả lời ngay lập tức, không cần đợi.     |        |       |
+| b) Chatbot có thể đặt câu hỏi và đợi người dùng trả lời. |        |       |
+- c) Một số chatbot có thiết kế tương tác theo lượt.
+- d) Chatbot không biết khi nào người dùng trả lời.
+4.7. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                       | Đúng   | Sai   |
+|-------------------------------------------------------------------------------------------------|--------|-------|
+| a) Chatbot phản hồi đúng khi nội dung người dùng nhập vào khớp với điều kiện đã được lập trình. |        |       |
+| b) Nếu người dùng trả lời đúng từ khoá, chatbot mới phản hồi đúng.                              |        |       |
+| c) Chatbot luôn đoán được ý người dùng dù không đúng điều kiện.                                 |        |       |
+| d) Chatbot không cần điều kiện, chỉ cần ngữ cảnh.                                               |        |       |
+- 4.8. Chọn từ/cụm từ thích hợp ( Xin chào, Hello, Nam, bạn ) thay vào chỗ trống để hoàn thành các câu sau:
+- 4.9. Viết một đoạn hội thoại đơn giản gồm ba phần:
+-   Chào hỏi.
+-   Hỏi tên người dùng.
+-   Giới thiệu bản thân chatbot.
+Câu chào đơn giản thường thấy ở đầu đoạn hội thoại: '\_\_\_\_(1)\_\_\_\_ bạn!'
+Nếu tên = "nam" thì nói 'xin chào \_\_\_(2)\_\_\_\_!'
+
+## Heading: Thực hành
+
+Nhiệm vụ 4.1: Tạo chatbot chào hỏi và hỏi tên người dùng
+Minh đang học lập trình chatbot bằng phần mềm lập trình trực quan. Cô giáo giao cho Minh nhiệm vụ thiết kế một chatbot hỗ trợ học tập có thể chào hỏi người dùng, hỏi tên và phản hồi lại theo tên đó. Minh chưa biết bắt đầu từ đâu, làm như thế nào? Em hãy giúp Minh:
+-   Xây dựng được chatbot bằng phần mềm lập trình trực quan.
+-   Tạo chatbot phản hồi theo tương tác của người dùng.
+Hướng dẫn:
+( Hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan Scratch )
+Em có thể trải nghiệm chatbot tương tự ở liên kết hoặc mã QR:
+https://scratch.mit.edu/projects/1198887289/fullscreen
+Bước 1. Khởi tạo giao diện và nhân vật.
+Chọn một nhân vật chính làm chatbot. Ví dụ, chọn nhân vật robot trong phần mềm.
+Bước 2. Tạo lời chào mở đầu (hình 4.1).
+Dùng lệnh Khi bấm vào để bắt đầu chương trình. Sau đó, dùng lệnh nói… trong 2 giây để chatbot nói câu mở đầu như: 'xin chào! Mình là trợ lí ôn tập kiến thức đây.'
+Hình 4.1. Lệnh chào hỏi
+Bước 3. Đặt câu hỏi và chờ người dùng trả lời (hình 4.2).
+Sử dụng lệnh nói…trong 2 giây để dẫn dắt và đưa yêu cầu chào hỏi.
+Sử dụng lệnh hỏi…và đợi để chatbot đặt câu hỏi như: 'bạn có muốn nói gì không?'.
+Trong phần mềm lập trình trực quan, câu trả lời của người dùng sẽ được phần mềm tự động lưu vào biến mặc định là biến trả lời.
+Hình 4.2. Đoạn chương trình đặt câu hỏi và chờ người dùng trả lời
+Bước 4. Phản hồi theo từ khoá (hình 4.3).
+Sử dụng khối điều kiện chứa ký tự để kiểm tra lời chào của người dùng và đưa câu hỏi về tên người dùng bằng lệnh hỏi…đợi .
+Sau khi người dùng trả lời tên, sử dụng lệnh nói…trong 2 giây để trả lời theo tên người dùng.
+'rất vui được gặp bạn [tên người dùng]!'
+Cách kết hợp trong phần mềm lập trình trực quan:
+nói (kết hợp ' Rất vui được gặp bạn ' và trả lời).
+Đoạn chương trình có thể như Hình 4.3.
+Hình 4.3. Đoạn chương trình phản hồi theo từ khoá
+Bước 5. Sử dụng điều kiện để tạo nhánh phản hồi (hình 4.4).
+Sử dụng lệnh nếu…thì… để chatbot phản hồi riêng nếu tên người dùng là một tên đặc biệt.
+Ví dụ, nếu trả lời = ' Minh ' thì nói ' Ồ, trùng tên với người tạo ra mình rồi! '.
+Hình 4.4. Sử dụng điều kiện để tạo nhánh phản hồi
+Bước 6. Thử nghiệm và điều chỉnh lời thoại.
+Khối lệnh A: Chatbot chào hỏi
+Khối lệnh B: Chatbot kiểm tra lời chào
+Hình 4.5. Chương trình hoàn thiện Khối lệnh C: Chatbot phản hồi theo điều kiện Khối lệnh D: Chatbot yêu cầu chào để bắt đầu
+Chạy chương trình, nhập tên khác nhau để kiểm tra chatbot phản hồi có đúng không. Nếu chatbot phản hồi chưa đúng, em hãy kiểm tra lại phần điều kiện và ghép nối từ. Bước 7. Nâng cấp.
+Em hãy viết tiếp một nhiệm vụ nữa cho chatbot ở trên, ví dụ hỏi người dùng muốn ôn tập môn học nào hoặc viết một chatbot mới thực hiện một nhiệm vụ khác tương tự dựa theo các bước đã hướng dẫn.
+Nhiệm vụ 4.2: Phản hồi phù hợp theo câu trả lời của người dùng.
+Sau khi hoàn thành chatbot chào hỏi và biết tên người dùng, Lan muốn chatbot có thể đặt một câu hỏi khác như ' Bạn có thích trò chơi không? ' và phản hồi theo từng câu trả lời cụ thể. Ví dụ:
+nếu người dùng trả lời 'có' thì chatbot nói một câu;
+nếu trả lời 'không' thì nói một câu khác.
+Em hãy tiếp tục giúp Lan lập trình:
+-   Sử dụng lệnh nếu… thì…
+-   Xây dựng chatbot phản hồi đa dạng hơn bằng phần mềm lập trình trực quan.
+Hướng dẫn:
+Bước 1. Thêm câu hỏi mới sau phần chào hỏi (khối lệnh A ở Hình 4.5).
+Tiếp nối phần chào hỏi, sử dụng lệnh hỏi…và đợi để đặt câu hỏi thứ hai.
+Ví dụ: 'bạn có thích chơi trò chơi không?'
+Bước 2. Tạo điều kiện kiểm tra câu trả lời.
+Sử dụng lệnh nếu… thì… để kiểm tra. Nếu người dùng trả lời là 'có' thì chatbot sẽ phản hồi bằng một câu phù hợp.
+Ví dụ: 'Ồ, mình cũng rất thích trò chơi đấy!'
+Bước 3. Thêm nhánh phản hồi khác nếu trả lời là 'không'.
+Dùng lệnh nếu… thì… thứ hai hoặc lệnh nếu… thì… , nếu không thì…
+Ví dụ: 'vậy chắc bạn thích đọc sách hơn nhỉ?'
+Bước 4. Xử lí các câu trả lời không rõ ràng.
+Thêm điều kiện phụ kiểm tra nếu câu trả lời không phải 'có' hoặc 'không' thì phản hồi chung.
+Ví dụ: 'mình chưa hiểu ý bạn lắm, bạn có thể trả lời là có hoặc không nhé.'
+Bước 5. Kiểm tra hoạt động của chatbot.
+Chạy chương trình và thử nhập các câu trả lời khác nhau để xem chatbot phản hồi đúng chưa.
+Thử với các câu: 'có', 'không', 'tuỳ', 'mình không chắc'...
+Bước 6. Gợi ý mở rộng.
+Hãy thử tiếp tục giải quyết vấn đề khi đã gợi ý câu trả lời 'có' hoặc 'không' mà người dùng vẫn không trả lời.

@@ -1,0 +1,110 @@
+HÀ ĐẶNG CAO TÙNG - HOÀNG THỊ MAI - LÊ ANH VINH (ĐỒNG CHỦ BIÊN) VŨ TRUNG CHÍNH - NGUYỄN QUANG ĐỨC - NGUYỄN CHÍ THANH VŨ THỊ KIỀU ANH - PHẠM TUẤN ANH - LÊ QUANG QUÂN
+TRÍ TUỚ NHÂN TỞO LỚP 12
+
+VIET
+
+BANMAU
+
+2025
+
+ebine
+
+Ota lidel
+
+NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM
+HƯỚNG DẪN SỬ DỤNG SÁCH
+MỤC TIÊU
+
+Giúp em biết mình sẽ đạt được gì sau bài học.
+KHỞI ĐỘNG
+
+Giúp em nhận biết ý nghĩa của bài học bằng cách kết nối những tình huống xuất hiện trong cuộc sống với nội dung bài học.
+KHÁM PHÁ
+
+Cung cấp nội dung chính của bài học, giúp em bổ sung kiến thức, th𞼜 hành, trả lời câu hỏi,... nhằm đạt được mục tiêu của bài học.
+HỘP KIẾN THỨC
+
+Tóm tắt kiến thức mới một cách cô đọng, giúp em dễ ghi nhớ.
+TH𞼌 HÀNH
+
+Gồm những nhiệm vụ học tập có hướng dẫn chi tiết.
+LUYỆN TẬP
+
+Gồm những câu hỏi, bài tập để củng cố kiến thức, kĩ năng trong bài học.
+VẬN DỤNG
+
+Gồm những  câu  hỏi,  bài  tập,  th𞼜  hành  nâng  cao  hoặc  mở  rộng  kiến  thức, kĩ năng đã học để giải quyết tình huống th𞼜 tiễn.
+
+Tài liệu giảng dạy.
+
+Học liệu số mở rộng.
+LỜI NÓI ĐẦU
+Các em học sinh thân mến!
+
+Từ những ứng dụng thông minh trên điện thoại đến phần mềm tạo nhạc và vẽ tranh, Trí tuệ nhân tạo (AI) đang thay đổi cách con người học tập, làm việc và sáng tạo. Nhờ khả năng xử lí vượt trội và tiếp cận kho dữ liệu khổng lồ, AI đang tiến tới giới hạn có thể suy nghĩ, học hỏi và hành động gần như con người. Vì vậy, học để hiểu và làm chủ AI không còn là một lựa chọn, mà là một điều tất yếu để chúng ta có thể tồn tại và phát triển trong thế giới do chính mình tạo ra.
+
+Cuốn sách Trí tuệ nhân tạo lớp 12 giúp các em tìm hiểu sâu về Học máy và cách AI học từ dữ liệu để đưa ra dự đoán. Các em sẽ làm quen với các khái niệm như mức độ sai lệch, hàm mất mát, tối ưu hoá và hồi quy. Sách giới thiệu các thư viện nguồn mở như Langchain, Llamaindex và hướng dẫn tạo AI Agent bằng nền tảng no-code. Thông qua dự án AI Agent, các em sẽ thiết kế, xây dựng và tối ưu một sản phẩm AI thực tế, đồng thời nhận thức rõ các vấn đề đạo đức và trách nhiệm trong phát triển AI.
+
+Bộ sách được thiết kế hiện đại, sinh động, gần gũi với cuộc sống hằng ngày của các em. Những ví dụ, hoạt động và sản phẩm trong sách không chỉ dễ hiểu mà còn khơi gợi sự tò mò, khám phá và sáng tạo, làm cho việc học AI trở thành một hành trình thú vị, truyền cảm hứng, giúp các em phát triển tư duy, năng lực giải quyết vấn đề cũng như thái độ trách nhiệm trong thế giới số.
+
+Chúc các em học tập vui vẻ, khám phá hứng thú và thành công trên con đường làm quen với trí tuệ nhân tạo!
+
+CÁC TÁC GIẢ
+MỤC LỤC
+
+| NỘI DUNG                                        | NỘI DUNG                                         |   Trang |
+|-------------------------------------------------|--------------------------------------------------|---------|
+| CHỦ ĐỀ 1. AI AGENTS - HƯỚNG TỚI AI TỰ HOẠT ĐỘNG | CHỦ ĐỀ 1. AI AGENTS - HƯỚNG TỚI AI TỰ HOẠT ĐỘNG  |       5 |
+| Bài 1                                           | Giới thiệu về AI Agents                          |       6 |
+| Bài 2                                           | Cấu trúc AI Agent đơn giản                       |      13 |
+| CHỦ ĐỀ 2. RAG VÀ CÔNG CỤ LÀM VIỆC VỚI LLM       | CHỦ ĐỀ 2. RAG VÀ CÔNG CỤ LÀM VIỆC VỚI LLM        |      24 |
+| Bài 3                                           | RAG nâng cao                                     |      25 |
+| Bài 4                                           | Thư viện nguồn mở LLM                            |      32 |
+| Bài 5                                           | Khai thác thư viện nguồn mở LLM                  |      38 |
+| CHỦ ĐỀ 3. TÁC ĐỘNG CỦA AI TẠO SINH ĐẾN XÃ HỘI   | CHỦ ĐỀ 3. TÁC ĐỘNG CỦA AI TẠO SINH ĐẾN XÃ HỘI    |      46 |
+| Bài 6                                           | Tác động của AI đến đời sống con người           |      47 |
+| Bài 7                                           | AI mở ra cơ hội và thách thức cho các ngành nghề |      53 |
+| Bài 8                                           | Quyền con người trong kỉ nguyên AI               |      59 |
+| Bài 9                                           | Phát triển AI có trách nhiệm                     |      65 |
+| CHỦ ĐỀ 4. NGUYÊN LÍ HỌC MÁY                     | CHỦ ĐỀ 4. NGUYÊN LÍ HỌC MÁY                      |      72 |
+| Bài 10                                          | Nguyên lí cơ bản của Học máy                     |      73 |
+| Bài 11                                          | Tối ưu hoá mô hình                               |      80 |
+| CHỦ ĐỀ 5. DỰ ÁN AI AGENT                        | CHỦ ĐỀ 5. DỰ ÁN AI AGENT                         |      88 |
+| Bài 12                                          | Hình thành ý tưởng và lập kế hoạch               |      89 |
+| Bài 13                                          | Xây dựng sản phẩm                                |      95 |
+| Bài 14                                          | Hoàn chỉnh sản phẩm                              |     104 |
+| Bài 15                                          | Trình bày kết quả dự án                          |     112 |
+| BẢNG GIẢI THÍCH THUẬT NGỮ                       | BẢNG GIẢI THÍCH THUẬT NGỮ                        |     118 |
+BÀI 1. GIỚI THIỆU VỀ AI AGENTS
+Sau bài học này, em sẽ:
+Nêu được khái niệm AI Agents (tác nhân thông minh) và phân biệt được AI Agent với Llm/chatbot thông thường.
+Trình bày được vòng lặp hoạt động và các thành phần chính của một AI Agent.
+Nêu được tiềm năng ứng dụng và các thách thức kĩ thuật, đạo đức của AI Agent trong tương lai.
+
+Sau chuyến dã ngoại cuối tuần cùng lớp, Tùng cảm thấy mệt mỏi vì đã phải làm rất nhiều việc chuẩn bị cho chuyến đi: từ tìm địa điểm, xem dự báo thời tiết, đặt xe, chọn chỗ ăn uống, cho đến chuẩn bị đồ dùng,... Quá nhiều công việc phải làm thủ công, tốn thời gian và dễ sai sót. Tùng ước có một trợ lí ảo đủ thông minh để hỗ trợ mình khi cần. Ví dụ, Tùng chỉ cần nói Hãy lên kế hoạch cho chuyến dã ngoại cuối tuần thì trợ lí ảo sẽ tự động thực hiện tất cả các công việc cần thiết. Theo em, một trợ lí ảo như vậy cần có những khả năng gì để tự thực hiện một yêu cầu phức tạp như thế (điều này hoàn toàn khác với một chatbot chỉ trả lời từng câu hỏi riêng lẻ như: nên đi đâu?, thời tiết thế nào?, hãy đặt xe,...)?
+1. AI Agents
+
+Một trợ lí ảo có thể hiểu yêu cầu của Tùng và tự động lên kế hoạch, tra cứu thông tin thời tiết, đặt xe và chọn chỗ ăn trưa phù hợp mà không chỉ trả lời từng câu hỏi cụ thể. Trợ lí ảo đó cần có khả năng lập kế hoạch, chọn công cụ phù hợp và thực hiện nhiều bước liên tiếp để hoàn thành nhiệm vụ. Trợ lí ảo mà Tùng đang hình dung chính là một Agent.
+
+Hình 1.1. Hình minh hoạ so sánh LLM, chatbot, AI Agents
+
+Khác với LLM hay chatbot thông thường chỉ phản hồi từng câu hỏi đơn lẻ tại một thời điểm, AI Agent là một hệ thống sử dụng công nghệ AI, bao gồm AI tạo sinh (generative AI) làm "bộ não" có khả năng hiểu mục tiêu, tự lập kế hoạch, sử dụng các công cụ và dữ liệu bên ngoài để tự động thực hiện nhiều bước liên tiếp, hoàn thành một nhiệm vụ phức tạp một cách tự chủ.
+Phân biệt AI Agent với LLM và chatbot thông thường:
+
+| Đặc điểm                   | LLM                                                            | Chatbot thông thường (dùng LLM)                                         | AI Agents (dùng LLM làm lõi)   |
+|----------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------|--------------------------------|
+| Sinh/hiểu ngôn ngữ.        | Đối thoại, trả lời câu hỏi.                                    | Tự lập kế hoạch, tự hoạt động, tương tác với môi trường/công cụ.        | Khả năng chính                 |
+| Phản hồi prompt trực tiếp. | Phản hồi prompt, theo luồng định sẵn, có thể gọi API đơn giản. | Tự chủ, thực hiện nhiều bước phức tạp, vòng lặp suy nghĩ-hành động.     | Cách hoạt động                 |
+| Không tự động sử dụng.     | Có thể được lập trình để gọi API cụ thể.                       | Tự động lựa chọn và sử dụng đa dạng công cụ dựa trên kế hoạch.          | Sử dụng công cụ                |
+| Hạn chế hoặc không có.     | Có thể nhớ lịch sử hội thoại ngắn.                             | Duy trì bộ nhớ lâu dài về hành động, quan sát để học hỏi và điều chỉnh. | Bộ nhớ                         |
+
+AI Agents là hệ thống thông minh có khả năng tự động phân tích, lập luận và thực hiện hành động để đạt được mục tiêu, thông  qua  việc  sử  dụng  các  công  nghệ AI,  bao  gồm  cả AI tạo sinh.
+2. Vòng lặp hoạt động và các thành phần chính của AI Agents
+a) Vòng lặp hoạt động
+
+Hoạt động của một AI Agent được mô tả thông qua một vòng lặp liên tục, phản ánh quá trình suy nghĩ và hành động của nó:
+
+Hình 1.2. Vòng lặp hoạt động của AI Agents
+Mô tả vòng lặp:
+1) Nhận mục tiêu (goal Reception): Agent tiếp nhận một mục tiêu hoặc nhiệm vụ từ người dùng.
+2) Lập Luận/lập kế hoạch (reasoning/planning): Sử dụng mô hình AI tạo sinh làm cốt lõi để phân tích, suy nghĩ và đưa ra quyết định. Agent phân tích mục tiêu, suy luận các bước cần thiết, xác định các thông tin cần thu thập và các hành động cần thực hiện để đạt được mục tiêu. Đây là nơi mô hìn

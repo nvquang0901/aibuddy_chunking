@@ -1,0 +1,2596 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "320261a9973d544cd4bb08c1dbc6f83d9192b0f5",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 302,
+      "length_token": 140,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 1
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Chỉ ra được dữ liệu từ những tình huống quen thuộc trong cuộc sống.\n- Ghi lại được dữ liệu bằng cách quan sát và đếm.\n- Đọc được dữ liệu được mô tả bằng hình ảnh (biểu đồ cột).\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bff52e8605f5ff41c3fcc7615d84129aff540f11",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 537,
+      "length_token": 263,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 2
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Kết quả khi quan sát, đếm, hỏi,… được em ghi lại dưới dạng số, dạng chữ hay hình ảnh đều là dữ liệu.\n- Em có thể ghi lại dữ liệu dưới dạng số, chữ hoặc hình ảnh. Ghi lại dữ liệu giúp em dễ dàng ghi nhớ và chia sẻ thông tin.\n1. Ví dụ nào dưới đây là dữ liệu giúp em biết môn học mà lớp mình thích nhất?\n- A. Danh sách các môn học được học trong tuần.\n- B. Số bạn trong lớp thích học từng môn.\n- C. Thời khoá biểu các môn học trong lớp.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "298a4291e955636eea90897dcbeb95f99a047270",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1010,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Khi muốn biết môn học yêu thích của từng bạn, em nên làm gì?\n- A. Tự đoán theo ý mình.\n- B. Nhìn bảng điểm của các bạn.\n- C. Hỏi từng bạn và ghi lại câu trả lời.\n3. Em muốn biết trong lớp có bao nhiêu bạn mang ô đi học vào một ngày mưa. Em nên làm cách nào để thu thập dữ liệu đúng?\n- A. Tự nghĩ ra một con số.\n- B. Hỏi một bạn rồi đoán số còn lại.\n- C. Quan sát và đếm số bạn mang ô.\n4. Ghép mỗi tình huống với một cách ghi dữ liệu tương ứng.\n5. Ghép mỗi dữ liệu thu thập được với một loại câu hỏi phù hợp.\n| Tình huống | Cách ghi dữ liệu |\n|--------------------------------------|---------------------------------------------------------------------|\n| 1. Em đếm được 6 cái ghế trong lớp. | a) Lập bảng các môn học và số lượng học sinh yêu thích của mỗi môn. |\n| 2. Em hỏi các bạn thích môn học nào. | b) Viết: 'sân trường có 6 cây phượng, 8 cây bằng lăng'. |\n| 3. Em quan sát số cây trong sân. | c) Vẽ 6 chiếc ghế. |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9dd45623dc66d9c22abee8616ad47a68f1d86f18",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 973,
+      "length_token": 444,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Ghi chép dữ liệu về phương tiện đến trường của các bạn.\nCô giáo muốn biết các bạn trong lớp thường đi học bằng phương tiện gì. Cô giáo giao nhiệm vụ cho mỗi bạn tự thu thập và ghi lại dữ liệu để chuẩn bị cho tiết học sắp tới.\nEm hãy hỏi các bạn trong lớp để thu thập dữ liệu, rồi ghi lại dữ liệu theo các bước sau:\nHướng dẫn:\nBước 1: Đặt câu hỏi để thu thập dữ liệu\nViết các câu hỏi để thu thập thông tin.\n- Bước 2: Ghi tên các phương tiện sẽ thu thập thông tin.\n- Bước 3: Hỏi 5 - 10 bạn trong lớp và ghi lại câu trả lời của từng người ra giấy.\n- Bước 4: Lập bảng ghi dữ liệu đã thu thập được.\nLập bảng theo mẫu sau và ghi số lượng vào cột Số người chọn tương ứng với loại phương tiện.\n| Phương tiện | Số người chọn |\n|---------------|-----------------|\n| Xe đạp | ? |\n| Xe máy | ? |\n| Ô tô | ? |\n| Đi bộ | ? |\n| Xe buýt | ? |\nBước 5: Viết 1 - 2 câu nhận xét từ bảng dữ liệu của em.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "28423b0445eb654be3f046e1bc25bcc1b118ff8f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 999,
+      "length_token": 480,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 5
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| 3. Em quan sát số cây trong sân. | c) Vẽ 6 chiếc ghế. |\n| Dữ liệu thu thập | Câu hỏi phù hợp |\n|----------------------------------------|-----------------------------------------------------|\n| 1. Số bạn thích chơi cầu lông | a) Em có bao nhiêu cái bút chì? |\n| 2. Số lượng bút chì mà em đang sử dụng | b) Ngày nào nóng nhất trong tuần? |\n| 3. Ngày nóng nhất trong tuần | c) Lớp em có bao nhiêu bạn thích chơi môn cầu lông? |\n6. Dựa vào tình huống dưới đây, em hãy thực hiện yêu cầu: Lớp 3A tổ chức cuộc khảo sát về môn thể thao yêu thích của các bạn trong lớp. Kết quả được ghi lại bằng biểu đồ cột như sau:\n- Cột thể hiện môn bóng đá cao nhất.\n- Cột thể hiện môn cầu lông thấp nhất.\n- Cột thể hiện môn bơi lội và môn bóng rổ bằng nhau.\nHình 1. Biểu đồ Môn thể thao yêu thích của các bạn trong lớp\nGhép mỗi chiều cao cột biểu đồ với ý nghĩa phù hợp.\nChiều cao cột biểu đồ\n1. Cột cao nhất\n2. Cột thấp nhất\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "420ea01ef3f157ae32dea4918adedecad78f2400",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 958,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 6
+    },
+    "page_content": "### Thực hành:\n...\nBước 5: Viết 1 - 2 câu nhận xét từ bảng dữ liệu của em.\nVí dụ:\n- Số bạn đi xe đạp đến trường là nhiều nhất.\n- Không bạn nào đi bộ đến trường.\n- Em hãy hỏi các bạn trong lớp về một chủ đề như: loại thú cưng yêu thích, màu sắc yêu thích hoặc món ăn yêu thích.\n- Sau đó, em thực hiện các bước thu thập và ghi lại dữ liệu giống như bài tập về phương tiện đến trường.\nNhiệm vụ 2. Đọc biểu đồ dữ liệu về đồ dùng học tập\nNhóm của bạn Hoa khảo sát số lượng đồ dùng học tập của các bạn trong tổ. Kết quả được ghi lại bằng biểu đồ cột như sau:\n- Kết quả:\n+ Bút chì: 6 cái\n+ Tẩy: 2 cái\n+ Thước kẻ: 5 cái\n+ Bút mực: 4 cái\n- Biểu đồ:\nHình 2. Biểu đồ Số đồ dùng học tập\nEm hãy quan sát biểu đồ và thực hiện các bước sau:\nHướng dẫn:\nBước 1: Đọc tên biểu đồ\nEm hãy quan sát dòng chữ ở phía trên cùng của biểu đồ để xác định tên biểu đồ. Tên biểu đồ giúp em biết nội dung mà biểu đồ thể hiện.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "73ae769ae393fffdfef478e70b79a346092ef99e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 952,
+      "length_token": 457,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 7
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2. Cột thấp nhất\n3. Cột bằng nhau\nÝ nghĩa\n- a) Môn thể thao được ít người chọn.\n- b) Hai môn thể thao được chọn bằng nhau.\n- c) Môn thể thao được chọn nhiều nhất.\n7. Ghép mỗi cách ghi dữ liệu với ví dụ phù hợp.\n8. Dưới đây là bảng dữ liệu khảo sát loại trái cây được các bạn học sinh lớp 3A yêu thích. Quan sát bảng dữ liệu và trả lời các câu hỏi:\n- a) Có bao nhiêu bạn trong lớp chọn quả măng cụt?\n- A. 1.\n- B. 2.\n- C. 3.\n| Loại dữ liệu | Ví dụ |\n|-------------------------------|---------------------------------------------------|\n| 1. Ghi dữ liệu bằng số và chữ | a) Vẽ biểu đồ thể hiện số bạn chọn từng loại quả. |\n| 2. Ghi dữ liệu bằng chữ | b) Ghi '5 bạn chọn táo'. |\n| 3. Ghi dữ liệu bằng hình ảnh | c) Viết: 'món được chọn nhiều nhất là táo'. |\n- b) Số bạn chọn dưa hấu nhiều hơn số bạn chọn chuối là bao nhiêu?\n- A. 1 bạn.\n- B. 2 bạn.\n- C. Bằng nhau.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c17c4f15404b9139551ba3842ca6ffdcfcbb706b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1021,
+      "length_token": 506,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 8
+    },
+    "page_content": "### Thực hành:\n...\nEm hãy quan sát dòng chữ ở phía trên cùng của biểu đồ để xác định tên biểu đồ. Tên biểu đồ giúp em biết nội dung mà biểu đồ thể hiện.\nVí dụ:\nTên biểu đồ là \"số đồ dùng học tập của học sinh tổ 1\", cho biết số lượng các loại đồ dùng học tập mà các bạn trong tổ 1 đang có.\nBước 2: Đọc tên các trục của biểu đồ.\nEm hãy quan sát hai trục của biểu đồ:\n- Trục ngang (nằm ở dưới cùng của biểu đồ) ghi tên các loại đồ dùng học tập của học sinh tổ 1.\n- Trục dọc (nằm bên trái biểu đồ) cho biết số lượng đồ dùng học tập của học sinh tổ 1.\nBước 3: Quan sát chiều cao của các cột trong biểu đồ.\nMỗi cột biểu thị số lượng của một loại đồ dùng. Em hãy nhìn xem cột nào cao nhất, cột nào thấp nhất. Cột càng cao thì loại đồ dùng đó càng nhiều.\nBước 4: So sánh và nhận xét các cột của biểu đồ.\n- Cột càng cao thì số lượng đồ dùng càng nhiều.\n- Quan sát để xem mỗi cột tương ứng với số bao nhiêu.\nBước 5: Viết 1 - 2 câu nêu nhận xét từ bảng dữ liệu của em.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "572d043bd3ccd798faae322e53842eb480091cde",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 201,
+      "length_token": 107,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 9
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Bằng nhau.\n- c) Loại trái cây nào được nhiều bạn yêu thích nhất?\n- A. Dưa hấu.\n- B. Dứa.\n- C. Loại quả khác.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "73914219de18344d41800b8a625bcde217c4c62b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 410,
+      "length_token": 209,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 10
+    },
+    "page_content": "### Thực hành:\n...\nBước 5: Viết 1 - 2 câu nêu nhận xét từ bảng dữ liệu của em.\nVí dụ:\n- Bút chì là đồ dùng học tập được sử dụng nhiều nhất.\n- Tẩy là đồ dùng học tập được sử dụng ít nhất.\nMở rộng:\nQuan sát biểu đồ tranh trong hình 3 và thực hiện các bước đọc biểu đồ như hướng dẫn trên.\nHình 3. Biểu đồ tranh về môn thể thao yêu thích của các bạn tổ 2\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f5f8ced80cc5b8b470e3d5f384ad50a8bf6a456d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 337,
+      "length_token": 166,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 11
+    },
+    "page_content": "### Mục tiêu:\nBài 2. máy Hiểu Dữ Liệu\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hành ghi nhớ và sắp xếp dữ liệu.\n- Bước đầu tìm được thông tin nhanh theo yêu cầu (như tìm tên, tìm số).\n- Sử dụng được phần mềm thực hành sắp xếp trên một nhóm dữ liệu cho trước.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b859b4da5ec86c4e3ef34b0e32ead9bcdad2e1a1",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 346,
+      "length_token": 186,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 12
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Máy có thể ghi nhớ và sắp xếp dữ liệu giống như con người. Máy làm việc này rất nhanh với độ chính xác cao.\n- Máy có thể tìm kiếm và lọc ra dữ liệu (số, chữ, hình ảnh,...) theo đúng yêu cầu một cách nhanh chóng và chính xác.\nCÂU HỎI VÀ BÀI TẬP\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "013b17b6910c1ec6edc38a358b10c65ff4e8b632",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 827,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 13
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Cho dãy số gồm các số: 4, 9, 2, 8, 1. Nếu máy tính sắp xếp dãy số từ bé đến lớn, dãy số sẽ là:\n- A. 9, 8, 4, 2, 1.\n- B. 1, 2, 4, 8, 9.\n- C. 4, 2, 1, 8, 9.\n2. Bạn Nam đọc tên các bạn trong tổ: 'lan, Mai, Bình, Hưng, An, Dũng, Hoa'. Cô giáo yêu cầu sắp xếp tên các bạn theo thứ tự bảng chữ cái. Em chọn phương án nào?\n- A. Lan, Mai, Bình, Hưng, An, Dũng, Hoa.\n- B. An, Bình, Dũng, Hoa, Hưng, Lan, Mai.\n- C. Hoa, Dũng, An, Lan, Bình, Mai, Hưng.\n3. Một cửa hàng đồ chơi ghi lại số lượng bán được của từng loại đồ chơi trong một ngày ở Bảng 1:\nBảng 1. Bảng số đồ chơi bán được trong ngày\n| Đồ chơi | Số lượng đã bán |\n|-------------|-------------------|\n| Búp bê | 12 |\n| Xe ô tô | 9 |\n| Bộ xếp hình | 15 |\n| Bóng bàn | 6 |\n| Gấu bông | 10 |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3a766960bf585425c37e03bdf51d1c3a826fcf44",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 976,
+      "length_token": 464,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 1,
+      "subchunk_total": 6,
+      "global_order": 14
+    },
+    "page_content": "### Thực hành:\n1. Nhiệm vụ 1. So sánh để tìm số lớn nhất, số nhỏ nhất trong một danh sách và viết nhận xét\nMẹ của Mai đi bộ thể dục mỗi ngày. Chiếc đồng hồ thông minh đeo tay sẽ đếm và cho mẹ Mai biết số bước chân đã đi được của từng ngày. Mẹ của Mai đã ghi lại số bước chân đi bộ mỗi ngày trong tuần vào bảng như sau:\nBảng 4. Bảng ghi số bước chân mỗi ngày trong tuần\n| Ngày | Số bước chân |\n|----------|----------------|\n| Thứ Hai | 4 589 |\n| Thứ Ba | 2 105 |\n| Thứ Tư | 3 050 |\n| Thứ Năm | 3 200 |\n| Thứ Sáu | 4 110 |\n| Thứ Bảy | 2 390 |\n| Chủ Nhật | 4 679 |\nEm hãy sử dụng một phần mềm AI phù hợp để so sánh dữ liệu về số bước chân mỗi ngày trong Bảng 4, tìm ra ngày có số bước chân nhiều nhất, ngày có số bước chân ít nhất.\nHướng dẫn: Em mở một phần mềm AI để nhập dữ liệu, đặt câu hỏi và nhận kết quả trả lời. Các bước sau đây dùng AI Buddy để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "81d896d586c59b51185ac6b585c647ef0170d964",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 828,
+      "length_token": 466,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 15
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| Gấu bông | 10 |\nDựa vào bảng trên, em hãy trả lời các câu hỏi sau:\n- a) Đồ chơi nào bán được nhiều nhất?\n- A. Búp bê.\n- B. Xe ô tô.\n- C. Bộ xếp hình.\n- b) Loại đồ chơi nào bán được ít nhất?\n- A. Xe ô tô.\n- B. Bóng bàn.\n- C. Gấu bông.\n- c) Nếu sắp xếp theo thứ tự từ ít đến nhiều, em chọn đáp án nào?\n- A. Bóng bàn - Xe ô tô - Gấu bông - Búp bê - Bộ xếp hình.\n- B. Bóng bàn - Búp bê - Xe ô tô - Gấu bông - Bộ xếp hình.\n- C. Xe ô tô - Bóng bàn - Gấu bông - Bộ xếp hình - Búp bê.\n- d) Nếu cần trả lời câu hỏi: 'cửa hàng bán được bao nhiêu gấu bông?', em sẽ:\n- A. Đếm lại từng loại.\n- B. Đọc số lượng ở dòng 'gấu bông' trong bảng.\n- C. Hỏi bạn ngồi bên cạnh.\n- e) Nếu dùng máy tính thì việc tìm ra loại đồ chơi bán ít nhất sẽ như thế nào?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "5fdcf6955791e66e6230ed20cef80958737e9045",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1070,
+      "length_token": 532,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 2,
+      "subchunk_total": 6,
+      "global_order": 16
+    },
+    "page_content": "### Thực hành:\n...\nHướng dẫn: Em mở một phần mềm AI để nhập dữ liệu, đặt câu hỏi và nhận kết quả trả lời. Các bước sau đây dùng AI Buddy để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.\nBước 1: Quan sát bảng số liệu và cho biết các thông tin.\n- Em dựa vào bảng và trả lời:\n+ Số bước chân nhiều nhất là bao nhiêu?\n+ Số bước chân ít nhất là bao nhiêu?\n- Bước 2: Dùng AI Buddy để thực hiện việc tìm số lớn nhất, nhỏ nhất.\n- Truy cập vào link https://aibud -dy.vn/.\n- Đăng nhập theo tài khoản được cấp (hình 1).\n- Nhập lớp 3 bài 2 thực hành để bắt đầu (hình 2).\nHình 1. Đăng nhập vào tài khoản\nHình 2. Bắt đầu thực hành\n- Chọn Nhiệm vụ 1 (hình 3).\n- Nhập dữ liệu bước chân từ bảng vào ô nhập của AI Buddy: Tìm số nhỏ nhất và lớn nhất: 4 589, 2 105, 3 050, 3 200, 4 110, 2 390, 4 679 (hình 4).\n- Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 5).\nHình 3. Chọn Nhiệm vụ 1\nHình 4. Nhập yêu cầu nhiệm vụ\nHình 5. Kết quả hiển thị trên màn hình\nBước 3: Ghi lại kết quả của máy.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "78545f35371f0be5ca737bd9f7e4e1b863408eb0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1048,
+      "length_token": 496,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 17
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- e) Nếu dùng máy tính thì việc tìm ra loại đồ chơi bán ít nhất sẽ như thế nào?\n- A. Lâu hơn làm bằng tay.\n- B. Cần nhiều người giúp.\n- C. Rất nhanh và chính xác.\n4. Trong cuộc thi Trạng Nguyên Nhí, cô giáo ghi kết quả của các bạn theo danh sách như sau:\nBảng 2. Bảng điểm chuyên cần của các bạn trong lớp\n| Tên học sinh | Điểm |\n|----------------|--------|\n| Duy | 75 |\n| Bình | 92 |\n| Lan | 68 |\n| An | 95 |\n| Mỹ | 59 |\nEm hãy sắp xếp lại danh sách điểm chuyên cần theo thứ tự từ cao đến thấp, rồi ghi lại kết quả vào vở theo mẫu.\n| Tên học sinh | Điểm |\n|----------------|--------|\n| An | 95 |\n| … | … |\n| … | … |\n| … | … |\n| … | … |\nBạn An ghi lại số hoa điểm tốt trong tuần vào bảng như sau:\nBảng 3. Bảng hoa điểm tốt trong tuần\n| Thứ | Số hoa điểm tốt |\n|---------|-------------------|\n| Thứ Hai | 3 |\n| Thứ Ba | 5 |\n| Thứ Tư | 4 |\n| Thứ Năm | 2 |\n| Thứ Sáu | 6 |\nEm hãy quan sát Bảng 3 và cho biết:\n- a) Ngày bạn An nhiều có nhiều hoa điểm tốt nhất.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "13b780875a95c38ce7b5245fe101c7677329044c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 959,
+      "length_token": 458,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 3,
+      "subchunk_total": 6,
+      "global_order": 18
+    },
+    "page_content": "### Thực hành:\n...\nBước 3: Ghi lại kết quả của máy.\n- Máy sẽ hiển thị số lớn nhất và nhỏ nhất trên màn hình.\n- Em đối chiếu kết quả của máy với kết quả mình đã làm.\nBước 4: Ghi nhận xét về cách làm của em và máy thực hiện.\n- Cách em làm:\n+ Em làm thế nào để tìm được số lớn nhất và nhỏ nhất trong 1 dãy số?\n+ Em có thấy dễ bị nhầm lẫn không? Vì sao?\n- Cách máy làm (AI Buddy):\n+ Máy mất bao lâu để tìm kết quả?\n+ Kết quả máy cho có chính xác không?\n+ Máy có giúp ích gì cho em trong việc thực hiện tìm số không?\nBước 5: Viết câu nhận xét.\n- Dựa vào kết quả, em viết 1 - 2 câu nhận xét. Ví dụ:\n+ Mẹ của Mai đi bộ nhiều nhất vào ngày Chủ Nhật.\n+ Mẹ của Mai đi bộ ít nhất vào ngày Thứ Hai.\nMở rộng:\nCho bảng dữ liệu về số bài tập bạn Minh làm trong tuần như Bảng 5, em hãy thực hiện:\n1. Quan sát số liệu.\n2. Tìm ngày Minh làm bài tập nhiều nhất và ít nhất.\n3. Dùng AI Buddy để kiểm tra lại kết quả.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "d8b7a527d9057f607f36cdee8ae1e762dea62532",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 180,
+      "length_token": 89,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 19
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- a) Ngày bạn An nhiều có nhiều hoa điểm tốt nhất.\n- b) Ngày bạn An có ít hoa điểm tốt nhất.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "ae404238217f27dcc1813a45645a2d3a33713df3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 995,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 4,
+      "subchunk_total": 6,
+      "global_order": 20
+    },
+    "page_content": "### Thực hành:\n...\n3. Dùng AI Buddy để kiểm tra lại kết quả.\n4. Viết câu nhận xét.\nBảng 5. Bảng dữ liệu về số bài tập của bạn Minh trong tuần\n| Ngày | Số bài tập đã làm |\n|----------|---------------------|\n| Thứ Hai | 5 |\n| Thứ Ba | 3 |\n| Thứ Tư | 6 |\n| Thứ Năm | 4 |\n| Thứ Sáu | 7 |\n| Thứ Bảy | 2 |\n| Chủ Nhật | 1 |\n2. Nhiệm vụ 2. Sắp xếp danh sách tên theo thứ tự bảng chữ cái bằng cách làm thủ công và sử dụng máy tính\nLan có danh sách các bạn trong tổ gồm: Mai, Bình, Lan, An, Dũng, Hoa. Lan muốn sử dụng máy để sắp xếp tên các bạn trong tổ theo bảng chữ cái. Em sắp xếp danh sách tên các bạn trong tổ theo bảng chữ cái bằng cách làm thủ công, sau đó, dùng một phần mềm AI để thực hiện việc sắp xếp.\nHướng dẫn:\nBước 1: Sắp xếp thủ công.\n- Em hãy viết tên các bạn ra giấy.\n- Sau đó sắp xếp tên bằng chữ cái đầu tiên theo thứ tự trong bảng chữ cái.\nCâu hỏi gợi ý:\n+ Tên nào bắt đầu bằng chữ cái gần nhất với chữ đầu bảng chữ cái?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "2ca2dee8d323458d664ddbb2638af85e8cfa6cce",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 484,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 5,
+      "subchunk_total": 6,
+      "global_order": 21
+    },
+    "page_content": "### Thực hành:\n...\n+ Tên nào bắt đầu bằng chữ cái gần nhất với chữ đầu bảng chữ cái?\n+ Tên nào nên xếp cuối?\nBước 2: Sắp xếp bằng phần mềm AI Buddy và thực hiện theo các thao tác sau:\n- Nhập lớp 3 bài 2 thực hành để mở bài thực hành (tương tự Bước 2 - Nhiệm vụ 1).\n- Chọn Nhiệm vụ 2 (hình 6).\n- Nhập dữ liệu tên các bạn từ bảng vào ô nhập của AI Buddy:\n- Sắp xếp: Mai, Bình, Lan, An, Dũng, Hoa (hình 7).\nHình 6. Chọn Nhiệm vụ 2\nHình 7. Nhập yêu cầu nhiệm vụ\n- Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 8).\nHình 8. Kết quả hiện thị trên màn hình\nBước 3: Ghi lại kết quả của máy\n- Máy sẽ hiển thị danh sách sắp xếp theo thứ tự bảng chữ cái.\n- Em đối chiếu kết quả của máy với kết quả mình đã làm.\nBước 4: Ghi nhận xét về cách làm của em và máy thực hiện\n- Cách em làm:\n+ Em làm thế nào để sắp xếp tên các bạn trong danh sách?\n+ Em có thấy dễ bị nhầm lẫn không? Vì sao?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "56fdb0294ae0e6df7f742acecfd27e33743ec7e9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 742,
+      "length_token": 359,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 6,
+      "subchunk_total": 6,
+      "global_order": 22
+    },
+    "page_content": "### Thực hành:\n...\n+ Em có thấy dễ bị nhầm lẫn không? Vì sao?\n- Cách máy làm (AI Buddy):\n+ Máy mất bao lâu để sắp xếp danh sách?\n+ Kết quả máy đưa ra có chính xác không?\n+ Máy có giúp ích gì cho em trong việc sắp xếp không?\nBước 5: Viết câu nhận xét.\nDựa vào kết quả, em viết 1 - 2 câu nhận xét.\nVí dụ: Máy tính sắp xếp nhanh và không nhầm lẫn.\nMở rộng:\n1. Sau khi sắp xếp các tên trong danh sách trên theo A → Z, tên nào đứng đầu danh sách?\n2. Sau khi sắp xếp các tên trong danh sách trên theo Z → A, tên nào đứng cuối danh sách?\n3. Nếu danh sách gồm 20 tên, máy tính có giúp em sắp xếp nhanh hơn không?\n4. Em dùng AI Buddy để sắp xếp tên đồ vật, con vật hoặc môn học em yêu thích.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "844ceb978b2cf17d5cded67ddbb25028f070bad9",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 382,
+      "length_token": 178,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 23
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Sử dụng được dữ liệu để đưa ra dự đoán đơn giản.\n- Thực hành được dự đoán trên máy và quan sát để nhận biết rằng máy cần dữ liệu để đoán hoặc đưa ra quyết định.\n- Kiểm tra và đánh giá được kết quả dự đoán của máy khi dữ liệu chính xác hoặc không chính xác.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8d2d4f26aa7c08069e90de772b6e59763067c69e",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 273,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 24
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Các dữ liệu do quan sát và thu thập được giúp con người dự đoán và chọn cách xử lí đúng. Máy học từ dữ liệu được dạy để đưa ra dự đoán hoặc quyết định.\nCÂU HỎI VÀ BÀI TẬP\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "26bf7a19f3480ad73d7331d645bf3a95b7128b36",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1031,
+      "length_token": 540,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b7265d10e7db327dcc7174c5524da84372077961",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 25
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Cô giáo dạy máy phân biệt mùa hè và mùa đông bằng nhiều hình ảnh cây có lá xanh vào mùa hè và cây rụng lá vào mùa đông. Sau đó, cô cho máy xem một bức ảnh cây đang rụng lá và hỏi: 'đây là mùa gì?'. Máy dự đoán là mùa đông. Vì sao máy có thể dự đoán được?\n- A. Vì máy đã được học từ các hình ảnh có sẵn về cây vào các mùa khác nhau.\n- B. Vì máy có thể cảm nhận được thời tiết ngoài trời như con người.\n- C. Vì máy đoán ngẫu nhiên mà vẫn đúng.\n2. Cô giáo cho máy học từ các hình ảnh lớp học gọn gàng và bừa bộn. Sau đó, máy được yêu cầu dự đoán lớp học nào cần dọn dẹp. Em hãy chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây.\n3. Minh cho máy học từ nhiều hình ảnh về trời nắng và trời mưa. Trong các hình ảnh nhận biết trời mưa, thường có người mặc áo mưa và bầu trời nhiều mây đen. Sau đó, Minh cho máy xem một bức ảnh mới có người mặc áo mưa và bầu trời nhiều mây đen. Theo em, kết quả máy dự đoán là gì? Vì sao máy dự đoán như vậy?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2c6848630aa7ea8936f0caa3e1a353889aef5b7c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 879,
+      "length_token": 439,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "47375f93cd46825f8cd2048c941db49655edb749",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 26
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng mô hình dự đoán trên máy để nhận biết rằng máy cần dữ liệu để đoán hoặc đưa ra quyết định\nBạn An đang dạy máy học phân biệt giữa đồ chơi thú bông (như gấu bông, thỏ bông,...) và đồ chơi mô hình (như ô tô, rô-bốt, máy bay đồ chơi,...). Bạn An đã đưa cho máy xem nhiều hình ảnh về hai loại đồ chơi này để máy ghi nhớ và học cách phân biệt.\nEm hãy chọn một số món đồ chơi khác để thực hành cho máy nhận dạng. Sau đó, quan sát kết quả và kiểm tra xem máy đoán đúng hay sai.\nHướng dẫn:\nBước 1: Mở mô hình đã được huấn luyện để nhận dạng đồ vật theo liên kết dưới đây:\nhttps://teachablemachine.withgoogle.com/models/ Frhotah-3/ hoặc quét mã QR:\nBước 2: Cho máy quan sát.\nCho máy xem 2 đồ chơi mới (hình 3, 4) và 1 đồ dùng học tập (hình 5).\nHình 3. Đồ chơi thú bông\nHình 4. Đồ chơi mô hình\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "e33dc781b1a2bd839381009b63838d3f6d0fffd4",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1283,
+      "length_token": 608,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b7265d10e7db327dcc7174c5524da84372077961",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 27
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n3. Minh cho máy học từ nhiều hình ảnh về trời nắng và trời mưa. Trong các hình ảnh nhận biết trời mưa, thường có người mặc áo mưa và bầu trời nhiều mây đen. Sau đó, Minh cho máy xem một bức ảnh mới có người mặc áo mưa và bầu trời nhiều mây đen. Theo em, kết quả máy dự đoán là gì? Vì sao máy dự đoán như vậy?\n4. Dựa vào bảng dấu hiệu nhận biết cảm xúc dưới đây, em hãy quan sát các bức tranh ở Hình 1 và dự đoán cảm xúc của bạn Minh trong mỗi tranh.\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------|--------|-------|\n| a) Máy có thể học từ dữ liệu hình ảnh để biết lớp học gọn hay bừa bộn. | ... | ... |\n| b) Nếu không học gì, máy vẫn dự đoán được lớp học nào bừa bộn. | ... | ... |\n| c) Việc thu thập nhiều hình ảnh lớp học để dạy máy sẽ giúp máy dự đoán chính xác hơn. | ... | ... |\nBảng 1. Bảng dấu hiệu nhận biết cảm xúc\n| Cảm xúc | Dấu hiệu khuôn mặt |\n|------------|--------------------------------------------|\n| Vui | Miệng cười, mắt mở to, má hơi hồng |\n| Tức giận | Mắt nhìn chằm chằm, miệng mím, mặt đỏ |\n| Ngạc nhiên | Mắt mở lớn, miệng tròn, lông mày nhướn cao |\n| Sợ hãi | Mắt mở to, miệng hé, hai tay ôm đầu |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d0065535a9c175ceead5aeed54e62a659b37cbaf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 891,
+      "length_token": 467,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "47375f93cd46825f8cd2048c941db49655edb749",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 28
+    },
+    "page_content": "### Thực hành:\n...\nĐồ chơi mô hình\nHình 5. Hộp bút\nBước 3: Ghi lại kết quả mà máy đã nhận dạng được trên màn hình.\n- Trên màn hình kết quả nhận dạng của máy, kết quả hiển thị theo phần trăm (%) mà máy nhận dạng được đồ vật, số phần trăm lớn hơn sẽ là kết quả nhận dạng.\n- Trong kết quả ở các hình 6, 7, 8 ta có:\n+ Hình 6: Máy nhận dạng ảnh mới đồ chơi thú bông với kết quả là là 100%.\n+ Hình 7: Máy nhận dạng đồ chơi mới là đồ chơi mô hình với kết quả là 75%.\n+ Hình 8: Máy nhận dạng ảnh đồ dùng học tập là đồ chơi mô hình với kết quả là 94% .\nHình 6. Kết quả máy nhận dạng đồ chơi thú bông\nHình 7. Kết quả máy nhận dạng đồ chơi mô hình\nBước 4: So sánh kết quả của máy với đồ chơi thật.\n- Kết quả máy nhận dạng đồ chơi thú bông và đồ chơi mô hình là đúng.\n- Kết quả máy nhận dạng hộp bút là sai.\nBước 5: Viết nhận xét ngắn gọn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "dac2b831cbb3275c3f7f23a1ac9654adefc914de",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1020,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b7265d10e7db327dcc7174c5524da84372077961",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 29
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| Sợ hãi | Mắt mở to, miệng hé, hai tay ôm đầu |\n| Buồn | Mắt cụp xuống, không cười, mặt trầm |\nHình 1. Những hình ảnh thể hiện cảm xúc của bạn Minh\n5. Dựa vào bảng dấu hiệu nhận biết quả chuối chín và chưa chín ở Bảng em hãy quan sát Hình 2 và cho biết quả chuối nào đã chín, quả chuối nào chưa chín.\nBảng 2. Bảng dấu hiệu nhận biết chuối chín và chưa chín\n| Dấu hiệu | Chuối đã chín | Chuối chưa chín |\n|------------|------------------------------|-------------------|\n| Màu vỏ | Màu vàng, có vài đốm nâu nhỏ | Màu xanh lục |\nHình 2. Hình ảnh quả chuối\n6. Trong giờ thực hành, bạn An dùng máy tính để dạy máy phân loại các loại đồ chơi. An đã dạy máy bằng nhiều hình ảnh về gấu bông và xe ô tô đồ chơi, với các màu sắc và tư thế khác nhau. Tuy nhiên, An chưa dạy máy hình ảnh nào về quả bóng đồ chơi. Khi đưa quả bóng cho máy nhận dạng, máy nhận dạng là gấu bông.\nEm hãy cho biết: Vì sao máy đoán quả bóng đồ chơi là gấu bông?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "3822e974cf4636470a5a1931f3d175d3ede8c8ee",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 599,
+      "length_token": 306,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "47375f93cd46825f8cd2048c941db49655edb749",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 30
+    },
+    "page_content": "### Thực hành:\n...\nBước 5: Viết nhận xét ngắn gọn.\nEm viết một số nhận xét theo gợi ý:\n- Với các đồ vật mới, máy nhận dạng đúng không?\n- Trong trường hợp trên, máy nhận dạng đúng đồ vật nào, nhận dạng sai đồ vật nào?\nHình 8. Kết quả máy nhận dạng hộp bút\n- Vì sao có những trường hợp máy nhận dạng sai?\n- Máy nhận dạng đúng đồ chơi mô hình và đồ chơi thú bông mới được xem.\n- Máy nhận dạng sai hộp bút.\nMở rộng:\nEm hãy cho máy nhận dạng 3 - 5 đồ chơi khác nhau và ghi lại kết quả vào vở.\nSau đó, viết nhận xét về kết quả nhận dạng của máy.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "7ae4ef24ed72d9c156e0589df8227b36cfc521ad",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 990,
+      "length_token": 504,
+      "source_file": "ttnt\\Lop3\\TH\\lesson3.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson3/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b7265d10e7db327dcc7174c5524da84372077961",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 31
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nEm hãy cho biết: Vì sao máy đoán quả bóng đồ chơi là gấu bông?\n7. Bạn Nam muốn dạy chiếc máy thông minh nhận biết quả táo. Nam đã dùng nhiều hình ảnh quả táo màu đỏ để cho máy học. Sau đó, Nam đưa cho máy xem một quả táo màu xanh, nhưng máy không nhận dạng là quả táo.\nEm hãy cho biết:\n- Vì sao máy không nhận dạng được quả táo màu xanh?\n- Em cần làm gì để giúp máy nhận biết đúng cả táo đỏ, táo xanh và táo vàng?\n8. Bạn Bình muốn dạy máy phân biệt giữa quả đu đủ và quả xoài. Bạn ấy đã chuẩn bị 6 bức ảnh: 3 ảnh quả đu đủ và 3 ảnh quả xoài. Nhưng do nhầm lẫn, Bình đã đưa 1 bức ảnh quả đu đủ vào nhóm ảnh quả xoài. Sau khi máy học xong, Bình cho máy xem một bức ảnh quả đu đủ khác. Máy nhận dạng: 'đây là quả xoài!'\nEm hãy cho biết:\n- Vì sao máy lại đoán quả đu đủ là quả xoài?\n- Dữ liệu đã bị sai như thế nào trong quá trình dạy máy?\n- Em sẽ sửa lại dữ liệu dạy máy như thế nào để giúp máy đoán đúng?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 3]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b3007ca747ec7f962e61a240812e98cb90d2c282",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 319,
+      "length_token": 157,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 32
+    },
+    "page_content": "### Mục tiêu:\nBài 4. Ôn Tập: Dữ Liệu Và cách Sử Dụng\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Làm được biểu đồ tranh từ dữ liệu cho trước.\n- Trả lời được câu hỏi so sánh dựa trên biểu đồ.\n- Hiểu được dữ liệu là nguyên liệu để máy đưa ra dự đoán.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dc8c6c58b025aec8d7f2a8a9a9d0ffa2f064a471",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 355,
+      "length_token": 186,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 33
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Biểu đồ tranh là một cách để ghi lại dữ liệu, giúp chúng ta: Dễ dàng nhìn thấy và đếm số lượng của từng loại đồ vật, sự vật, nhanh chóng tìm ra loại nào nhiều hơn, ít hơn hay bằng nhau.\n- Dữ liệu là nguyên liệu để máy đưa ra dự đoán.\nCÂU HỎI VÀ BÀI TẬP\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "478d7dc88a6f4d4890cf267d2b44560b2fdd9d2a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 937,
+      "length_token": 464,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 34
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Em có thể ghi lại dữ liệu bằng cách nào?\n- A. Ghi lại dưới dạng số, chữ hoặc hình ảnh.\n- B. Tô màu vào dữ liệu.\n- C. Ghi nhớ trong đầu.\n2. Theo em, vì sao chúng ta nên dùng biểu đồ tranh thay vì chỉ viết số?\n- A. Vì biểu đồ tranh có hình ảnh đẹp hơn viết số.\n- B. Vì biểu đồ tranh dễ chia sẻ cho bạn bè.\n- C. Vì biểu đồ tranh giúp em dễ thấy và so sánh số lượng của từng loại.\n3. Khi quan sát biểu đồ tranh về các loại đồ vật, em có thể biết thông tin gì?\n- A. Tên người đã lập biểu đồ đó.\n- B. Có bao nhiêu đồ vật thuộc mỗi loại.\n- C. Công dụng của của các đồ vật đó.\n4. Nếu em thấy hai cột trong biểu đồ tranh có số lượng biểu tượng bằng nhau, điều đó cho biết thông tin gì?\n- A. Số lượng của hai loại bằng nhau.\n- B. Một loại nhiều hơn loại kia.\n- C. Không thể biết loại nào nhiều hơn.\n5. Em cần làm gì để máy có thể nhận dạng đúng một đồ vật?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "33b6271b77a7174dc673df8579169bb13bab9bc9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 909,
+      "length_token": 449,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 35
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Thực hành quan sát tranh, thu thập dữ liệu và vẽ biểu đồ tranh\nTrong hình dưới đây có các đồ vật quen thuộc như bàn, ghế, quạt trần và quạt treo tường. Em hãy đếm số lượng từng loại đồ vật trong hình và vẽ một biểu đồ tranh để thể hiện số lượng các đồ vật em vừa đếm.\nHình 2. Tranh khung cảnh lớp học\nHướng dẫn:\nBước 1: Quan sát và đếm số lượng các đồ vật trong hình.\nĐếm số lượng bàn, ghế, quạt trần, quạt treo tường.\nBước 2: Lập bảng ghi lại vào vở số đồ vật em đếm được như bảng dưới đây:\nBảng 2. Số lượng đồ vật trong lớp học\n| Đồ vật | Số lượng |\n|-----------------|------------|\n| Bàn học | ? |\n| Ghế ngồi | ? |\n| Quạt trần | ? |\n| Quạt treo tường | ? |\nBước 3: Vẽ biểu đồ tranh từ bảng dữ liệu em ghi lại được ở bước 2.\n- Em hãy dùng vở để vẽ biểu đồ tranh.\n- Mỗi loại đồ vật em chọn một biểu tượng riêng để vẽ.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "21a3376893ce28e3cc7ff5b6f2c97a97a8754acb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1161,
+      "length_token": 527,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 36
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n5. Em cần làm gì để máy có thể nhận dạng đúng một đồ vật?\n- A. Cho máy xem đồ vật một lần rồi để máy nhớ.\n- B. Cung cấp cho máy nhiều dữ liệu rõ ràng và chính xác về đồ vật đó.\n- C. Chơi trò chơi nhận dạng đồ vật cùng máy.\n6. Trong buổi tham quan thuỷ cung ở công viên đại dương, bạn An đã quan sát và ghi lại bảng dữ liệu về các loài sinh vật biển sống trong rạn san hô. Em hãy đọc bảng dữ liệu của bạn An (bảng 1), sau đó trả lời các câu hỏi và thực hiện các yêu cầu sau:\n- Có tất cả bao nhiêu loại sinh vật biển trong rạn san hô?\n- Loại sinh vật biển nào có số lượng nhiều nhất?\n- Loại sinh vật biển nào có số lượng ít nhất?\n- Vẽ biểu đồ tranh cho bảng dữ liệu của bạn An.\nBảng 1. Số lượng các loại sinh vật biển trong rạn san hô\n| Tên loại sinh vật biển | Số lượng |\n|--------------------------|------------|\n| Cá | 8 con |\n| Cua | 5 con |\n| Rùa biển | 6 con |\n| Nhím biển | 3 con |\n7. Bạn An muốn dạy máy biết cách nhận diện các loài cá. An đưa cho máy xem 10 hình ảnh cá màu vàng. Sau đó, An cho máy nhận dạng một loài cá khác trong một bức hình mới. Em cho biết:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d1aec74185bcdcc7f0f248215013e70a403dd4ea",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 955,
+      "length_token": 477,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 37
+    },
+    "page_content": "### Thực hành:\n...\n- Mỗi loại đồ vật em chọn một biểu tượng riêng để vẽ.\n- Em có thể tô màu cho biểu đồ bằng bút chì màu để biểu đồ thêm sinh động và dễ nhìn.\nBước 4: Đưa ra nhận xét về biểu đồ vừa vẽ.\n- Loại đồ vật nào có số lượng nhiều nhất?\n- Loại đồ vật nào có số lượng ít nhất?\n- Có hai loại đồ vật nào có số lượng bằng nhau không?\nMở rộng\n1. Quan sát các đồ vật trong lớp học của em.\n2. Đếm số lượng từng loại đồ vật (như bàn, ghế, bảng, quạt,...).\n3. Lập bảng ghi lại số lượng các đồ vật em đã đếm được.\n4. Vẽ biểu đồ tranh thể hiện số lượng các đồ vật đó.\nNhiệm vụ 2. Nhận biết dữ liệu là nguyên liệu để máy đưa ra dự đoán\nEm muốn dạy máy phân biệt giữa các nhóm đồ vật khác nhau, ví dụ như phương tiện giao thông, các loài động vật, trái cây hoặc các món đồ chơi. Hãy chọn một chủ đề và chuẩn bị hình ảnh để dạy máy học. Sau đó, dùng hình ảnh mới kiểm tra kết quả nhận dạng của máy.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cf9a8968ab11e96faedb6e2219eb6c14e70ae2f0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 831,
+      "length_token": 404,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 38
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n7. Bạn An muốn dạy máy biết cách nhận diện các loài cá. An đưa cho máy xem 10 hình ảnh cá màu vàng. Sau đó, An cho máy nhận dạng một loài cá khác trong một bức hình mới. Em cho biết:\n- a) Nếu loài cá mới cần nhận dạng có màu xanh, máy có thể nhận ra cá màu xanh không?\n- A. Có.\n- B. Không.\n- b) Để máy học tốt hơn và nhận dạng được các loại cá có màu khác nhau, bạn An cần làm gì?\n- A. Đưa thật nhiều hình ảnh của các loại cá có màu khác nhau cho máy xem.\n- B. Chỉ cần nói tên con cá cho máy.\n- C. Cho máy xem thêm các hình ảnh về cá màu vàng.\n8. Em hãy quan sát biểu đồ tranh dưới đây và viết 2 - 3 câu nhận xét của em về biểu đồ đó.\nGợi ý: Em có thể so sánh số lượng, nêu loại nào nhiều nhất, ít nhất.\nHình 1. Biểu đồ số lượng một số con vật\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7d1878e9d52ec37e137edad3229988b2125215d2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1236,
+      "length_token": 598,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 39
+    },
+    "page_content": "### Thực hành:\n...\nEm muốn dạy máy phân biệt giữa các nhóm đồ vật khác nhau, ví dụ như phương tiện giao thông, các loài động vật, trái cây hoặc các món đồ chơi. Hãy chọn một chủ đề và chuẩn bị hình ảnh để dạy máy học. Sau đó, dùng hình ảnh mới kiểm tra kết quả nhận dạng của máy.\nHướng dẫn: Em thu thập dữ liệu, mở một công cụ AI để nhập cho máy nhận dạng đồ chơi mới, kiểm tra kết quả và đánh giá kết quả của máy.\nCác bước sau đây dùng phần mềm học máy và mô hình nhận dạng đồ chơi thú bông và đồ chơi mô hình ở Bài 3 để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.\nBước 1: Chọn một chủ đề.\nEm chọn một chủ đề mà em muốn dạy máy học.\nVí dụ: phương tiện giao thông, động vật, đồ vật, trái cây, hoa,...\nBước 2: Chuẩn bị dữ liệu.\n- Em chọn những đối tượng phù hợp với chủ đề.\nVí dụ: Chủ đề đồ chơi: gấu bông, mèo bông, mô hình Pikachu,....\n- Em vẽ, chụp ảnh hoặc tìm hình ảnh của các đối tượng trong chủ đề.\nHình 3. Nhóm dữ liệu theo một số chủ đề\n- Ghi lại thông tin các đối tượng vào bảng.\n- Bước 3: Phân loại hình ảnh các đối tượng theo nhóm.\n- Truy cập vào link https:// aibuddy.vn/.\n- Nhấn chuột vào biểu tượng phía trên góc phải màn hình (hình 4). 8:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "afaf79fd5b75770022076c9077adf912e35c0228",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 998,
+      "length_token": 492,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 40
+    },
+    "page_content": "### Thực hành:\n...\n- Nhấn chuột vào biểu tượng phía trên góc phải màn hình (hình 4). 8:\n| Tên đối tượng | Nhóm phân loại |\n|-----------------|------------------|\n| Gấu bông | Đồ chơi thú bông |\n| Pikachu | Đồ chơi mô hình |\nHình 4. Biểu tượng chọn mô-đun\n- Chọn mô-đun Sense Learner (học AI qua huấn luyện mô hình) (hình 5).\n- Thêm lớp dữ liệu (hình 6).\n+ Lớp dữ liệu 1: Đồ chơi thú bông.\n+ Lớp dữ liệu 2: Đồ chơi mô hình.\n- Thêm hình ảnh của các đối tượng vào từng lớp dữ liệu (hình 7).\nHình 5. Thêm hình ảnh của các loại đồ chơi vào các lớp dữ liệu tương ứng\nHình 6. Thêm lớp dữ liệu\nHình 7. Thêm hình ảnh của các loại đồ chơi vào các lớp dữ liệu tương ứng\n- Mỗi nhóm phải có nhiều hình ảnh rõ ràng, đa dạng để máy học tốt hơn. Bước 4: Sử dụng một ảnh mới để cho máy nhận dạng và quan sát kết quả (hình 8).\nHình 8. Máy dự đoán kết quả với một hình ảnh mới\n- Cho máy xem hình ảnh đó và trả lời:\n+ Máy đoán hình ảnh đó thuộc nhóm nào?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "ef5a383279ac366cd322371111f3be63c990d8c9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 169,
+      "length_token": 88,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 41
+    },
+    "page_content": "### Thực hành:\n...\n+ Máy đoán hình ảnh đó thuộc nhóm nào?\n+ Máy đoán đúng hay sai?\n+ Vì sao máy đoán như vậy?\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "561054d9062240c23aad0e8af1ee6652552db55c",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 255,
+      "length_token": 122,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 42
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Thực hiện được việc quan sát và lựa chọn dựa trên đặc điểm cụ thể.\n- Ghi lại được các dữ liệu đã sử dụng để đưa ra quyết định lựa chọn.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "78d26956f9fbedb7fe2e6aa916089b155081a619",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 312,
+      "length_token": 155,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 43
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Để chọn lựa đúng đồ vật, chúng ta cần dựa trên các đặc điểm của chúng.\n- Để hiểu rõ quyết định của mình và dễ dàng giải thích cho người khác, em nên ghi lại những dữ liệu em đã dùng để từ đó đưa ra quyết định.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "37d0513cd7f927e0bbf942a20c21673d7b8e131a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 885,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b71cf85f2ed6409304039421da83bcc2a6f15a66",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 44
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Em hãy quan sát hai đồ chơi mô hình ở Hình 1, 2 và trả lời các câu hỏi:\nHình 1. Mô hình ô tô địa hình\nHình 2. Mô hình máy bay\n- a) Đặc điểm nào giúp mô hình ô tô di chuyển được trên mặt đất?\n- A. Có 4 bánh.\n- B. Có 2 cánh.\n- C. Có thân cao.\n- b) Mô hình máy bay có đặc điểm gì?\n- A. Chỉ có cánh.\n- B. Có cánh và có bánh xe.\n- C. Không có bánh xe.\n- c) Dựa vào hình dạng, em phân biệt được mô hình ô tô và mô hình máy bay nhờ đặc điểm gì?\n- A. Ô tô có thân dài, có cánh và bánh xe nhỏ.\n- B. Máy bay có thân tròn, không có cánh và chạy bằng pin.\n- C. Ô tô không có cánh như máy bay.\n2. Chọn từ thích hợp ( mô hình ô tô, mô hình máy bay ) thay vào chỗ trống trong các câu sau:\n3. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n4. Ghép khu trải nghiệm ở cột A với đồ chơi phù hợp ở cột B.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "adc909134bada8d6602fc6380083a22d836a6edb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 941,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33509d003459a882ab5e83fdca0c5e540bccc720",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 45
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Quan sát và chỉ ra những đặc điểm của đồ vật, sử dụng những đặc điểm đó để đưa ra những quyết định phù hợp.\nTrong buổi dã ngoại, lớp 3A tổ chức một cuộc đua mô hình điều khiển từ xa. Cuộc đua có hai đội. Mỗi đội được chọn mô hình ô tô địa hình hoặc mô hình máy bay để tham gia cuộc đua.\nEm hãy chỉ ra đặc điểm của hai mô hình đồ chơi, ghi lại các đặc điểm của đó để đưa ra quyết định lựa chọn.\nHình 4. Mô hình ô tô địa hình\nHướng dẫn:\nBước 1: Xác định tình huống sử dụng.\n- Tìm hiểu kĩ về tình huống sử dụng bằng cách trả lời các câu hỏi:\n+ Em chọn đồ vật để sử dụng ở đâu?\n+ Đồ vật được sử dụng để làm gì?\n(em cần chọn đồ chơi để tham gia cuộc đua, chơi trong lớp, chơi ngoài trời,...)\nBước 2: Quan sát và ghi lại đặc điểm của đồ vật.\n- Quan sát và ghi lại các đặc điểm về hình dạng, kích thước, cách di chuyển, nơi sử dụng,… của từng đồ vật (bảng 2).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "08f31265b2ad32bb694f2983bebb0afc15804c1c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1053,
+      "length_token": 522,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b71cf85f2ed6409304039421da83bcc2a6f15a66",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 46
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n4. Ghép khu trải nghiệm ở cột A với đồ chơi phù hợp ở cột B.\n- \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ có cánh, có thể bay và chạy trên đường.\n- \\_\\_\\_\\_\\_\\_(2)\\_\\_\\_\\_ thường có thân thấp, có bốn bánh và chạy dưới mặt đất.\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------|--------|-------|\n| a) Mô hình ô tô có cánh dài để bay. | | |\n| b) Mô hình ô tô di chuyển nhờ bánh xe. | | |\n| c) Mô hình máy bay thường có cánh và thân dài. | | |\nA - Khu trải nghiệm\n1. Khu A - Đường đua đất\n2. Khu B - Sân công viên rộng\nB - Đồ chơi phù hợp\n- a) Mô hình máy bay siêu nhẹ\n- b) Mô hình ô tô địa hình\n5. Ghép đồ dùng học tập ở cột A với đặc điểm phù hợp với đồ dùng đó ở cột B.\nB - Đặc điểm\n- a) Dụng cụ để học toán, có một đầu nhọn và một đầu bút để vẽ hình tròn.\n- b) Có dòng kẻ, dùng để viết bài, có nhiều trang.\n- c) Thường có hình chữ nhật, đựng dụng cụ học tập.\n6. Quan sát kĩ từng đồ vật trong Hình 3 và thực hiện các yêu cầu để hoàn thành bảng dưới đây:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "11647af3cb87cc1a3f03111c7545944c089115a3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1144,
+      "length_token": 507,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33509d003459a882ab5e83fdca0c5e540bccc720",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 47
+    },
+    "page_content": "### Thực hành:\n...\n- Quan sát và ghi lại các đặc điểm về hình dạng, kích thước, cách di chuyển, nơi sử dụng,… của từng đồ vật (bảng 2).\nHình 5. Mô hình máy bay\nBảng 2. Bảng ghi đặc điểm của đồ vật\n| Tên đồ vật | Đặc điểm của đồ vật |\n|-----------------------|-------------------------------------------------------|\n| Mô hình ô tô địa hình | Có bánh xe to, chạy được trên mặt đất, dễ điều khiển. |\n| Mô hình máy bay | Có cánh dài, bay xa khi ném trên không. |\nBước 3: So sánh đặc điểm và lựa chọn.\n- Em hãy so sánh đặc điểm của các đồ vật và đưa ra lựa chọn phù hợp với tình huống sử dụng.\n- Ghi lại vào bảng (bảng 3).\nBảng 3. Bảng ghi đặc điểm đồ vật và lí do lựa chọn đồ vật theo tình huống sử dụng\n| Tình huống sử dụng | Đồ vật lựa chọn | Lí do lựa chọn |\n|------------------------|-----------------------|----------------------------------------------------|\n| Trên mặt đất | Mô hình ô tô địa hình | Vì ô tô có bánh xe to, chạy tốt trên mặt đất. |\n| Nơi có không gian rộng | Mô hình máy bay | Vì máy bay có cánh dài, bay được trên không trung. |\nBước 4: Giải thích quyết định.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "2e4826339425a388fddcf7f2c49a8303f8bb17de",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 463,
+      "length_token": 221,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b71cf85f2ed6409304039421da83bcc2a6f15a66",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 48
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n6. Quan sát kĩ từng đồ vật trong Hình 3 và thực hiện các yêu cầu để hoàn thành bảng dưới đây:\na)\nHình 3. Hình ảnh một số đồ vật\nc)\n| Tên đồ vật | Hình dạng | Màu sắc | Dùng để làm gì? |\n|--------------|-------------|---------------|-------------------|\n| Bút chì màu | Dài, thon | Nhiều màu sắc | ? |\n| ? | ? | ? | ? |\n| ? | ? | ? | ? |\nBảng 1. Bảng mô tả đặc điểm của đồ vật\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 5,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "45eeeed45d5d6c5cbf77f94af474676f216608fb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 840,
+      "length_token": 427,
+      "source_file": "ttnt\\Lop3\\TH\\lesson5.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson5/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "33509d003459a882ab5e83fdca0c5e540bccc720",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 49
+    },
+    "page_content": "### Thực hành:\n...\nBước 4: Giải thích quyết định.\nViết hoặc nói lí do em chọn đồ vật đó (nêu rõ 1 - 2 đặc điểm đã giúp em quyết định lựa chọn). Ví dụ:\n+ Em chọn mô hình ô tô địa hình vì có bánh xe to, chạy tốt trên mặt đất.\n+ Nếu thi ở nơi có không gian rộng, em chọn mô hình máy bay vì nó có cánh, có thể bay.\nBước 5: Tổng kết và chia sẻ với mọi người.\nEm có thể chia sẻ với bạn hoặc cả lớp về các thông tin:\n+ Em đã chọn những đồ vật gì?\n+ Em chọn đồ vật theo đặc điểm nào?\n+ Em cảm thấy thế nào khi tự mình đưa ra quyết định đúng?\nMở rộng:\nCuối tuần này, gia đình em đi du lịch biển. Bãi biển rất đẹp, có nắng, có gió và nhiều cát. Em sẽ đi dạo, chơi cát và tắm biển cùng bố mẹ. Em hãy tự lập danh sách các đồ dùng để mang theo cho phù hợp với chuyến du lịch biển của gia đình.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 5]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b75bca1ff0f6bec4aa83dd3d64f56fc241c4fa12",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 360,
+      "length_token": 177,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 50
+    },
+    "page_content": "### Mục tiêu:\nBài 6. máy Quyết Định có Giống Em Không?\n\n\n\nSau bài học này, em sẽ phát triển khả năng:\n- Quan sát được máy đưa ra quyết định dựa trên đặc điểm của đồ vật.\n- Đưa ra quyết định của chính mình, rồi so sánh với quyết định của máy.\n- Hiểu rằng máy cần dữ liệu rõ ràng để ra quyết định đúng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d5632303b5c46c975284a7802d07b3f37f2f2aae",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 638,
+      "length_token": 310,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 51
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Máy đưa ra quyết định dựa trên các đặc điểm của đồ vật.\n- Máy dựa vào dữ liệu được học để đưa ra quyết định. Máy có thể quyết định sai với những dữ liệu chưa được học.\n- Con người có thể quyết định đúng ngay cả với những dữ liệu mới.\n1. Dựa vào những đặc điểm dưới đây, em hãy viết đúng tên của từng phương tiện tương ứng vào vở.\n- a) Phương tiện này chạy trên đường, có nhiều bánh xe, chở được khoảng 40 học sinh.\n- b) Phương tiện này có màu đỏ, có còi hú và đèn nháy khi chạy trên đường, dùng để dập lửa và cứu người khi xảy ra cháy.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a4fe2a7743819d4da0feb50fd1a72fba06303e68",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1315,
+      "length_token": 646,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 52
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- c) Phương tiện này có thể đi trên mặt nước, chở cả người và xe máy qua sông.\n- d) Phương tiện này có 2 bánh, di chuyển bằng cách đạp chân, thường dùng để đi học gần nhà.\n- e) Phương tiện này có thể chở được 1 - 2 người, nhỏ gọn, chạy bằng động cơ.\n- g) Phương tiện này có cánh, bay trên không trung, di chuyển rất nhanh, thường dùng để đi xa, chỉ hoạt động tại sân bay.\n- h) Phương tiện này chạy trên đường ray, chở được rất nhiều người, thường dùng để đi xa.\n- i) Phương tiện này thường dùng trong các chuyến tham quan đông người, có cửa lớn, ghế ngồi cao.\n2. Quan sát hai đồ chơi trong bức tranh dưới đây và thực hiện các yêu cầu sau:\nHình 1. Ô tô đồ chơi\nHình 2. Máy bay đồ chơi\n- a) Viết vào vở 3 đặc điểm giúp em phân biệt ô tô đồ chơi và máy bay đồ chơi trong hai bức tranh trên.\n- b) Theo em, đặc điểm nào giúp máy tính phân biệt được ô tô đồ chơi và máy bay đồ chơi? Vì sao?\n- c) Nếu đồ chơi vừa có bánh xe vừa có cánh, em nghĩ nó là loại gì?\n3. Quan sát kết quả nhận dạng của máy ở Hình 3 và trả lời câu hỏi:\n- Máy dựa vào đặc điểm nào của đồ chơi mới để nhận dạng và cho ra kết quả ở Hình 3a?\n- Máy dựa vào đặc điểm nào của đồ chơi mới để nhận dạng và cho ra kết quả ở Hình 3b?\nHình 3. Kết quả máy nhận dạng đồ chơi mới\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "fdcbb23ec98346cfce1d966a4b2fd9ebac28b589",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 871,
+      "length_token": 443,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 53
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Thực hiện các bước quan sát - lựa chọn - so sánh để nhận dạng đồ vật mới, so sánh kết quả với máy\nHướng dẫn: Em sử dụng một phần mềm AI để nhận dạng đồ vật (trong bài học sử dụng mô hình nhận dạng ô tô đồ chơi và máy bay đồ chơi đã được học trong bài lí thuyết).\nBước 1: Quan sát dữ liệu học của máy.\nQuan sát lại bộ dữ liệu của Hình 3 (trang 43 - sách Trí tuệ nhân tạo Lớp 3) , gồm những hình ảnh ô tô đồ chơi và máy bay đồ chơi mà máy đã được học.\nHình 4. Bộ dữ liệu máy bay và ô tô đồ chơi dùng để dạy máy học\nBước 2: Chọn một đồ chơi khác hình máy đã được học.\n- Em chọn một đồ chơi khác mà máy chưa được học (ví dụ: Hình 5).\n- Em đoán xem đây là đồ chơi gì.\nHình 5. Hình ảnh đồ chơi mới\nBước 3: Sử dụng hình khác cho máy dự đoán.\n- Em vào mô hình Phân loại đồ chơi theo link:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "598bac7cfd61477ec5dbe07fc1491c730f09911b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1001,
+      "length_token": 466,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 54
+    },
+    "page_content": "### Thực hành:\n...\n- Em vào mô hình Phân loại đồ chơi theo link:\nHttps://teachablemachine.withgoogle.com/models/g-9dewio5/\nhoặc quét mã QR\n- Đưa đồ chơi em vừa chọn lên trước webcam cho máy nhận dạng và phân loại (hình 6).\n- Quan sát kết quả máy nhận dạng.\nHình 6. Kết quả máy nhận dạng đồ chơi mới\nMáy nhận dạng đồ chơi mới là máy bay đồ chơi với tỉ lệ là 65%.\nBước 4: So sánh kết quả.\nSo sánh kết quả lựa chọn giữa em và máy, sau đó, viết vào vở theo mẫu ở Bảng 1. Gợi ý:\n- Kết quả nhận dạng của máy và em giống nhau hay khác nhau?\n- Vì sao máy nhận dạng nhầm?\nBảng 1. Bảng so sánh kết quả lựa chọn của em và máy\n| Câu hỏi | Trả lời của em |\n|--------------------------------------------|------------------|\n| Em chọn món đồ chơi là: | ? |\n| Máy chọn là: | ? |\n| Kết quả có giống nhau không? | ? |\n| Kết quả nhận dạng của em hay của máy đúng? | ? |\n| Nếu khác, vì sao máy nhận dạng không đúng? | ? |\nBước 5: Nêu một số nhận xét.\nGợi ý:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "53fb6ea88c9f4bed698024065b793c6dd6fd0122",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 932,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 55
+    },
+    "page_content": "### Thực hành:\n...\nGợi ý:\n- Em có thể nhận ra các đồ vật mới bằng cách nào?\n- Máy tính có thể nhận ra một đồ vật mới khi nào?\nMở rộng:\nEm hãy sử dụng các món đồ chơi khác để máy nhận dạng. Em so sánh kết quả nhận dạng của máy với kết quả của em và ghi lại vào vở.\nNhiệm vụ 2: Cho máy nhận dạng một đồ chơi mới và quan sát kết quả nhận dạng của máy\nPhần mềm AI của bạn An đã được học trước các hình ảnh của ô tô đồ chơi và máy bay đồ chơi. Bạn An muốn cho máy nhận dạng một đồ chơi mới. Em hãy quan sát kết quả nhận dạng của máy và nêu nhận xét.\nHướng dẫn:\nBước 1: Nhớ lại các đặc điểm của đồ vật mà máy đã được học.\nEm hãy nhớ lại các đặc điểm mà máy đã học trong bài lí thuyết và cho biết:\n- Máy nhận biết ô tô đồ chơi dựa vào những đặc điểm gì? (gợi ý: có 4 bánh xe, thân dài,…)\n- Máy nhận biết máy bay đồ chơi dựa vào những đặc điểm gì? (gợi ý: có cánh, mũi nhọn,…)\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "daaed4446dafc9ad3b681e8d4ff9718d17b3abce",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1025,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 56
+    },
+    "page_content": "### Thực hành:\n...\n- Máy nhận biết máy bay đồ chơi dựa vào những đặc điểm gì? (gợi ý: có cánh, mũi nhọn,…)\nBước 2: Thử nghiệm máy nhận dạng.\n- Truy cập vào link của mô hình AI như Bước 3 Nhiệm vụ 1.\n- Chọn một đồ chơi mới cho máy nhận dạng.\n- Quan sát kết quả nhận dạng của máy.\nBước 3: So sánh kết quả và giải thích về lựa chọn của máy.\nEm hãy quan sát đồ chơi mới và điền vào bảng sau để so sánh kết quả nhận dạng đồ chơi giữa em và máy theo bảng dưới đây:\nBảng 2. Bảng so sánh kết quả nhận dạng của em và máy\n| Câu hỏi | Trả lời của em |\n|-------------------------------|------------------|\n| Em nhận dạng đồ chơi là: | ? |\n| Máy nhận dạng là: | ? |\n| Kết quả có giống nhau không? | ? |\n| Đồ chơi mới có bánh xe không? | ? |\n| Đồ chơi mới có cánh không? | ? |\n| Em nghĩ máy chọn sai là vì... | ? |\nBước 4: Nêu một số nhận xét về kết quả nhận dạng.\nEm nhận xét theo gợi ý:\n- Máy nhận dạng nhầm khi nào?\n- Đồ vật mới có đặc điểm giống đồ chơi máy đã học không?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 6,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "76b2a54e7e8284c53b2437e291f500f53e8a4372",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 265,
+      "length_token": 130,
+      "source_file": "ttnt\\Lop3\\TH\\lesson6.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson6/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8aff754b3a34e7b0e37a02a48fc22b776155cfd3",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 57
+    },
+    "page_content": "### Thực hành:\n...\n- Đồ vật mới có đặc điểm giống đồ chơi máy đã học không?\nMở rộng:\nEm hãy sử dụng 1 - 2 đồ chơi khác để máy và em cùng nhận dạng. Sau đó, em ghi lại bảng so sánh kết quả nhận dạng vào vở.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 6]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5650d1fbce82fe83f5a17dd7a37e453b61a94fab",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 320,
+      "length_token": 145,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 58
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Làm quen với phần mềm lập trình Scratch .\n- Thực hiện được thao tác kéo - thả lệnh để tạo chương trình điều khiển nhân vật.\n- Tạo được chương trình đơn giản như điều khiển nhân vật di chuyển hoặc nói.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c74f7efcff362315d0ea216367dce3c831e82bc1",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 204,
+      "length_token": 106,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 59
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nTrong phần mềm Scratch , mỗi nhóm lệnh gồm nhiều lệnh. Các nhóm lệnh và lệnh tương ứng có cùng màu sắc.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0acc8b4100e202b605cdb74ea1afca4a23cc127e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1278,
+      "length_token": 633,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 60
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Bạn Nam muốn điều khiển Mèo máy Scratch đi 20 bước tới cửa hàng kem. Em hãy giúp Nam chọn đúng lệnh để điều khiển Mèo máy di chuyển trong các lệnh sau:\nA\nB\nC\n2. Bạn Minh muốn Mèo máy Scratch nói 'chào buổi sáng' sau khi đi bộ 20 bước. Em hãy chọn và sắp xếp các lệnh theo thứ tự đúng để giúp Minh.\n3. Em hãy chọn khối lệnh điều khiển Mèo máy Scratch thực hiện lần lượt các nhiệm vụ: Di chuyển 100 bước → Quay phải 90 độ → Nói 'tớ đến vạch đích rồi!'\n4. Em tạo câu chuyện 'mèo máy đi chợ' trên phần mềm lập trình trực quan, hãy thực hiện các yêu cầu sau:\n- a) Em chọn khối lệnh đúng giúp Mèo máy thực hiện nhiệm vụ đi chợ như sau: Đi 100 bước → Nói 'đến chợ rồi!' → Phát âm thanh 'meo'\ndi chuyen\n100\nnoi buoc\nDén cho roi!\nbat dau am thanh\nA\ndi chuyen\n100\nnoi buoc\nDén cho roi!\nphatam thanh\nMeow\nC\n- b) Để chương trình hoạt động khi em nháy chuột vào nút lệnh , em cần thêm lệnh vào vị trí nào của chương trình? Khibamvao\n- c) Em hãy mở phần mềm Scratch và thực hiện các bước sau:\n1. Chọn nhân vật Mèo máy .\n2. Kéo các khối lệnh theo thứ tự đúng như đáp án em chọn.\n3. Thêm lệnh Khi bấm vào ở đầu chương trình.\n4. Bấm để chạy thử.\n5. Quan sát Mèo máy đi chợ và nghe Mèo kêu 'meo'!\nMeow den het\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a1742959cfc8e38e585cb0281478da410621994a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 975,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 61
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Viết ý tưởng cho chương trình Scratch đơn giản điều khiển nhân vật di chuyển hoặc nói.\nBạn An muốn kể một câu chuyện Thỏ trắng chạy thi bằng phần mềm Scratch . An viết kịch bản để nhân vật xuất hiện, đi vài bước và chào các bạn. Em hãy giúp bạn An viết thêm cho kịch bản và tạo chương trình đơn giản đó.\nHướng dẫn:\n- Bước 1: Chọn một nhân vật Thỏ mà em yêu thích.\n- Bước 2: Xác định nhân vật sẽ làm gì: đi tới, nhảy lên, quay,...\n- Bước 3: Xác định nhân vật sẽ nói gì: 'xin chào!', 'rất vui được gặp cậu!',…\nBước 4: Ghi lại ý tưởng theo bảng sau:\n| Tên nhân vật | Nhân vật sẽ làm gì? | Nhân vật sẽ nói gì? |\n|----------------|-------------------------------------|--------------------------------------------------------------|\n| Thỏ trắng | Khi nhân vật xuất hiện | Xin chào. Tớ là Thỏ trắng! Tớ sẽ thi chạy, cổ vũ cho tớ nhé! |\n| Thỏ trắng | Di chuyển | |\n| Thỏ trắng | Dừng lại | |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ded7c3f44577f0e6c055b95b535af3c8dafa008a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 986,
+      "length_token": 467,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 62
+    },
+    "page_content": "### Thực hành:\n...\n| Thỏ trắng | Dừng lại | |\n| Thỏ trắng | Di chuyển sang phải | Cảm ơn bạn cổ vũ |\n| Thỏ trắng | Di chuyển về phía bên phải màn hình | Tớ về đích rồi! |\nNhiệm vụ 2: Viết chương trình điều khiển nhân vật Thỏ thực hiện ý tưởng ở nhiệm vụ 1\nHướng dẫn: Kéo - thả các lệnh trong phần mềm Scratch để thực hiện kịch bản.\nhoặc truy cập link https://scratch.mit.edu.\nBước 1: Khởi động phần mềm Scratch Nháy chuột vào Khởi tạo để mở trang lập trình mới.\nBước 2: Thay đổi sân khấu và nhân vật.\n- -nhấn vào biểu tượng để chọn sân khấu ở phía góc dưới bên phải màn hình. Chọn hình kính lúp và chọn phông nền Blue Sky có sẵn trong chương trình như Hình 1.\nHình 1. Tìm kiếm sân khấu cho chương trình\nBlue Sky\nHình 2. Chọn sân khấu Blue Sky có sẵn trong chương trình\n- -xoá nhân vật Mèo máy và thêm nhân vật Thỏ . Nháy chuột vào biểu tượng Chọn thêm nhân vật ở góc bên dưới màn hình bên phải. Chọn nhân vật Thỏ (rabbit).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "37fa16f3cf49ae7c62334db8f8e188b79da7fe8d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1106,
+      "length_token": 526,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 63
+    },
+    "page_content": "### Thực hành:\n...\n- -xoá nhân vật Mèo máy và thêm nhân vật Thỏ . Nháy chuột vào biểu tượng Chọn thêm nhân vật ở góc bên dưới màn hình bên phải. Chọn nhân vật Thỏ (rabbit).\nHình 3. Chọn thêm nhân vật\nHình 4. Chọn nhân vật Thỏ (rabbit) có sẵn trong Scratch\nBước 3: Tạo khối lệnh cho vị trí xuất hiện ban đầu và lời chào của nhân vật Thỏ\n- Bấm chọn nhân vật Thỏ để bắt đầu tạo chương trình cho nhân vật.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh vào vùng tạo chương Khi bamvao\n- trình.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh thay giá trị x = -160 và y = - 120 để đặt nhân vật Thỏ ở vị trí ban đầu. di toi diem x 154 -62 Chuyen dong\n,\n- Tạo lời thoại cho nhân vật: Nháy chuột vào nhóm lệnh , kéo thả lệnh vị trí ban đầu, thay lời nói thành: Xin chào. Tớ là Thỏ trắng! để hiển thị lời chào. Hienthi noi Xinchaol trong 2 giay\n- đặt nối tiếp lệnh đặt Tiếp tục kéo thả lệnh để hiển thị lời thông báo tiếp theo, thay nội dung hiển thị thành: Tớ sẽ thi chạy, cổ vũ cho tớ nhé!, sẽ được khối lệnh như Hình 5. noi Xin chaol trong 2 giay\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "fdee351010c9f82deeb347c84256005694f7724d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1203,
+      "length_token": 602,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 64
+    },
+    "page_content": "### Thực hành:\n...\n- đặt nối tiếp lệnh đặt Tiếp tục kéo thả lệnh để hiển thị lời thông báo tiếp theo, thay nội dung hiển thị thành: Tớ sẽ thi chạy, cổ vũ cho tớ nhé!, sẽ được khối lệnh như Hình 5. noi Xin chaol trong 2 giay\nHình 5. Khối lệnh đặt nhân vật ở vị trí ban đầu và hiển thị lời chào\nBước 4: Tạo chuyển động và sự kiện bấm nút cho nhân vật Thỏ (hình 6)\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh để thay số bước tuỳ ý (ví dụ: 15 bước), đặt nối tiếp khối lệnh ở Hình 5. Chuyen dong dichuyen 10 buroc\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh di chuyển. doi den khi\n- Nháy chuột vào nhóm lệnh , kéo thả vào ô điều kiện của lệnh đợi đến khi, thay giá trị phím trắng thành mũi tên phải. phim phimtrang du'o'cbam?\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt nối tiếp khối lệnh đợi đến khi. Thay lời nói thành: Cảm ơn bạn đã cổ vũ!. noi Xin chaol trong 2 giay\nHình 6. Khối lệnh điều khiển nhân vật di chuyển và nói cảm ơn\nBước 5: Tạo khối lệnh di chuyển và về đích (hình 7).\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh thay lần lặp là 30 lần để lặp lại việc di chuyển cho Thỏ về phía bên phải màn hình. laplai 10 Dieu khien\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "acfe468b94ca75a7703a92b41dd8a3e858923293",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1060,
+      "length_token": 511,
+      "source_file": "ttnt\\Lop3\\TH\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 65
+    },
+    "page_content": "### Thực hành:\n...\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh thay lần lặp là 30 lần để lặp lại việc di chuyển cho Thỏ về phía bên phải màn hình. laplai 10 Dieu khien\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh Chuyen dichuyen 10 buro'c\n- vào trong lệnh . lap lai 10 dong\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh và thay nội dung là: Tớ về đích rồi!. noi Xin chaol trong 2 giay\nHình 7. Khối lệnh điều khiển nhân vật di chuyển về đích\nBước 6: Nháy chuột vào nút lệnh để chạy chương trình và xem nhân vật hoạt động.\n- Ghép các khối lệnh ở Hình 5, 6, 7 nối tiếp nhau để được chương trình hoàn chỉnh (hình 8).\n- Nháy chuột vào nút lệnh để chạy chương trình.\nBước 7: Chạy chương trình để thực hiện đủ các mô tả của chương trình (hình 9, Hình 10).\nHình 8. Chương trình điều khiển nhân vật Thỏ thực hiện ý tưởng ở nhiệm vụ 1\nHình 9. Màn hình khi bắt đầu chương trình\nMở rộng:\nEm hãy xây dựng ý tưởng kịch bản cho nhân vật của em và tạo chương trình theo ý tưởng đó.\nHình 10. Màn hình khi kết thúc chương trình\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cff2d2c87d4e83bb9e439967a880ab3fb76c4490",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 255,
+      "length_token": 118,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 66
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Sử dụng được khối lệnh nếu - thì để nhân vật phản hồi theo điều kiện.\n- Thay đổi được điều kiện trong chương trình và quan sát kết quả.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "07be5fe029fc1f8e09b53bbed0550f22c8fffe89",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 950,
+      "length_token": 490,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 67
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n1. Lệnh Nếu - thì trong Scratch dùng để làm gì?\n- A. Lặp lại hành động mãi mãi.\n- B. Chọn màu cho nhân vật.\n- C. Kiểm tra điều kiện và ra lệnh.\n2. Nếu muốn nhân vật phản ứng khi nhấn phím a, em cần chọn điều kiện nào?\n6. 3.\n7. Em hãy chọn khối lệnh đúng để thực hiện yêu cầu:\nNếu chuột được nhấn thì: Mèo di chuyển 100 bước và Nói xin chào!\nA\nC\n4. Em hãy chọn khối lệnh đúng để nhân vật thực hiện yêu cầu:\nNếu chạm vào cạnh thì: Nói: 'hết đường rồi!' sau đó Xoay phải 90 độ và Di chuyển 100 bước.\nneu n6i\ndangcham canh\nHet duong roi!\nxoay\n90\nOP\ndi chuyen\n10\nburoc\nA\ndang cham\nTambiet!\nneu nbi\nxoay\n15\ndichuyen\n10\nOP\nburoc\nB\n5. Chọn khối lệnh đúng để nhân vật thực hiện yêu cầu:\nKhi nhấn chuột vào cờ xanh, bấm một phím bất kì thì nhân vật xoay phải 180 độ và phát tiếng kêu Meo.\nKhi bam vao neu\nphim bat ky\nbatdauam thanh duroc bam?\nMeow xoay\n18\nA\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "279c716fa1c1f11ef59870783451dd7ff8427918",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 899,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "74a68cff08fe7eef4c75718ccd6fa0dd2a19d5a8",
+      "subchunk_index": 1,
+      "subchunk_total": 5,
+      "global_order": 68
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Viết ý tưởng chương trình điều khiển nhân vật hành động theo điều kiện\nBạn An muốn sử dụng phần mềm Scratch để tạo một chương trình mà nhân vật sẽ nói khác nhau tuỳ theo điều kiện. Ví dụ: Nếu nhấn phím trắng, nhân vật nói 'xin chào!'. Nếu không nhấn bất cứ phím nào thì nhân vật sẽ không nói.\nHướng dẫn: Em hãy nghĩ và trả lời câu hỏi để biết được điều kiện và hành động phản hồi của nhân vật khi điều kiện xảy ra.\nBước 1: Chọn một tình huống điều kiện, ví dụ nhân vật nói khác nhau hoặc đi khác nhau tuỳ thuộc vào phím được nhấn.\nĐiều kiện gì sẽ xảy ra để nhân vật của em phản hồi lại? (khi nhấn phím, khi chạm tường,…).\nKhibamvao neu\nphim phim trang\nbat dau am thanh\nMeow xoay\n180\nOP\nC\nthi canh\nthi\nthi durocbam?\nthi\nBước 2: Quyết định hành động nếu điều kiện đúng (ví dụ: nhân vật nói, đổi màu, nhảy,...).\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ad428378df0334d7e5752aeb1d43b5ababb6b6f8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1007,
+      "length_token": 500,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "74a68cff08fe7eef4c75718ccd6fa0dd2a19d5a8",
+      "subchunk_index": 2,
+      "subchunk_total": 5,
+      "global_order": 69
+    },
+    "page_content": "### Thực hành:\n...\nthi\nBước 2: Quyết định hành động nếu điều kiện đúng (ví dụ: nhân vật nói, đổi màu, nhảy,...).\nNhân vật sẽ phản hồi như thế nào nếu điều kiện xảy ra? (nhân vật nói, chuyển động, phát âm thanh,…)\nBước 3: Ghi ra điều kiện Nếu … và hành động Thì …\nViết lại ý tưởng về điều kiện và hành động phản hồi vào bảng sau:\nBảng 1. Bảng ý tưởng điều kiện và hành động phản hồi của nhân vật\n| Điều kiện (nếu…) | Hành động (thì…) |\n|------------------------|--------------------------------------|\n| Nhấn phím cách | Nhân vật nói 'xin chào!' |\n| Chạm vào cạnh màn hình | Nhân vật nói 'tớ chạm vào đích rồi!' |\nBước 4: Viết thành câu điều kiện đầy đủ.\nVí dụ: Nếu nhấn phím cách thì nhân vật nói 'xin chào!'\nBước 5: Viết ý tưởng đó vào bảng như Bảng 1.\nNhiệm vụ 2: Tạo được chương trình đơn giản để nhân vật ra quyết định và phản hồi theo điều kiện\nBạn An muốn cải tiến chương trình Thỏ trắng chạy thi ở Bài 7 theo kịch bản hành động như sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "36332ba6389c2a0037cf5917a5f45599d061ba86",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1206,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "74a68cff08fe7eef4c75718ccd6fa0dd2a19d5a8",
+      "subchunk_index": 3,
+      "subchunk_total": 5,
+      "global_order": 70
+    },
+    "page_content": "### Thực hành:\n...\nNhiệm vụ 2: Tạo được chương trình đơn giản để nhân vật ra quyết định và phản hồi theo điều kiện\nBạn An muốn cải tiến chương trình Thỏ trắng chạy thi ở Bài 7 theo kịch bản hành động như sau:\n| Điều kiện (nếu…) | Hành động (thì…) |\n|--------------------------|-------------------------------------------------------------------------------|\n| Khi bắt đầu chương trình | Nhân vật nói: 'xin chào. Tớ là Thỏ trắng!' 'tớ sẽ thi chạy, cổ vũ cho tớ nhé' |\n| Chạm vào cạnh | Nhân vật nói: 'tôi đã hết đường đi' và dừng lại |\nHướng dẫn:\nBước 1: Khởi động phần mềm Scratch hoặc truy cập vào link https://scratch.mit.edu.\n- Nháy chuột vào Khởi tạo để mở trang lập trình mới.\nBước 2: Thêm phông nền và nhân vật.\n- Thêm phông nền Blue Sky.\n- Xoá nhân vật Mèo và thêm nhân vật Thỏ.\nBước 3: Tạo khối lệnh cho vị trí xuất hiện ban đầu và lời chào của nhân vật Thỏ.\nHình 1. Khối lệnh đặt nhân vật ở vị trí ban đầu và hiển thị lời chào\nBước 4: Tạo khối lệnh kiểm tra điều kiện khi Thỏ chạm cạnh sân khấu.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh và đặt lại giá trị cho Thỏ di chuyển 15 bước . Chuyen dong dichuyen 15 bu'6c dichuyen 10 buro'c\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "def9142c71c7e65b82ec03fd1908afe5c2ea46c6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1233,
+      "length_token": 558,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "74a68cff08fe7eef4c75718ccd6fa0dd2a19d5a8",
+      "subchunk_index": 4,
+      "subchunk_total": 5,
+      "global_order": 71
+    },
+    "page_content": "### Thực hành:\n...\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh và đặt lại giá trị cho Thỏ di chuyển 15 bước . Chuyen dong dichuyen 15 bu'6c dichuyen 10 buro'c\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh kiểm tra điều kiện nối tiếp lệnh để kiểm tra Thỏ có gặp vật cản khi di chuyển không. Dieukhien neu thi dichuyen 15 buro'c\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh vào ô điều kiện của lệnh nếu - thì, thay điều kiện thành , để kiểm tra xem Thỏ có chạm vào cạnh không. Cam bien dangcham controchuot dangcham canh\n- Nháy chuột vào nhóm lệnh , kéo thả kệnh vào trong lệnh nếu - thì và thay Xin chào! thành Tôi đã hết đường đi!. Hien thi noi Xin chaol buon 2 giay\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp để Thỏ dừng lại khi chạm vào cạnh. Dieu khien durng lai tatca noi Toidahet durong di! 2 giay\nKhối lệnh thể hiện Thỏ chạm vào cạnh, nói 'tôi đã hết đường đi!' và dừng lại được thể hiện như Hình 2.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp để Thỏ dừng lại khi chạm vào cạnh. Dieu khien noi Toi dahetdurongdi! 2 giay dirnglai tatca\nKhối lệnh thể hiện Thỏ chạm vào cạnh, nói 'tôi đã hết đường đi!' và dừng lại được thể hiện như Hình 2. di chuyen 15 bu'o'c\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "423d99d7ee456749f84a9c4bbceec59b48189d81",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 721,
+      "length_token": 359,
+      "source_file": "ttnt\\Lop3\\TH\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson8/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "74a68cff08fe7eef4c75718ccd6fa0dd2a19d5a8",
+      "subchunk_index": 5,
+      "subchunk_total": 5,
+      "global_order": 72
+    },
+    "page_content": "### Thực hành:\n...\nKhối lệnh thể hiện Thỏ chạm vào cạnh, nói 'tôi đã hết đường đi!' và dừng lại được thể hiện như Hình 2. di chuyen 15 bu'o'c\nHình 2. Khối lệnh kiểm tra điều kiện khi Thỏ chạm cạnh sân khấu\nBước 5: Tạo khối lệnh chuyển động cho nhân vật Thỏ\n- -nhá y chuột vào nhóm lệnh , kéo thả lệnh đặt nối tiếp vào khối lệnh ở bước 3. lntyo Dieu khien\n- Kéo thả khối lệnh ở Hình 2 vào trong lệnh liên tục.\nHình 3. Kéo thả khối lệnh ở Hình 2 vào lệnh liên tục\nHình 4. Chương trình điều khiển nhân vật Thỏ ra quyết định và phản hồi theo điều kiện\nBước 6: Chạy chương trình để thực hiện đủ các mô tả của chương trình (hình 5).\nHình 5. Màn hình chạy chương trình\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 8]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f6b5f879896e0ff31c7f014a0fb55b32ac41d881",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 232,
+      "length_token": 107,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 73
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Nhận biết được rằng máy dễ đoán sai nếu có dữ liệu.\n- Quan sát và ghi lại kết quả sai của máy khi thiếu dữ liệu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "23ce83bfc51c6f89c40883f3078f6f4f08108dd8",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 157,
+      "length_token": 83,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 74
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nNếu có ít dữ liệu để dạy máy học thì máy dễ dự đoán sai.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "67aaa6ce6b22bd884f67df223a42c28560e785e7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 976,
+      "length_token": 490,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "293a527d045987da842da7ec503b5830095f6ed4",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 75
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n1. Bình dùng hình ảnh để dạy cho máy nhận dạng con chó. Nhưng Bình chỉ cho máy học từ đúng một ảnh vẽ con chó. Sau đó, khi đưa một hình ảnh khác về con chó thật để máy nhận dạng, máy không nhận dạng được. Vì sao máy không nhận dạng được?\n- A. Vì máy bị hỏng.\n- B. Vì máy chưa được học nhiều hình ảnh về con chó.\n- C. Vì máy chỉ nhận ra con chó màu đen.\n2. Trong giờ Tin học, cô giáo cho máy học cách phân biệt quả táo và quả cam. Nhưng máy chỉ được học từ hình quả táo màu đỏ. Khi cho máy nhận dạng quả táo màu xanh, máy bị nhầm là quả cam. Điều này cho thấy điều gì?\n- a) Máy chỉ thích quả màu đỏ.\n- b) Máy thích quả cam.\n- c) Máy cần học nhiều hình ảnh quả táo khác nhau để đoán đúng hơn.\n3. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n4. Lan dùng hình ảnh để dạy máy phân biệt cái bàn và cái ghế. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "78ae944603b93ef68a8b855dfd098b69b9406464",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 926,
+      "length_token": 455,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "abfe41e911d400baa412643cf4f72ecf9170716c",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 76
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Nhận biết được máy có thể đoán sai nếu chưa học đủ dữ liệu. Biết cách kiểm tra và nhận xét kết quả mà máy đưa ra\nBạn An muốn dạy máy phân biệt giữa con chó và con mèo. An dùng một số ảnh chó và mèo để cho máy học. Nhưng khi An đưa một ảnh mới mà máy chưa từng thấy, máy lại đoán sai. Em hãy kiểm tra lại dữ liệu mà An dùng để dạy máy về con chó; Quan sát máy đoán như thế nào; Viết lại nhận xét của em về kết quả đoán của máy.\nHướng dẫn:\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nKết quả\n- a) Máy nhầm lẫn\n- b) Máy đoán sai\n- c) Máy đoán đúng hơn\nHình 1. Dữ liệu dạy máy học về con chó\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI tại đây:\nHttps://teachablemachine.withgoogle.com/models/ltmuqqkvy/\nhoặc quét mã QR\n- Dùng 1 ảnh mới (máy chưa học) của chó hoặc mèo để thử nghiệm.\n- Quan sát máy đoán là con chó hay con mèo.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3eda7554f294b146126489279b9f14c0cf7e10a2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1168,
+      "length_token": 519,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "293a527d045987da842da7ec503b5830095f6ed4",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 77
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n4. Lan dùng hình ảnh để dạy máy phân biệt cái bàn và cái ghế. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Bạn Nam dùng hình ảnh vẽ bằng tay để dạy máy nhận dạng con mèo. Khi kiểm tra bằng ảnh con mèo thật, máy không nhận dạng đúng.\n- a) Vì sao máy nhận dạng sai?\n- b) Em có thể làm gì để giúp máy nhận dạng đúng hơn?\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------|--------|-------|\n| a) Máy cần xem nhiều hình ảnh khác nhau để học tốt hơn. | | |\n| b) Máy chỉ cần xem một hình là sẽ nhận dạng đúng mọi vật. | | |\n| c) Máy có thể bị nhầm nếu chưa học đủ hình ảnh. | | |\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Nếu chỉ học từ những hình ảnh cái bàn hình chữ nhật, máy có thể nhầm cái bàn hình tròn là đồ vật khác. | | |\n| b) Máy sẽ học tốt hơn nếu được xem nhiều kiểu bàn và ghế khác nhau. | | |\n| c) Máy sẽ luôn đoán đúng tất cả các loại bàn, ghế. | | |\nHình 1. Bộ ảnh vẽ dùng để dạy máy học về con mèo\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f04bd37ccd0c48eac4db767eb88574c8ef69d4a9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 925,
+      "length_token": 484,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "abfe41e911d400baa412643cf4f72ecf9170716c",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 78
+    },
+    "page_content": "### Thực hành:\n...\n- Quan sát máy đoán là con chó hay con mèo.\n22238\na) Hình ảnh cho máy nhận dạng\nb) Kết quả nhận dạng của máy\nHình 2. Kết quả máy nhận dạng ảnh con chó\nBước 3: Nhận xét kết quả.\nEm nhận xét kết quả theo gợi ý:\n- a) Máy đoán đúng hay sai?\n- b) Ảnh mới có gì khác với ảnh mà máy đã học?\n- c) Máy cần thêm ảnh gì để đoán tốt hơn?\nMở rộng:\nEm hãy sử dụng 2 - 3 hình ảnh khác của con chó để máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.\nNhiệm vụ 2: Kiểm tra lại dữ liệu mà An dùng để dạy máy về con mèo, quan sát máy đoán như thế nào và viết lại nhận xét của em về kết quả đoán của máy Hướng dẫn:\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nHình 4. Dữ liệu dạy máy học về con mèo\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI như Bước 2 Nhiệm vụ 1.\n- Dùng 1 ảnh mới (máy chưa học) của chó hoặc mèo để thử nghiệm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "41b9233f0e78ffd14a6e51c9a4fe0e5148a013c2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 971,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "293a527d045987da842da7ec503b5830095f6ed4",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 79
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\nHình 1. Bộ ảnh vẽ dùng để dạy máy học về con mèo\nHình 2. Kết quả máy nhận dạng con mèo thật\n6. Chọn từ ( thêm dữ liệu, học ít ảnh, rõ ràng và đa dạng ) để thay cho chỗ trống trong các phát biểu sau:\n- Máy sẽ đoán sai nếu được \\_\\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_\\_.\n- Để giúp máy đoán đúng, em cần \\_\\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_\\_.\n- Ảnh để máy học phải \\_\\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_\\_ thì máy mới học tốt.\n7. Chọn đúng hoặc sai cho các phát biểu sau:\n8. Hãy nối mỗi nguyên nhân ở cột bên trái với kết quả phù hợp ở cột bên phải.\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------|--------|-------|\n| a) Máy luôn đoán đúng nếu chỉ học một ảnh. | | |\n| b) Máy cần nhiều ảnh khác nhau để học tốt. | | |\n| c) Nếu ảnh kiểm tra mờ, máy vẫn đoán đúng. | | |\n| d) Dữ liệu rõ ràng và đủ loại sẽ giúp máy học tốt. | | |\nNguyên nhân\n1. Máy học ít ảnh\n2. Máy học nhiều ảnh rõ ràng\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "9e2340bc3d6eaabd89070e65b7f2285e457b9cec",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 588,
+      "length_token": 310,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "abfe41e911d400baa412643cf4f72ecf9170716c",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 80
+    },
+    "page_content": "### Thực hành:\n...\n- Dùng 1 ảnh mới (máy chưa học) của chó hoặc mèo để thử nghiệm.\n- Quan sát máy đoán là con chó hay con mèo.\na) Hình ảnh cho máy nhận dạng\nb) Kết quả máy nhận dạng\nHình 5. Kết quả máy nhận dạng ảnh con mèo\nBước 3: Nhận xét kết quả.\nEm nhận xét kết quả theo gợi ý:\n- a) Máy đoán đúng hay sai?\n- b) Ảnh mới có gì khác với ảnh mà máy đã học?\n- c) Máy cần thêm ảnh gì để đoán tốt hơn?\nMở rộng:\nEm hãy sử dụng 2 - 3 hình ảnh khác của con mèo để máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "7a00afe3dd8d8c65c504b996e1686996c0165994",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 144,
+      "length_token": 80,
+      "source_file": "ttnt\\Lop3\\TH\\lesson9.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson9/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "293a527d045987da842da7ec503b5830095f6ed4",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 81
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2. Máy học nhiều ảnh rõ ràng\n3. Ảnh mờ và thiếu góc chụp\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 9]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bed4ca51d304fc9628a31b15ad83972cb96c217d",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 217,
+      "length_token": 99,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 82
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Chỉ ra được cách giúp máy đoán tốt hơn.\n- Thử lại và kiểm tra được kết quả sau khi thêm dữ liệu.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d76f13da5fddbe9bf708b819457001f58e892ed3",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 188,
+      "length_token": 100,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 83
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nĐể máy nhận biết và dự đoán sự vật chính xác hơn, ta cần dạy máy bằng dữ liệu đa dạng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6f44e3545412a3386f3816de3701f1d80acc6d52",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 848,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 84
+    },
+    "page_content": "### Câu hỏi và bài tập:\nCÂU HỎI VÀ BÀI TẬP\n1. Tình huống 1: Nam dùng các hình ảnh để dạy máy nhận dạng các loại quả cam, quýt. Khi dạy máy học, Nam sử dụng các hình ảnh quả còn nguyên vỏ. Khi thử với ảnh quả cam đã bóc vỏ, máy đoán sai.\nHình 1. Ảnh máy học về quả cam\nHình 2. Ảnh mới về quả cam để máy nhận dạng\nEm hãy chọn đáp án đúng cho các câu hỏi sau:\n- a) Vì sao máy nhận dạng sai hình ảnh quả cam đã bóc vỏ?\n- A. Máy chưa từng học hình cam bóc vỏ.\n- B. Máy bị hỏng.\n- C. Máy không nhìn rõ ảnh.\n- b) Theo em, đặc điểm nào giúp máy phân biệt quả cam chưa bóc vỏ và quả cam đã bóc vỏ?\n- A. Máy dựa vào màu sắc và hình dáng của từng quả cam.\n- B. Máy có thể ngửi mùi của quả cam.\n- C. Máy chỉ dựa vào màu sắc của từng quả cam.\n- c) Nam nên làm gì tiếp theo để máy dự đoán tốt hơn?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f90b97476df49565e8c8bfea0435914e3475f1ae",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 950,
+      "length_token": 459,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "724caba986a1d287685cbdec6f8bec301961b25a",
+      "subchunk_index": 1,
+      "subchunk_total": 3,
+      "global_order": 85
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Nhận biết được cách giúp máy đoán tốt hơn. Sau đó thử lại và kiểm tra kết quả dự đoán của máy sau khi thêm dữ liệu.\nBạn An muốn dạy máy phân biệt con chó và con mèo chính xác hơn so với kết quả thử nghiệm ở Bài 9. An đã bổ sung thêm các hình ảnh khác nhau của chó và mèo để máy học. Sau đó, khi thử lại với ảnh mới, An thấy máy đoán đúng.\nKiểm tra lại dữ liệu mà An thêm để dạy máy. Quan sát kết quả máy nhận dạng. Viết lại nhận xét của em về kết quả.\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nHình 7. Bộ dữ liệu dạy máy học về con chó\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI tại link:\nHttps://teachablemachine.withgoogle.com/models/1lj80j2po hoặc quét mã QR\n- Sử dụng lại hình ảnh con chó đã dùng ở Nhiệm vụ 1 (bài 9) để thử nghiệm.\n- Quan sát kết quả máy nhận dạng.\nHình 8. Ảnh để máy thử nghiệm\nHình 9. Kết quả máy nhận dạng ảnh con chó\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6b6aaf5df39ed66bb6040006e97b9fd8782285df",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 957,
+      "length_token": 499,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 86
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- c) Nam nên làm gì tiếp theo để máy dự đoán tốt hơn?\n- A. Xoá bỏ hết dữ liệu cũ máy đã học về quả cam.\n- B. Dạy máy học lại từ đầu với các hình ảnh quả đã bóc vỏ.\n- C. Cho máy học thêm các hình ảnh quả cam đã bóc vỏ.\n- d) Máy có thể đoán sai khi:\n- A. Có nhiều hình ảnh rõ ràng.\n- B. Được học đủ các dữ liệu.\n- C. Dữ liệu không đầy đủ hoặc không đa dạng.\n2. Tình huống 2:\nEm quan sát hình ảnh dưới đây và trả lời câu hỏi:\nHình 3. Hình ảnh quả chuối máy được học\nHình 4. Kết quả máy nhận dạng hình ảnh mới\n- a) Em thấy ảnh quả chuối máy nhận dạng trong hình khác gì so với ảnh máy đã học?\n- b) Em sẽ bổ sung thêm ảnh gì để giúp máy đoán đúng hơn?\n- c) Em rút ra điều gì về việc dạy máy bằng hình ảnh?\n3. Tình huống 3: Quan sát hình ảnh dạy máy học về cái cốc và lon nước trong Hình 5 và trả lời câu hỏi.\n- a) Chọn câu trả lời đúng: Lon nước khác cái cốc ở điểm gì?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "022ea833b093a672ba7e793924d77c7a3177068a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 960,
+      "length_token": 490,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "724caba986a1d287685cbdec6f8bec301961b25a",
+      "subchunk_index": 2,
+      "subchunk_total": 3,
+      "global_order": 87
+    },
+    "page_content": "### Thực hành:\n...\nHình 9. Kết quả máy nhận dạng ảnh con chó\nBước 3: Nhận xét kết quả.\nEm nhận xét kết quả theo các câu hỏi gợi ý:\n- Máy đoán đúng hay sai?\n- Ảnh mới có khác gì so với các ảnh cũ? (ví dụ: góc chụp, màu sắc, kích thước,…)\n- Máy cần học thêm những loại ảnh nào để đoán đúng hơn?\nMở rộng:\nEm hãy sử dụng 2 - 3 hình ảnh mới của con chó để cho máy nhận dạng, quan sát kết quả nhận dạng của máy và nhận xét kết quả.\nNhiệm vụ 2: Sử dụng một mô hình AI khác đã được học thêm hình ảnh về con mèo để nhận dạng. Quan sát máy đoán như thế nào. Viết lại nhận xét của em về kết quả đoán của máy\nHình 10. Dữ liệu dạy máy học về con mèo\nBước 1: Quan sát bộ dữ liệu dạy máy của mô hình mới.\nBước 2: Thử cho máy nhận dạng.\n- Vào mô hình AI tại link:\nHttps://teachablemachine.withgoogle.com/models/1lj80j2po hoặc quét mã QR\n- Sử dụng lại hình ảnh con mèo đã dùng ở Nhiệm vụ 2 (bài 9) để thử nghiệm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "6926b732b505ac5cc60e2a7701afa9f5e3e26780",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 557,
+      "length_token": 289,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "dea4f17ee3772f7f55a5ce2edb729c962ab161d9",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 88
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- a) Chọn câu trả lời đúng: Lon nước khác cái cốc ở điểm gì?\n- A. Không có quai.\n- B. Không có nắp.\n- C. Tất cả các đáp án trên.\n- b) Cho máy nhận dạng hình ảnh cốc ở Hình 6, em hãy dự đoán kết quả nhận dạng của máy và giải thích dự đoán của em.\n- c) Để máy nhận dạng đúng chiếc cốc trong trường hợp này, em hãy đưa ra cách để giúp máy nhận dạng được đúng.\nHình 5. Hình ảnh sử dụng để dạy máy học về cái cốc và lon nước\nHình 6. Hình ảnh mới cho máy nhận dạng chiếc cốc\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c89ed8919c00be43b5eabf9339b0f66797b840b8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 457,
+      "length_token": 231,
+      "source_file": "ttnt\\Lop3\\TH\\lesson10.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson10/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "724caba986a1d287685cbdec6f8bec301961b25a",
+      "subchunk_index": 3,
+      "subchunk_total": 3,
+      "global_order": 89
+    },
+    "page_content": "### Thực hành:\n...\n- Sử dụng lại hình ảnh con mèo đã dùng ở Nhiệm vụ 2 (bài 9) để thử nghiệm.\n- Quan sát kết quả máy nhận dạng.\nHình 11. Kết quả máy nhận dạng hình con mèo\nBước 3: Nhận xét kết quả.\nMáy đã nhận dạng đúng sau khi được học thêm các hình ảnh khác.\nMở rộng:\nThực hiện cho máy nhận dạng ảnh con mèo theo gợi ý: tìm kiếm một số hình ảnh con chó và con mèo khác để cho máy thử nhận dạng.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 10]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "33147c75fcd0674890386fac1230b1a6505338ca",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 229,
+      "length_token": 112,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 90
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Làm được mô hình máy suy luận đơn giản bằng hộp giấy.\n- Tạo được dữ liệu giúp mô hình máy đưa ra quyết định.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "54c93036cb95bff6a82415806dcfb5612e05a611",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 218,
+      "length_token": 116,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 91
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nTrước khi làm mô hình máy suy luận, em cần trình bày được ý tưởng bằng lời nói, chữ viết hoặc bằng cách vẽ đơn giản.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7edb8eb87a0f18868122db353f5c071ab289070a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 938,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "global_order": 92
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Khi muốn làm máy suy luận, em cần chọn điều gì đầu tiên?\n- A. Chọn hộp đẹp nhất.\n- B. Chọn chủ đề để máy suy luận.\n- C. Chọn bút màu.\n2. Khi có điều kiện, thì máy ra quyết định bằng cách nào?\n- A. Đoán theo màu sắc.\n- B. Đoán ngẫu nhiên.\n- C. Suy luận theo quy tắc 'nếu… thì…'.\n3. Bộ phận nào dùng để viết điều kiện suy luận trong mô hình?\n- A. Thân hộp.\n- B. Thẻ Thì…\n- C. Thẻ Nếu…\n4. Hai bạn An và Bình chơi đố vui nhận dạng con vật dựa trên đặc điểm. Em ghép đặc điểm trong thẻ Nếu... với các con vật ở thẻ Thì... để đoán xem máy sẽ suy luận ra con vật nào.\n5. Em hãy chọn một chủ đề em thích (ví dụ: nghề nghiệp, con vật, môn học) và thực hiện các yêu cầu:\n- Viết ra ít nhất 3 thẻ Nếu... và 3 thẻ Thì... phù hợp.\n- Vẽ và tô màu mô hình máy suy luận của em.\n- Viết 1 - 2 câu giới thiệu về chiếc máy suy luận em sẽ làm.\nHình 1. Mô hình máy suy luận\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "88c176ff68bd5b6fc75f5b3b3465ad9305c79424",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 883,
+      "length_token": 470,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "481546a2df17324f60d9c7be0c5b160f93c62e59",
+      "subchunk_index": 1,
+      "subchunk_total": 4,
+      "global_order": 93
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Chọn chủ đề cho mô hình máy suy luận\nTrong giờ Công nghệ, cô giáo lớp 3A tổ chức một cuộc thi rất thú vị: Làm mô hình máy suy luận mini bằng hộp giấy. Mỗi bạn sẽ chọn một chủ đề và tạo ra các thẻ Nếu..., Thì... để máy suy luận.\nEm hãy chọn một chủ đề em thích và viết ít nhất 3 thẻ Nếu... và 3 thẻ Thì... phù hợp với chủ đề.\nHướng dẫn:\nBước 1: Chọn chủ đề em muốn suy luận.\nEm có thể chọn chủ đề theo gợi ý:\n- Em muốn máy của mình suy luận về điều gì?\n- Em thích nhất chủ đề nào?\n+ Nghề nghiệp: bác sĩ, giáo viên, công an,…\n+ Đồ vật trong lớp học: bút, thước, bảng,…\n+ Con vật: chó, mèo, thỏ, cá,…\n- Viết chủ đề em đã chọn vở.\nBước 2: Tạo thẻ dấu hiệu đặc trưng (điều kiện - Nếu…).\nEm tìm các dấu hiệu đặc trưng theo gợi ý:\n- Đặc điểm gì giúp em nhận ra đúng con vật, đồ vật hoặc nghề đó...?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "1f1280300b2435b5d4d4c0d652dab4ab7eeb7315",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1008,
+      "length_token": 525,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "481546a2df17324f60d9c7be0c5b160f93c62e59",
+      "subchunk_index": 2,
+      "subchunk_total": 4,
+      "global_order": 94
+    },
+    "page_content": "### Thực hành:\n...\n- Đặc điểm gì giúp em nhận ra đúng con vật, đồ vật hoặc nghề đó...?\n- Đặc điểm đó có dễ dàng nhìn thấy không?\nVí dụ: Em chọn chủ đề nghề nghiệp:\n+ Nếu mặc áo trắng, dùng ống nghe\n+ Nếu dùng phấn và viết bảng\n+ Nếu cầm mic-rô, hát trên sân khấu\nBước 3: Tạo thẻ kết quả suy luận (quyết định - Thì...)\n- Với mỗi câu Nếu…, em hãy viết phần suy luận Thì… phù hợp.\n- Em viết ít nhất 3 cặp thẻ Nếu - Thì\n+ Thì là bác sĩ\n+ Thì là giáo viên\n+ Thì là ca sĩ\nBước 4: Kiểm tra lại chủ đề\nHãy kiểm tra lại các suy luận theo gợi ý:\n- Các thẻ của em có cùng chủ đề không?\n- Các dấu hiệu có dễ nhận ra không?\n- Người khác có đoán được không?\n- Nếu cần, hãy sửa lại hoặc thêm thẻ cho rõ ràng hơn.\nMở rộng:\nEm hãy sáng tạo thêm một chiếc máy suy luận khác cho chủ đề mà em yêu thích.\nNhiệm vụ 2: Làm mô hình máy suy luận bằng hộp giấy\nEm làm một chiếc máy suy luận bằng hộp giấy cho chủ đề và các thẻ Nếu…, Thì… mà em đã chuẩn bị ở Nhiệm vụ 1.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "12b73cac3caf9eb9d2ab5fd1e812938ff665c94e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 927,
+      "length_token": 507,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "481546a2df17324f60d9c7be0c5b160f93c62e59",
+      "subchunk_index": 3,
+      "subchunk_total": 4,
+      "global_order": 95
+    },
+    "page_content": "### Thực hành:\n...\nEm làm một chiếc máy suy luận bằng hộp giấy cho chủ đề và các thẻ Nếu…, Thì… mà em đã chuẩn bị ở Nhiệm vụ 1.\nHướng dẫn:\nBước 1: Chuẩn bị vật liệu:\n- Một hộp giấy nhỏ (hộp đựng bánh, hộp đựng giày,...);\n- Giấy trắng hoặc giấy màu;\n- Bút màu, bút chì, kéo, hồ dán (hoặc băng dính);\n- Giấy bìa cứng (để làm thẻ Nếu... và Thì... );\n- Thước kẻ\n- Sử dụng hộp giấy và chia làm hai ngăn, một ngăn bỏ thẻ Nếu… , một ngăn bỏ thẻ Thì…\n- Trang trí thân máy theo ý thích của em.\nBước 2: Tạo thân máy.\nHình 2. Hộp suy luận 2 ngăn\nBước 3: Làm các thẻ Điều kiện ( Nếu… )\n- Sử dụng các thẻ hình chữ nhật hoặc hình vuông.\n- Viết điều kiện Nếu và vẽ trang trí lên thẻ.\nHình 3. Các thẻ điều kiện Nếu…\nBước 4: Làm thẻ Quyết định ( Thì... ).\n- Sử dụng các thẻ hình chữ nhật hoặc hình vuông.\n- Viết quyết định và vẽ trang trí lên thẻ.\nHình 4. Các thẻ Quyết định Thì…\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "d467c042309780b0a529d0b5aae45b474b416c07",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 392,
+      "length_token": 204,
+      "source_file": "ttnt\\Lop3\\TH\\lesson11.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "481546a2df17324f60d9c7be0c5b160f93c62e59",
+      "subchunk_index": 4,
+      "subchunk_total": 4,
+      "global_order": 96
+    },
+    "page_content": "### Thực hành:\n...\nHình 4. Các thẻ Quyết định Thì…\nBước 5: Thử nghiệm máy suy luận.\nEm sử dụng các thẻ để đưa vào máy suy luận và đọc to câu phát biểu ghép từ hai thẻ Điều kiện và Quyết định.\nVí dụ: Nếu mặc áo bờ-lu trắng, dùng ống nghe thì là bác sĩ.\nMở rộng:\nThử nghiệm thêm với các thẻ Nếu… và Thì… khác cho chủ đề em yêu thích.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 11]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "07ae0a45e06c8add82099bebe51841f1769c1b21",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 235,
+      "length_token": 110,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu",
+      "global_order": 97
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Mô phỏng được cách hoạt động của mô hình máy suy luận.\n- Nhận biết được cách máy bắt chước suy luận như con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "4271b8556ff4a311003e0c657259c71293d322b2",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 168,
+      "length_token": 82,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức",
+      "global_order": 98
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nDữ liệu và chương trình giúp máy bắt chước suy luận như con người.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6d8806a63630174ce590ba103a5047a3f653c2d9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 933,
+      "length_token": 460,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1b6023953b444a0394708e7043d201a56ffe7ee2",
+      "subchunk_index": 1,
+      "subchunk_total": 2,
+      "global_order": 99
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Em hãy ghép một điều kiện ở cột A phù hợp với quyết định ở cột B để được câu điều kiện hoàn chỉnh về chủ đề động vật.\nA - Điều kiện\n1. Nếu là cá heo\n2. Nếu là lạc đà\n3. Nếu là gấu trắng\nB - Quyết định\n- a) thì sống ở vùng lạnh.\n- b) thì sống ở nước.\n- c) thì sống ở sa mạc.\n2. Em hãy ghép một điều kiện ở cột A phù hợp với quyết định ở cột B để được câu điều kiện hoàn chỉnh về chủ đề phương tiện giao thông.\n2. Em hãy đóng vai là 'máy suy luận' và viết lại mô tả suy luận theo thứ tự sau:\n- Viết câu phát biểu: Nếu [điều kiện] thì [quyết định].\n- Tạo dữ liệu đầu vào: câu phát biểu.\n- Viết câu mô tả suy luận: Máy sẽ kiểm tra dữ liệu đầu vào, sử dụng câu phát biểu và đưa ra quyết định.\n| A - Điều kiện | B - Quyết định |\n|--------------------|------------------------------------|\n| 1. Nếu là tàu hoả | a) thì di chuyển trên không trung. |\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "8699769d01090cedff5714b53ada297cb712e0e2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 862,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 1,
+      "subchunk_total": 7,
+      "global_order": 100
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Mô phỏng cách hoạt động của máy suy luận\nAn muốn giúp các bạn trong lớp hiểu cách hoạt động của máy suy luận nên An quyết định vẽ một sơ đồ đơn giản. Sơ đồ này sẽ mô phỏng máy nhận thông tin, suy nghĩ và đưa ra kết luận như con người. Khi quan sát sơ đồ, các bạn sẽ dễ dàng hình dung cách máy suy luận hoạt động.\nEm hãy vẽ một sơ đồ để mô tả cách hoạt động của máy suy luận. Sau đó, em trình bày bằng lời để các bạn hiểu cách máy suy luận hoạt động: từ việc nhận thông tin, xử lí thông tin, cho đến khi đưa ra kết quả giống như suy nghĩ của con người.\nHướng dẫn:\nBước 1: Chuẩn bị vật liệu:\n- Giấy trắng, thước kẻ, bút chì, bút màu\n- Bảng vẽ nhỏ (nếu học trực tiếp trên lớp)\nBước 2: Vẽ phần MÁY SUY LUẬN (nơi xử lí dữ liệu)\n- Em vẽ một hình chữ nhật to ở giữa trang giấy.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "319999435e01487c7dec709fc730090954c78bd9",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1009,
+      "length_token": 472,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "1b6023953b444a0394708e7043d201a56ffe7ee2",
+      "subchunk_index": 2,
+      "subchunk_total": 2,
+      "global_order": 101
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| 1. Nếu là tàu hoả | a) thì di chuyển trên không trung. |\n| 2. Nếu là tàu thuỷ | b) thì di chuyển trên đường ray. |\n| 3. Nếu máy bay | c) thì di chuyển trên mặt nước. |\nVí dụ:\n+ Câu phát biểu: Nếu trời mưa thì mang áo mưa.\n+ Dữ liệu đầu vào: Hôm nay trời có mưa.\n+ Câu mô tả suy luận: Máy sẽ kiểm tra dữ liệu đầu vào Trời có mưa → máy sử dụng câu phát biểu Nếu trời mưa → máy đưa ra quyết định: Mang áo mưa.\nMở rộng:\nEm hãy viết câu mô tả suy luận dựa vào các câu phát biểu và dữ liệu đầu vào dưới đây:\n| Câu phát biểu | Dữ liệu đầu vào | Câu mô tả suy luận |\n|------------------------------------------------|-----------------------------------------|----------------------|\n| Nếu trời lạnh thì mặc áo ấm. | Hôm nay trời lạnh | ? |\n| Nếu sống dưới nước và biết bơi thì đó là cá. | Con vật sống dưới nước, bơi nhanh. | ? |\n| Nếu sống ở sa mạc và có bướu thì đó là lạc đà. | Con vật sống ở sa mạc, có một bướu lớn. | ? |\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "98ff8c866a6b0aa4b9766449d3ff130b04e1249e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 920,
+      "length_token": 487,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 2,
+      "subchunk_total": 7,
+      "global_order": 102
+    },
+    "page_content": "### Thực hành:\n...\n- Em vẽ một hình chữ nhật to ở giữa trang giấy.\n- Bên trong hình, em ghi dòng chữ: \"MÁY SUY LUẬN\". Đây là nơi máy suy luận phân tích thông tin đầu vào để đưa ra kết luận.\nBước 3: Vẽ các ô Nếu... (điều kiện - dữ liệu đầu vào)\n- Em vẽ 2 - 3 ô vuông ở bên trái phần MÁY SUY LUẬN.\n- Trong mỗi ô, em viết một điều kiện bắt đầu bằng Nếu... .\nVí dụ:\n+ Nếu trời nhiều mây\n+ Nếu nhiệt độ dưới 15°C\n- Vẽ mũi tên từ các ô Nếu... hướng về hộp máy (hình 1).\nĐây là phần dữ liệu đầu vào (input) để máy nhận thông tin và xử lí.\nBước 4: Vẽ các ô Thì... (quyết định - dữ liệu đầu ra)\n- Em vẽ 2 - 3 ô vuông ở bên phải phần MÁY SUY LUẬN.\n- Trong mỗi ô, em viết một kết quả bắt đầu bằng Thì... .\nVí dụ:\n+ Thì nên mang ô\n+ Thì mặc áo ấm\n- Vẽ mũi tên từ hộp máy hướng tới các ô Thì... (hình 1).\nĐây là kết quả trả lời của máy - phần dữ liệu đầu ra (output) .\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "b87b6c6215ed048a2d778a572b0b4640d0ddcf32",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1041,
+      "length_token": 524,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 3,
+      "subchunk_total": 7,
+      "global_order": 103
+    },
+    "page_content": "### Thực hành:\n...\nĐây là kết quả trả lời của máy - phần dữ liệu đầu ra (output) .\nHình 1. Sơ đồ mô tả hoạt động của máy suy luận\nBước 5: Thử nghiệm máy suy luận.\nSau khi vẽ xong sơ đồ máy suy luận, em hãy làm như sau để thử nghiệm máy:\n1. Chọn một ô Nếu… ở bên trái. (ví dụ: Nếu trời sắp mưa)\n2. Cho thông tin này \"đi vào\" máy suy luận: em tưởng tượng thông tin đi theo mũi tên vào hộp MÁY SUY LUẬN.\n3. Từ trong hộp, thông tin sẽ được phân tích và đi ra tại một ô Thì... bên phải. (ví dụ: Thì mang theo ô)\n4. Đọc kết quả của máy.\nGhép hai vế Điều kiện ( Nếu… ) và Quyết định ( Thì… ) thành một câu hoàn chỉnh.\nVí dụ: Nếu trời sắp mưa - Thì mang theo ô\nMở rộng:\nEm hãy vẽ sơ đồ và viết 3 - 5 câu để minh hoạ cho hoạt động của máy.\nNhiệm vụ 2: Nhận biết được cách máy bắt chước suy luận như con người qua trò chơi Đoán nghề\nBạn An tạo một chơi trò chơi Đoán nghề cho mô hình máy suy luận và mang đến lớp cho các bạn chơi thử. Trò chơi Đoán nghề được tạo bằng phần mềm Scratch .\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "feb368c038f46beff82abc85c54577939a8fcc98",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1009,
+      "length_token": 514,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 4,
+      "subchunk_total": 7,
+      "global_order": 104
+    },
+    "page_content": "### Thực hành:\n...\nBạn An tạo một chơi trò chơi Đoán nghề cho mô hình máy suy luận và mang đến lớp cho các bạn chơi thử. Trò chơi Đoán nghề được tạo bằng phần mềm Scratch .\nHướng dẫn:\nEm chọn 2 đồ vật bất kì trên màn hình. Máy sẽ suy luận và đoán xem hai đồ vật đó được sử dụng trong nghề nào để đoán tên nghề.\n- Nếu 2 đồ vật phù hợp với 1 nghề, thì máy sẽ đoán tên của nghề đó.\n- Nếu 2 đồ vật không liên quan đến nghề nào, máy sẽ nói \"hừm... Tớ chưa biết 2 đồ vật này nghề nào sử dụng. Thử lại nhé!\".\nBước 1:\n- Mở trò chơi Đoán nghề theo link dưới đây:\nhttps://scratch.mit.edu/projects/1201724931 hoặc quét mã QR\n- Nhấn vào để bắt đầu chạy chương trình.\nHình 2. Màn hình trò chơi Đoán nghề\nBước 2: Chọn hai đồ vật bất kì trên màn hình (ví dụ: ống nghe và áo bờ-lu).\n- Em đoán xem 2 đồ vật đó sử dụng trong nghề gì.\nHình 3. Em chọn hai đồ vật là áo bờ-lu và tai nghe\nBước 3: Quan sát kết quả của máy.\n- Máy suy luận nghề qua hai đồ vật em chọn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "6ecb32fe89a9a6904eeee306a0a6d7fa91a237e9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 980,
+      "length_token": 489,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 5,
+      "subchunk_total": 7,
+      "global_order": 105
+    },
+    "page_content": "### Thực hành:\n...\n- Máy suy luận nghề qua hai đồ vật em chọn.\n- Em thử chọn hai đồ vật khác và quan sát kết quả máy suy luận.\nHình 4. Kết quả máy đoán nghề qua hai đồ vật em chọn\nHình 5. Em chọn hai đồ vật khác là máy tính và bút chì\nBước 4: Nêu nhận xét của em.\nEm nêu nhận xét theo gợi ý:\n- Máy suy luận đúng hay sai?\n- Kết quả suy luận của em có giống với máy không?\n- Vì sao máy suy luận được như vậy?\nMở rộng:\nThử chơi trò chơi thêm nhiều lần và quan sát kết quả suy luận của máy.\nHình 6. Kết quả máy không suy luận được hai đồ vật trên thuộc nghề gì\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "a6be854f3b26373b68e813299c95eaedf7035263",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1009,
+      "length_token": 502,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 6,
+      "subchunk_total": 7,
+      "global_order": 106
+    },
+    "page_content": "### Thực hành:\n...\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: NGUYỄN Thị THANH LOAN - LÊ Hoài THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: NGUYỄN Thị THANH LOAN - LÊ Hoài THU\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Công nghệ Giáo dục AI Việt Nam. Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam giữ quyền công bố tác phẩm.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty CP Công nghệ Giáo dục AI Việt Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 3\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "62e8959eac1bb2442fcfe36fed51c2a6b5e1fb2b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 305,
+      "length_token": 145,
+      "source_file": "ttnt\\Lop3\\TH\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "b19ec0a2ce4d84424d592a0756345a9bdf814678",
+      "subchunk_index": 7,
+      "subchunk_total": 7,
+      "global_order": 107
+    },
+    "page_content": "### Thực hành:\n...\nbản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 12]"
+  }
+]

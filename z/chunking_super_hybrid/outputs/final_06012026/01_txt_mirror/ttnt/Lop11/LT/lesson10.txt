@@ -1,0 +1,92 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+-   Sử  dụng  được  LLM  để  giải  thích  các  đoạn  mã  (code)  đơn  giản (chẳng hạn Python).
+-   Viết được prompt để yêu cầu LLM sinh mã cho một bài toán cụ thể.
+-   Sử dụng được LLM để tìm và sửa lỗi trong các đoạn mã có lỗi cú pháp hoặc lỗi logic đơn giản.
+
+## Heading: Khởi động
+
+Minh yêu cầu Chatgpt: "viết chương trình Python nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình bậc hai: ax 2  + bx + c = 0, xét đầy đủ các trường hợp, giải thích rõ từng câu lệnh."
+Khi chạy thử, chương trình gặp lỗi, Minh lại yêu cầu Chatgpt tìm và sửa lỗi trong chương trình. Kết quả là Minh đã sao chép thiếu dấu ':' cho một câu lệnh điều kiện. Chatgpt đã phát hiện và sửa được lỗi này.
+Em hãy cho biết:
+1. Để viết chương trình giải phương trình bậc hai một ẩn Minh đã làm gì?
+2. Khi chương trình gặp lỗi, Minh đã xử lí như thế nào?
+
+## Heading: Khám phá
+
+1. Yêu cầu mô hình ngôn ngữ lớn lập trình
+Để viết chương trình giải phương trình bậc hai, Minh đã nhập yêu cầu cụ thể cho Chatgpt, nêu rõ ngôn ngữ lập trình và nội dung cần làm. Qua đó, ta thấy khi viết prompt rõ ràng, đầy đủ và có mục tiêu cụ thể, LLM có thể tự động sinh mã theo yêu cầu. Chẳng hạn, prompt như sau:
+"viết chương trình Python xác định một số có phải là số nguyên tố hay không và in kết quả ra màn hình."
+Hiện  nay,  có  nhiều  LLM  hỗ  trợ  lập  trình  như  Chatgpt,  Gemini  hay  Github Copilot,... (hình 10.1). Khi sử dụng LLM trong lập trình, em cần xác định rõ ngôn ngữ lập trình, bài toán cần thực hiện với các bước cụ thể. Viết prompt chi tiết giúp LLM hiểu đúng yêu cầu, tiết kiệm thời gian và nâng cao hiệu quả mã.
+Hình 10.1. Một số mô hình ngôn ngữ lớn hỗ trợ lập trình
+Tuy nhiên, mã do LLM sinh ra cũng có thể có lỗi hoặc chưa tối ưu. Vì vậy, em không chỉ sao chép mà cần hiểu được mã. Qua đó, em có thể chạy thử, kiểm lỗi và cải tiến nếu cần thiết.
+Mô hình ngôn ngữ lớn có thể sinh mã (code) cho một bài toán cụ thể. Viết prompt yêu cầu LLM sinh mã cần nêu rõ ngôn ngữ lập trình và bài toán cần thực hiện.
+2. Sử dụng mô hình ngôn ngữ lớn để giải thích chương trình
+Ngoài yêu cầu lập trình, Minh còn yêu cầu Chatgpt giải thích rõ từng câu lệnh. Việc này giúp Minh có thể hiểu đoạn mã được sinh ra dễ dàng hơn.
+Các mô hình ngôn ngữ lớn có thể phân tích và giải thích các đoạn mã do chính nó tạo ra hoặc do người dùng cung cấp. Việc sử dụng LLM giải thích mã giúp em hiểu rõ cách hoạt động và học lập trình hiệu quả hơn, chẳng hạn sử dụng prompt "giải thích từng dòng lệnh của chương trình ..." để có thể giải thích các dòng lệnh tương tự như Hình 10.2.
+Hình 10.2. Sử dụng LLM để giải thích chương trình
+Tuy nhiên, LLM chỉ là một công cụ hỗ trợ, không thể thay thế tài liệu học. Em cần kết hợp thêm với các nguồn tài liệu chính thống như W3schools, MDN, Python Docs,…
+
+## Heading: Ghi nhớ
+
+Mô hình ngôn ngữ lớn có thể phân tích và giải thích các câu lệnh trong chương trình. Nhờ đó, giúp ta hiểu rõ cách hoạt động và học lập trình dễ hơn.
+3. Sử dụng mô hình ngôn ngữ lớn tìm và sửa lỗi chương trình
+Trong tình  huống  Khởi  động,  khi  chương  trình  gặp  lỗi,  Minh  tiếp  tục  sử  dụng Chatgpt để tìm và sửa lỗi. Sử dụng LLM để tìm và sửa các lỗi cú pháp hoặc lỗi logic đơn giản giúp việc kiểm thử và gỡ lỗi chương trình được thực hiện tự động, nhanh chóng và dễ dàng.
+Trong quá trình sửa lỗi bằng LLM, em cũng có thể học cách sửa lỗi và cải tiến chương trình bằng cách yêu cầu LLM giải thích chi tiết lỗi và cách sửa hay đề xuất phương án cải tiến.
+Ví dụ như Tại sao chương trình bị lỗi? hay Có cách nào viết mã tốt hơn không?.
+Hình 10.3. Kiểm thử và gỡ lỗi khi lập trình
+
+## Heading: Ghi nhớ
+
+Mô hình ngôn ngữ lớn có thể tự động phát hiện và sửa các lỗi đơn giản trong chương trình, giúp giảm thời gian, công sức kiểm thử và gỡ lỗi.
+Một số nguyên tắc khi sử dụng AI tạo sinh trong học lập trình được tổng hợp trong bảng sau:
+Bảng 10.1. Nguyên tắc sử dụng AI tạo sinh trong học lập trình
+| Nguyên tắc                    | Vấn đề                                                           | Hành động                                                                  |
+|-------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------------|
+| Hiểu, không sao chép          | Người học cần hiểu từng dòng lệnh, không chỉ sao chép mã của AI. | Yêu cầu LLM giải thích từng dòng lệnh.                                     |
+| Kiểm tra kĩ kết quả           | Mã tạo bởi LLM có thể sai hoặc chưa tối ưu.                      | Chạy thử, kiểm lỗi, thêm điều kiện kiểm tra.                               |
+| Đặt câu hỏi cụ thể            | Câu hỏi càng rõ ràng, mã trả về càng đúng ý.                     | Nêu rõ yêu cầu: ngôn ngữ, đầu vào, đầu ra, giới hạn,…                      |
+| Kết hợp tài liệu chính thống  | LLM chỉ là công cụ, không thể thay thế tài liệu học.             | Tra cứu thêm trên W3schools, MDN, Python Docs,...                          |
+| Học qua sửa lỗi và giải thích | LLM có thể hỗ trợ hiểu lỗi và hướng dẫn cách sửa.                | Hỏi: 'tại sao chương trình bị lỗi?', 'có cách nào viết mã tốt hơn không?'. |
+4. Thực hành
+(hướng dẫn dưới đây sử dụng phần mềm Chatgpt.)
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Viết prompt yêu cầu LLM sinh mã Python giải phương trình bậc hai một ẩn và giải thích chi tiết.
+Hướng dẫn
+Bước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.
+Bước 2. Nhập prompt 'viết chương trình Python nhập từ bàn phím ba số thực a, b, c và tìm nghiệm của phương trình bậc hai: ax 2  + bx + c = 0, xét đầy đủ các trường hợp, giải thích rõ từng câu lệnh.'.
+Bước 3. Đọc, hiểu chương trình thu được. Chạy thử chương trình trong một phần mềm lập trình (visual Studio Code, Pycharm, Jupyter Notebook,…).
+
+## Heading: Thực hành
+
+Nhiệm vụ 2: Sử dụng LLM để tìm và sửa lỗi cú pháp trong chương trình.
+Hướng dẫn
+Bước 1. Khởi động trình duyệt và truy cập trang web của Chatgpt: https://chatgpt.com/.
+Bước 2. Xoá hai dấu ':' bất kì trong chương trình thu được ở Nhiệm vụ 1.
+Bước  3. Nhập  prompt 'tìm  và  sửa  lỗi  chương  trình  sau: &lt;đoạn chương trình ở Bước 2&gt;'.
+Bước 4. Kiểm tra hai dấu ':' có được thêm lại vào chương trình hay không. Chạy thử chương trình thu được trong một phần mềm lập trình (visual Studio Code, Pycharm, Jupyter Notebook,…).
+
+## Heading: Luyện tập
+
+1. Khi yêu cầu LLM lập trình, cần cung cấp những thông tin nào dưới đây?
+- A. Ngôn ngữ lập trình và bài toán cần thực hiện.
+- B. Lưu đồ thuật toán và bài toán cần thực hiện.
+- C. Tên các biến, các câu lệnh cần sử dụng và bài toán cần thực hiện.
+- D. Bài toán cần thực hiện.
+2. Lợi ích của việc sử dụng LLM để giải thích chương trình là:
+- A. Giảm dung lượng bộ nhớ chứa chương trình.
+- B. Học sinh hiểu sâu hơn về cấu trúc chương trình.
+- C. Làm chương trình chạy nhanh hơn.
+- D. Làm bài kiểm tra thay người dùng.
+3. Sử dụng LLM để sửa lỗi giúp tiết kiệm:
+- A. Dung lượng ổ cứng.
+- B. Thời gian và công sức kiểm thử.
+- C. Tiền điện.
+- D. Dung lượng mạng.
+1. Sử dụng LLM để viết chương trình giải hệ phương trình bậc nhất hai ẩn. Các hệ số được nhập từ người dùng.
+2. Sử dụng LLM giải thích chương trình thu được trong Vận dụng 1.
+
+## Heading: Vận dụng

@@ -1,0 +1,107 @@
+[
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0ca89b78940abd07d2834fb668e1e2840c528a81",
+      "heading": "Mục tiêu",
+      "length": 189,
+      "length_token": 104
+    },
+    "page_content": "BÀI 9. DẠY MÁY TRẢ LỜI THEO KỊCH BẢN\no0\n\n\n\nSau bài học này, em sẽ:\n- Dạy được cho máy trả lời một câu hỏi mới.\n- Thực hiện được một đoạn hỏi - đáp ngắn về máy thông minh với bạn trong nhóm."
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "4ee008109e6bfd16ec848a5c16de9032c373ddc6",
+      "heading": "Khởi động",
+      "length": 192,
+      "length_token": 111
+    },
+    "page_content": "Linh muốn dạy rô-bốt cách chào hỏi: \"khi nghe: Chào buổi sáng! , hãy trả lời: Chào bạn!\" .\nHình 1. Linh dạy rô-bốt cách chào hỏi.\n\n## Câu hỏi:\n\nVì sao rô-bốt có thể chào lại khi nghe lời chào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d829a23a83972e1d33456b2b93d7dc285366fce9",
+      "heading": "Khám phá",
+      "length": 503,
+      "length_token": 295
+    },
+    "page_content": "1. Máy học cách trả lời\nSau khi được Linh dạy và nghe mẫu nhiều lần, rô-bốt đã học được cách trả lời. Giờ đây, khi nghe 'chào buổi sáng!', rô-bốt có thể tự động đáp lại 'chào bạn!'.\nHình 2. Rô-bốt đã đáp lại đúng sau khi được Linh dạy.\na)\nb)\nHình 3. Dũng nói 'tạm biệt!' nhiều lần nhưng rô-bốt không đáp lại.\na)\nHình 4. Dũng dạy rô-bốt đáp lời chào 'tạm biệt!' và rô-bốt đáp lại.\n- Ở hình 3, vì sao rô-bốt không trả lời Dũng?\n- Ở hình 4, vì sao rô-bốt đáp lại đúng lời 'tạm biệt!' của Dũng?\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d907a1a6c7ebcf1a2b1135f636c25fda0b00dca9",
+      "heading": "Ghi nhớ",
+      "length": 865,
+      "length_token": 475
+    },
+    "page_content": "Máy cần được dạy bằng những câu mẫu thì mới biết cách trả lời câu hỏi của em.\n2. Em dạy máy trò chuyện\nRô-bốt đã học được cách trả lời câu hỏi nhưng chưa biết đáp lại thành cuộc trò chuyện.\nHùng trò chuyện với rô-bốt để giới thiệu bản thân.\nHình 5.\nSau khi được Hùng dạy, rô-bốt đã biết đáp lại cho đúng trật tự câu hỏi.\nHình 6. Rô-bốt trả lời đúng câu chào và câu hỏi của Hùng. a) b)\na)\nb)\nHình 7. Rô-bốt học cách trả lời từ con người.\nHình 8. Lâm hỏi nhưng rô-bốt không trả lời.\nHình 9. Lâm dạy rô-bốt cách trả lời.\nHình 10. Rô-bốt trả lời đúng câu hỏi của Mai.\n\n## Câu hỏi:\n\n- Ở Hình 8, vì sao rô-bốt không trả lời Lâm?\n- Tại sao rô-bốt trả lời được câu hỏi của Mai?\n- Theo em, máy có thể học trả lời câu hỏi bằng cách nào?\na)\nb)\nc) Hà dạy rô-bốt cách trả lời về tên của nó.\nHình 11.\n- Hà đã dạy rô-bốt điều gì mới?\n- Vì sao rô-bốt đổi cách trả lời?\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "cae9d9622983fcd9f3c54b00f92cefcefec74821",
+      "heading": "Ghi nhớ",
+      "length": 428,
+      "length_token": 239
+    },
+    "page_content": "Máy học trò chuyện bằng câu hỏi và câu trả lời mẫu.\n.3 Trò chơi 'dạy máy trả lời'\nCách chơi:\nMỗi nhóm chọn một bạn làm 'máy'.\nBước 1: Các bạn trong nhóm nhìn - đọc to nhiều lần một số cặp thẻ để giúp 'máy' học thuộc.\nBước 2: Sau vài lần lặp lại, giáo viên chỉ đưa lại thẻ câu hỏi, 'máy' phải nhớ và nói lại đúng câu trả lời. 'máy' của nhóm nào trả lời đúng nhiều câu hơn, nhóm đó chiến thắng.\nHình 10. Trò chơi 'dạy máy trả lời'"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "07861ebc2489ed92b183a883d57a546c7aaf8cf5",
+      "heading": "Luyện tập",
+      "length": 377,
+      "length_token": 213
+    },
+    "page_content": "1. Dạy rô-bốt trả lời các câu hỏi sau:\n- a) Bút chì dùng để làm gì?\n- b) Quả dâu tây chín có màu gì?\n2. Chọn câu trả lời đúng cho câu hỏi: Máy học được bằng cách nào?\n- A. Máy có thể tự suy nghĩ như người.\n- B. Máy học cách trả lời từ mẫu con người nói.\n- C. Máy biết tất cả mọi thứ mà không cần học.\n3. Sắp xếp các câu dưới đây theo đúng thứ tự để tạo cuộc nói chuyện với máy3"
+  },
+  {
+    "metadata": {
+      "kb_id": 1,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "69fc52f81c31c957bf2b62fcb17c32f7898a8561",
+      "heading": "Vận dụng",
+      "length": 81,
+      "length_token": 51
+    },
+    "page_content": "Tưởng tượng em đang dạy rô-bốt ở nhà. Em sẽ dạy rô-bốt trả lời những câu hỏi nào?"
+  }
+]

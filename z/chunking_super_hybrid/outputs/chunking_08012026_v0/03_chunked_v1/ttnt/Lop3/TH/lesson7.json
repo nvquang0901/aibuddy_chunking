@@ -1,0 +1,177 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "0bc0eac5d9c0fcc3546d05ecef5ab4e12710c169",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 322,
+      "length_token": 146,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Mục tiêu:\nSau bài học này, em sẽ phát triển khả năng:\n- Làm quen với phần mềm lập trình Scratch .\n- Thực hiện được thao tác kéo - thả lệnh để tạo chương trình điều khiển nhân vật.\n- Tạo được chương trình đơn giản như điều khiển nhân vật di chuyển hoặc nói."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "402e2a39ffc8fe97e881bc20e4d55c3f322d556a",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 206,
+      "length_token": 107,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\nTrong phần mềm Scratch , mỗi nhóm lệnh gồm nhiều lệnh. Các nhóm lệnh và lệnh tương ứng có cùng màu sắc."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3353fe540b8aad3b38ff20c8ac4d5a69be9393f8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1280,
+      "length_token": 633,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Câu hỏi và bài tập:\n1. Bạn Nam muốn điều khiển Mèo máy Scratch đi 20 bước tới cửa hàng kem. Em hãy giúp Nam chọn đúng lệnh để điều khiển Mèo máy di chuyển trong các lệnh sau:\nA\nB\nC\n2. Bạn Minh muốn Mèo máy Scratch nói 'chào buổi sáng' sau khi đi bộ 20 bước. Em hãy chọn và sắp xếp các lệnh theo thứ tự đúng để giúp Minh.\n3. Em hãy chọn khối lệnh điều khiển Mèo máy Scratch thực hiện lần lượt các nhiệm vụ: Di chuyển 100 bước → Quay phải 90 độ → Nói 'tớ đến vạch đích rồi!'\n4. Em tạo câu chuyện 'mèo máy đi chợ' trên phần mềm lập trình trực quan, hãy thực hiện các yêu cầu sau:\n- a) Em chọn khối lệnh đúng giúp Mèo máy thực hiện nhiệm vụ đi chợ như sau: Đi 100 bước → Nói 'đến chợ rồi!' → Phát âm thanh 'meo'\ndi chuyen\n100\nnoi buoc\nDén cho roi!\nbat dau am thanh\nA\ndi chuyen\n100\nnoi buoc\nDén cho roi!\nphatam thanh\nMeow\nC\n- b) Để chương trình hoạt động khi em nháy chuột vào nút lệnh , em cần thêm lệnh vào vị trí nào của chương trình? Khibamvao\n- c) Em hãy mở phần mềm Scratch và thực hiện các bước sau:\n1. Chọn nhân vật Mèo máy .\n2. Kéo các khối lệnh theo thứ tự đúng như đáp án em chọn.\n3. Thêm lệnh Khi bấm vào ở đầu chương trình.\n4. Bấm để chạy thử.\n5. Quan sát Mèo máy đi chợ và nghe Mèo kêu 'meo'!\nMeow den het"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "5b09fa8ddd85e1cd9259e99696e6c9a4762ed179",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1432,
+      "length_token": 666,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Thực hành:\nNhiệm vụ 1: Viết ý tưởng cho chương trình Scratch đơn giản điều khiển nhân vật di chuyển hoặc nói.\nBạn An muốn kể một câu chuyện Thỏ trắng chạy thi bằng phần mềm Scratch . An viết kịch bản để nhân vật xuất hiện, đi vài bước và chào các bạn. Em hãy giúp bạn An viết thêm cho kịch bản và tạo chương trình đơn giản đó.\nHướng dẫn:\n- Bước 1: Chọn một nhân vật Thỏ mà em yêu thích.\n- Bước 2: Xác định nhân vật sẽ làm gì: đi tới, nhảy lên, quay,...\n- Bước 3: Xác định nhân vật sẽ nói gì: 'xin chào!', 'rất vui được gặp cậu!',…\nBước 4: Ghi lại ý tưởng theo bảng sau:\n| Tên nhân vật | Nhân vật sẽ làm gì? | Nhân vật sẽ nói gì? |\n|----------------|-------------------------------------|--------------------------------------------------------------|\n| Thỏ trắng | Khi nhân vật xuất hiện | Xin chào. Tớ là Thỏ trắng! Tớ sẽ thi chạy, cổ vũ cho tớ nhé! |\n| Thỏ trắng | Di chuyển | |\n| Thỏ trắng | Dừng lại | |\n| Thỏ trắng | Di chuyển sang phải | Cảm ơn bạn cổ vũ |\n| Thỏ trắng | Di chuyển về phía bên phải màn hình | Tớ về đích rồi! |\nNhiệm vụ 2: Viết chương trình điều khiển nhân vật Thỏ thực hiện ý tưởng ở nhiệm vụ 1\nHướng dẫn: Kéo - thả các lệnh trong phần mềm Scratch để thực hiện kịch bản.\nhoặc truy cập link https://scratch.mit.edu.\nBước 1: Khởi động phần mềm Scratch Nháy chuột vào Khởi tạo để mở trang lập trình mới.\nBước 2: Thay đổi sân khấu và nhân vật.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "febc9912b8cf1aa46f33e9016c127b8e5599e88c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1107,
+      "length_token": 518,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Thực hành:\n...\nBước 1: Khởi động phần mềm Scratch Nháy chuột vào Khởi tạo để mở trang lập trình mới. Bước 2: Thay đổi sân khấu và nhân vật.\n- -nhấn vào biểu tượng để chọn sân khấu ở phía góc dưới bên phải màn hình. Chọn hình kính lúp và chọn phông nền Blue Sky có sẵn trong chương trình như Hình 1.\nHình 1. Tìm kiếm sân khấu cho chương trình\nBlue Sky\nHình 2. Chọn sân khấu Blue Sky có sẵn trong chương trình\n- -xoá nhân vật Mèo máy và thêm nhân vật Thỏ . Nháy chuột vào biểu tượng Chọn thêm nhân vật ở góc bên dưới màn hình bên phải. Chọn nhân vật Thỏ (rabbit).\nHình 3. Chọn thêm nhân vật\nHình 4. Chọn nhân vật Thỏ (rabbit) có sẵn trong Scratch\nBước 3: Tạo khối lệnh cho vị trí xuất hiện ban đầu và lời chào của nhân vật Thỏ\n- Bấm chọn nhân vật Thỏ để bắt đầu tạo chương trình cho nhân vật.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh vào vùng tạo chương Khi bamvao\n- trình.\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh thay giá trị x = -160 và y = - 120 để đặt nhân vật Thỏ ở vị trí ban đầu. di toi diem x 154 -62 Chuyen dong\n,\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "b19dc720de80679adfb1a9bfb8686d3153d47497",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1021,
+      "length_token": 501,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Thực hành:\n...\ndi toi diem x 154 -62 Chuyen dong ,\n- Tạo lời thoại cho nhân vật: Nháy chuột vào nhóm lệnh , kéo thả lệnh vị trí ban đầu, thay lời nói thành: Xin chào. Tớ là Thỏ trắng! để hiển thị lời chào. Hienthi noi Xinchaol trong 2 giay\n- đặt nối tiếp lệnh đặt Tiếp tục kéo thả lệnh để hiển thị lời thông báo tiếp theo, thay nội dung hiển thị thành: Tớ sẽ thi chạy, cổ vũ cho tớ nhé!, sẽ được khối lệnh như Hình 5. noi Xin chaol trong 2 giay\nHình 5. Khối lệnh đặt nhân vật ở vị trí ban đầu và hiển thị lời chào\nBước 4: Tạo chuyển động và sự kiện bấm nút cho nhân vật Thỏ (hình 6)\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh để thay số bước tuỳ ý (ví dụ: 15 bước), đặt nối tiếp khối lệnh ở Hình 5. Chuyen dong dichuyen 10 buroc\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh nối tiếp lệnh di chuyển. doi den khi\n- Nháy chuột vào nhóm lệnh , kéo thả vào ô điều kiện của lệnh đợi đến khi, thay giá trị phím trắng thành mũi tên phải. phim phimtrang du'o'cbam?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "89adff04639a5185093e19686124050c66bc678e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1076,
+      "length_token": 521,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Thực hành:\n...\n- Nháy chuột vào nhóm lệnh , kéo thả vào ô điều kiện của lệnh đợi đến khi, thay giá trị phím trắng thành mũi tên phải. phim phimtrang du'o'cbam?\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh đặt nối tiếp khối lệnh đợi đến khi. Thay lời nói thành: Cảm ơn bạn đã cổ vũ!. noi Xin chaol trong 2 giay\nHình 6. Khối lệnh điều khiển nhân vật di chuyển và nói cảm ơn\nBước 5: Tạo khối lệnh di chuyển và về đích (hình 7).\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh thay lần lặp là 30 lần để lặp lại việc di chuyển cho Thỏ về phía bên phải màn hình. laplai 10 Dieu khien\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh Chuyen dichuyen 10 buro'c\n- vào trong lệnh . lap lai 10 dong\n- Nháy chuột vào nhóm lệnh , kéo thả lệnh và thay nội dung là: Tớ về đích rồi!. noi Xin chaol trong 2 giay\nHình 7. Khối lệnh điều khiển nhân vật di chuyển về đích\nBước 6: Nháy chuột vào nút lệnh để chạy chương trình và xem nhân vật hoạt động.\n- Ghép các khối lệnh ở Hình 5, 6, 7 nối tiếp nhau để được chương trình hoàn chỉnh (hình 8).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "e980bfaad588c5550fb77a6f14d55bd1016ad5dc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 649,
+      "length_token": 317,
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson7/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "946a7f64fbfa1117203d77f0d541b4f41f7d2602",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 7\"]\n### Thực hành:\n...\nBước 6: Nháy chuột vào nút lệnh để chạy chương trình và xem nhân vật hoạt động. - Ghép các khối lệnh ở Hình 5, 6, 7 nối tiếp nhau để được chương trình hoàn chỉnh (hình 8).\n- Nháy chuột vào nút lệnh để chạy chương trình.\nBước 7: Chạy chương trình để thực hiện đủ các mô tả của chương trình (hình 9, Hình 10).\nHình 8. Chương trình điều khiển nhân vật Thỏ thực hiện ý tưởng ở nhiệm vụ 1\nHình 9. Màn hình khi bắt đầu chương trình\nMở rộng:\nEm hãy xây dựng ý tưởng kịch bản cho nhân vật của em và tạo chương trình theo ý tưởng đó.\nHình 10. Màn hình khi kết thúc chương trình"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "b3dd9956a9a5eae1b0b344b7e58397cf5791004a",
+      "heading": "Mục tiêu",
+      "length": 185,
+      "length_token": 93,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "BÀI 7. MÁY CÓ DỰ ĐOÁN SAI KHÔNG?\nAI\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được rằng máy dễ đoán sai nếu có ít dữ liệu.\n- Quan sát và ghi lại được kết quả sai của máy khi thiếu dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ccb176f63e998c4da6238b76095c7d7542eb59e3",
+      "heading": "Khởi động",
+      "length": 640,
+      "length_token": 332,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "Cô giáo em có một chiếc máy thông minh. Chiếc máy này đã được dạy để dự đoán hình ảnh về nhà mái dốc và nhà mái bằng. Đặc điểm để máy nhận dạng nhà như sau:\n- Nhà mái dốc: Là nhà có kiểu mái với hai mặt dốc từ đỉnh xuống, tạo thành hình tam giác ở mặt trước hoặc mặt sau.\n- Nhà mái bằng: Là nhà có kiểu mái phẳng, không có độ dốc như nhà mái dốc.\nDữ liệu để cô giáo dạy máy chỉ có hai hình ảnh như Hình 1:\na) Dữ liệu dạy máy dự đoán nhà mái bằng\nb) Dữ liệu dạy máy dự đoán nhà mái dốc\nHình 1. Dữ liệu dạy máy\n\n## Câu hỏi:\n\nNếu cô giáo đưa vào máy một hình ảnh mới (hình 2), theo em, máy có thể đoán được chính xác đây là kiểu nhà nào không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c40a6f8ac79322bf0439d96657633f33a2b83bf1",
+      "heading": "Khám phá",
+      "length": 1128,
+      "length_token": 543,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "1. Máy dễ đoán sai khi có ít dữ liệu\nMáy cần dữ liệu để dự đoán. Nhưng khi được học ít dữ liệu, máy có thể đưa ra dự đoán không chính xác.\nTheo tình huống ở phần Khởi động, em hãy:\n- Quan sát cô giáo đưa vào máy hình ảnh mới để máy dự đoán qua truy cập link hoặc quét mã QR.\n- Cho biết kết quả máy dự đoán như thế nào.\nTruy cập link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/imj1nzrbg/\nSau khi kiểm tra, máy cho ra kết quả dự đoán không chắc chắn ngôi nhà trong ảnh là mái dốc hay mái bằng.\n\n## Câu hỏi:\n\nHình 3. Máy đoán không chính xác khi chỉ thấy một bộ phận nhỏ của đồ vật.\nNếu cô giáo thử với 2 hình ảnh khác, theo em kết quả máy dự đoán như thế nào?\nHình 2. Hình ảnh để máy kiểm tra\nCô giáo tiếp tục thử với hai hình ảnh khác (hình 4 và Hình 5):\na) Hình ảnh dùng để kiểm tra\ndoc\nb) Kết quả dự đoán của máy\nb) Kết quả dự đoán của máy\nHình 4\n\n## Câu hỏi:\n\na) Hình ảnh dùng để kiểm tra\nHình 5\nQua các ví dụ trên, em có nhận xét gì về kết quả dự đoán của máy khi có ít dữ liệu?\nMáy không dự đoán được kết quả chính xác khi được học dữ liệu ít và đơn giản do các đồ vật, sự vật trong thực tế rất đa dạng."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "c6c4a3332f1478fa3f3f490243d31cbe8bfb0ac7",
+      "heading": "Ghi nhớ",
+      "length": 128,
+      "length_token": 59,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "Nếu có ít dữ liệu để dạy máy học thì máy dễ dự đoán sai.\n2. Thực hành: Quan sát và ghi lại kết quả sai của máy khi thiếu dữ liệu"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "e2f50903a0853d84babddb2b375489930f39e085",
+      "heading": "Thực hành",
+      "length": 712,
+      "length_token": 364,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "Nhiệm vụ 1: Sử dụng một hình ảnh mà máy chưa từng được học để máy dự đoán.\nHướng dẫn:\n- Bước 1: Sưu tầm một hình ảnh nhà mái dốc hoặc nhà mái bằng.\nBước 2: Truy cập vào link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/imj1nzrbg/\nBước 3: Nạp ảnh:\n- Bật Input từ OFF thành ON.\n- Chọn File và tải ảnh từ máy tính (choose images from your files, or drag &amp; drop here) (hình 6).\nHình 6. Cách nạp ảnh để kiểm tra\nBước 4: Quan sát kết quả (hình 7).\ndoc\nHình 7. Kết quả máy dự đoán\nBước 5: Ghi lại kết quả máy dự đoán và nhận xét về kết quả này.\nVí dụ: Máy dự đoán:\n- Nhà mái bằng: 48%\n- Nhà mái dốc: 52%\nNhận xét: Máy dự đoán sai. Ảnh là nhà mái bằng nhưng máy lại nghiêng về dự đoán nhà mái dốc."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "642d567d92feafdba4046c88a45163db869f2fc4",
+      "heading": "Thực hành",
+      "length": 673,
+      "length_token": 341,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "Nhiệm vụ 2: Sử dụng một hình ảnh do em tự vẽ để máy dự đoán.\nHướng dẫn:\nBước 1: Vẽ hình một ngôi nhà mái dốc hoặc mái bằng (em có thể thêm các chi tiết như ống khói, ăng-ten cho ngôi nhà) (hình 8).\nBước 2: Truy cập link hoặc quét mã QR:\nhttps://teachablemachine.withgoogle.com/ Models/imj1nzrbg/\nBước 3: Nạp ảnh:\n- Bật Input từ OFF thành ON.\n- Chụp ảnh qua Webcam, hoặc đưa hình ảnh đã vẽ vào trước webcam trên máy tính (hình 9).\nHình 9. Bảng lựa chọn cách nạp ảnh để kiểm tra.\nBước 4: Quan sát kết quả (hình 10).\nBước 5: Ghi lại kết quả máy dự đoán và nhận xét về kết quả này.\nHình 8. Ngôi nhà em tự vẽ để kiểm tra kết quả dự đoán của máy.\nHình 10. Kết quả dự đoán của máy"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "faf7d21dc020bb3b44f794958518e5f55111ce0d",
+      "heading": "Luyện tập",
+      "length": 336,
+      "length_token": 172,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "1. Em hãy chọn một phương án đúng. Máy dễ đoán sai khi:\n- A. Dữ liệu nhiều.\n- B. Dữ liệu rõ ràng.\n- C. Dữ liệu quá ít hoặc không đủ để phân biệt.\n2. Thảo luận: Theo em, nếu đưa vào chiếc máy trên một hình ảnh mới (hình 11), máy sẽ dự đoán đúng hay sai? Vì sao?\n3. Em hãy vẽ thêm một hình ngôi nhà khác để máy dự đoán và ghi lại kết quả."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "1012c12c32d61d8b45c55650a16b0faf1d64abcd",
+      "heading": "Vận dụng",
+      "length": 185,
+      "length_token": 88,
+      "source_file": "ttnt\\Lop3\\LT\\lesson7.txt"
+    },
+    "page_content": "Để chiếc cửa thông minh biết nhận ra đúng người trong gia đình và tự động mở cửa, em cần chuẩn bị những bức ảnh của ai?\nHình 11. Hình ảnh nhà mái dốc có ống khói\nHình 12. Cửa thông minh"
+  }
+]

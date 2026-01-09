@@ -1,0 +1,319 @@
+[
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "403f441d91b256fe13814cf15d169d9071c9485f",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 852,
+      "length_token": 440,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nTrên một số điện thoại thông minh, có tích hợp trợ lí ảo có thể hiểu và thực hiện lệnh bằng giọng nói. Người dùng có thể ra lệnh bằng một câu nói như:\n- ' Mở nhạc '\n- ' Gọi cho mẹ '\n- ' Báo thức lúc 6 giờ sáng '\nTrợ lí ảo sẽ 'nghe' và thực hiện yêu cầu mà người dùng không cần chạm vào màn hình.\nKhi ở nơi yên tĩnh, nếu em cầm điện thoại lên và nói:\n' Chào trợ lí, mở máy tính !'\nTrợ lí ảo sẽ phản hồi ngay và mở ứng dụng máy tính.\nTuy nhiên, hôm sau, khi thử lại câu đó trong lúc xung quanh có nhiều người đang nói chuyện ồn ào thì có thể trợ lí không phản hồi.\nVì sao ứng dụng trợ lí ảo trên điện thoại dễ nhận lệnh khi xung quanh yên tĩnh, nhưng lại khó phản hồi khi có nhiều tiếng ồn?\nHình 4.1. Trợ lí ảo hỗ trợ người dùng mở ứng dụng máy tính trên điện thoại\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19c828aabe63952c4c90f0297c9970806dce9ab8",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 420,
+      "length_token": 209,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Thu thập và huấn luyện được mô hình nhận dạng âm thanh đơn giản.\n- Nhận biết được tiếng ồn làm giảm độ chính xác nhưng lớp tiếng ồn nền giúp tăng khả năng chống nhiễu của mô hình.\n- Thêm được lớp 'tiếng ồn nền' để cải thiện mô hình.\n- Tích hợp mô hình âm thanh vào phần mềm lập trình trực quan để tạo phản hồi khác nhau.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "79b94c72882d589e631f9acdc86c398968266bde",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1008,
+      "length_token": 454,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e7f6dc1f9d36491b8f3ace545d7fd055353f94f1",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n1. Chất lượng âm thanh\nKhi con người nói chuyện, âm thanh được tạo ra từ các dao động trong không khí. Những dao động này lan truyền đến tai và được bộ não xử lí để hiểu được nội dung. Con người có khả năng cảm nhận rất tự nhiên các đặc điểm như ngữ điệu, cảm xúc, hay sự thay đổi trong giọng nói dù có tiếng ồn như tiếng xe hay tiếng quạt.\nMáy tính cũng có thể \"nghe\" được âm thanh thông qua micro, nhưng không hiểu được như con người. Thay vào đó, micro sẽ ghi lại sóng âm thanh dưới dạng tín hiệu điện. Tín hiệu này sau đó được máy tính chuyển đổi thành dữ liệu số, tức là các dãy số thể hiện sự thay đổi của sóng âm theo thời gian.\nMáy tính không hiểu nội dung hay cảm xúc của lời nói. Nó chỉ phân tích các đặc điểm vật lí của âm thanh như:\n- Tần số: cho biết độ cao hay thấp của âm thanh.\n- Cường độ: cho biết âm thanh đó to hay nhỏ.\n- Nhịp điệu và cao độ: dùng để nhận ra nhịp phát âm, tiếng vỗ tay hay các âm thanh lặp lại.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "8384d7f108c4925530c15e1a30ec282de98cc4ab",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1046,
+      "length_token": 539,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e7f6dc1f9d36491b8f3ace545d7fd055353f94f1",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\n- Nhịp điệu và cao độ: dùng để nhận ra nhịp phát âm, tiếng vỗ tay hay các âm thanh lặp lại.\nNếu các đặc điểm này bị thay đổi do môi trường, ví dụ như có tiếng nói chuyện xung quanh, gió hoặc vật cản âm thanh, máy tính có thể bị nhầm lẫn và nhận dạng sai.\nCác yếu tố ảnh hưởng đến chất lượng âm thanh:\n- -tiếng ồn môi trường: Làm nhiễu âm thanh chính, khiến máy tính khó phân biệt đâu là lệnh. Ví dụ, tiếng nói chuyện bên cạnh, tiếng quạt, tiếng xe cộ,...\n- -phát âm không rõ ràng: Khi người nói phát âm quá nhỏ, quá nhanh hoặc ngắt quãng, máy tính sẽ gặp khó khăn khi phân tích.\n- -khoảng cách và hướng micro: Nếu micro đặt quá xa hoặc không hướng vào nguồn âm, tín hiệu sẽ yếu hoặc không rõ.\n2. Dạy máy tính nhận dạng âm thanh\nĐể giúp máy tính phân biệt các âm thanh khác nhau, chúng ta cần \"dạy\" nó bằng cách thu thập nhiều mẫu âm thanh và gán tên cho từng nhóm cụ thể. Mỗi nhóm như vậy gọi là một lớp. Ví dụ: lớp 'xin chào' , lớp 'vỗ tay' , lớp 'tiếng ồn nền' .\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "105465b675bbb44f7b78a3f99f1ee0180e62a3fc",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1270,
+      "length_token": 634,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e7f6dc1f9d36491b8f3ace545d7fd055353f94f1",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nĐể giúp máy tính phân biệt các âm thanh khác nhau, chúng ta cần \"dạy\" nó bằng cách thu thập nhiều mẫu âm thanh và gán tên cho từng nhóm cụ thể. Mỗi nhóm như vậy gọi là một lớp. Ví dụ: lớp 'xin chào' , lớp 'vỗ tay' , lớp 'tiếng ồn nền' .\nMáy tính sẽ học từ các mẫu này bằng cách phân tích những đặc điểm vật lí đặc trưng của từng âm thanh như tần số, độ dài, nhịp điệu,… để ghi nhớ và tạo ra một mô hình nhận dạng. Mô hình này sẽ được sử dụng để so sánh với các âm thanh mới khi máy hoạt động trong thực tế.\nCác bước dạy máy tính nhận dạng âm thanh:\n- 1) Ghi âm mẫu cho từng loại âm thanh (ví dụ: 'xin chào', 'vỗ tay') bằng micro. Mỗi loại được đặt tên rõ ràng, ghi nhiều lần để tăng tính chính xác. Càng đa dạng âm thanh trong cùng một nhóm thì mô hình học càng tốt.\n- 2) Huấn luyện mô hình: Sau khi có dữ liệu, máy tính sẽ bắt đầu học. Quá trình này được gọi là huấn luyện mô hình (train model). Máy tính sẽ tự tìm ra điểm giống nhau trong các mẫu của cùng một nhóm để ghi nhớ.\n- 3) Thử nghiệm mô hình: Sau khi huấn luyện, em có thể thử phát lại một âm thanh bất kì để xem máy tính có phân loại đúng không. Nếu máy tính đoán đúng tên của nhóm âm thanh, tức là mô hình hoạt động hiệu quả.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "9d35be9ded55df4901365939a532ba8e187301a1",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 750,
+      "length_token": 367,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "e7f6dc1f9d36491b8f3ace545d7fd055353f94f1",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\n- 3) Thử nghiệm mô hình: Sau khi huấn luyện, em có thể thử phát lại một âm thanh bất kì để xem máy tính có phân loại đúng không. Nếu máy tính đoán đúng tên của nhóm âm thanh, tức là mô hình hoạt động hiệu quả.\nChú ý: Ngoài các âm thanh chính, cần tạo thêm một lớp đặc biệt gọi là lớp tiếng ồn nền (background noise). Lớp này bao gồm những âm thanh xung quanh như tiếng quạt, tiếng xe cộ, tiếng nói chuyện,… Việc huấn luyện máy tính với lớp này, giúp máy tính biết khi nào nên im lặng và không phản hồi, tránh nhầm lẫn trong môi trường thực tế.\n3. Thực hành: Huấn luyện máy tính nhận dạng âm thanh\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm học máy Teachable Machine.)\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bc6e5eb6b22823a20da82ac73f5fadd71d4ad201",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 892,
+      "length_token": 438,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e1fdc1dbb8ee78b432bed19fc1213ca7efac801",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1.\nTrong phần mềm học máy, ghi âm mẫu giọng nói của bản thân và tiếng ồn nền (tiếng quạt, tiếng nhạc, tiếng vỗ tay) để chuẩn bị dữ liệu để huấn luyện máy tính nhận dạng âm thanh.\nHướng dẫn\nBước 1.\nTruy cập phần mềm học máy Teachable Machine tại địa chỉ https://teachablemachine.withgoogle.com/.\nChọn Get Started → Audio Project để hiển thị các bước huấn luyện máy tính nhận dạng (hình 4.2).\nHình 4.2.\nKhởi tạo mô hình nhận dạng âm thanh\nBước 2.\nChuẩn bị lớp tiếng ồn nền để huấn luyện máy tính (hình 4.3):\nHình 4.3.\nBa bước huấn luyện máy tính nhận dạng âm thanh với phần mềm Teachable Machine\nBackground Noise (lớp tiếng ồn nền) là lớp đặc biệt để huấn luyện máy tính nhận ra khi không có âm thanh cần thiết.\nCần ít nhất 20 bản ghi tiếng ồn nền như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,…\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "98d84f2d62dd7fcdf9702e2b023f1fa04909025a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1088,
+      "length_token": 545,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e1fdc1dbb8ee78b432bed19fc1213ca7efac801",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nCần ít nhất 20 bản ghi tiếng ồn nền như tiếng quạt, tiếng lớp học ồn ào, tiếng gió, tiếng xe,…\nCó thể thu trực tiếp bằng micro (chọn nút lệnh Mic ) hoặc tải tệp âm thanh lên bằng nút lệnh Upload (hình 4.4).\nLưu ý, sử dụng thu âm bằng micro dễ sử dụng hơn.\nKhi chọn thu âm bằng micro, cần chọn đúng đầu vào âm thanh trong máy tính để có thể thu nhận được âm thanh.\nChọn nút lệnh Record 20 Seconds để thu âm.\nSau đó chọn nút lệnh Extract Sample để tách các mẫu âm thanh.\nHình 4.4.\nChuẩn bị lớp tiếng ồn nền\nBước 3.\nChuẩn bị lớp âm thanh chính thứ nhất (hình 4.5).\nClass 2 là lớp chứa âm thanh chính cần nhận dạng (ghi âm giọng nói bản thân tại đây), có thể đổi tên Class 2 thành một tên khác.\nCần ít nhất 8 bản ghi cho âm thanh chính.\nCó thể thu trực tiếp bằng micro hoặc tải tệp âm thanh lên bằng nút lệnh Upload .\nDo mỗi phần thu âm chỉ được 2 giây nên khi chọn thu âm bằng micro cần thực hiện thao tác thu âm và tách mẫu âm thanh (bằng nút lệnh Extract Sample ) 4 lần (mỗi lần tách 1 bản ghi được 2 mẫu).\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "1b544cd624538121466da97efb34d9e48a5454ec",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 464,
+      "length_token": 226,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7e1fdc1dbb8ee78b432bed19fc1213ca7efac801",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Thực hành:\n...\nDo mỗi phần thu âm chỉ được 2 giây nên khi chọn thu âm bằng micro cần thực hiện thao tác thu âm và tách mẫu âm thanh (bằng nút lệnh Extract Sample ) 4 lần (mỗi lần tách 1 bản ghi được 2 mẫu).\nHình 4.5.\nChuẩn bị lớp âm thanh chính\nBước 4.\nChuẩn bị thêm các lớp âm thanh khác, em nháy chuột vào nút lệnh Add a class (thêm lớp mới) để tạo thêm các lớp âm thanh khác tương tự như Class 2 .\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "11643acc5f18acc275e0cf5b77fc5db9b3d19746",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1102,
+      "length_token": 520,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 2. Huấn luyện máy tính nhận dạng các âm thanh và kiểm tra xem máy phân loại có đúng hay không.\nHướng dẫn\nBước 1. Sau khi chuẩn bị đủ dữ liệu, em nháy chuột vào nút lệnh Train Model để bắt đầu huấn luyện máy tính biết cách phân loại âm thanh (hình 4.6).\nHình 4.6. Hướng dẫn máy tính học phân loại âm thanh\nBước 2. Sau khi máy tính học xong, chuyển sang mục Preview để kiểm tra khả năng nhận dạng âm thanh của máy tính bằng cách bật Input từ OFF thành ON (hình 4.7).\nHình 4.7. Bật chế độ kiểm tra khả năng nhận dạng âm thanh của máy tính\nBước 3. Phát âm thanh và quan sát tỉ lệ cho biết khả năng máy tính nhận dạng âm thanh (hình 4.8).\nHình 4.8. Kiểm tra khả năng nhận dạng âm thanh của máy tính\n4. Thực hành: Sử dụng mô hình nhận dạng âm thanh trong phần mềm lập trình trực quan\nĐể sử dụng được mô hình nhận dạng âm thanh trong phần mềm lập trình trực quan RAISE Playground, em cần tạo kết nối giữa chúng bằng cách xuất mô hình nhận dạng tạo ra liên kết. Sao chép liên kết đó sử dụng trong phần mềm lập trình trực quan.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "50deb2923a380ceadebd6626082bce892d601c16",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 422,
+      "length_token": 207,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 3. Xuất mô hình nhận dạng âm thanh để tạo liên kết (link).\nHướng dẫn\nBước 1. Chọn nút lệnh Export Model để xuất mô hình đã huấn luyện tạo liên kết (hình 4.9).\nHình 4.9. Xuất mô hình để tạo liên kết\nBước 2. Chọn Upload (shareable link) → Upload my model → Copy để sao chép đường liên kết (hình 4.10).\nHình 4.10. Hướng dẫn sao chép liên kết\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3e07585977eebdfd49e5b1d4b14d20e9d75796e6",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 690,
+      "length_token": 319,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập"
+    },
+    "page_content": "### Thực hành:\n\n## Luyện tập:\nThực hành: Kiểm tra độ chính xác của mô hình nhận dạng âm thanh trong các môi trường khác nhau.\n- a) Tạo mô hình nhận dạng âm thanh và huấn luyện với ba lớp: 'xin chào', 'vỗ tay', 'tiếng ồn nền' .\n- b) Kiểm tra nhận dạng trong các điều kiện:\n- Môi trường yên tĩnh.\n- Có tiếng ồn nhẹ (quạt, gió).\n- Có nhiều tiếng nói xung quanh.\nGhi lại kết quả vào bảng sau:\n| Âm thanh thử nghiệm | Môi trường | Số lần đúng (trên 10) | Nhận xét |\n|-----------------------|---------------|-------------------------|------------|\n| Xin chào | Yên tĩnh | | |\n| Vỗ tay | Có tiếng quạt | | |\n| Xin chào | Lớp học ồn | | |\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "2056d4fd746607b96a6fc9d60bf5b3303ce7bfac",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 835,
+      "length_token": 400,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 4. Sử dụng phần mềm lập trình trực quan RAISE Playground để tạo chương trình nhận dạng âm thanh. Nếu đầu vào là tiếng ồn nền thì đưa ra thông báo 'bạn hãy ra chỗ yên tĩnh hơn' . Nếu âm thanh đầu vào là âm thanh chính thì đưa ra thông báo 'tôi đã nghe thấy bạn đang nói' .\nHướng dẫn\nBước 1. Truy cập phần mềm lập trình trực quan RAISE Playground tại địa chỉ:\nhttps://playground.raise.mit.edu/httyr/.\nBước 2. Vào nhóm lệnh Cảm biến Video , chọn lệnh use model và dán liên kết của mô hình nhận dạng âm thanh đã sao chép ở Nhiệm vụ 3 vào ô use model (hình 4.11). Cambienvideo\nHình 4.11. Hướng dẫn sử dụng cảm biến video\nBước 3. Sử dụng các lệnh để giúp nhân vật có phản hồi tương ứng (hình 4.12).\nHình 4.12. Chương trình sử dụng mô hình nhận dạng âm thanh\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  },
+  {
+    "metadata": {
+      "kb_id": 6,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "061db42e536f56166db6c7ae96a0999d85aee091",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 810,
+      "length_token": 419,
+      "source_file": "ttnt\\Lop6\\LT\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop6/LT/lesson4/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nThiết kế một trò chơi điều khiển nhân vật bằng giọng nói. Trò chơi cần sử dụng mô hình âm thanh đã huấn luyện từ phần mềm dạy máy tính học và tích hợp vào phần mềm lập trình trực quan.\nGợi ý\n- Huấn luyện mô hình nhận dạng âm thanh trên phần mềm học máy với ít nhất hai lớp: \"đi\" và \"dừng lại\" .\n- Xuất mô hình và sử dụng tiện ích mở rộng phần mềm học máy cho phần mềm lập trình trực quan (nếu có hỗ trợ).\n- Tạo một nhân vật trong phần mềm lập trình trực quan và lập trình hành động dựa trên âm thanh:\n+ Khi nói \"đi\" thì nhân vật tiến về phía trước.\n+ Khi nói \"dừng lại\" thì nhân vật dừng lại.\n- Có thể mở rộng tạo thêm lớp \"nhảy lên\" để nhân vật nhảy hoặc phản hồi thú vị khác.\n- Trò chơi có thể là vượt chướng ngại vật hoặc đua tốc độ.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 6 Bài 4]"
+  }
+]

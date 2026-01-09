@@ -1,0 +1,171 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "ee7567fde757a72587b3e0647acd86cccdda2360",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 660,
+      "length_token": 325,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Mục tiêu:\n\n## Khởi động:\nTrong giờ hoạt động ngoại khoá, bạn Nam - tổ trưởng tổ 1 báo cáo danh sách điểm thi đua khi chơi trò chơi của các bạn trong tổ như sau:\nAn: 75 điểm, Bình: 92 điểm,\nChi: 68 điểm, Dũng: 95 điểm,\nLan: 83 điểm, Minh: 59 điểm\n\n## Câu hỏi:\n\nHình 1. Danh sách điểm thi đua của các bạn tổ 1 lớp 3B.\n- Để sắp xếp điểm thi đua của các bạn theo thứ tự từ cao xuống thấp một cách nhanh chóng và chính xác, em nghĩ máy tính làm như thế nào?\n- Ngoài việc sắp xếp điểm, theo em, máy tính còn có thể hỗ trợ chúng ta tìm kiếm nhanh chóng và hiệu quả những thông tin mình cần như thế nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "3f3a9195399c696c1e763cdbf18f8773047b232f",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 332,
+      "length_token": 168,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Mục tiêu:\nBÀI 2. MÁY HIỂU DỮ LIỆU\n\n\n\nSau bài học này, em sẽ:\n- Biết được máy có thể ghi nhớ và sắp xếp dữ liệu giống như con người.\n- Biết được máy có thể tìm, xử lí dữ liệu (số lớn nhất, nhỏ nhất) nhanh chóng.\n- Nhận thấy được máy có thể tìm ra dữ liệu theo yêu cầu."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "fdc1029e9d37d85b552d9c92d72b623ca6f19b51",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 251,
+      "length_token": 119,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Khám phá"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Khám phá:\n1. Máy có thể ghi nhớ và sắp xếp dữ liệu\nSau khi ta gõ số điểm của các bạn học sinh vào máy (nhập dữ liệu), máy sẽ ghi nhớ và có thể sắp xếp được các dữ liệu theo đúng yêu cầu."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a62a600ab3fe6c06d4f3d082e64ba8dc89f51766",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 790,
+      "length_token": 384,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Ghi nhớ:\nMáy có thể ghi nhớ và sắp xếp dữ liệu giống như con người. Máy làm việc này rất nhanh với độ chính xác cao.\nHình 2. Máy sắp xếp điểm thi đua của các bạn học sinh tổ 1 theo thứ tự từ thấp đến cao.\nMáy cũng có thể ghi nhớ và sắp xếp tên các bạn học sinh theo thứ tự bảng chữ cái.\nHình 3. Máy sắp xếp tên học sinh theo thứ tự bảng chữ cái.\n2. Máy có thể tìm số lớn nhất, số bé nhất\nKhi máy được nhập một danh sách, máy sẽ kiểm tra các dữ liệu và cho kết quả số lớn nhất, số nhỏ nhất trong danh sách.\nVí dụ: Trong tình huống ở phần Khởi động, máy sẽ kiểm tra tất cả các điểm số và chỉ ra bạn Dũng có điểm cao nhất là 95, bạn Minh có điểm thấp nhất là 59.\nHình 4. Máy tìm ra điểm thi đua cao nhất, thấp nhất.\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "0857cc104ceb843cfa5bbccadae8c6d192d4a170",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1681,
+      "length_token": 838,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Ghi nhớ:\nMáy có thể tìm kiếm số lớn nhất, số nhỏ nhất trong danh sách dữ liệu một cách nhanh chóng và chính xác.\n3. Máy tìm ra dữ liệu theo yêu cầu\nMáy thông minh còn có thể nhanh chóng tìm ra các thông tin khác mà chúng ta cần.\nVí dụ 1: Máy tính tìm người trả lời nhanh nhất trong trò chơi Rung chuông vàng Bước 1: Máy nhận thông tin.\nKhi các bạn bấm câu trả lời trên máy, hệ thống sẽ nhận thông tin đó (câu trả lời của bạn nào, là gì). Thông tin này được gửi đến máy tính của thầy giáo.\nHình 5. Máy giúp tìm ra đội thắng cuộc (có điểm số cao nhất).\n- Khi máy tính sắp xếp các điểm số này, em thấy việc đó diễn ra như thế nào (nhanh hay chậm, có chính xác không)?\n- Việc máy tính có thể sắp xếp các điểm số nhanh chóng và chính xác mang lại lợi ích gì cho chúng ta?\nBước 2: Máy ghi nhớ thông tin và thời gian trả lời.\nMáy tính của thầy giáo sẽ ghi lại câu trả lời của từng bạn và thời gian mà mỗi bạn gửi câu trả lời. Điều này giúp máy biết nội dung trả lời của từng người và ai trả lời nhanh nhất.\nBước 3: Máy so sánh và chọn lựa .\n- Máy tính so sánh từng câu trả lời với đáp án đúng (đã được cung cấp) để biết câu nào đúng, câu nào sai.\n- Trong số các câu trả lời đúng, máy tính tìm ra bạn nào gửi câu trả lời sớm nhất (nhanh nhất).\nBước 4: Hiển thị kết quả.\nCuối cùng, máy tính sẽ hiển thị tên của bạn trả lời đúng và nhanh nhất lên màn chiếu lớn để mọi người cùng xem.\nHình 6. Máy giúp tìm ra tên các bạn có câu trả lời nhanh nhất.\nVí dụ 2:\nTương tự với các bước như trên, máy có thể giúp em và cô thủ thư nhanh chóng tìm ra cuốn sách có trong thư viện.\nHình 7. Máy giúp em tìm sách trong thư viện.\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9cbb7aaea9f161dd9ea46b00eeb8ac777df4e7f4",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1069,
+      "length_token": 550,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Ghi nhớ + Luyện tập",
+      "parent_chunk_id": "b04840d4390817c130e26adbbeea9b8a7383f536",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Máy ghi lại cân nặng của một số con vật ở nông trại như sau:\nGà: 2 kg, vịt: 3 kg, chó: 15 kg, lợn: 80 kg, mèo: 4 kg.\nMáy đã sắp xếp danh sách các con vật theo thứ tự cân nặng tăng dần. Phương án nào sau đây là kết quả sắp xếp đúng?\n- A. Gà, vịt, mèo, chó, lợn.\n- B. Mèo, vịt, gà, chó, lợn.\n- C. Lợn, chó, mèo, vịt, gà.\n- D. Gà, mèo, vịt, chó, lợn.\n2. Quan sát bảng dưới đây và trả lời câu hỏi:\nĐiểm thi môn Tin học của các bạn tổ 2\n| Tên | Điểm môn Tin học |\n|-------|--------------------|\n| An | 8 |\n| Bình | 10 |\n| Chi | 6 |\n| Dũng | 9 |\n| Lan | 7 |\n| Mai | 10 |\n| Nam | 5 |\n- Bạn nào đạt điểm cao nhất? Bạn nào đạt điểm thấp nhất?\n- Em hãy tìm và ghi tên những bạn đạt điểm từ 8 điểm trở lên.\n- Theo em, nếu cả trường tham gia kì thi Tin học, máy tính có thể tìm được tất cả những thông tin trên không? Máy tìm nhanh hơn hay chậm hơn em?\nKhi em cần tìm một thông tin cụ thể trong rất nhiều thông tin, máy tính có thể giúp em như thế nào để tìm thấy một cách nhanh chóng?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "b114d1ec5284f7e6f1d3968c51969243fc5fc6cf",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1035,
+      "length_token": 511,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Ghi nhớ + Luyện tập",
+      "parent_chunk_id": "b04840d4390817c130e26adbbeea9b8a7383f536",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Ghi nhớ:\n\n## Luyện tập:\n...\nMáy tìm nhanh hơn hay chậm hơn em? Khi em cần tìm một thông tin cụ thể trong rất nhiều thông tin, máy tính có thể giúp em như thế nào để tìm thấy một cách nhanh chóng?\n3. Nhóm 1 gồm 4 bạn với cân nặng như sau: An: 28 kg, Bình: 32 kg, Lan: 29 kg, Khoa: 35 kg.\nTheo quy định của lớp, nếu bạn nào có cân nặng trên 30kg sẽ được tham gia đội tuyển thể thao. Em hãy:\n- a) Sắp xếp tên của các bạn theo thứ tự cân nặng tăng dần.\n- b) Ghi tên những bạn được chọn vào đội tuyển thể thao của lớp.\n- c) Nhờ thầy cô/ bố mẹ/ anh chị dùng máy tính thực hiện yêu cầu a) và b), sau đó đối chiếu kết quả của máy với em. So sánh em hay máy làm nhanh hơn.\n1. Xin phép bố mẹ cho em lập một danh sách các bài hát thiếu nhi trên điện thoại hoặc máy tính. Sau đó, tìm tên bài hát em muốn nghe một cách nhanh nhất và chính xác nhất.\n2. Em hãy nhờ máy tìm địa chỉ của một khu vui chơi thú vị gần nơi em ở và xin bố mẹ cho đến thăm khu vui chơi đó vào một dịp gần nhất."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 2,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "35faa80e15b0d51e7bf59a9a6f6aad248c567cb0",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 188,
+      "length_token": 96,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop3/LT/lesson2/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 3 Bài 2\"]\n### Ghi nhớ:\nMáy có thể tìm kiếm và lọc ra dữ liệu (số, chữ, hình ảnh,...) theo đúng yêu cầu một cách nhanh chóng và chính xác."
+  }
+]

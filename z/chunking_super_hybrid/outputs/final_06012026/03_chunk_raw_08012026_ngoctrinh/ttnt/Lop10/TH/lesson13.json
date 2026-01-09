@@ -1,0 +1,380 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "225f98f11b017682dd186036b06079bd8afe4981",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 299,
+      "length_token": 135,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hành quy trình tạo một sản phẩm sáng tạo có sử dụng AI tạo sinh.\n- Kết hợp nội dung do LLM tạo ra và hình ảnh do AI tạo ảnh sinh ra để hoàn thiện sản phẩm sáng tạo."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d6340240b89aef352d63e30cf2e28b103c6d314f",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 828,
+      "length_token": 405,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Để thực hiện một sản phẩm sáng tạo có sử dụng AI, em cần xác định rõ mục tiêu, tương tác có định hướng với AI, kiểm tra và chỉnh sửa kết quả đầu ra, đảm bảo đạo đức khi sử dụng công cụ và phát triển kĩ năng cá nhân trong quá trình thực hiện.\n- 13.1. Trong buổi họp đầu tiên của nhóm làm video tổng kết học kì, bạn An đề xuất quay video ngay các cảnh lớp học để tiết kiệm thời gian. Tuy nhiên, trước khi quay video, nhóm cần thực hiện bước nào sau đây?\n- A. Chọn nhạc nền và hiệu ứng chuyển cảnh để tăng hấp dẫn cho video.\n- B. Lên kế hoạch tổng thể, xác định nội dung chính và phân chia công việc rõ ràng.\n- C. Xem lại video mẫu của lớp khác để có thêm ý tưởng.\n- D. Viết kịch bản chi tiết từng phần lời dẫn rồi mới quay."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3bef2a954d0cd7fbf7e31faf83bb00fe7ba547e3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 934,
+      "length_token": 467,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n- 13.2. Nhóm bạn Mai sử dụng AI để viết lời dẫn cho video nhưng nội dung nhận được khá chung chung, chưa thể hiện đúng tinh thần của lớp trong học kì vừa qua. Để cải thiện kết quả, nhóm nên:\n- A. Cho AI tự viết lại theo ngôn ngữ tự do, không cần quy định gì thêm.\n- B. Viết prompt có thông tin cụ thể như tên lớp, cảm xúc, hoạt động nổi bật và giọng văn mong muốn.\n- C. Giao toàn bộ phần viết lời dẫn cho một bạn giỏi Văn trong lớp.\n- D. Giữ nguyên lời dẫn, chỉ chỉnh sửa ngữ pháp bằng công cụ AI khác.\n- 13.3. Trong quá trình viết lời dẫn bằng AI, nhóm bạn Hưng phát hiện có đoạn nhắc đến 'nghỉ đông' là không đúng với thực tế trường học ở Việt Nam. Để đảm bảo nội dung phù hợp, nhóm nên:\n- A. Giữ nguyên vì phần đó viết hay và không ảnh hưởng nhiều.\n- B. Thay đoạn đó bằng một nội dung khác, ví dụ như nói về dịp tổng kết học kì tại trường.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "232601525c94a10d673bd956bb7eac55daa9645f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1037,
+      "length_token": 516,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- B. Thay đoạn đó bằng một nội dung khác, ví dụ như nói về dịp tổng kết học kì tại trường.\n- C. Gộp đoạn này vào phần nói về hoạt động ngoại khoá để không bỏ phí nội dung.\n- D. Bỏ toàn bộ phần do AI viết và tự viết lại bằng tay.\n- 13.4. Nhóm bạn Lan sử dụng AI để tạo ảnh bìa cho video, nhưng ảnh không thể hiện đúng không gian lớp học hay tinh thần học tập. Nhóm bạn Lan nên thực hiện điều gì sau đây?\n- A. Tải ảnh lớp học trên mạng và thay vào cho nhanh.\n- B. Viết lại prompt, yêu cầu rõ ràng về số lượng học sinh, bối cảnh lớp học, ánh sáng, hoạt động cụ thể và dòng chữ tên lớp.\n- C. Sử dụng phần mềm tăng độ nét cho ảnh cũ để tiết kiệm thời gian.\n- D. Giữ lại ảnh đó và ghép thêm biểu tượng học tập như sách vở hoặc đồng phục.\n- 13.5. Trong phần lời dẫn của video, nhóm bạn Quân dùng đoạn văn do AI viết nhưng khi thu âm nghe chưa tự nhiên, thiếu sự gần gũi với học sinh. Nhóm bạn Quân nên:\n- A. Giữ nguyên lời dẫn và thay đổi nhạc nền.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "1a874e1018f4f4466e83f693ecbeca33301a2163",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 972,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- A. Giữ nguyên lời dẫn và thay đổi nhạc nền.\n- B. Nhờ một bạn trong lớp đọc lại bằng giọng thân thiện và sửa lời dẫn thành văn nói phù hợp.\n- C. Loại bỏ lời dẫn và chỉ để hình ảnh chạy kèm nhạc nền.\n- D. Chỉnh từng từ ngữ cho giống phong cách thơ để nghe sinh động hơn.\n- 13.6. Sau khi hoàn thành video tổng kết, nhóm bạn Duy muốn đảm bảo sản phẩm trình chiếu thật mạch lạc. Hành động nào sau đây là cần thiết nhất?\n- A. Đăng video lên mạng xã hội lớp để lấy phản hồi từ bạn bè.\n- B. Duyệt toàn bộ nội dung, hình ảnh, lời dẫn và âm thanh để đảm bảo thống nhất và không có sai sót.\n- C. Gửi video cho giáo viên chủ nhiệm duyệt trước khi chỉnh sửa.\n- D. Thêm hiệu ứng hài hước để video không bị khô khan.\n5. 13.7. Trong quá trình viết lời dẫn cho video, nhóm bạn Hảo muốn nội dung thể hiện rõ tinh thần đoàn kết và sự trưởng thành của lớp. Prompt nào dưới đây là hiệu quả nhất?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "c18350f700403e5dd0b56347ab9538b9f80beeef",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1068,
+      "length_token": 537,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n5. 13.7. Trong quá trình viết lời dẫn cho video, nhóm bạn Hảo muốn nội dung thể hiện rõ tinh thần đoàn kết và sự trưởng thành của lớp. Prompt nào dưới đây là hiệu quả nhất?\n- A. ' Viết lời dẫn nói về lớp học vui vẻ '.\n- B. ' Viết đoạn mở đầu video tổng kết học kì cho lớp 10A4, giọng văn cảm xúc, thể hiện tinh thần vượt khó và trưởng thành '.\n- C. ' Lời dẫn tổng kết lớp tôi học giỏi, đoàn kết, mạnh mẽ '.\n- D. ' Lời giới thiệu lớp học có thành tích nổi bật trong năm học '.\n10. 13.8. Trong lúc thiết kế phần kết thúc cho video tổng kết học kì, nhóm bạn Trang muốn thể hiện thông điệp 'mỗi chúng ta là một phần đặc biệt của lớp 10A5'. Tuy nhiên, nội dung AI tạo ra nghe chung chung và không phản ánh đặc điểm của lớp. Nhóm nên làm việc nào sau đây?\n- A. Giữ nguyên nội dung vì phần kết không quan trọng như phần mở đầu.\n- B. Yêu cầu AI viết lại, đưa thêm thông tin về những cá nhân tiêu biểu hoặc nét riêng của lớp.\n- C. Cắt bỏ phần kết thúc để rút ngắn thời lượng video.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "a6e8b2c1e9a86e7382dcbcf1b12ddd0ddeac599c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1002,
+      "length_token": 500,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- C. Cắt bỏ phần kết thúc để rút ngắn thời lượng video.\n- D. Dùng ảnh lớp thay cho nội dung văn bản để tránh viết lại.\n15. 13.9. Sau khi hoàn thiện ảnh bìa bằng AI, nhóm bạn Linh phát hiện tên lớp bị viết sai chính tả thành '10AA'. Hành động nào sau đây là phù hợp nhất?\n- A. Chỉnh sửa tên bằng phần mềm thiết kế ảnh để tiết kiệm thời gian.\n- B. Tạo ảnh mới từ đầu với prompt rõ ràng về tên lớp và kiểm tra kĩ trước khi lưu.\n- C. Xoá tên lớp khỏi ảnh để tránh lỗi sai chính tả.\n- D. Sử dụng ảnh đó vì phần còn lại vẫn đẹp.\n20. 13.10. Trong khi phân vai làm video, nhóm bạn Vy có một bạn không muốn xuất hiện trước ống kính. Nhóm nên xử lí thế nào để bạn đó vẫn có thể đóng góp vào sản phẩm?\n- A. Giao cho bạn đó việc dựng video, viết lời dẫn hoặc làm hậu kì vì không cần xuất hiện.\n- B. Khuyến khích bạn thử xuất hiện bằng cách đóng vai phụ.\n- C. Cho bạn đó theo dõi nhóm để học hỏi và không làm gì cụ thể.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "e5397c997cdebc7107e0b8989fd7d8b8d78ba23e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1036,
+      "length_token": 462,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fde3ca336d4b575506701d183dc28cc7e2d0625f",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Câu hỏi và bài tập:\n...\n- C. Cho bạn đó theo dõi nhóm để học hỏi và không làm gì cụ thể.\n- D. Để bạn đổi sang nhóm khác phù hợp hơn với sở thích cá nhân.\n13.11. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|----------------------------------------------------------------------------------|--------|-------|\n| a) Prompt càng cụ thể, nội dung AI tạo ra càng sát với mong muốn. | | |\n| b) Khi dùng AI tạo ảnh bìa, chỉ cần gõ ' Tạo ảnh lớp học đẹp ' là đủ. | | |\n| c) Nội dung do AI viết ra luôn chính xác và không cần chỉnh sửa. | | |\n| d) Có thể kết hợp nội dung AI tạo ra với sáng tạo cá nhân để tạo sản phẩm riêng. | | |\n- 13.12. Em hãy mô tả các bước chính để tạo ra một sản phẩm video tổng kết học kì có sử dụng AI hỗ trợ. Em có thể trình bày dưới dạng liệt kê hoặc sơ đồ.\n- 13.13. Em vừa dùng AI để viết lời dẫn cho video lớp. Tuy nhiên, nội dung còn chung chung và thiếu những trải nghiệm riêng của lớp em. Em sẽ làm gì để cải thiện sản phẩm?"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ff84ff5964943f8e2a066316cc1a355d8fcedc4c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 631,
+      "length_token": 311,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\nNhiệm vụ 13.1. Thiết kế tập san với sự hỗ trợ của AI\nEm và các bạn sẽ cùng tạo ra một tập san số với tiêu đề 'lưu bút - Từ trái tim ba mẹ' để tổng kết học kì. Mỗi nhóm sẽ phụ trách một phần nội dung trong tập san và sử dụng công cụ AI để hỗ trợ viết lời, tạo hình minh hoạ hoặc trình bày. Tập san có thể trình bày dưới dạng bản trình chiếu, bản PDF hoặc bản in.\nYêu cầu sản phẩm:\n- Tập san có tối thiểu 3 mục nội dung: lời ngỏ, khoảnh khắc đáng nhớ, lời nhắn phụ huynh.\n- Sản phẩm trình bày rõ ràng, sinh động, có thể chia sẻ trực tuyến hoặc in ấn.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "7b8e7b804be0e5df45d6c331cfc81e4c887440a6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1515,
+      "length_token": 651,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\n- Sản phẩm trình bày rõ ràng, sinh động, có thể chia sẻ trực tuyến hoặc in ấn.\n- Nội dung thể hiện được cá tính lớp học và cảm xúc của từng nhóm.\nHướng dẫn:\nBước 1. Thống nhất chủ đề và chia nhóm.\nCả lớp cùng thống nhất chủ đề chung của tập san, lựa chọn hình thức trình bày (trình chiếu, bản PDF hoặc bản in), và xác định bố cục tối thiểu gồm 3 phần nội dung. Sau đó, chia thành các nhóm nhỏ (3 - 4 học sinh) để thực hiện từng phần. Mỗi phần cần được xây dựng dựa trên trải nghiệm thật, cảm xúc thật, thể hiện sự trân trọng, chân thành.\nBước 2. Viết lời ngỏ mở đầu tập san.\n| Mục nội dung | Nhiệm vụ chính | Gợi ý sử dụng AI hỗ trợ |\n|------------------------------------|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|\n| Lời ngỏ | Viết lời mở đầu tập san thể hiện cảm xúc và tinh thần chung của lớp. | Viết từ suy nghĩ cá nhân, dùng AI để sửa lỗi chính tả, ngữ pháp nếu cần. |\n| Khoảnh khắc đáng nhớ với phụ huynh | Ghi lại một kỉ niệm đáng nhớ giữa học sinh và phụ huynh, hoặc sự kiện nhỏ thể hiện sự quan tâm của cha mẹ. | AI hỗ trợ chỉnh lỗi ngữ pháp, không tự biên tập lại nội dung. |\n| Lời nhắn của phụ huynh | Ghi lại lời chia sẻ, động viên thật của phụ huynh gửi tới tập thể lớp. | AI hỗ trợ kiểm tra chính tả và trình bày câu chữ rõ ràng hơn. |\nBước 2.1. Xác định nội dung lời ngỏ.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "16c9e82ac68db72cd93d37b227b23afbee95b470",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1308,
+      "length_token": 650,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\nchung của lớp. | Viết từ suy nghĩ cá nhân, dùng AI để sửa lỗi chính tả, ngữ pháp nếu cần. | | Khoảnh khắc đáng nhớ với phụ huynh | Ghi lại một kỉ niệm đáng nhớ giữa học sinh và phụ huynh, hoặc sự kiện nhỏ thể hiện sự quan tâm của cha mẹ. | AI hỗ trợ chỉnh lỗi ngữ pháp, không tự biên tập lại nội dung. | | Lời nhắn của phụ huynh | Ghi lại lời chia sẻ, động viên thật của phụ huynh gửi tới tập thể lớp. | AI hỗ trợ kiểm tra chính tả và trình bày câu chữ rõ ràng hơn. | Bước 2.1. Xác định nội dung lời ngỏ.\n- Lời ngỏ là phần mở đầu quan trọng của tập san, thể hiện tinh thần chung và cảm xúc của cả lớp sau một học kì.\n- Nội dung có thể xoay quanh sự trưởng thành, tình cảm gắn bó, những thử thách đã vượt qua hoặc những kỉ niệm khó quên của cả lớp.\nBước 2.2. Viết lời ngỏ bằng cảm xúc thật.\n- Nhóm phân công một hoặc hai bạn viết lời ngỏ dựa trên cảm nhận cá nhân và trải nghiệm thực tế trong học kì.\n- Không sử dụng AI để tạo nội dung ở bước này. Lời ngỏ cần mang cảm xúc chân thành, riêng biệt và thể hiện được tiếng nói thật của lớp.\nBước 2.3. Biên tập lại bằng AI (nếu cần).\n- Sau khi viết xong bản thô, nhóm có thể dùng AI để hỗ trợ điều chỉnh câu từ sao cho lời văn rõ ràng, mượt mà và và sửa lỗi chính tả, ngữ pháp.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "4b33dfbef72dbf778487350cb1785e83d6675c71",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 965,
+      "length_token": 489,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\n- Sau khi viết xong bản thô, nhóm có thể dùng AI để hỗ trợ điều chỉnh câu từ sao cho lời văn rõ ràng, mượt mà và và sửa lỗi chính tả, ngữ pháp.\n- Đảm bảo AI không thay đổi nội dung gốc hoặc thêm ý mới không có trong bản viết ban đầu.\nBước 3. Ghi lại khoảnh khắc đáng nhớ với phụ huynh.\nBước 3.1. Lựa chọn khoảnh khắc\nEm hãy lựa chọn một hoặc hai khoảnh khắc đáng nhớ trong học kì có sự đồng hành hoặc động viên của cha mẹ, ví dụ như lúc em chuẩn bị kiểm tra, nhận được lời nhắn nhủ từ phụ huynh, hoặc được cha mẹ âm thầm hỗ trợ trong hoạt động học tập.\nBước 3.2. Viết đoạn mô tả hoặc cảm xúc.\nEm viết một đoạn văn ngắn để chia sẻ cảm xúc của mình về khoảnh khắc đó. Em có thể nhờ AI kiểm tra lỗi chính tả hoặc ngữ pháp nhưng không dùng AI để sáng tác thay nội dung.\nBước 3.3. Minh hoạ sự kiện bằng hình ảnh.\n- Sử dụng ảnh thật, ảnh vẽ tay hoặc ảnh AI tạo ra từ Canva AI, DALL·E.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "fa647dc0ba0aaf7266bb7fb327373b26e144f724",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1116,
+      "length_token": 585,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\n- Sử dụng ảnh thật, ảnh vẽ tay hoặc ảnh AI tạo ra từ Canva AI, DALL·E.\n- Gắn ảnh vào bài viết kèm chú thích ngắn.\nBước 4. Lời nhắn gửi từ ba mẹ.\nBước 4.1. Liên hệ với phụ huynh đại diện.\nEm có thể nhờ bạn trong lớp kết nối với phụ huynh là thành viên Ban đại diện cha mẹ học sinh để mời gửi lời nhắn tới tập thể lớp. Việc liên hệ có thể thực hiện bằng nhiều cách như: gọi điện, nhắn tin, gửi email hoặc gọi video.\nBước 4.2. Phỏng vấn và ghi nhận lời nhắn.\nNhóm chuẩn bị một vài câu hỏi gợi ý (ví dụ: 'bác có điều gì muốn nhắn gửi tới lớp nhân dịp cuối học kì?', 'bác cảm nhận gì về sự trưởng thành của lớp trong học kì này?'…). Sau đó, nhóm ghi lại nội dung bằng cách ghi âm hoặc ghi chép cẩn thận.\nBước 4.3. Biên tập lời nhắn cho phù hợp.\nNhóm viết lại lời nhắn theo đúng nội dung được chia sẻ, chỉ chỉnh sửa lỗi chính tả và ngữ pháp, không tự ý thay đổi hoặc thêm nội dung\nSử dụng AI để tạo hình minh hoạ cho phù hợp.\nBước 5. Thiết kế ảnh minh hoạ và trình bày tập san.\nBước 5.1. Tạo ảnh minh hoạ phù hợp với nội dung từng mục.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "f02c2e934edd79a6c744acf121bf77b9cfd74c58",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1098,
+      "length_token": 560,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\ndụ: 'bác có điều gì muốn nhắn gửi tới lớp nhân dịp cuối học kì?', 'bác cảm nhận gì về sự trưởng thành của lớp trong học kì này?'…). Sau đó, nhóm ghi lại nội dung bằng cách ghi âm hoặc ghi chép cẩn thận. Bước 4.3. Biên tập lời nhắn cho phù hợp. Nhóm viết lại lời nhắn theo đúng nội dung được chia sẻ, chỉ chỉnh sửa lỗi chính tả và ngữ pháp, không tự ý thay đổi hoặc thêm nội dung Sử dụng AI để tạo hình minh hoạ cho phù hợp. Bước 5. Thiết kế ảnh minh hoạ và trình bày tập san. Bước 5.1. Tạo ảnh minh hoạ phù hợp với nội dung từng mục.\n- Dùng công cụ như Canva, DALL·E hoặc kết hợp ảnh chụp lớp - ảnh vẽ tay ảnh mô phỏng.\n- Mỗi phần nên có ảnh đi kèm hoặc biểu tượng cảm xúc phù hợp.\nBước 5.2. Thiết kế tập san.\n- Dùng Google Slides, Canva, Book Creator hoặc Notion.\n- Đảm bảo thiết kế rõ ràng, thống nhất, dễ đọc và đẹp mắt.\n- Có thể thêm hiệu ứng chuyển động nếu trình bày dạng slideshow.\nBước 6. Giới thiệu và chia sẻ sản phẩm.\n- Mỗi nhóm lần lượt giới thiệu phần mình thực hiện.\n- Cả lớp cùng phản hồi, góp ý.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "3172c7c059fae8925320b8c6ef373b76d7390de5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1369,
+      "length_token": 693,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\n- Cả lớp cùng phản hồi, góp ý.\n- Giáo viên nhận xét, đánh giá kết quả thực hiện và tinh thần hợp tác, sáng tạo.\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH\nPhó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung:\nLƯU THẾ SƠN - NGUYỄN THANH GIANG Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ:\nĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in:\nLƯU THẾ SƠN - NGUYỄN THANH GIANG\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả.\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 10\nMã số:\n...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "a4a7b83c3bfa8f43388fd1de990c4a01708b97a8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 276,
+      "length_token": 125,
+      "source_file": "ttnt\\Lop10\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "38ec0b654d60dcb95aa6df85f27d535b225a4a94",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 13\"]\n### Thực hành:\n...\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB:\n.../CXBIPH/.../GD\nSố QĐXB:\n.../…………… ngày ...\ntháng ...\nnăm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN:\n978-604-0-..."
+  }
+]

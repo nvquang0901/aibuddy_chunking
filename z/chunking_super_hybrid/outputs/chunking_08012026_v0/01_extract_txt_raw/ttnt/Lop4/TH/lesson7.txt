@@ -1,0 +1,116 @@
+Bài 7. Một ngày cùng Ai
+
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Kể hoặc vẽ được một chuỗi các hoạt động trong ngày có sử dụng AI.
+- Mô tả được một tình huống cụ thể mà AI đã giúp đỡ con người thông qua hoạt động đóng vai hoặc vẽ tranh.
+- Trình bày được lợi ích của AI mà em cảm thấy ấn tượng nhất.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- AI là người bạn thông minh, được ứng dụng để hỗ trợ con người trong nhiều hoạt động khác nhau.
+- AI giúp con người làm việc nhanh hơn, chính xác hơn, sắp xếp công việc tốt hơn và đưa ra những gợi ý thông minh trong cuộc sống hằng ngày.
+
+## Heading: Câu hỏi và bài tập
+
+Câu Hỏi VÀ Bài Tập
+1. Khi cả nhà đang xem phim, ti vi thông minh hiện lên thông báo: "đã đến giờ đi ngủ của An rồi!". đây là ví dụ về việc AI giúp đỡ con người làm gì?
+- A. Giúp tìm kiếm thông tin.
+- B. Giúp nhắc nhở một công việc theo lịch trình.
+- C. Giúp dịch thuật ngôn ngữ.
+- D. Giúp dọn dẹp nhà cửa.
+2. Minh vừa bước vào phòng thì điều hoà tự bật lên và chỉnh về 26ºc, dù Minh không bấm điều khiển. Mẹ nói: 'chiếc điều hoà này thông minh lắm! Nó nhớ được thói quen của con đấy.'. Theo em, Minh đang sử dụng loại thiết bị nào?
+- A. điều hoà bật bằng điều khiển từ xa.
+- B. điều hoà tự ngắt khi đủ lạnh.
+- C. điều hoà có thể tự điều chỉnh theo người sử dụng.
+- D. Máy làm mát dùng nước và gió.
+3. Ví dụ nào dưới đây cho thấy AI đang giúp đỡ con người trong các hoạt động hằng ngày?
+- A. đồng hồ báo thức tự động reo vào mỗi buổi sáng.
+- B. Em dùng cái chổi bình thường để quét sân vào mỗi buổi sáng.
+- C. Em dùng điều khiển từ xa để chuyển kênh ti vi.
+- D. Ứng dụng học tiếng Anh trên máy tính gợi ý bài luyện tập phù hợp với trình độ của em.
+4. Thiết bị nào sau đây có thể sử dụng AI để hỗ trợ em học tập?
+- A. Sách giáo khoa.
+- B. Máy tính bỏ túi.
+- C. Ứng dụng dịch ngôn ngữ qua ca-mê-ra.
+- D. Bảng đen và phấn.
+5. đọc đoạn nhật kí dưới đây và suy nghĩ xem 'mình' trong mỗi đoạn là thiết bị AI nào. Em hãy lựa chọn thiết bị phù hợp trong danh sách dưới đây để tương ứng với từng hoạt động trong ngày.
+Danh sách thiết bị:
+- a) đèn thông minh: Tự động điều chỉnh ánh sáng và nhắc giờ ngủ bằng giọng nói.
+- b) Loa thông minh: Có thể nhận lệnh bằng giọng nói và cung cấp thông tin cho người sử dụng.
+- c) Ứng dụng bản đồ thông minh: Cảnh báo kẹt xe và đề xuất đường đi hợp lí nhất.
+Sáng sớm:
+Khi bạn nhỏ bước ra khỏi phòng và hỏi: 'hôm nay có mưa không?', mình nói: 'hôm nay, trời mưa nhỏ, nhớ mang áo mưa nhé!'. Mình biết thông tin đó từ Internet.
+```
+→ Thiết bị AI: __(1)__
+```
+Buổi chiều:
+Khi cả nhà chuẩn bị đi chơi, mình chỉ đường đi nhanh nhất và báo chỗ nào đang kẹt xe.
+```
+→ Thiết bị AI: __(2)__
+```
+Buổi tối:
+Khi trời bắt đầu tối, mình tự bật ánh sáng dịu nhẹ. đến gần 9 giờ, mình nói nhỏ: 'đã đến giờ đi ngủ rồi. Chúc bạn ngủ ngon!'.
+- → Thiết bị AI: \_\_(3)\_\_
+6. Chọn từ ngữ thích hợp ( học, dịch, thông minh, điện thoại, quét nhà ) thay cho chỗ trống trong đoạn thông tin sau:
+Buổi sáng, em dùng \_\_(1)\_\_ để mở ứng dụng thời tiết và xem hôm nay có mưa không. Trên đường đi học, em tò mò muốn biết nghĩa một số từ đọc được trên đường nên nhờ bố dùng ứng dụng Google Ống kính để \_\_(2)\_\_ sang tiếng Việt. Trong lớp, em được sử dụng phần mềm AI để \_\_(3)\_\_ từ vựng tiếng Anh mới. Chiều về, em thấy rô-bốt đang \_\_(4)\_\_  giúp mẹ. Em cảm thấy các thiết bị AI thật \_\_(5)\_\_ và hữu ích trong cuộc sống hằng ngày.
+7. Ghép các hoạt động trong ngày với thiết bị AI phù hợp đã hỗ trợ em.
+8. Em hãy tưởng tượng mình là một thiết bị AI trong gia đình. Viết 4 - 5 câu nhật kí kể lại một ngày giúp đỡ chủ nhân của mình.
+| Hoạt động trong ngày có AI hỗ trợ                                                                               | Thiết bị AI hỗ trợ     |
+|-----------------------------------------------------------------------------------------------------------------|------------------------|
+| 1. Em đứng trước gương và được gợi ý chọn trang phục phù hợp với thời tiết.                                     | a) Ca-mê-ra AI an ninh |
+| 2. Khi chuẩn bị ăn sáng, thiết bị thông báo sữa chua trong tủ sắp hết hạn. Em liền lấy ra ăn để tránh lãng phí. | b) Loa thông minh      |
+| 3. Em nói: 'mở nhạc nhẹ nhàng!' và nghe thấy bản nhạc em thích.                                                 | c) Gương thông minh    |
+| 4. Trước khi đi ngủ, em kiểm tra ca-mê-ra để xem cửa đã đóng chưa.                                              | d) Tủ lạnh thông minh  |
+Ví dụ: Mình là một chiếc đồng hồ thông minh. Buổi sáng, mình đánh thức bạn Toàn dậy đúng giờ. Buổi trưa, mình nhắc bạn ấy ăn uống đầy đủ. Buổi chiều, mình báo thời gian để bạn ấy học bài. Mình rất vui vì đã giúp được bạn Toàn.
+9. hãy tưởng tượng về hai buổi sáng khác nhau của bạn Mai:
+-  Một buổi sáng, bạn Mai sống trong ngôi nhà thông minh có nhiều thiết bị AI giúp đỡ (đồng hồ, loa, đèn, ti vi thông minh,...).
+-  Một buổi sáng khác, bạn Mai sống trong ngôi nhà không có thiết bị AI nào.
+Em hãy viết một đoạn văn (khoảng 5 - 7 câu) để so sánh cuộc sống buổi sáng của bạn Mai trong hai tình huống đó.
+Gợi ý:
+- Buổi sáng có AI, bạn Mai thức dậy và chuẩn bị đi học như thế nào?
+- Buổi sáng không có AI, bạn Mai làm gì khác? Có khó khăn hoặc vất vả không?
+- Theo em, cuộc sống với AI mang lại lợi ích gì cho bạn Mai?
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Lập nhật kí hoạt động trong một ngày cùng AI
+Nhiệm vụ này giúp em nhận biết và kể lại được một số hoạt động trong ngày có sự trợ giúp của Trí tuệ nhân tạo (AI).
+Hướng dẫn:
+Em hãy kẻ một bảng theo mẫu dưới đây. Sau đó, hãy suy nghĩ và ghi lại ít nhất ba hoạt động ở các buổi khác nhau (sáng, chiều, tối) mà AI đã trợ giúp em hoặc gia đình. Với mỗi hoạt động, em hãy mô tả ngắn gọn cách AI đã giúp đỡ.
+a) Buổi sáng
+b) Buổi chiều Hình 1. Một ngày cùng bạn AI
+c) Buổi tối
+| Một ngày cùng AI   | Một ngày cùng AI                            | Một ngày cùng AI                                                            |
+|--------------------|---------------------------------------------|-----------------------------------------------------------------------------|
+| Buổi               | Hoạt động có AI giúp đỡ                     | Cách AI đã giúp em                                                          |
+| Sáng               | Thức dậy nhờ có đồng hồ thông minh báo thức | đồng hồ đã tự động phát ra tiếng nhạc êm dịu đúng 6 giờ sáng để gọi em dậy. |
+| Chiều              | ?                                           | ?                                                                           |
+| Tối                | ?                                           | ?                                                                           |
+Nhiệm vụ 2: Minh hoạ một tình huống tương tác với AI
+Nhiệm vụ này giúp em trình bày lại chi tiết cách AI giúp đỡ con người trong một tình huống cụ thể và nêu được lợi ích của nó.
+Hướng dẫn:
+Từ nhật kí hoạt động em đã lập ở Nhiệm vụ 1, hãy chọn ra một tình huống mà em thấy ấn tượng nhất. Sau đó, em hãy thực hiện các bước sau:
+Bước 1: Lựa chọn và mô tả lại tình huống.
+-  Tình huống em chọn: Viết lại tên hoạt động.
+Ví dụ: Ti vi thông minh gợi ý phim hoạt hình.
+-  Mô tả ngắn gọn vấn đề vào thời điểm đó.
+Ví dụ: Em cảm thấy buồn chán và không biết nên xem chương trình gì.
+Hình 2. Buổi tối của em cùng trợ lí AI trên ti vi
+Bước 2: Thể hiện lại cách tương tác với trợ lí AI.
+Em hãy chọn một trong hai hình thức dưới đây để thể hiện lại tình huống đó:
+- Hình thức 1: Vẽ tranh
+Vẽ một bức tranh mô tả lại tình huống. Bức tranh cần thể hiện rõ hình ảnh của em, của thiết bị AI và hành động tương tác. Em có thể thêm lời thoại nếu cần.
+- Hình thức 2: Viết kịch bản ngắn
+Viết một đoạn kịch bản hội thoại ngắn giữa em và trợ lí AI.
+Mẫu kịch bản:
+-  Nhân vật: em, trợ lí AI trên ti vi.
+-  Bối cảnh: Em đang ngồi trước màn hình ti vi.
+-  Lời thoại:
+Em: Trợ lí ơi, tìm giúp tớ một bộ phim hoạt hình vui nhộn nhé!
+Trợ lí AI: đã tìm thấy 5 bộ phim phù hợp. Bạn có muốn xem 'vua sư tử' không?
+Bước 3: Nêu bật lợi ích em thích nhất.
+Sau khi hoàn thành Bước 2, em hãy cho biết: Trong tình huống vừa thể hiện, lợi ích nào của AI làm em thích nhất? Vì sao?
+Ví  dụ:  Em  thích  nhất  lợi  ích  AI  giúp  em  tiết  kiệm  thời  gian  tìm  kiếm. Thay vì phải tìm rất lâu, AI đã gợi ý ngay một bộ phim đúng sở thích của em.

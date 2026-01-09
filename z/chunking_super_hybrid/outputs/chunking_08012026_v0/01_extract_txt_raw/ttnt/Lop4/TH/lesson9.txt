@@ -1,0 +1,88 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nắm được các bước cần thiết để chuẩn bị cho một buổi trình bày ý tưởng hiệu quả.
+- Lắng nghe, ghi lại góp ý và cải tiến ý tưởng của mình.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- để trình bày ý tưởng một cách hiệu quả, em cần chuẩn bị theo 4 bước: xác định chủ đề, phân công nhiệm vụ, luyện tập trình bày và trình bày trước lớp.
+- Muốn hoàn thiện ý tưởng, nhóm cần biết lắng nghe, trao đổi và chỉnh sửa ý tưởng dựa trên những góp ý đã nhận được.
+1. để chuẩn bị cho một buổi trình bày ý tưởng, việc quan trọng cần làm đầu tiên là gì?
+- A. Luyện tập nói thật to và rõ ràng.
+- B. Vẽ ngay một sơ đồ thật đẹp để minh hoạ.
+- C. Xác định rõ tên ý tưởng, vấn đề cần giải quyết và lợi ích của nó.
+- D. Ghi lại các ý kiến góp ý của các bạn.
+
+## Heading: Câu hỏi và bài tập
+
+2. Vì sao sau khi trình bày xong, việc lắng nghe góp ý từ các bạn và thầy cô lại quan trọng?
+- A. Vì đó là yêu cầu bắt buộc của cô giáo.
+- B. Vì các góp ý sẽ giúp em nhận ra điểm mạnh và điểm cần cải thiện của ý tưởng.
+- C. Vì việc đó cho thấy em là một người nói giỏi.
+- D. Vì em cần biết các bạn có thích ý tưởng của mình hay không.
+3. Khi trình bày ý tưởng trước lớp, em nên làm gì để các bạn hiểu rõ và bị thu hút?
+- A. Nói thật nhanh để tiết kiệm thời gian.
+- B. Chỉ nhìn vào tờ kịch bản để không đọc sai.
+- C. Nói to, rõ ràng và kết hợp sử dụng hình ảnh hoặc sơ đồ minh hoạ.
+- D. Yêu cầu các bạn không đặt câu hỏi để tránh làm gián đoạn.
+4. Ghép mỗi tình huống có thể xảy ra khi trình bày ý tưởng với một giải pháp phù hợp.
+Tình huống
+1.   Khi trình bày, em nói quá nhỏ và các bạn ở cuối lớp không nghe rõ.
+2. Cả nhóm quên mất những góp ý  hay  của  các  bạn  sau  buổi trình bày.
+3. Các bạn khó hình dung ra thiết bị AI của nhóm em trông như thế nào.
+4.  Chỉ  có  một  bạn  trong  nhóm phải làm hết mọi việc chuẩn bị.
+Giải pháp
+- a)  Cần  phân  công  một  bạn  phụ trách ghi lại các góp ý.
+- b) Cần chuẩn bị sẵn sơ đồ hoặc hình vẽ để minh hoạ.
+- c) Cần phân công nhiệm vụ cụ thể cho từng người ngay từ đầu.
+- d) Cần luyện tập trước, tập nói to và rõ ràng.
+5. Dưới đây là 4 bước cơ bản để trình bày một ý tưởng, nhưng chúng đang bị sắp xếp lộn xộn. Em hãy sắp xếp lại các bước này theo thứ tự hợp lí nhất.
+- A. Luyện tập trình bày trong nhóm.
+- B. Trình bày trước lớp và lắng nghe góp ý.
+- C. Xác định chủ đề và chuẩn bị nội dung.
+- D. Phân công nhiệm vụ cho các thành viên.
+6. đọc câu chuyện về phần trình bày của nhóm "sáng tạo" và trả lời các câu hỏi.
+Nhóm "sáng tạo" có một ý tưởng rất hay về "máy tưới cây thông minh" và đã vẽ một bức tranh minh hoạ rất đẹp. Khi lên trình bày, chỉ có bạn An đại diện nói. An nói rất nhanh và chỉ nhìn vào tờ giấy trên tay. Sau khi An nói xong, các bạn khác góp ý nhưng cả nhóm không ghi chép lại vì nghĩ rằng mình sẽ nhớ được.
+- a) Nhóm "sáng tạo" đã làm tốt những việc gì trong quá trình chuẩn bị và trình bày?
+- b) Nhóm cần cải thiện những điều gì để lần trình bày sau được tốt hơn?
+7. Em hãy đóng vai một nhà khoa học và cải tiến ý tưởng dựa trên góp ý.
+-  ý tưởng ban đầu của nhóm em là: Một chiếc hộp bút thông minh có thể phát ra âm thanh nhắc nhở nếu phát hiện em quên mang theo bút hoặc thước.
+-  Góp ý từ một bạn: "chỉ nhắc nhở không thì chưa đủ, lỡ mình vội quá không nghe thấy và vẫn quên thì sao?".
+Dựa vào góp ý trên, em hãy nghĩ ra chức năng mới để cải tiến "chiếc hộp bút thông minh" trở nên hữu ích và hiệu quả hơn.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Chuẩn bị trình bày ý tưởng
+Hướng dẫn: để  có  một  bài  trình  bày  tốt,  nhóm  em  cần  thực  hiện  các  bước chuẩn bị dưới đây. Em có thể sử dụng lại ý tưởng đã làm ở Bài thực hành 8.
+Bước 1: hoàn thiện nội dung trình bày.
+hãy cùng nhóm sắp xếp lại nội dung trình bày theo 3 phần rõ ràng:
+-  Mở đầu: Giới thiệu tên ý tưởng và lí do nhóm em chọn ý tưởng này (vấn đề cần giải quyết).
+-  Nội  dung  chính:  Giải  thích  cách  hoạt  động  của  thiết  bị,  các  bộ  phận  chính (ca-mê-ra, loa,...) và điểm đặc biệt của nó.
+-  Kết luận: Nêu lại lợi ích mà thiết bị mang lại và mong muốn của nhóm trong tương lai.
+Bước 2: Phân công nhiệm vụ trong nhóm.
+hãy thảo luận và phân công vai trò cho từng bạn trong nhóm.
+-  Người trình bày: Ai sẽ là người đại diện nhóm để nói chính?
+-  Người hỗ trợ hình ảnh: Ai sẽ phụ trách giơ sơ đồ/hình vẽ minh hoạ?
+-  Người phụ trách ghi chép: Ai sẽ ghi lại các câu hỏi và góp ý từ lớp?
+Hình 1. Nhóm cùng nhau phân công nhiệm vụ và luyện tập.
+Bước 3: Luyện tập trình bày.
+-  hãy dành 5 phút để luyện tập trong nhóm. Người trình bày hãy thử nói, người hỗ trợ giơ hình vẽ và các bạn còn lại trong nhóm đóng vai khán giả để góp ý.
+-  Nói to, rõ ràng, nhìn về phía người nghe và cố gắng trình bày trong thời gian cho phép (ví dụ: 3 phút).
+Nhiệm vụ 2: Lắng nghe và cải tiến ý tưởng
+Hướng dẫn: Sau khi trình bày, bước quan trọng tiếp theo là lắng nghe và sử dụng các góp ý để làm cho ý tưởng của mình tốt hơn.
+Bước 1: Ghi lại góp ý.
+Khi các nhóm khác và thầy cô đưa ra nhận xét, bạn phụ trách ghi chép hãy ghi lại những ý kiến quan trọng vào vở.
+Ví dụ:
+-  Góp ý 1: Nên thêm màn hình hiển thị thay vì chỉ dùng loa.
+-  Góp ý 2: Sơ đồ vẽ hơi khó nhìn.
+-  Câu hỏi: Máy có thể nhận diện được những loại đồ dùng nào?
+Bước 2: Thảo luận và điều chỉnh.
+Sau buổi trình bày, cả nhóm hãy ngồi lại và cùng xem các góp ý. hãy thảo luận dựa trên các câu hỏi:
+-  Trong các góp ý, góp ý nào hợp lí nhất?
+-  Chúng ta có nên thêm chức năng mới cho thiết bị không?
+-  Chúng ta có cần sửa lại sơ đồ hoặc cách giải thích cho rõ ràng hơn không?
+Hình 2. Nhóm thảo luận để cải tiến ý tưởng dựa trên góp ý.
+Bước 3: hoàn thiện ý tưởng.
+Dựa trên những điều đã thảo luận, em hãy cùng nhóm chỉnh sửa lại sơ đồ và phần mô tả ý tưởng của mình.

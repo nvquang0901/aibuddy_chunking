@@ -1,0 +1,272 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "02833af459ec30cdf5f21517f0f335db3959eff7",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 232,
+      "length_token": 106,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thiết kế và vận hành được một AI Agent đơn giản trên nền tảng no-code để giải quyết một nhiệm vụ cụ thể."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "f91db51c074a464d54a960872571ea47f70496dc",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 219,
+      "length_token": 108,
+      "title": "",
+      "heading_join": "Tóm tắt kiến thức",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\nHướng dẫn thiết kế và vận hành một AI Agent trợ lí ảo cho cửa hàng tạp hoá của gia đình bạn An bằng công cụ no-code."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "89d23edd5b08911555775f5f5cd016752f796cff",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1029,
+      "length_token": 464,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "391f670ec1ce3600a11b484c0e2cb7d1e9561a5d",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Câu hỏi và bài tập:\n- 3.1. Khi tạo một AI Agent trên nền tảng no-code, khối chức năng nào chịu trách nhiệm chính trong việc nhận yêu cầu từ người dùng?\n- A. Generate Text.\n- B. Tool Block.\n- C. User Input.\n- D. End Block.\n- 3.2. Trong Mindstudio AI, khối Generate Text thường được sử dụng với mục đích gì?\n- A. Gửi thư điện tử.\n- B. Truy vấn cơ sở dữ liệu.\n- C. Tạo ra phản hồi văn bản tự nhiên bằng LLM.\n- D. Kết thúc luồng hoạt động của Agent.\n- 3.3. Nếu một AI Agent được thiết kế để trả lời các câu hỏi về giá sản phẩm, khối chức năng nào sẽ cần thiết để Agent có thể tra cứu thông tin giá từ một nguồn dữ liệu sản phẩm?\n- A. Generative AI Block.\n- B. Tool Block (truy vấn cơ sở dữ liệu).\n- C. Logic Block.\n- D. Output Block.\n- 3.4. Tại sao việc kiểm thử một AI Agent sau khi tạo là rất quan trọng?\n- A. Để đảm bảo Agent luôn sử dụng công cụ tìm kiếm trên Internet.\n- B. Để xác nhận Agent hoạt động chính xác và phản hồi đúng trong các tình huống thực tế.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "d962535e04ac9991ddbd2070dbbbdd82408b7331",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1532,
+      "length_token": 626,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Câu hỏi và bài tập",
+      "parent_chunk_id": "391f670ec1ce3600a11b484c0e2cb7d1e9561a5d",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Câu hỏi và bài tập:\n...\n- B. Để xác nhận Agent hoạt động chính xác và phản hồi đúng trong các tình huống thực tế.\n- C. Để tăng tốc độ xử lí của Agent.\n- D. Để làm cho giao diện của Agent đẹp hơn.\n- 3.5. Trong quá trình kiểm thử, nếu một AI Agent đưa ra phản hồi không chính xác, bước đầu tiên để khắc phục thường là gì?\n- A. Xoá toàn bộ Agent và tạo lại từ đầu.\n- B. Phân tích lại luồng hoạt động và kiểm tra cấu hình từng khối chức năng (như prompt, kết nối công cụ).\n- C. Tăng số lượng Tool Block trong Agent.\n- D. Chỉ thay đổi LLM mà không xem xét các phần khác.\n- 3.6. Mỗi phát biểu sau đây là đúng hay sai?\n- 3.7. Nêu hai lợi ích chính của việc sử dụng nền tảng no-code như Mindstudio AI để tạo AI Agent so với việc lập trình thủ công.\n- 3.8. Giải thích tại sao việc đặt các câu hỏi khác nhau khi kiểm thử AI Agent là quan trọng để đảm bảo chất lượng.\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Mindstudio AI là một nền tảng no-code cho phép người dùng xây Dựngaiagent bằng cách viết mã lệnh Python. | | |\n| b) Khối End trong Mindstudio AI dùng để bắt đầu một luồng hoạt động mới của Agent. | | |\n| c) Một AI Agent đơn giản cần ít nhất một khối User Input , một khối xử lí (ví dụ: Generate Text ) và một khối End . | | |\n| d) Để một AI Agent có thể truy cập thông tin từ một tài liệu PDF, cần sử dụng một loại Tool Block phù hợp. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a401dbd55f9ce6c6c23bd9276d016ff90dc56cdc",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 978,
+      "length_token": 447,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 1,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n-chuẩn bị:\n+ Máy tính cá nhân có kết nối Internet.\n+ Tài khoản để truy cập vào nền tảng no-code (như Mindstudio hoặc nền tảng có hỗ trợ khối Generative AI và khối gửi thư điện tử, ví dụ như Make.com, Zapier).\nNhiệm vụ 3.1. Xây dựng và kiểm thử AI Agent gửi thư cảm ơn tự động\n- Xây dựng AI Agent có khả năng tiếp nhận thông tin đơn hàng từ người dùng, sử dụng LLM để tạo ra một mẫu thư điện tử cảm ơn cá nhân hoá (gồm tiêu đề và nội dung), sau đó hiển thị mẫu thư điện tử này để người dùng có thể sao chép và gửi thủ công cho khách hàng.\n- Kiểm thử và đánh giá khả năng tạo mẫu thư điện tử của Agent trong các tình huống khác nhau.\nHướng dẫn:\n( Hướng dẫn sau đây sử dụng phần mềm Mindstudio. Các em có thể dựa theo hướng dẫn này để thực hiện trên những phần mềm có chức năng tương tự. )\nBước 1. Truy cập và bắt đầu tạo Agent.\n- Truy cập trang web Mindstudio tại địa chỉ https://www.mindstudio.ai/.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "6dbc773d9ed9201dde6a3e8c1c5a3186d377c3fb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1137,
+      "length_token": 476,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 2,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\nTruy cập và bắt đầu tạo Agent. - Truy cập trang web Mindstudio tại địa chỉ https://www.mindstudio.ai/.\n- Đăng nhập vào tài khoản của em, chọn tuỳ chọn Build New Agent hoặc tương đương để bắt đầu dự án mới.\nBước 2. Thêm khối User Input (tiếp nhận thông tin đơn hàng).\n- -để mô phỏng việc nhận thông tin đơn hàng mới, em hãy nháy chuột vào nút + (hoặc biểu tượng thêm khối) giữa khối Start và End trên giao diện thiết kế.\n- Chọn khối User Input . Trong cấu hình khối này, em có thể ghi chú Thông tin đơn hàng mới (mã đơn hàng, tên khách hàng, thư điện tử, sản phẩm đã mua, giá trị đơn hàng) để gợi nhớ. Khối này sẽ là nơi em nhập các thông tin để kiểm thử (hình 3.1, Hình 3.2).\nHình 3.1. Hình ảnh vị trí khối User Input trong Mindstudio\nHình 3.2. Cấu hình khối User Input trong Mindstudio\nBước 3. Thêm và cấu hình khối Generate Text (soạn thảo nội dung thư điện tử).\n- Tiếp tục nháy chuột vào nút + sau khối User Input và chọn khối Generate Text . Khối này sẽ sử dụng LLM để tạo ra nội dung thư điện tử cảm ơn cá nhân hoá.\n- Cấu hình khối Generate Text :\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "6fd7e1e34ec49c438fed1fa69b39a7b499d88258",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1145,
+      "length_token": 493,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 3,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\nKhối này sẽ sử dụng LLM để tạo ra nội dung thư điện tử cảm ơn cá nhân hoá. - Cấu hình khối Generate Text :\n+ Prompt Template (mẫu gợi ý): Nhập prompt để hướng dẫn LLM soạn thảo thư điện tử. Ví dụ:\n```\nBạn là trợ lí tự động gửi thư điện tử cảm ơn khách hàng. Dựa trên thông tin đơn hàng sau, hãy soạn một thư điện tử cảm ơn cá nhân hoá và chuyên nghiệp. Thông tin đơn hàng: {{ordernumber}} Thư điện tử là phần Body của mail cần bao gồm: - Tiêu đề (subject): Cảm ơn bạn đã mua hàng tại [tạp hoá Anan]! - Nội dung (body): Cá nhân hoá tên khách hàng {{username}} với thư điện tử: {{email}} và sản phẩm đã mua {{orderdetails}}.nếu giá trị đơn hàng {{paymentamount}} >500000VNĐ, thông báo sẽ trích 5% giá trị đơn hàng vào quỹ Mặt trận tổ quốc Việt Nam. - Lời chúc cuối thư. Chỉ đưa ra nội dung thư điện tử không thêm lời mở đầu hay kết thúc ngoài thư điện tử.\n```\nLưu ý: {{ordernumber}} là biến sẽ nhận nội dung thông tin mã đơn hàng từ khối User Input. {{username}} là tên khách hàng. {{orderdetails}} là thông tin đơn hàng và {{paymentamount}} là giá trị đơn hàng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "b9f02ae2d366e62f2fea0ac7bcb40d6e841eab6a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1301,
+      "length_token": 512,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 4,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\n{{username}} là tên khách hàng. {{orderdetails}} là thông tin đơn hàng và {{paymentamount}} là giá trị đơn hàng.\n+ Chọn LLM: Lựa chọn mô hình ngôn ngữ lớn phù hợp (ví dụ: mặc định trong Mindstudio là Claude 3 Haiku,...).\n+ Khu vực Setting: Trong trường hợp này sẽ lưu đầu ra của khối Generate Text vào biến ( Save to variable ) và đặt tên là Emailcontent .\nHình 3.3. Hình ảnh khối Generate Text trong Mindstudio AI\nHình 3.4. Cấu hình của khối Generate Text trong Mindstudio\nBước 4. Thêm và cấu hình khối Send Email (gửi thư điện tử) - Khối Công cụ.\nHình 3.5. Hình ảnh khối Send Email trong Mindstudio\n- Nháy chuột vào nút + sau khối Generate Text và chọn khối Send Email . Khối này sẽ thực hiện hành động gửi thư điện tử.\n- Cấu hình khối Send Email :\n+ Account: Địa chỉ thư điện tử của cửa hàng.\n+ Subject (tiêu đề): Tiêu đề của thư điện tử. (ví dụ: Thư cảm ơn từ tạp hoá nhà An).\n+ Body (nội dung): Điền '{{emailcontent}}'. Nội dung của thư đã được khối Generate Text tạo và lưu vào biến Emailcontent.\n- Đầu ra của khối Send Email sẽ nối với khối End .\nHình 3.6. Cấu hình khối Send Email trong Mindstudio\nBước 5. Thêm khối hiển thị nội dung Display Content .\nHình 3.7. Hình ảnh khối Display Content trong Mindstudio\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "3ea9ced04af2df01e9d553532508137669aacca6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1561,
+      "length_token": 611,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 5,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\nHình 3.7. Hình ảnh khối Display Content trong Mindstudio\n- Nháy chuột vào nút + sau khối Send Email và chọn khối Display Content . Khối này sẽ thực hiện hành động hiển thị nội dung trước khi kết thúc.\n- Cấu hình khối Display Content : Message là nội dung thông báo hiển thị ra cho người dùng (có thể tổng hợp lại thông tin lấy từ khối User Input và khối Generate Text để kiểm tra thông tin Agent đã chuẩn hay chưa trước khi kết thúc.\n- Đầu ra của khối Display Content sẽ nối với khối End .\n```\nThư mẫu sẽ được gửi về địa chỉ Thư điện tử của cửa hàng. Thông tin: - Mã đơn hàng: {{ordernumber}} - Họ và tên khách hàng: {{username}} - Thư điện tử: {{email}} - Nội dung đơn hàng: {{orderdetails}} - Giá trị đơn hàng: {{paymentamount}} Nội dung Thư điện tử: {{emailcontent}}\n```\nBước 6. Kết nối các khối và hoàn thiện luồng: Đảm bảo các khối được kết nối theo trình tự: Start → User Input → Generate Text → Send Email → Display Content → End .\nHình 3.3. Hình ảnh minh hoạ luồng hoàn chỉnh của Agent gửi thư điện tử\nBước 7. Chạy thử và kiểm tra Agent.\n- Sử dụng tính năng Open Draft Agent của Mindstudio AI để kiểm thử trước khi đưa vào sử dụng thực tế như trong Hình 3.9.\nSau khi chọn Open Draft Agent , Agent sẽ được khởi động và chạy trong môi trường kiểm thử trong Mindstudio. Khối User Input sẽ hiển thị đầu tiên để nhập thông tin đơn hàng, tương tự Hình 3.10.\nHình 3.9. Hướng dẫn khu vực kiểm thử Agent\nHình 3.10. Hình ảnh nhập thông tin đơn hàng từ khung chat khối User Input\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "c76df90ebd519334929b1857eab0647128e2aa91",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1411,
+      "length_token": 548,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 6,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\nHình 3.10. Hình ảnh nhập thông tin đơn hàng từ khung chat khối User Input\n- Chuẩn bị dữ liệu và nhập các tình huống đơn hàng khác nhau trong Bảng 3.1 vào khung nhập dữ liệu của khối User Input để kiểm tra Agent có hoạt động đúng hay không.\nBảng 3.1. Bảng tình huống kiểm thử hoạt động của Agent\n| Tình huống | Mã hoá đơn | Tên khách hàng | Thư điện tử khách hàng | Nội dung đơn hàng | Giá trị đơn hàng |\n|--------------|--------------|------------------|--------------------------|-----------------------|--------------------|\n| 1 | 123 | Minh Châu | minhchau@ gmail.com | Gạo mới loại 10 kg | 325000 |\n| 2 | 124 | Tú Anh | tuanh@ gmail.com | 05 hộp sữa tươi 1 lít | 150000 |\n| 3 | 125 | Minh | | 1 bánh | 15000 |\n- Kiểm tra Agent có hoạt động tốt trong trường hợp thông tin được nhập đầy đủ hay không (tình huống số 1 và số 2).\n- Kiểm tra Agent hoạt động như thế nào khi thiếu trường dữ liệu (thiếu thư điện tử hoặc thông tin không đủ chi tiết để cá nhân hoá) như trong tình huống số 3.\n- Sau khi nhập nội dung trên và nháy chuột chọn Next , khối Generate Text sẽ lấy thông tin và tạo nội dung mẫu thư điện tử rồi gửi sang khối Send Email . Khi không nhập thư điện tử cửa hàng vào ô Account (mặc định để Dynamic), Agent sẽ hiển thị một form để xác nhận lại thông tin và sửa đổi nếu cần trước khi gửi vào thư điện tử cửa hàng.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 7,
+      "chunk_id": "224182b5f0bfb44022fa469488d8f9b13c6821bf",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1579,
+      "length_token": 695,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 7,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\nchuột chọn Next , khối Generate Text sẽ lấy thông tin và tạo nội dung mẫu thư điện tử rồi gửi sang khối Send Email . Khi không nhập thư điện tử cửa hàng vào ô Account (mặc định để Dynamic), Agent sẽ hiển thị một form để xác nhận lại thông tin và sửa đổi nếu cần trước khi gửi vào thư điện tử cửa hàng.\n- Sau khi chấp nhận gửi thư điện tử, khối Display Content sẽ hiển thị nội dung theo yêu cầu để người dùng quan sát và xác nhận lần cuối trước khi kết thúc.\n- Cuối cùng, em kiểm tra trong thư điện tử cửa hàng nhập ở trên thấy mẫu thư điện tử cảm ơn mà Agent đã gửi tự động để em sử dụng.\nHình 3.11. Hình ảnh Agent tạo thư điện tử mẫu (agent Checkpoint) trước khi chấp nhận gửi\nHình 3.12. Hình ảnh Agent sử dụng khối Display Content để hiển thị nội dung Message trước khi kết thúc\nHình 3.13. Hình ảnh thông báo không có thông tin hiển thị đầu ra khi không sử dụng khối Display Content\nHình 3.14. Hình ảnh thư điện tử mẫu được gửi từ Agent về thư điện tử của cửa hàng\n- Hãy ghi lại ít nhất ba tình huống em đã thử và phản hồi của Agent (hoặc kiểm tra thư điện tử nhận được) trong tệp Word.\n```\nKết quả kiểm thử Agent: # 1. Tình huống đầu vào: [tình huống của em] # Kết quả (thư điện tử đã Gửi/phản hồi Agent): [mô tả chi tiết kết quả] # 2. Tình huống đầu vào: [tình huống của em] # Kết quả (thư điện tử đã Gửi/phản hồi Agent): [mô tả chi tiết kết quả] # 3. Tình huống đầu vào: [tình huống của em] # Kết quả (thư điện tử đã Gửi/phản hồi Agent): [mô tả chi tiết kết quả]\n```\nVận dụng và Thảo luận:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 8,
+      "chunk_id": "7b4636c9cedfb4e70cc7897eba734e67f6ae22c9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 912,
+      "length_token": 414,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop12/TH/lesson3/Thực hành",
+      "parent_chunk_id": "ee499743d8f4c4bf0b1c81cea1f1c9fe4764cdbd",
+      "subchunk_index": 8,
+      "subchunk_total": 8
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 12 Bài 3\"]\n### Thực hành:\n...\n``` Vận dụng và Thảo luận:\n- -trình bày luồng hoạt động: Em hãy mô tả lại luồng hoạt động của Agent mà em vừa tạo, giải thích cách các khối chức năng ( User Input, Generate Text, Send Email, End ) tương tác với nhau để Agent có thể tự động gửi thư điện tử cảm ơn khách hàng.\n- -đánh giá và cải thiện:\n+ Em có gặp khó khăn nào trong quá trình tạo lập và kiểm thử Agent này không?\n+ Agent của em phản hồi/gửi thư điện tử chưa chính xác hoặc gặp lỗi trong những trường hợp nào? (ví dụ: thư điện tử không được cá nhân hoá đúng, thông tin bị thiếu, hoặc không gửi được thư điện tử).\n+ Dựa trên kết quả kiểm thử, em có ý tưởng nào để cải thiện hoặc mở rộng chức năng của Agent đã tạo không? (ví dụ: thêm khối logic để chỉ gửi thư điện tử nếu tổng giá trị đơn hàng vượt quá một mức nhất định, tích hợp với cơ sở dữ liệu đơn hàng thực tế)."
+  }
+]

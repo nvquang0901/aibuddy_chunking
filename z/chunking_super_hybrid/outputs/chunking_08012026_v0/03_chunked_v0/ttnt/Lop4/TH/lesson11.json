@@ -1,0 +1,226 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c6a410bbff5c4e601df9f49f7c0618de8fd3414f",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 242,
+      "length_token": 118,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- đặt tên cho loại dữ liệu (dùng hình ảnh, màu sắc) trong mô hình.\n- Trình bày cách máy hoạt động dựa trên dữ liệu."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7e978e608dbee72a4d57bbdf95db0b5d9b11fb8c",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 678,
+      "length_token": 326,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Nhờ các bộ phận như ca-mê-ra, dữ liệu và loa, máy có thể thực hiện các hoạt động thông minh giống con người, như: nhìn, hiểu và nói.\n- Việc đặt tên cho dữ liệu giúp máy nhận biết từng loại dữ liệu và phân loại chính xác; từ đó hoạt động đúng theo yêu cầu.\n1. Khi dạy máy học, vì sao cần phải đặt tên cho mỗi loại dữ liệu?\n- A. để cho hình các dữ liệu trông đẹp và sinh động hơn.\n- B. để giúp máy hiểu, ghi nhớ và phân biệt được các nhóm dữ liệu khác nhau.\n- C. để máy có thể hoạt động nhanh hơn và tiết kiệm pin hơn.\n- D. để giúp con người dễ nhớ mình đã dạy máy những gì."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3cdb44b2f4b64b65d49e69e186290b38b650e7c8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 909,
+      "length_token": 457,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b44dce8988f5d8c263e1abc88c5636d778a2a0fe",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Câu hỏi và bài tập:\n2. Quy trình hoạt động đúng của máy thông minh là gì?\n- A. Phản hồi (qua loa) → Phân tích (dựa trên dữ liệu) → Nhìn (qua ca-mê-ra).\n- B. Nhìn (qua ca-mê-ra) → Phản hồi (qua loa) → Phân tích (dựa trên dữ liệu).\n- C. Phân tích (dựa trên dữ liệu) → Nhìn (qua ca-mê-ra) → Phản hồi (qua loa).\n- D. Nhìn (qua ca-mê-ra) → Phân tích (dựa trên dữ liệu) → Phản hồi (qua loa).\n3. Khi đưa một vỏ chai nhựa ra trước \"mắt\" (ca-mê-ra) của máy phân loại rác, bộ phận nào của máy sẽ phát ra âm thanh để hướng dẫn em bỏ rác đúng ngăn?\n- A. Ngăn chứa rác.\n- B. Nhãn dán.\n- C. Loa.\n- D. Ca-mê-ra.\n4. Chọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Chọn từ thích hợp (ca-mê-ra, đặt tên, phân loại, dữ liệu) thay cho chỗ trống trong mỗi câu sau:\n- để máy học, chúng ta cần cung cấp cho nó thật nhiều \\_\\_(1)\\_\\_ ví dụ khác nhau.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "cd60af32299e7701434d7945ce18f655a635cd76",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1251,
+      "length_token": 575,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b44dce8988f5d8c263e1abc88c5636d778a2a0fe",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Câu hỏi và bài tập:\n...\nChọn phương án đúng hoặc Sai cho mỗi phát biểu dưới đây:\n5. Chọn từ thích hợp (ca-mê-ra, đặt tên, phân loại, dữ liệu) thay cho chỗ trống trong mỗi câu sau:\n- để máy học, chúng ta cần cung cấp cho nó thật nhiều \\_\\_(1)\\_\\_ ví dụ khác nhau.\n- Việc \\_\\_(2)\\_\\_ cho từng nhóm dữ liệu ví dụ giúp máy không bị nhầm lẫn.\n- \\_\\_(3)\\_\\_ là bộ phận giúp máy có thể \"nhìn\" được thế giới xung quanh.\n- Sau khi học xong, máy có thể \\_\\_(4)\\_\\_ các đồ vật mới dựa trên những gì đã học.\n6. Ghép mỗi thành phần trong quá trình hoạt động của một máy thông minh với nhiệm vụ tương ứng.\n| Phát biểu | Đúng | Sai |\n|------------------------------------------------------------------------------|--------|-------|\n| a) Ca-mê-ra là bộ phận giúp máy có thể \"nhìn\" và nhận biết đồ vật. | | |\n| b) Máy có thể tự học mà không cần dữ liệu. | | |\n| c) đặt tên cho từng loại dữ liệu là một bước không cần thiết, có thể bỏ qua. | | |\n| d) Nếu máy chưa từng học về \"cốc giấy\", nó có thể phân loại sai khi gặp. | | |\nThành phần\n1. Bộ phận \"nhìn\" và \"nghe\" (như ca-mê-ra, mi-crô)\n2. Các hình ảnh ví dụ\n3. Tên của mỗi nhóm dữ liệu\n4. Bộ phận \"nói\" và \"hiển thị\" (như loa, màn hình)\nNhiệm vụ\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "ccc7cc4edb2c1fba20ab7e2e995aae298e4f9041",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 986,
+      "length_token": 498,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b44dce8988f5d8c263e1abc88c5636d778a2a0fe",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Câu hỏi và bài tập:\n...\nTên của mỗi nhóm dữ liệu\n4. Bộ phận \"nói\" và \"hiển thị\" (như loa, màn hình)\nNhiệm vụ\n- a) Là dữ liệu để máy ghi nhớ và học hỏi\n- b) Giúp máy phân biệt được các nhóm khác nhau\n- c) Thông báo kết quả cho con người biết\n- d) Thu thập thông tin từ thế giới bên ngoài\n7. đọc cách hoạt động của chiếc cửa thông minh dưới đây và trả lời các câu hỏi.\nCách hoạt động của cửa thông minh:\n- đầu tiên, chiếc ca-mê-ra trên cửa \"nhìn\" và nhận ra khuôn mặt của người đang đứng trước cửa.\n- Tiếp theo, máy sẽ so sánh khuôn mặt này với hình ảnh của chủ nhà mà nó đã được học từ trước. Có hai trường hợp xảy ra:\n-  Nếu nhận ra đúng là chủ nhà, chiếc loa trên cửa sẽ nói: \"mời vào\" và mở cửa.\n-  Nếu không phải là chủ nhà, chiếc loa sẽ hỏi: \"bạn là ai?\".\nCâu hỏi:\n- Nếu chủ nhà về và đứng trước cửa, chiếc cửa sẽ làm gì?\n- Nếu một người lạ (ví dụ: người giao hàng) đến và đứng trước cửa, chiếc cửa sẽ nói gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5fe9f896b8f149b0d3743650677d6dd2c57b8902",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 450,
+      "length_token": 238,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "b44dce8988f5d8c263e1abc88c5636d778a2a0fe",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Câu hỏi và bài tập:\n...\nCâu hỏi:\n- Nếu chủ nhà về và đứng trước cửa, chiếc cửa sẽ làm gì? - Nếu một người lạ (ví dụ: người giao hàng) đến và đứng trước cửa, chiếc cửa sẽ nói gì?\n- Nếu chủ nhà đội một chiếc mũ lớn, che mất khuôn mặt, theo em, chiếc cửa sẽ làm gì? Vì sao?\n- để chiếc cửa thông minh hơn, có thể nhận ra được chủ nhà ngay cả khi người đó đội mũ, em cần dạy thêm điều gì?"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ad1fb1a626a9dd4472967d88b00000d9296c9ff1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 880,
+      "length_token": 452,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d3387d62fb957e61f553df91b22ad0485ddfe127",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Thực hành:\nNhiệm vụ 1: Đặt tên cho loại dữ liệu\nHướng dẫn : Với mô hình máy thông minh mà em đã xây dựng ý tưởng, để máy có thể nhận dạng được các loại đồ dùng khác nhau, em cần đặt tên cho dữ liệu bằng cách sử dụng hình ảnh hoặc màu sắc.\nđể thực hiện được nhiệm vụ này, em cần chuẩn bị:\n- hình ảnh đồ dùng (em có thể vẽ hoặc cắt dán từ tạp chí, báo).\n- Bút màu, giấy màu.\n- Kéo, hồ dán, giấy trắng.\nBước 1: Chọn các mẫu dữ liệu cho máy học.\nChọn 6 - 9 hình ảnh đồ dùng có liên quan đến sản phẩm em đã xây dựng ý tưởng.\nVí dụ: bình nước, túi vải, ống hút tre, túi ni-lông, li nhựa, hộp giấy,...\nBước 2 : Phân loại dữ liệu thành các nhóm và đặt tên cho từng nhóm.\n- Chia đồ dùng thành 2 hoặc 3 nhóm theo tiêu chí rõ ràng.\nVí dụ:\n-  Nhóm 1: Thân thiện với môi trường\n-  Nhóm 2: Không thân thiện với môi trường\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "2765cb54c2d6189c2d0da6eee1e2260a552b9bd7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1047,
+      "length_token": 538,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d3387d62fb957e61f553df91b22ad0485ddfe127",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Thực hành:\n...\n- Chia đồ dùng thành 2 hoặc 3 nhóm theo tiêu chí rõ ràng. Ví dụ:\n-  Nhóm 1: Thân thiện với môi trường\n-  Nhóm 2: Không thân thiện với môi trường\n-  Nhóm 3: đồ dùng tái chế\n- Viết nhãn tên cho mỗi nhóm bằng bút màu hoặc dùng giấy màu cắt thành nhãn.\nBước 3: Dán hình ảnh hoặc màu sắc lên các dữ liệu mẫu.\n- Dán từng hình ảnh vào bảng phân loại.\n- Dán màu sắc (theo nhóm) làm dấu hiệu nhận biết.\nVí dụ:\n-  Nhóm 1: Thân thiện với môi trường - màu xanh lá cây\n-  Nhóm 2: Không thân thiện với môi trường - màu đỏ\n-  Nhóm 3: đồ dùng tái chế - màu cam\nNhiệm vụ 2: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để xem máy có thể học và nhận dạng được các đồ dùng hay không Hướng dẫn :\nBước 1: Chuẩn bị các dữ liệu đã chuẩn bị theo các nhóm.\n- Một số hình ảnh đồ dùng nhóm thân thiện với môi trường:\na) Túi vải\n- b) Đĩa bã mía\nc) Giỏ tre\nHình 1 . Hình ảnh đồ dùng thân thiện với môi trường\n- Một số hình ảnh đồ dùng nhóm không thân thiện với môi trường:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a2c27b7d61ce9c28fccbd2634b19d07c0d827767",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1285,
+      "length_token": 622,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d3387d62fb957e61f553df91b22ad0485ddfe127",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Thực hành:\n...\n- Một số hình ảnh đồ dùng nhóm thân thiện với môi trường:\na) Túi vải\n- b) Đĩa bã mía\nc) Giỏ tre\nHình 1 . Hình ảnh đồ dùng thân thiện với môi trường\n- Một số hình ảnh đồ dùng nhóm không thân thiện với môi trường:\na) Pin\nHình 2\nb) Khẩu trang dùng một lần\nc) Khay nhựa\n. Hình ảnh đồ dùng không thân thiện với môi trường\n- Một số hình ảnh đồ dùng nhóm tái chế:\na) Vỏ lon\nb) Vỏ chai thuỷ tinh Hình 3. Hình ảnh đồ dùng tái chế\nBước 2 : Chạy thử nghiệm.\n- Truy cập vào đường link mô hình đã huấn luyện Https://teachablemachine.withgoogle.com/models/w7myf108q/ hoặc quét mã QR\n- đưa các đồ dùng mà máy chưa được học lên trước ca-mê-ra để máy nhận dạng và phân loại.\n- Quan sát và đọc kết quả máy nhận dạng (hình 4, 5, 6).\nb) Vỏ chai nhựa\nHình 4 . Máy nhận dạng và phân loại túi vải là đồ dùng thân thiện với môi trường.\nb)\nHình 5 . Máy nhận dạng và phân loại chai nhựa là đồ dùng tái chế.\nHình 6 . Máy nhận dạng và phân loại túi ni-lông là đồ dùng không thân thiện với môi trường.\n- đưa hình cốc giữ nhiệt để máy nhận dạng và phân loại. Quan sát và đọc kết quả máy nhận dạng (hình 7).\na)\nHình 7. Máy nhận dạng và phân loại cốc giữ nhiệt là đồ dùng không thân thiện với môi trường.\nBước 3 : Nhận xét kết quả.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 11,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "12f5f83d356cb94e1ada914d42e6acb6c302fe23",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 460,
+      "length_token": 228,
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson11/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d3387d62fb957e61f553df91b22ad0485ddfe127",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 11\"]\n### Thực hành:\n...\nMáy nhận dạng và phân loại cốc giữ nhiệt là đồ dùng không thân thiện với môi trường. Bước 3 : Nhận xét kết quả.\n- Máy nhận dạng và phân loại các đồ vật ở hình 4, 5, 6 cho kết quả đúng vì máy đã được học về những dữ liệu tương tự như đồ vật.\n- Máy nhận dạng và phân loại đồ vật ở hình 7 cho kết quả chưa chính xác vì máy chưa được học về cốc giữ nhiệt từ những hình ảnh tương tự."
+  }
+]

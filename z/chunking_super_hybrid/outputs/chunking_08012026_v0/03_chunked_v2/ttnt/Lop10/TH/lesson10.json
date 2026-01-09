@@ -1,0 +1,298 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "fd102406c24d31b2387ac7259988d6d2c4ff1dee",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 944,
+      "length_token": 447,
+      "title": "",
+      "heading_join": "Mục tiêu",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Phân tích được tác động của AI đến nghề nghiệp trong các tình huống thực tế.\n- Xác định được những kĩ năng cần có để thích nghi và làm việc hiệu quả trong thời đại AI.\n- AI đang làm thay đổi cách các ngành nghề vận hành, từ quy trình làm việc cho đến yêu cầu về kĩ năng. Cùng với đó, nhiều nghề nghiệp mới xuất hiện như thiết kế dữ liệu, huấn luyện mô hình, đánh giá nội dung do AI tạo ra hoặc phát triển ứng dụng thông minh.\n- Sự phát triển của AI đặt ra yêu cầu con người cần biết cách làm việc hiệu quả cùng AI. Để đồng hành với AI, mỗi người cần chủ động học hỏi và rèn luyện các kĩ năng như tư duy phản biện, giải quyết vấn đề, sáng tạo và sử dụng công cụ số.\n- Khi được trang bị kĩ năng phù hợp, con người sẽ khai thác tốt lợi ích của AI và thích ứng linh hoạt với những thay đổi trong công việc và cuộc sống."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "229be7d5c850c0548c3d86d9d17874d84b921017",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 975,
+      "length_token": 448,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n- 10.1. Trong một buổi tham quan một doanh nghiệp công nghệ, bạn An thấy AI được dùng để xử lí dữ liệu khách hàng rất nhanh chóng. Tuy nhiên, khi có khách phản ánh về thái độ phục vụ, nhân viên vẫn phải trực tiếp giải quyết. Nhận định nào sau đây đúng với trường hợp trên?\n- A. AI chưa thể thay thế con người trong các tình huống cần sự linh hoạt và thấu cảm.\n- B. Nhân viên cần xử lí thay AI trong mọi tình huống vì AI chỉ dùng cho việc lưu trữ dữ liệu.\n- C. AI không nên được sử dụng trong lĩnh vực dịch vụ vì dễ gây sai sót.\n- D. Nếu được bổ sung đủ dữ liệu, AI có thể xử lí mọi phản hồi khách hàng như con người.\n- 10.2. Trong một tiết học nhóm, bạn Bình dùng AI để lập bảng tính chi phí cho hoạt động lớp. AI giúp ước tính chi phí nhưng không thể tự biết được giá tại địa phương và sở thích của học sinh. Bạn Bình cần làm gì để hoàn thiện bảng chi phí?\n- A. Giao cho AI làm tiếp.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "148cabde517780d0b54b5fd9f25825a920372171",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 996,
+      "length_token": 472,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- A. Giao cho AI làm tiếp.\n- B. Bỏ luôn phần ngân sách.\n- C. Tự thu thập thông tin thực tế và điều chỉnh lại bảng AI gợi ý.\n- D. Sao chép bảng của lớp khác.\n- 10.3. Trong buổi lập kế hoạch tổ chức sự kiện, nhóm bạn Mai được AI gợi ý khung thời gian và các công việc cơ bản. Tuy nhiên, nhóm vẫn phải tự chọn địa điểm, phân công và lên phương án dự phòng. Lí do nhóm bạn Mai không thể hoàn toàn phụ thuộc vào AI là gì?\n- A. AI thiếu hình ảnh minh hoạ.\n- B. AI chỉ hoạt động khi có kết nối Internet.\n- C. AI không hiểu rõ điều kiện cụ thể và hoàn cảnh thực tế.\n- D. AI tính toán sai thời gian.\n- 10.4. Một bạn học sinh cho rằng: 'nếu dùng AI tốt thì không cần phải học cách làm việc nhóm'. Em có đồng ý với ý kiến này không?\n- A. Đồng ý vì AI có thể đề xuất phương án tối ưu.\n- B. Không đồng ý vì làm việc nhóm là kĩ năng quan trọng mà AI không thể thay thế.\n- C. Đồng ý vì làm nhóm thường mất thời gian.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "d993da92dbb411d1b01ab24d42034876b1689dbe",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1152,
+      "length_token": 553,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n...\n- C. Đồng ý vì làm nhóm thường mất thời gian.\n- D. Không đồng ý vì AI không biết chia việc.\n- 10.5. Trong buổi sinh hoạt lớp, các nhóm được giao nhiệm vụ xây dựng kế hoạch cho một hoạt động thiện nguyện tại địa phương. Nhóm bạn Minh sử dụng nội dung do AI gợi ý và đưa vào kế hoạch mà không phân tích hay điều chỉnh. Kết quả là kế hoạch không phù hợp với điều kiện thực tế của lớp. Nhận định nào sau đây phù hợp nhất với tình huống trên?\n- A. Việc sử dụng nội dung từ AI giúp tiết kiệm thời gian nên không cần kiểm tra lại.\n- B. Nhóm đã áp dụng AI một cách hiệu quả khi sử dụng toàn bộ nội dung được gợi ý.\n- C. Nhóm cần kết hợp nội dung do AI tạo ra với sự phân tích và thảo luận của các thành viên để phù hợp hơn với thực tế.\n- D. Nhóm nên dùng thêm công cụ AI khác để có nhiều nội dung lựa chọn hơn.\n- 10.6. Trong quá trình viết bài phát biểu cho buổi lễ tri ân thầy cô, bạn Linh sử dụng AI để tạo bản nháp. Tuy nhiên, đoạn văn do AI viết quá chung chung và không thể hiện tình cảm riêng của lớp. Bạn Linh nên làm gì để bản phát biểu trở nên ý nghĩa hơn?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "d3928e009cae41133f94d7644c74b96febdd8aa0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1204,
+      "length_token": 587,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n...\nTuy nhiên, đoạn văn do AI viết quá chung chung và không thể hiện tình cảm riêng của lớp. Bạn Linh nên làm gì để bản phát biểu trở nên ý nghĩa hơn?\n- A. Sao chép đoạn văn khác trên Internet.\n- B. Dùng nguyên văn bản do AI cung cấp.\n- C. Thêm kỉ niệm và cảm xúc thật từ lớp vào nội dung AI gợi ý.\n- D. Không thực hiện phần phát biểu.\n- 10.7. Trong buổi họp nhóm chuẩn bị thuyết trình, bạn Nam sử dụng công cụ AI để dịch nội dung từ tiếng Anh sang tiếng Việt. Tuy nhiên, một số cụm từ được dịch chưa chính xác khiến nội dung trình bày thiếu rõ ràng. Tình huống này cho thấy điều gì?\n- A. AI có thể giúp dịch nhanh nhưng cần thêm thao tác định dạng mới dùng được.\n- B. Người sử dụng cần kiểm tra lại bản dịch, chỉnh sửa những chỗ chưa đúng với ngữ cảnh.\n- C. AI chưa thể dịch chính xác nên chỉ nên dùng để dịch các từ đơn lẻ.\n- D. Nếu nội dung dài, nên chia nhỏ từng đoạn rồi dịch để tránh lỗi thuật toán.\n- 10.8. Trong buổi định hướng nghề nghiệp, giáo viên hỏi: ' Bạn nào có thể kể một nghề mới xuất hiện nhờ sự phát triển của AI? '. Bạn Huy trả lời: ' Huấn luyện mô hình A I'. Câu trả lời này phản ánh điều gì?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "257fd1e9c8eb73f6e60245837bf0d90d14438d05",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1221,
+      "length_token": 534,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n...\nBạn Huy trả lời: ' Huấn luyện mô hình A I'. Câu trả lời này phản ánh điều gì?\n- A. AI làm hết nên không cần nghề nghiệp mới.\n- B. AI tạo ra nhu cầu mới, mở ra cơ hội nghề nghiệp mới.\n- C. Huấn luyện mô hình AI là việc của kĩ sư máy tính.\n- D. Không có nghề nào mới vì AI thay thế hết rồi.\n10.9. Mỗi phát biểu sau là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Bạn Nam sử dụng AI để thiết kế bài thuyết trình nhưng vẫn cần tự lựa chọn hình ảnh phù hợp và kiểm tra lỗi chính tả. | | |\n| b) Nhờ có AI nên con người không cần học thêm kĩ năng mềm như giao tiếp và làm việc nhóm. | | |\n| c) AI có thể giúp tạo nội dung nhanh nhưng con người cần kiểm tra lại tính chính xác và phù hợp. | | |\n| d) Trong tương lai, tất cả các nghề đều sẽ bị AI thay thế hoàn toàn. | | |\n- 10.10. Trong một hoạt động ngoại khoá, nhóm của em sử dụng AI để hỗ trợ lập kế hoạch cho buổi giao lưu với học sinh trường khác. Theo em, nếu chỉ dựa vào AI mà không có sự chuẩn bị của con người, điều gì có thể xảy ra?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "923cf4238e91aa220c5f9dd2fd700a41a7ad41c8",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 798,
+      "length_token": 396,
+      "title": "",
+      "heading_join": "Câu hỏi và bài tập",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Câu hỏi và bài tập",
+      "parent_chunk_id": "c8192f65333d2ddf181c48c6c7be03ef0471f02a",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Câu hỏi và bài tập:\n...\nTrong một hoạt động ngoại khoá, nhóm của em sử dụng AI để hỗ trợ lập kế hoạch cho buổi giao lưu với học sinh trường khác. Theo em, nếu chỉ dựa vào AI mà không có sự chuẩn bị của con người, điều gì có thể xảy ra?\n- 10.11. Hãy nêu một nghề mà em nghĩ sẽ phát triển mạnh nhờ AI. Em sẽ cần học những kĩ năng nào để theo đuổi nghề đó trong tương lai?\n- 10.12. Em được giao nhiệm vụ chuẩn bị lời cảm ơn thầy cô giáo nhân Ngày Nhà giáo Việt Nam. Nếu dùng AI để hỗ trợ, em sẽ làm thế nào để nội dung vẫn thể hiện được tình cảm chân thành?\n- 10.13. Một bạn trong lớp cho rằng: ' AI giúp mình làm nhanh hơn nên không cần học thêm kĩ năng. '. Em hãy viết một đoạn ngắn để phản biện lại ý kiến đó bằng một ví dụ cụ thể."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "77f262836fc7fd2d8131dd2f2c88cb0886190679",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 913,
+      "length_token": 437,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\nNhiệm vụ 10.1. Lập kế hoạch tổ chức sự kiện với sự hỗ trợ của AI tạo sinh\nEm là thành viên của ban tổ chức chương trình giao lưu giữa học sinh trường em và học sinh quốc tế. Chương trình kéo dài 2 ngày với nhiều hoạt động như: đón tiếp, giao lưu, tham quan, dã ngoại, tổ chức trò chơi, trao quà lưu niệm, tiệc chia tay,...\nAI có thể hỗ trợ em ở một số phần việc, nhưng phần lớn các việc vẫn cần con người trực tiếp tham gia tổ chức và điều phối.\nEm sẽ cùng nhóm của mình phân tích từng hạng mục công việc để xác định đâu là phần AI hỗ trợ được, đâu là phần con người cần đảm nhiệm, từ đó nhận biết những kĩ năng cần rèn luyện.\nHướng dẫn:\nBước 1. Phân tích các hạng mục công việc trong chương trình.\nEm và nhóm đọc các công việc được giao trong Bảng 10.1. Với mỗi công việc, hãy trả lời các câu hỏi sau:\n- AI có thể hỗ trợ phần nào?\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "7e487b4baf7ccb04ca2ef9f72b87722604d22e0b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1444,
+      "length_token": 624,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\n...\nVới mỗi công việc, hãy trả lời các câu hỏi sau: - AI có thể hỗ trợ phần nào?\n- Con người cần làm gì?\n- Cần kĩ năng gì để thực hiện tốt công việc đó?\nBảng 10.1. Phân tích công việc tổ chức chương trình\n| STT | Công việc cụ thể | AI có thể hỗ trợ? | Con người cần đảm nhiệm gì? | Kĩ năng cần thiết |\n|-------|-------------------------------------------------------------------------------------|-------------------------------------------|------------------------------------------------------------------|-------------------------------------|\n| 1 | Lên lịch trình hoạt động 2 ngày (giao lưu, tham quan, dã ngoại,...). | Có thể gợi ý lịch trình mẫu từ dữ liệu cũ | Điều chỉnh theo tình hình thực tế, thời tiết, đặc điểm khách mời | Lập kế hoạch, giải quyết tình huống |\n| 2 | Giao tiếp và hướng dẫn học sinh quốc tế. | | | |\n| 3 | Lựa chọn và liên hệ địa điểm ăn uống phù hợp. | | | |\n| 4 | Điều phối di chuyển và xe đưa đón. | | | |\n| 5 | Tổ chức trò chơi và giao lưu văn hoá. | | | |\n| 6 | Thiết kế thiệp và tài liệu chương trình. | | | |\n| 7 | Mua và chuẩn bị quà lưu niệm. | | | |\n| 8 | Liên hệ in bảng quảng bá sự kiện, phông nền sự kiện. | | | |\n| 9 | Chuẩn bị và phân phát túi quà. | | | |\n| 10 | Xử lí tình huống bất ngờ (thời tiết xấu, thiếu quà, lỗi bảng quảng bá sự kiện,...). | | | |\nBước 2. Phân tích tình huống phát sinh trong quá trình tổ chức.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 3,
+      "chunk_id": "82d606146758a44d8f0a50627302de2bc554753e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1153,
+      "length_token": 484,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\n...\nBước 2. Phân tích tình huống phát sinh trong quá trình tổ chức.\n- Trong quá trình tổ chức chương trình, có thể xảy ra những tình huống bất ngờ.\n- Em hãy cùng nhóm phân tích các tình huống trong Bảng 10.2 bằng cách trả lời các câu hỏi sau đây:\n+ AI có thể giúp gì trong tình huống này?\n+ Con người cần làm gì để xử lí?\n+ Cần kĩ năng gì để giải quyết hiệu quả?\nBảng 10.2. Phân tích tình huống phát sinh\n| STT | Tình huống phát sinh | AI có hỗ trợ được không? | Con người cần làm gì? | Kĩ năng cần thiết |\n|-------|----------------------------------------------------------------|----------------------------|-------------------------|---------------------|\n| 1 | In bảng quảng bá sai thông tin thời gian sự kiện. | | | |\n| 2 | Món ăn trưa có thành phần gây dị ứng cho một học sinh quốc tế. | | | |\n| 3 | Xe bị trễ, kế hoạch dã ngoại bị ảnh hưởng. | | | |\n| 4 | Một bạn quốc tế không muốn tham gia trò chơi nhóm. | | | |\n| 5 | Quà lưu niệm giao thiếu ba phần vào tối trước sự kiện. | | | |\nBước 3. Thảo luận và trình bày.\n- Nhóm em thảo luận để hoàn thiện các bảng trên.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 4,
+      "chunk_id": "21e0c47ac6c8c5099c485cbb4d8d837348458d9d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1246,
+      "length_token": 607,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\n...\nThảo luận và trình bày. - Nhóm em thảo luận để hoàn thiện các bảng trên.\n- Đại diện nhóm trình bày trước lớp để làm rõ các câu hỏi sau đây:\n+ Những công việc nào AI chỉ hỗ trợ một phần?\n+ Những công việc nào AI không thể thay thế con người?\n+ Kĩ năng nào xuất hiện nhiều nhất? Vì sao kĩ năng đó quan trọng?\nBước 4. Viết thu hoạch cá nhân.\n- Sau khi thảo luận, em viết vào vở bài thu hoạch của mình.\n- Em có thể viết bài thu hoạch dựa vào việc trả lời các câu hỏi sau:\n+ Nếu chỉ dựa vào AI mà không học hỏi và rèn luyện kĩ năng, em sẽ gặp những khó khăn gì trong công việc tương lai?\n+ Em sẽ bắt đầu rèn luyện kĩ năng nào ngay trong học kì này?\nNhiệm vụ 10.2. Phân tích tác động của AI đến việc làm và bài học thích nghi\nTrong những năm gần đây, nhiều công ty lớn trên thế giới đã cắt giảm nhân sự vì sử dụng AI để tự động hoá các công việc đơn giản, lặp lại. Những người không kịp thích nghi, không có kĩ năng phù hợp sẽ dễ bị thay thế.\nNhiệm vụ này giúp em nhìn vào thực tế, phân tích lí do bị sa thải, từ đó hiểu được tầm quan trọng của việc không ngừng học hỏi và phát triển kĩ năng.\nHướng dẫn:\nBước 1. Tìm hiểu thông tin lao động bị sa thải do AI thay thế.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 5,
+      "chunk_id": "050418f77fcb13c3ceeb25bde4ee90013fd9a24c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1563,
+      "length_token": 652,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\n...\nBước 1. Tìm hiểu thông tin lao động bị sa thải do AI thay thế.\n- Em đọc các bài viết hoặc nguồn thông tin về tình trạng sa thải nhân sự liên quan đến AI trong các năm giai đoạn 2023 - 2025.\n- Ghi lại thông tin vào bảng theo mẫu sau, em có thể bổ sung thêm các công ty và tập đoàn khác.\nBảng 10.3. Thống kê tình trạng lao động bị sa thải vì AI (giai đoạn 2023 - 2025)\n| STT | Tên tập đoàn/ công ty | Năm | Số lao động bị sa thải | Lí do liên quan đến AI | Ngành nghề bị ảnh hưởng |\n|-------|-------------------------|-------|--------------------------|--------------------------|---------------------------|\n| 1 | Amazon | 2024 | | | |\n| 2 | Google | 2024 | | | |\n| 3 | Dell | 2024 | | | |\nBước 2. Phân tích nguyên nhân và bài học.\nDựa trên thông tin đã điền, em và nhóm thảo luận để trả lời các câu hỏi theo bảng sau:\nBảng 10.4. Phân tích và rút ra bài học\n| STT | Ngành nghề bị ảnh hưởng | Công việc bị thay thế là gì? | Vì sao AI có thể làm tốt hơn? | Kĩ năng nào con người còn thiếu? | Ngành nghề bị ảnh hưởng |\n|-------|---------------------------|--------------------------------|--------------------------------------|--------------------------------------|---------------------------|\n| 1 | Dịch vụ khách hàng | Trả lời câu hỏi lặp lại | AI trả lời nhanh, chính xác, mọi lúc | Giao tiếp, sáng tạo, xử lí linh hoạt | |\n| 2 | | | | | |\n| 3 | | | | | |\nBước 3. Viết thu hoạch cá nhân.\nEm hoàn thành bài thu hoạch học tập của mình bằng cách dựa vào việc lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 10,
+      "chunk_version": "v3",
+      "chunk_order": 6,
+      "chunk_id": "b32b16fb20f4c37c747d30e258eb8a2bcc93b854",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 588,
+      "length_token": 279,
+      "title": "",
+      "heading_join": "Thực hành",
+      "heading_path": "ttnt/Lop10/TH/lesson10/Thực hành",
+      "parent_chunk_id": "737503d73947a5b71cdc3c0a099e2fbf5c4ed28c",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Thực hành), Lớp 10 Bài 10\"]\n### Thực hành:\n...\nViết thu hoạch cá nhân. Em hoàn thành bài thu hoạch học tập của mình bằng cách dựa vào việc lời các câu hỏi sau:\n- Em có đang chuẩn bị đủ kĩ năng để không bị thay thế bởi AI không?\n- Kĩ năng nào em thấy mình còn yếu?\n- Em sẽ rèn luyện kĩ năng đó bằng cách nào trong tháng tới?\nBước 4. Thảo luận và trình bày.\nMỗi nhóm trình bày một ví dụ điển hình về một ngành nghề đang bị AI thay thế nhanh chóng.\nChia sẻ cách mà người lao động trong ngành đó có thể thích nghi và phát triển kĩ năng để không bị đào thải."
+  }
+]

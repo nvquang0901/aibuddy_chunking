@@ -1,0 +1,184 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "33a8037e6ce15fff22dc9a22a25ac0b6148d064c",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 876,
+      "length_token": 412,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nMột công ty công nghệ phát hành mẫu vòng tay thông minh miễn phí để phát tặng cho các học sinh ở kí túc xá. Mẫu vòng này có thể đo nhịp tim, chất lượng giấc ngủ, số bước chân và cả mức độ căng thẳng của người đeo. Các thông tin được gửi về một ứng dụng trên điện thoại, giúp học sinh hiểu rõ hơn về sức khoẻ của mình.\nMột năm sau, công ty bảo hiểm đã mua lại toàn bộ dữ liệu mà những chiếc vòng thu thập được. Họ sử dụng AI để phân tích và xác định những học sinh có lối sống không lành mạnh (ngủ không đủ giấc, ít vận động, thường xuyên bị căng thẳng,…) để trong tương lai sẽ đề nghị các gói bảo hiểm sức khoẻ với mức phí cao hơn cho nhóm này.\n1. Theo em, việc thu thập và sử dụng dữ liệu như vậy có vấn đề gì không?\n2. Quyền lợi nào của học sinh đã bị xâm phạm trong tình huống này?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "186da7e7c016b2b3eb31f9a744fec7ce0054929b",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 349,
+      "length_token": 171,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBÀI 8. QUYỀN CON NGƯỜI TRONG KỈ NGUYÊN AI\n\n\n\nSau bài học này, em sẽ:\n- Giải thích được vì sao sự phát triển của AI có khả năng ảnh hưởng đến các quyền cơ bản của con người.\n- Trình bày được một số hành động và giải pháp cụ thể để bảo vệ quyền con người trong kỉ nguyên AI.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a8865df6d34034a524e9e59ab9c07254bc828324",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1002,
+      "length_token": 474,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c90277f960d74b71ef98e218ad2df85a32442384",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n1. Khi AI 'chạm' đến Quyền con người\nAI đang hiện diện trong từng khía cạnh của cuộc sống, từ cách chúng ta tìm kiếm thông tin, kết nối với bạn bè, cho đến việc tham khảo ý kiến để đưa ra những quyết định quan trọng. Bên cạnh khả năng mang lại sự tiện lợi và sức mạnh xử lí dữ liệu phi thường, AI cũng tiềm ẩn những thách thức lớn đối với các quyền con người cơ bản - những giá trị vốn thuộc về mỗi chúng ta mà không một ai hay một công nghệ nào được phép xâm phạm.\na) Quyền riêng tư và bảo mật dữ liệu\nĐây là quyền được kiểm soát thông tin cá nhân của chính mình, quyết định ai có thể thu thập, sử dụng và chia sẻ dữ liệu đó. Tuy nhiên, trong thế giới số, quyền cơ bản này đang bị thách thức một cách nghiêm trọng. Nguyên nhân cốt lõi đến từ việc AI cần một lượng dữ liệu khổng lồ để hoạt động, giống như một cỗ máy cần nhiên liệu, điều này thúc đẩy một cuộc chạy đua thu thập không ngừng mọi 'dấu chân số' của chúng ta.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "ce9b5a00908f1e584a73fbf0e8d0be0f9b5cf1a1",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1365,
+      "length_token": 638,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c90277f960d74b71ef98e218ad2df85a32442384",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nĐây là quyền được kiểm soát thông tin cá nhân của chính mình, quyết định ai có thể thu thập, sử dụng và chia sẻ dữ liệu đó. Tuy nhiên, trong thế giới số, quyền cơ bản này đang bị thách thức một cách nghiêm trọng. Nguyên nhân cốt lõi đến từ việc AI cần một lượng dữ liệu khổng lồ để hoạt động, giống như một cỗ máy cần nhiên liệu, điều này thúc đẩy một cuộc chạy đua thu thập không ngừng mọi 'dấu chân số' của chúng ta.\nVí dụ: Khi em sử dụng bản đồ trên điện thoại, ứng dụng không chỉ ghi lại điểm đến mà còn cả các địa điểm em thường xuyên lui tới (nhà riêng, trường học, quán cà phê yêu thích). AI có thể phân tích dữ liệu này để suy luận ra thói quen sinh hoạt, tình trạng sức khoẻ, thậm chí cả các mối quan hệ của em. Những thông tin này có thể bị tin tặc tấn công hoặc bị bán cho các công ty quảng cáo để họ nhắm đúng đối tượng và giới thiệu sản phẩm hoặc dịch vụ đến em một cách chính xác.\nb) Quyền được đảm bảo an toàn\nQuyền được đảm bảo an toàn là sự bảo vệ cơ bản nhất giúp chúng ta tránh khỏi những tổn hại về thể chất, tinh thần và danh dự. Thế nhưng, không gian số ngày nay lại phải đối mặt với những hình thức tấn công mới, khi AI có thể trở thành một công cụ để tự động hoá và khuếch đại các hành vi gây hại trên quy mô lớn, biến công nghệ thành một vũ khí tiềm tàng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "9d256a65ba6eddef90570fa82c1661b6c5936026",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1683,
+      "length_token": 818,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c90277f960d74b71ef98e218ad2df85a32442384",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nQuyền được đảm bảo an toàn là sự bảo vệ cơ bản nhất giúp chúng ta tránh khỏi những tổn hại về thể chất, tinh thần và danh dự. Thế nhưng, không gian số ngày nay lại phải đối mặt với những hình thức tấn công mới, khi AI có thể trở thành một công cụ để tự động hoá và khuếch đại các hành vi gây hại trên quy mô lớn, biến công nghệ thành một vũ khí tiềm tàng.\nVí dụ: Công nghệ Deepfake sử dụng AI để tạo ra các video, hình ảnh giả mạo cực kì chân thực. Kẻ xấu có thể dùng nó để ghép mặt một người vào các tình huống không phù hợp nhằm mục đích bắt nạt, bôi nhọ danh dự hoặc lan truyền thông tin sai lệch, gây ra những tổn thương tinh thần nghiêm trọng.\nc) Quyền được hiểu biết thông tin đầy đủ, minh bạch\nĐây là quyền được tiếp cận các nguồn tin đa chiều về một vấn đề, để có thể tự mình suy xét và đưa ra quan điểm độc lập. Quyền này cũng bao gồm việc được biết lí do tại sao một hệ thống lại đưa ra những gợi ý hay quyết định ảnh hưởng đến chúng ta. Dù vậy, quyền này đang bị xói mòn một cách âm thầm bởi cách các thuật toán vận hành.\nVí dụ: Khi em tìm hiểu về một vấn đề có nhiều tranh cãi, các nền tảng mạng xã hội sẽ dùng AI để phân tích những bài viết, video đầu tiên em xem. Nếu em có xu hướng xem các nội dung ủng hộ quan điểm nào đó, AI sẽ nhanh chóng học và ưu tiên hiển thị thêm nhiều nội dung khác cũng ủng hộ quan điểm này, đồng thời hạ thấp hoặc có thể không hiển thị các phân tích sâu sắc từ các quan điểm khác. Dần dần, thế giới quan của em bị thu hẹp lại, khiến em tin rằng quan điểm của mình là duy nhất và mất đi khả năng đối thoại một cách xây dựng với những người có suy nghĩ khác.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "eb35c2e0fc15378c1bfb7f1625a6a63e3b551856",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1356,
+      "length_token": 655,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "c90277f960d74b71ef98e218ad2df85a32442384",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nVí dụ: Khi em tìm hiểu về một vấn đề có nhiều tranh cãi, các nền tảng mạng xã hội sẽ dùng AI để phân tích những bài viết, video đầu tiên em xem. Nếu em có xu hướng xem các nội dung ủng hộ quan điểm nào đó, AI sẽ nhanh chóng học và ưu tiên hiển thị thêm nhiều nội dung khác cũng ủng hộ quan điểm này, đồng thời hạ thấp hoặc có thể không hiển thị các phân tích sâu sắc từ các quan điểm khác. Dần dần, thế giới quan của em bị thu hẹp lại, khiến em tin rằng quan điểm của mình là duy nhất và mất đi khả năng đối thoại một cách xây dựng với những người có suy nghĩ khác.\nd) Quyền được đối xử công bằng\nQuyền được đối xử công bằng đảm bảo rằng không ai bị phân biệt đối xử dựa trên các đặc điểm cá nhân như giới tính, vùng miền hay hoàn cảnh gia đình. Thế nhưng, quyền này lại đang bị đe doạ bởi những định kiến ẩn sâu trong các thuật toán AI. Lí do là vì AI học hỏi từ dữ liệu trong quá khứ do con người cung cấp và những dữ liệu này thường chứa đựng sẵn các định kiến xã hội, sau đó AI sẽ tái tạo lại chúng một cách máy móc.\nVí dụ: Một hệ thống AI được dùng để sàng lọc hồ sơ xin việc. Nếu dữ liệu lịch sử cho thấy các vị trí lãnh đạo thường do nam giới đảm nhiệm, AI có thể tự động đánh giá thấp hồ sơ của các ứng viên nữ, dù họ có năng lực và kinh nghiệm hoàn toàn tương đương.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6c97a86d56636193b3535d0b8b3d087e67e659ae",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 5235,
+      "length_token": 2524,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\nDù mang lại nhiều lợi ích, AI cũng có thể ảnh hưởng tiêu cực đến các Quyền con người cơ bản. Quá trình phát triển và ứng dụng công nghệ này có nguy cơ xâm phạm đến Quyền riêng tư và bảo mật dữ liệu, đe doạ Quyền được đảm bảo an toàn, giới hạn Quyền được hiểu biết thông tin đầy đủ, minh bạch và thách thức Quyền được đối xử công bằng. Hiểu rõ những rủi ro này là bước đầu tiên để trở thành người dùng công nghệ có trách nhiệm.\n2. Thảo luận một số giải pháp bảo vệ quyền con người trong kỉ nguyên AI\nChủ đề thảo luận: Em hãy cùng các bạn trong lớp thảo luận để đề xuất các hành động, giải pháp nhằm bảo vệ các quyền cơ bản của con người trước các tác động của AI.\nGợi ý các bước thực hiện:\nBước 1. Chỉ ra một số tình huống hoặc ví dụ cụ thể về việc AI có thể ảnh hưởng đến các quyền cơ bản của con người.\nBước 2. Với mỗi tình huống, phân tích các nguyên nhân dẫn đến rủi ro trong tình huống đó (từ phía người dùng, nhà phát triển, hay từ chính thuật toán).\nBước 3. Đề xuất các hành động, giải pháp cụ thể để phòng tránh rủi ro và bảo vệ quyền con người, từ góc độ người dùng và nhà phát triển.\nBước 4. Chia sẻ với các bạn trong lớp và tổng hợp các ý kiến.\n3. Bảo vệ quyền con người trong kỉ nguyên AI\na) Sức mạnh từ lựa chọn cá nhân\nMỗi hành động nhỏ của em đều có thể góp phần định hình thế giới công nghệ.\n- -bảo vệ Quyền riêng tư và bảo mật dữ liệu:\n+ Hãy giữ thói quen kiểm tra mục Quyền truy cập trước khi cài đặt ứng dụng mới.\n+ Luôn đặt ra những câu hỏi như: Một ứng dụng chỉnh sửa ảnh có thực sự cần truy cập vào danh bạ và vị trí của mình không? Hãy mạnh dạn từ chối những yêu cầu không cần thiết.\n+ Thường xuyên rà soát lại cài đặt bảo mật trên các tài khoản mạng xã hội, giới hạn những thông tin được chia sẻ công khai.\n- -bảo vệ Quyền được đảm bảo an toàn:\n+ Hãy rèn luyện tư duy phản biện trước mọi thông tin. Khi thấy một video hoặc hình ảnh gây sốc, hãy tự hỏi: Thông tin này có đáng tin không? Có dấu hiệu nào của sản phẩm deepfake không? trước khi tin hoặc chia sẻ.\n+ Chủ động trang bị các kĩ năng nhận diện lừa đảo trực tuyến và các hình thức tấn công mạng khác.\n- -bảo vệ Quyền được hiểu biết thông tin đầy đủ, minh bạch:\n+ Hãy cố gắng theo dõi các nguồn tin tức chính thống hoặc các kênh sáng tạo nội dung có góc nhìn đa dạng, thậm chí trái ngược với quan điểm của em.\n+ Sử dụng nhiều công cụ tìm kiếm khác nhau thay vì chỉ phụ thuộc vào một nền tảng duy nhất để có được một bức tranh thông tin toàn cảnh hơn.\n- -bảo vệ Quyền được đối xử công bằng: Khi sử dụng một công cụ AI và nhận thấy kết quả có sự thiên vị hoặc định kiến (về giới tính, chủng tộc), hãy sử dụng tính năng Gửi phản hồi tới nhà phát triển để giúp họ nhận ra và tìm cách khắc phục sai sót.\nb) Sức mạnh từ hành động tập thể\nNếu mỗi cá nhân có thể tạo ra thay đổi thì một cộng đồng có thể tạo ra một làn sóng.\n- -tạo ra các cuộc thảo luận để bảo vệ Quyền được đảm bảo an toàn: Em có thể bắt đầu một cuộc thảo luận trong lớp hoặc câu lạc bộ về các vấn đề như tin giả hay bắt nạt trên mạng. Việc cùng nhau nâng cao nhận thức và chia sẻ cách phòng tránh chính là hành động để bảo vệ lẫn nhau.\n- -xây dựng các dự án nhỏ để thúc đẩy Quyền riêng tư và an toàn: Em và các bạn có thể thực hiện các dự án thiết thực như xây dựng một bộ quy tắc ứng xử trên mạng xã hội cho cả lớp hoặc thiết kế ấn phẩm truyền thông để giải thích về rủi ro, những mặt trái của AI và cách phòng tránh.\n- -gửi phản hồi có trọng lượng để yêu cầu Quyền được đối xử công bằng: Một phản hồi về lỗi của AI có thể bị bỏ qua, nhưng nếu nhiều người dùng cùng báo cáo về một vấn đề (ví dụ: AI tìm kiếm hình ảnh cho ra kết quả rập khuôn), các nhà phát triển sẽ phải lắng nghe và ưu tiên cải tiến, khắc phục.\n- -lên tiếng để yêu cầu Quyền được hiểu biết thông tin đầy đủ, minh bạch: Các em có thể bắt đầu từ việc đơn giản là cùng nhau giải mã các điều khoản sử dụng phức tạp. Ngoài ra, các em có thể đưa ra những câu hỏi có trọng tâm để đặt công khai trên các kênh chính thức của nhà phát triển.\n1. Em đồng ý với mỗi nhận định dưới đây hay không? Vì sao?\n- a) Việc một ứng dụng bản đồ trên điện thoại ghi lại các địa điểm em thường xuyên đến là hoàn toàn bình thường và không ảnh hưởng đến quyền riêng tư.\n- b) Khi AI gợi ý các nội dung mà em thích, điều đó luôn có lợi vì giúp em tiết kiệm thời gian tìm kiếm.\n- c) Khi sử dụng một công cụ AI và nhận thấy kết quả có sự thiên vị, việc gửi phản hồi cho nhà phát triển là một hành động cần thiết để góp phần cải thiện công nghệ.\n- d) Công nghệ Deepfake chỉ là một công cụ giải trí vô hại.\n- e) Chỉ những người làm trong ngành công nghệ mới cần quan tâm đến các vấn đề về quyền con người trong kỉ nguyên AI.\n2. Một công ty sử dụng AI để chấm điểm và xếp hạng nhân viên dựa trên hiệu suất làm việc được camera ghi lại. AI cho rằng những nhân viên thường xuyên rời khỏi bàn làm việc có hiệu suất thấp. Tuy nhiên, AI không phân biệt được một nhân viên rời bàn để đi nghỉ ngơi, tán gẫu với một nhân viên khác hay để gặp gỡ, trao đổi công việc với các bộ phận khác.\n\n## Luyện tập:\n- a) Hệ thống AI này đã vi phạm Quyền được đối xử công bằng như thế nào?\n- b) Theo em, nguyên nhân của sự bất công này đến từ đâu (dữ liệu đầu vào, thiết kế thuật toán, hay cách thức áp dụng)?\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 8,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "30614adf9982eb8ef615176c69fb5659f367b557",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 215,
+      "length_token": 98,
+      "source_file": "ttnt\\Lop12\\LT\\lesson8.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop12/LT/lesson8/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "### Vận dụng:\nEm hãy tạo một sản phẩm truyền thông (poster, video,…) để kêu gọi mọi người chung tay hành động bảo vệ quyền con người trong kỉ nguyên AI.\n[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 12 Bài 8\"]"
+  }
+]

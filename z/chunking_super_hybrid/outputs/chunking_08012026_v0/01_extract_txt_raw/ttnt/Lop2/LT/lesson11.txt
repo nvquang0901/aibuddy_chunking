@@ -1,0 +1,74 @@
+BÀI 11. SỰ THIÊN VỊ CỦA AI
+林爪
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Hiểu rằng máy thông minh không có cảm xúc nhưng đôi khi cũng có thể đưa ra kết quả thiên vị (chưa công bằng), do cách con người dạy hoặc do thiếu thông tin.
+- Nhận ra được các tình huống mà máy thông minh đưa ra kết quả thiên vị.
+
+## Heading: Khởi động
+
+Ngày nay, trong các trận đá bóng, người ta sử dụng máy thông minh để theo dõi cách chơi và chấm điểm cho cầu thủ. Trong trận bóng vừa rồi, cầu thủ Hùng được máy chấm cao điểm nhất đội vì ghi được bàn thắng.
+Hình 1. Máy thông minh chỉ tính điểm cho cầu thủ vừa ghi bàn thắng.
+
+## Heading: Câu hỏi
+
+- Theo em, nếu chỉ dựa vào số  bàn  thắng  để  chấm  điểm thì đã công bằng chưa?
+Vì sao?
+- Ngoài việc ghi bàn, cầu thủ còn có những đóng góp nào khác cần được ghi nhận?
+
+## Heading: Khám phá
+
+1. Nhận diện tình huống máy đưa ra kết quả không công bằng
+Máy thông minh trong ví dụ trên đã thiên vị cầu thủ ghi bàn. Nhiều máy thông minh khác cũng có thể đưa ra những kết quả thiên vị.
+Dũng dạy chiếc máy nhận dạng con mèo để mỗi khi thấy mèo thì máy sẽ lấy ra một ít thức ăn. Khi dạy, Dũng chỉ dùng các hình ảnh mèo màu trắng (hình 2). Nhờ vậy, máy nhận ra mèo trắng khá tốt. Nhưng đến lúc một con mèo đen đứng trước máy, chiếc máy lại không lấy ra thức ăn. Trên màn hình hiện ra kí hiệu màu đỏ mang nghĩa "không nhận ra" (hình 3).
+Hình 2. Các ví dụ mà Dũng sử dụng để dạy máy.
+Hình 3. Máy không nhận dạng được mèo đen là con mèo.
+Như vậy, chiếc máy đã đưa ra kết quả chưa công bằng: chỉ nhận ra mèo trắng, nhưng không nhận ra mèo đen cũng là mèo.
+
+## Heading: Câu hỏi
+
+Chọn câu trả lời đúng:
+Vì sao chiếc máy không lấy ra thức ăn khi con mèo đen đứng phía trước?
+- A. Vì mèo đen không đáng yêu bằng mèo trắng.
+- B. Vì máy hết thức ăn.
+- C. Vì máy không nhận dạng được mèo đen là con mèo.
+
+## Heading: Ghi nhớ
+
+Máy móc thông minh cũng có sự thiên vị. Điều này có thể khiến cho máy đưa ra các quyết định sai.
+2. Dạy máy đủ thông tin để không thiên vị
+Nếu Dũng cho máy học cả hình mèo trắng và mèo đen (với nhiều tư thế khác nhau), thì máy sẽ hiểu rằng: Con mèo có thể có nhiều màu lông khác nhau. Dù trắng hay đen thì đều là mèo.
+Khi đó, chiếc máy sẽ không bỏ sót con mèo nào và sẽ lấy ra thức ăn cho cả mèo trắng, mèo đen (hình 4).
+Hình 4. Máy đã nhận dạng được mèo đen là con mèo.
+Chọn câu trả lời đúng:
+Theo em, Dũng cần làm gì để máy thông minh nhận ra được cả mèo trắng và mèo đen?
+- A. Chỉ cho máy xem thêm hình mèo trắng.
+- B. Cho máy xem thêm hình mèo trắng và mèo đen.
+- C. Không cần dạy thêm gì nữa.
+
+## Heading: Ghi nhớ
+
+Sự thiên vị của máy móc là do các ví dụ dùng để dạy máy chưa đầy đủ.
+
+## Heading: Câu hỏi
+
+## Heading: Luyện tập
+
+1. Trong thư viện của trường, cô thủ thư nhờ một máy thông minh gợi ý sách cho học sinh lớp 3 mượn. Máy được dạy từ dữ liệu cũ, trong đó nhiều học sinh trước đây thường mượn truyện cổ tích. Vì vậy, khi các bạn tìm sách, máy chỉ gợi ý toàn truyện cổ tích. Các bạn muốn đọc truyện khoa học, truyện trinh thám hay truyện tranh thì không được gợi ý.
+Chọn câu trả lời đúng: Theo em, những nhận xét nào dưới đây là đúng?
+- A. Máy gợi ý công bằng vì tất cả đều được đọc cổ tích.
+- B. Máy có thể thiên vị cho truyện cổ tích, vì dữ liệu dạy nó thiên về loại sách đó.
+- C. Máy làm vậy vì nó thích truyện cổ tích hơn các loại sách khác.
+2. Chọn Đúng hoặc Sai cho mỗi câu sau:
+- A. Máy móc không bao giờ thiên vị.
+- B. Sự thiên vị của máy móc có thể gây hại tới người dùng.
+- C. Dạy máy học từ các ví dụ không đầy đủ có thể khiến máy móc thiên vị.
+3. Hãy nêu ví dụ về sự thiên vị của máy thông minh trong đời sống.
+
+## Heading: Vận dụng
+
+Trong lớp, có một chiếc máy phát kẹo thông minh. Máy sẽ phát kẹo khi nhìn thấy học sinh giơ tay. Máy nhận ra các bạn đeo kính nên phát kẹo. Các bạn không đeo kính giơ tay thì máy lại không phát kẹo.
+- Máy đã phát kẹo công bằng chưa? Vì sao?
+- Em có ý tưởng nào để máy không bỏ sót các bạn không đeo kính không?

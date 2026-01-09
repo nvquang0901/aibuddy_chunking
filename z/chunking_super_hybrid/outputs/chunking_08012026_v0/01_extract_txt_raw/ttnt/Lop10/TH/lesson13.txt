@@ -1,0 +1,148 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Thực hành quy trình tạo một sản phẩm sáng tạo có sử dụng AI tạo sinh.
+- Kết hợp nội dung do LLM tạo ra và hình ảnh do AI tạo ảnh sinh ra để hoàn thiện sản phẩm sáng tạo.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Để thực hiện một sản phẩm sáng tạo có sử dụng AI, em cần xác định rõ mục tiêu, tương tác có định hướng với AI, kiểm tra và chỉnh sửa kết quả đầu ra, đảm bảo đạo đức khi sử dụng công cụ và phát triển kĩ năng cá nhân trong quá trình thực hiện.
+- 13.1. Trong buổi họp đầu tiên của nhóm làm video tổng kết học kì, bạn An đề xuất quay video ngay các cảnh lớp học để tiết kiệm thời gian. Tuy nhiên, trước khi quay video, nhóm cần thực hiện bước nào sau đây?
+- A. Chọn nhạc nền và hiệu ứng chuyển cảnh để tăng hấp dẫn cho video.
+- B. Lên kế hoạch tổng thể, xác định nội dung chính và phân chia công việc rõ ràng.
+- C. Xem lại video mẫu của lớp khác để có thêm ý tưởng.
+- D. Viết kịch bản chi tiết từng phần lời dẫn rồi mới quay.
+
+## Heading: Câu hỏi và bài tập
+
+- 13.2. Nhóm bạn Mai sử dụng AI để viết lời dẫn cho video nhưng nội dung nhận được khá chung chung, chưa thể hiện đúng tinh thần của lớp trong học kì vừa qua. Để cải thiện kết quả, nhóm nên:
+- A. Cho AI tự viết lại theo ngôn ngữ tự do, không cần quy định gì thêm.
+- B. Viết prompt có thông tin cụ thể như tên lớp, cảm xúc, hoạt động nổi bật và giọng văn mong muốn.
+- C. Giao toàn bộ phần viết lời dẫn cho một bạn giỏi Văn trong lớp.
+- D. Giữ nguyên lời dẫn, chỉ chỉnh sửa ngữ pháp bằng công cụ AI khác.
+- 13.3. Trong quá trình viết lời dẫn bằng AI, nhóm bạn Hưng phát hiện có đoạn nhắc đến 'nghỉ đông' là không đúng với thực tế trường học ở Việt Nam. Để đảm bảo nội dung phù hợp, nhóm nên:
+- A. Giữ nguyên vì phần đó viết hay và không ảnh hưởng nhiều.
+- B. Thay đoạn đó bằng một nội dung khác, ví dụ như nói về dịp tổng kết học kì tại trường.
+- C. Gộp đoạn này vào phần nói về hoạt động ngoại khoá để không bỏ phí nội dung.
+- D. Bỏ toàn bộ phần do AI viết và tự viết lại bằng tay.
+- 13.4. Nhóm bạn Lan sử dụng AI để tạo ảnh bìa cho video, nhưng ảnh không thể hiện đúng không gian lớp học hay tinh thần học tập. Nhóm bạn Lan nên thực hiện điều gì sau đây?
+- A. Tải ảnh lớp học trên mạng và thay vào cho nhanh.
+- B. Viết lại prompt, yêu cầu rõ ràng về số lượng học sinh, bối cảnh lớp học, ánh sáng, hoạt động cụ thể và dòng chữ tên lớp.
+- C. Sử dụng phần mềm tăng độ nét cho ảnh cũ để tiết kiệm thời gian.
+- D. Giữ lại ảnh đó và ghép thêm biểu tượng học tập như sách vở hoặc đồng phục.
+- 13.5. Trong phần lời dẫn của video, nhóm bạn Quân dùng đoạn văn do AI viết nhưng khi thu âm nghe chưa tự nhiên, thiếu sự gần gũi với học sinh. Nhóm bạn Quân nên:
+- A. Giữ nguyên lời dẫn và thay đổi nhạc nền.
+- B. Nhờ một bạn trong lớp đọc lại bằng giọng thân thiện và sửa lời dẫn thành văn nói phù hợp.
+- C. Loại bỏ lời dẫn và chỉ để hình ảnh chạy kèm nhạc nền.
+- D. Chỉnh từng từ ngữ cho giống phong cách thơ để nghe sinh động hơn.
+- 13.6. Sau khi hoàn thành video tổng kết, nhóm bạn Duy muốn đảm bảo sản phẩm trình chiếu thật mạch lạc. Hành động nào sau đây là cần thiết nhất?
+- A. Đăng video lên mạng xã hội lớp để lấy phản hồi từ bạn bè.
+- B. Duyệt toàn bộ nội dung, hình ảnh, lời dẫn và âm thanh để đảm bảo thống nhất và không có sai sót.
+- C. Gửi video cho giáo viên chủ nhiệm duyệt trước khi chỉnh sửa.
+- D. Thêm hiệu ứng hài hước để video không bị khô khan.
+5. 13.7. Trong quá trình viết lời dẫn cho video, nhóm bạn Hảo muốn nội dung thể hiện rõ tinh thần đoàn kết và sự trưởng thành của lớp. Prompt nào dưới đây là hiệu quả nhất?
+- A. ' Viết lời dẫn nói về lớp học vui vẻ '.
+- B. ' Viết đoạn mở đầu video tổng kết học kì cho lớp 10A4, giọng văn cảm xúc, thể hiện tinh thần vượt khó và trưởng thành '.
+- C. ' Lời dẫn tổng kết lớp tôi học giỏi, đoàn kết, mạnh mẽ '.
+- D. ' Lời giới thiệu lớp học có thành tích nổi bật trong năm học '.
+10. 13.8. Trong lúc thiết kế phần kết thúc cho video tổng kết học kì, nhóm bạn Trang muốn thể hiện thông điệp 'mỗi chúng ta là một phần đặc biệt của lớp 10A5'. Tuy nhiên, nội dung AI tạo ra nghe chung chung và không phản ánh đặc điểm của lớp. Nhóm nên làm việc nào sau đây?
+- A. Giữ nguyên nội dung vì phần kết không quan trọng như phần mở đầu.
+- B. Yêu cầu AI viết lại, đưa thêm thông tin về những cá nhân tiêu biểu hoặc nét riêng của lớp.
+- C. Cắt bỏ phần kết thúc để rút ngắn thời lượng video.
+- D. Dùng ảnh lớp thay cho nội dung văn bản để tránh viết lại.
+15. 13.9. Sau khi hoàn thiện ảnh bìa bằng AI, nhóm bạn Linh phát hiện tên lớp bị viết sai chính tả thành '10AA'. Hành động nào sau đây là phù hợp nhất?
+- A. Chỉnh sửa tên bằng phần mềm thiết kế ảnh để tiết kiệm thời gian.
+- B. Tạo ảnh mới từ đầu với prompt rõ ràng về tên lớp và kiểm tra kĩ trước khi lưu.
+- C. Xoá tên lớp khỏi ảnh để tránh lỗi sai chính tả.
+- D. Sử dụng ảnh đó vì phần còn lại vẫn đẹp.
+20. 13.10. Trong khi phân vai làm video, nhóm bạn Vy có một bạn không muốn xuất hiện trước ống kính. Nhóm nên xử lí thế nào để bạn đó vẫn có thể đóng góp vào sản phẩm?
+- A. Giao cho bạn đó việc dựng video, viết lời dẫn hoặc làm hậu kì vì không cần xuất hiện.
+- B. Khuyến khích bạn thử xuất hiện bằng cách đóng vai phụ.
+- C. Cho bạn đó theo dõi nhóm để học hỏi và không làm gì cụ thể.
+- D. Để bạn đổi sang nhóm khác phù hợp hơn với sở thích cá nhân.
+13.11. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                        | Đúng   | Sai   |
+|----------------------------------------------------------------------------------|--------|-------|
+| a) Prompt càng cụ thể, nội dung AI tạo ra càng sát với mong muốn.                |        |       |
+| b) Khi dùng AI tạo ảnh bìa, chỉ cần gõ ' Tạo ảnh lớp học đẹp ' là đủ.            |        |       |
+| c) Nội dung do AI viết ra luôn chính xác và không cần chỉnh sửa.                 |        |       |
+| d) Có thể kết hợp nội dung AI tạo ra với sáng tạo cá nhân để tạo sản phẩm riêng. |        |       |
+- 13.12. Em hãy mô tả các bước chính để tạo ra một sản phẩm video tổng kết học kì có sử dụng AI hỗ trợ. Em có thể trình bày dưới dạng liệt kê hoặc sơ đồ.
+- 13.13. Em vừa dùng AI để viết lời dẫn cho video lớp. Tuy nhiên, nội dung còn chung chung và thiếu những trải nghiệm riêng của lớp em. Em sẽ làm gì để cải thiện sản phẩm?
+
+## Heading: Thực hành
+
+Nhiệm vụ 13.1. Thiết kế tập san với sự hỗ trợ của AI
+Em và các bạn sẽ cùng tạo ra một tập san số với tiêu đề 'lưu bút - Từ trái tim ba mẹ' để tổng kết học kì. Mỗi nhóm sẽ phụ trách một phần nội dung trong tập san và sử dụng công cụ AI để hỗ trợ viết lời, tạo hình minh hoạ hoặc trình bày. Tập san có thể trình bày dưới dạng bản trình chiếu, bản PDF hoặc bản in.
+Yêu cầu sản phẩm:
+-   Tập san có tối thiểu 3 mục nội dung: lời ngỏ, khoảnh khắc đáng nhớ, lời nhắn phụ huynh.
+-   Sản phẩm trình bày rõ ràng, sinh động, có thể chia sẻ trực tuyến hoặc in ấn.
+-   Nội dung thể hiện được cá tính lớp học và cảm xúc của từng nhóm.
+Hướng dẫn:
+Bước 1. Thống nhất chủ đề và chia nhóm.
+Cả lớp cùng thống nhất chủ đề chung của tập san, lựa chọn hình thức trình bày (trình chiếu, bản PDF hoặc bản in), và xác định bố cục tối thiểu gồm 3 phần nội dung. Sau đó, chia thành các nhóm nhỏ (3 - 4 học sinh) để thực hiện từng phần. Mỗi phần cần được xây dựng dựa trên trải nghiệm thật, cảm xúc thật, thể hiện sự trân trọng, chân thành.
+Bước 2. Viết lời ngỏ mở đầu tập san.
+| Mục nội dung                       | Nhiệm vụ chính                                                                                             | Gợi ý sử dụng AI hỗ trợ                                                  |
+|------------------------------------|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| Lời ngỏ                            | Viết lời mở đầu tập san thể hiện cảm xúc và tinh thần chung của lớp.                                       | Viết từ suy nghĩ cá nhân, dùng AI để sửa lỗi chính tả, ngữ pháp nếu cần. |
+| Khoảnh khắc đáng nhớ với phụ huynh | Ghi lại một kỉ niệm đáng nhớ giữa học sinh và phụ huynh, hoặc sự kiện nhỏ thể hiện sự quan tâm của cha mẹ. | AI hỗ trợ chỉnh lỗi ngữ pháp, không tự biên tập lại nội dung.            |
+| Lời nhắn của phụ huynh             | Ghi lại lời chia sẻ, động viên thật của phụ huynh gửi tới tập thể lớp.                                     | AI hỗ trợ kiểm tra chính tả và trình bày câu chữ rõ ràng hơn.            |
+Bước 2.1. Xác định nội dung lời ngỏ.
+-   Lời ngỏ là phần mở đầu quan trọng của tập san, thể hiện tinh thần chung và cảm xúc của cả lớp sau một học kì.
+-   Nội dung có thể xoay quanh sự trưởng thành, tình cảm gắn bó, những thử thách đã vượt qua hoặc những kỉ niệm khó quên của cả lớp.
+Bước 2.2. Viết lời ngỏ bằng cảm xúc thật.
+-   Nhóm phân công một hoặc hai bạn viết lời ngỏ dựa trên cảm nhận cá nhân và trải nghiệm thực tế trong học kì.
+-   Không sử dụng AI để tạo nội dung ở bước này. Lời ngỏ cần mang cảm xúc chân thành, riêng biệt và thể hiện được tiếng nói thật của lớp.
+Bước 2.3. Biên tập lại bằng AI (nếu cần).
+-   Sau khi viết xong bản thô, nhóm có thể dùng AI để hỗ trợ điều chỉnh câu từ sao cho lời văn rõ ràng, mượt mà và và sửa lỗi chính tả, ngữ pháp.
+-   Đảm bảo AI không thay đổi nội dung gốc hoặc thêm ý mới không có trong bản viết ban đầu.
+Bước 3. Ghi lại khoảnh khắc đáng nhớ với phụ huynh.
+Bước 3.1. Lựa chọn khoảnh khắc
+Em hãy lựa chọn một hoặc hai khoảnh khắc đáng nhớ trong học kì có sự đồng hành hoặc động viên của cha mẹ, ví dụ như lúc em chuẩn bị kiểm tra, nhận được lời nhắn nhủ từ phụ huynh, hoặc được cha mẹ âm thầm hỗ trợ trong hoạt động học tập.
+Bước 3.2. Viết đoạn mô tả hoặc cảm xúc.
+Em viết một đoạn văn ngắn để chia sẻ cảm xúc của mình về khoảnh khắc đó. Em có thể nhờ AI kiểm tra lỗi chính tả hoặc ngữ pháp nhưng không dùng AI để sáng tác thay nội dung.
+Bước 3.3. Minh hoạ sự kiện bằng hình ảnh.
+-   Sử dụng ảnh thật, ảnh vẽ tay hoặc ảnh AI tạo ra từ Canva AI, DALL·E.
+-   Gắn ảnh vào bài viết kèm chú thích ngắn.
+Bước 4. Lời nhắn gửi từ ba mẹ.
+Bước 4.1. Liên hệ với phụ huynh đại diện.
+Em có thể nhờ bạn trong lớp kết nối với phụ huynh là thành viên Ban đại diện cha mẹ học sinh để mời gửi lời nhắn tới tập thể lớp. Việc liên hệ có thể thực hiện bằng nhiều cách như: gọi điện, nhắn tin, gửi email hoặc gọi video.
+Bước 4.2. Phỏng vấn và ghi nhận lời nhắn.
+Nhóm chuẩn bị một vài câu hỏi gợi ý (ví dụ: 'bác có điều gì muốn nhắn gửi tới lớp nhân dịp cuối học kì?', 'bác cảm nhận gì về sự trưởng thành của lớp trong học kì này?'…). Sau đó, nhóm ghi lại nội dung bằng cách ghi âm hoặc ghi chép cẩn thận.
+Bước 4.3. Biên tập lời nhắn cho phù hợp.
+Nhóm viết lại lời nhắn theo đúng nội dung được chia sẻ, chỉ chỉnh sửa lỗi chính tả và ngữ pháp, không tự ý thay đổi hoặc thêm nội dung
+Sử dụng AI để tạo hình minh hoạ cho phù hợp.
+Bước 5. Thiết kế ảnh minh hoạ và trình bày tập san.
+Bước 5.1. Tạo ảnh minh hoạ phù hợp với nội dung từng mục.
+-   Dùng công cụ như Canva, DALL·E hoặc kết hợp ảnh chụp lớp - ảnh vẽ tay ảnh mô phỏng.
+-   Mỗi phần nên có ảnh đi kèm hoặc biểu tượng cảm xúc phù hợp.
+Bước 5.2. Thiết kế tập san.
+-   Dùng Google Slides, Canva, Book Creator hoặc Notion.
+-   Đảm bảo thiết kế rõ ràng, thống nhất, dễ đọc và đẹp mắt.
+-   Có thể thêm hiệu ứng chuyển động nếu trình bày dạng slideshow.
+Bước 6. Giới thiệu và chia sẻ sản phẩm.
+-   Mỗi nhóm lần lượt giới thiệu phần mình thực hiện.
+-   Cả lớp cùng phản hồi, góp ý.
+-   Giáo viên nhận xét, đánh giá kết quả thực hiện và tinh thần hợp tác, sáng tạo.
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH
+Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: LƯU THẾ SƠN - NGUYỄN THANH GIANG Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LƯU THẾ SƠN - NGUYỄN THANH GIANG
+Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+THỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 10
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...

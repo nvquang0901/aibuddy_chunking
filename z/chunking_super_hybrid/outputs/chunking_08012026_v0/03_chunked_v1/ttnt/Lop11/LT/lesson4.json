@@ -1,0 +1,191 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9e5ec6acca45d584fe97d8ec051351379464e18a",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 758,
+      "length_token": 367,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Mục tiêu:\n\n## Khởi động:\nLan cần viết báo cáo về kinh tế và xã hội Nhật Bản năm 2025. Khi dùng một mô hình ngôn ngữ lớn (LLM), Lan nhận được bài viết trôi chảy nhưng nhiều thông tin sai hoặc cũ (từ năm 2021). Sau đó, Lan chọn chế độ Search the web : mô hình truy xuất nguồn mới, bổ sung vào ngữ cảnh và tạo báo cáo kèm liên kết đáng tin cậy.\nEm hãy cho biết:\n1. Vì sao LLM ban đầu trả lời sai hoặc lỗi thời?\n2. Khi dùng Search the web , mô hình đã thực hiện những bước nào để cho kết quả chính xác và đáng tin hơn? (gợi ý: truy xuất - tăng cường - sinh câu trả lời).\n3. So sánh câu trả lời của LLM thường và LLM có truy xuất khác nhau thế nào về tính cập nhật, độ tin cậy và nguồn tham khảo?"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "3d38e99f84c4569e346ed198dd686acb57eb25e6",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 366,
+      "length_token": 163,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được RAG (retrieval-augmented Generation) là gì và lí do cần bổ sung RAG vào mô hình ngôn ngữ lớn (LLM).\n- Trình bày được ba bước hoạt động của RAG: truy xuất, tăng cường, sinh câu trả lời.\n- Phân biệt được LLM thường và LLM dùng RAG qua ví dụ đơn giản."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "19190641383d43331d4e7ec3fc78e673cc15b936",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1276,
+      "length_token": 624,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Khám phá:\n1. Giới thiệu về RAG\nTrong tình huống ở phần Khởi động, khi Lan dùng chế độ mặc định, mô hình chỉ sử dụng dữ liệu huấn luyện cũ. Vì vậy, kết quả trả về có thông tin sai hoặc lỗi thời. Do mô hình không cung cấp nguồn, việc kiểm chứng nội dung cũng khó khăn.\nTrong Bài 3, ta biết rằng một trong những hạn chế lớn nhất của LLM là kết quả phụ thuộc nhiều vào dữ liệu huấn luyện. Khi dữ liệu huấn luyện bị cũ, sai hoặc thiếu, LLM có thể đưa ra câu trả lời có thông tin cũ, sai hoặc bịa đặt. Nhằm nâng cao độ chính xác và độ tin cậy cho mô hình, kĩ thuật RAG (retrieval-augmented Generation) được ra đời. Với kĩ thuật RAG, mô hình sử dụng thêm dữ liệu bên ngoài (dữ liệu riêng, dữ liệu kiểm chứng được nguồn,…) để tạo ra câu trả lời mà không cần huấn luyện lại.\nKhi sử dụng kĩ thuật RAG, do sử dụng thêm dữ liệu bên ngoài, nội dung tạo ra chính xác và cập nhật hơn, giảm tình trạng bịa đặt (hallucination). Việc cho phép sử dụng dữ liệu riêng của tổ chức và kiểm chứng được nguồn giúp kết quả đáng tin cậy và phù hợp hơn với nhu cầu thực tế.\nVí dụ: Chatgpt-4, chế độ Search the web , ngoài dữ liệu huấn luyện còn sử dụng dữ liệu mới hơn tìm được trên Internet.\nHình 4.1. Các nguồn dữ liệu cho kĩ thuật RAG"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c6526e2bb810ccec0bcd750f3a04b708323e12a2",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 1188,
+      "length_token": 528,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Ghi nhớ:\n- Kĩ thuật RAG (retrieval-augmented Generation) là cách để LLM kết hợp dữ liệu bên ngoài với dữ liệu huấn luyện, giúp bổ sung thông tin mới.\n- Nhờ sử dụng thêm dữ liệu có nguồn tin cậy và cập nhật, RAG cho câu trả lời chính xác hơn và giảm sai lệch mà không cần huấn luyện lại.\n2. Nguyên lí hoạt động của RAG\nKhi Lan sử dụng tuỳ chọn Search the web của Chatgpt, Chatgpt sẽ tìm kiếm những thông tin liên quan trên Internet. Chatgpt bổ sung những thông tin này vào prompt ban đầu trước khi tạo ra câu trả lời . Vì vậy, kết quả thu được có những thông tin mới nhất. Tìm kiếm, bổ sung thông tin tìm được vào prompt và tạo ra câu trả lời là ba bước chính khi LLM sử dụng RAG.\nQuy trình hoạt động gồm ba bước chính của RAG như sau:\n- -truy xuất : Mô hình tìm các thông tin liên quan từ kho dữ liệu bên ngoài (dữ liệu riêng, Internet, dữ liệu kiểm chứng được nguồn,…).\n- Tăng cường: Các thông tin này được đưa vào cùng với câu hỏi để cung cấp thêm ngữ cảnh.\n- -sinh câu trả lời: Mô hình dựa trên cả câu hỏi và thông tin tìm được để tạo ra câu trả lời chính xác và đáng tin cậy hơn.\nHình 4.2. Nguyên lí hoạt động của RAG"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3c619aad5f08e3d82996b89a7f0238d01212c32a",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2720,
+      "length_token": 1289,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Ghi nhớ:\nQuy trình hoạt động của RAG có ba bước chính: truy xuất - tìm thông tin, tăng cường - kết hợp thông tin và câu hỏi, sinh câu trả lời - dựa trên câu hỏi và thông tin tìm được.\n3. Mô hình LLM thường và LLM có kết hợp RAG\nTrong phần Khởi động, ở lần thử đầu tiên, nội dung trả lời có những thông tin sai hoặc lỗi thời. Đây là một nhược điểm của mô hình ngôn ngữ lớn vì dữ liệu để huấn luyện các mô hình này thường không được cập nhật (chỉ bao gồm thông tin trước một mốc thời gian cụ thể).\nỞ lần thử thứ hai, khi sử dụng tính năng Search the web , Chatgpt đã được cập nhật những thông tin mới nhất từ Internet nên hạn chế được nhược điểm nêu trên. Ngoài phần nội dung, Chatgpt còn cung cấp liên kết tới nguồn của những thông tin trong nội dung.\nNhờ bước truy xuất thông tin liên quan từ dữ liệu bên ngoài trước khi tạo câu trả lời, RAG giúp mô hình có thông tin mới, chính xác. Các thông tin do RAG cung cấp có nguồn cụ thể , có thể kiểm chứng được nên câu trả lời đáng tin cậy hơn.\nVí dụ:\nCâu hỏi : Việt Nam có bao nhiêu tỉnh, thành phố?\nLLM thường : Tính đến thời điểm huấn luyện của tôi (2023), Việt Nam có 63 đơn vị hành chính cấp tỉnh bao gồm 58 tỉnh và 5 thành phố trực thuộc trung ương.\nLLM có RAG : Hiện tại (tính đến sau khi Quốc hội thông qua vào ngày 12/6/2025), Việt Nam có 34 đơn vị hành chính cấp tỉnh, bao gồm 28 tỉnh và 6 thành phố trực thuộc trung ương &lt;liên kết đến bài gốc&gt;.\nHình 4.3. LLM thường và LLM dùng RAG\nTuy nhiên, chính RAG cũng có những nhược điểm như sau:\n- -phụ thuộc vào chất lượng dữ liệu ngoài: Nếu dữ liệu ngoài chứa thông tin sai, lỗi thời hoặc thiên vị, kết quả RAG cũng sẽ bị ảnh hưởng.\n- -khó khăn trong truy xuất: Việc tìm chính xác đoạn thông tin liên quan nhất trong lượng lớn dữ liệu ngoài là rất khó. Lỗi truy xuất (không tìm được hoặc tìm sai) sẽ dẫn đến câu trả lời sai hoặc không liên quan.\n- -khả năng tích hợp thông tin: LLM có thể gặp khó khăn trong việc tổng hợp và diễn giải một cách mạch lạc nhiều đoạn thông tin được truy xuất.\n- -chi phí và độ phức tạp: Xây dựng và duy trì một hệ thống RAG hiệu quả (đặc biệt là phần dữ liệu ngoài và truy xuất) tốn kém và phức tạp hơn dùng LLM đơn thuần.\n- -có thể tạo ra sự thiếu khách quan mới: Quá trình truy xuất có thể ưu tiên một số nguồn hoặc loại thông tin nhất định trong dữ liệu ngoài.\nVí dụ, em hỏi \"triệu chứng cảm cúm?\" nhưng hệ thống truy xuất nhầm tài liệu về \"liều lượng thuốc cảm\" không chứa phần triệu chứng. Khi đó, câu trả lời không đúng, không liên quan. Nếu dữ liệu ngoài chỉ chứa sách của một tác giả, câu trả lời RAG cũng chỉ dựa theo quan điểm của tác giả đó. Câu trả lời có thể bị thiếu chiều sâu hoặc thiên lệch về góc nhìn."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "399bbe6b3a1a8003af81af6f86d496ef0d864316",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 440,
+      "length_token": 202,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Ghi nhớ:\n- LLM thường: chỉ sử dụng thông tin huấn luyện không được cập nhật.\n- LLM kết hợp với RAG: cung cấp thêm thông tin mới bên ngoài cho mô hình bên cạnh thông tin huấn luyện.\n- RAG giúp trả lời chính xác hơn nhờ sử dụng thêm dữ liệu bên ngoài (dữ liệu riêng, dữ liệu từ Internet,…). Các dữ liệu này kiểm chứng được nguồn nên câu trả lời đáng tin cậy hơn.\n4. Thực hành"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "065334b623e04e18051df57797cf08227e7a19a5",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 909,
+      "length_token": 463,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập",
+      "parent_chunk_id": "6a23ef0224ae51dd9edc4fb4257a5edea0c1f44a",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Thực hành:\n\n## Luyện tập:\n1. RAG giúp cải thiện mô hình ngôn ngữ lớn bằng cách nào?\n- A. Tăng khả năng tưởng tượng của mô hình.\n- B. Giúp mô hình tạo nội dung sáng tạo hơn.\n- C. Kết hợp thông tin truy xuất được từ nguồn bên ngoài vào quá trình sinh câu trả lời.\n- D. Giảm thời gian xử lí ngôn ngữ tự nhiên.\n2. Lợi ích nổi bật của RAG là gì?\n- A. Không cần dữ liệu huấn luyện ban đầu.\n- B. Giúp mô hình trả lời đúng hơn, giảm bịa đặt.\n- C. Giảm dung lượng mô hình.\n- D. Loại bỏ hoàn toàn nhu cầu truy vấn.\n3. Khi nào nên ưu tiên sử dụng mô hình tích hợp RAG?\n- A. Khi cần viết thơ, truyện sáng tạo.\n- B. Khi cần tạo trò chơi điện tử.\n- C. Khi cần thông tin cập nhật, chính xác, có dẫn nguồn.\n- D. Khi cần xử lí ảnh.\n4. Phương án nào sau đây là các bước trong quy trình hoạt động của RAG?\n- A. Truy xuất, cung cấp ví dụ và sinh câu trả lời.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6a12da2f5a2d43809a2e63a4ae773fc03acefe09",
+      "heading": [
+        "Thực hành",
+        "Luyện tập"
+      ],
+      "length": 1034,
+      "length_token": 495,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Thực hành + Luyện tập",
+      "heading_join": "Thực hành + Luyện tập",
+      "parent_chunk_id": "6a23ef0224ae51dd9edc4fb4257a5edea0c1f44a",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Thực hành:\n\n## Luyện tập:\n...\n- A. Truy xuất, cung cấp ví dụ và sinh câu trả lời.\n- B. Truy xuất, suy luận theo từng bước, tăng cường và sinh câu trả lời.\n- C. Gọi hàm, tăng cường và sinh câu trả lời.\n- D. Truy xuất, tăng cường và sinh câu trả lời.\n5. Phương án nào sau đây là điểm khác nhau giữa LLM có sử dụng RAG và LLM thường?\n- A. Có suy luận theo từng bước.\n- B. Có ví dụ minh hoạ.\n- C. Có thông tin được cập nhật và ghi nguồn cụ thể.\n- D. Có giọng văn và phong cách theo yêu cầu của người sử dụng.\n6. Lí do nào sau đây giúp RAG có câu trả lời tin cậy hơn?\n- A. Luôn dẫn nguồn rõ ràng với dữ liệu được sử dụng.\n- B. Trả lời câu hỏi dựa vào dữ liệu đã được huấn luyện.\n- C. Tự tạo thông tin mới khi cần.\n- D. Luôn từ chối trả lời nếu không chắc.\n1. Sử dụng tuỳ chọn Search the web của Chatgpt, em hãy làm báo cáo môn Địa lí về kinh tế và xã hội Australia năm 2025.\n2. Em hãy kiểm tra các thông tin trong báo cáo do Chatgpt tạo ra bằng các liên kết được cung cấp."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "785098f9c0936f890bd6fb7b1dad0642dc1065e5",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 527,
+      "length_token": 245,
+      "title": "",
+      "heading_path": "ttnt/Lop11/LT/lesson3/Thực hành",
+      "heading_join": "Thực hành"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 11 Bài 3\"]\n### Thực hành:\nNhiệm vụ: Viết báo cáo về kinh tế và xã hội Việt Nam năm 2025 bằng tuỳ chọn Search the web của Chatgpt.\nHướng dẫn\nBước 1. Truy cập trang web của Chatgpt: https://chatgpt.com/.\nBước 2. Nháy chuột vào mục Tools → Search the web (hình 4.4).\nHình 4.4. Chọn công cụ Search the web\nBước 3. Nhập prompt 'viết báo cáo về kinh tế và xã hội Việt Nam năm 2025. Sử dụng nguồn từ website tiếng Việt'.\nBước 4. Kiểm tra các thông tin trong câu trả lời của Chatgpt."
+  }
+]

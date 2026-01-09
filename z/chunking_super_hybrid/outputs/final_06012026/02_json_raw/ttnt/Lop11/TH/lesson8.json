@@ -1,0 +1,66 @@
+[
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "96843abf054fc02c5dc072acbdd7329b4ef69831",
+      "heading": "Mục tiêu",
+      "length": 235,
+      "length_token": 107,
+      "source_file": "ttnt\\Lop11\\TH\\lesson8.txt"
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Giải thích được nguyên lí hoạt động của RAG.\n- Phân biệt được LLM thường và LLM có RAG qua câu trả lời.\n- Sử dụng được LLM thường và LLM có RAG để tạo câu trả lời cho cùng một chủ đề."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0507bac38f453bd9415f86750729bf2e4b03bfe3",
+      "heading": "Tóm tắt kiến thức",
+      "length": 527,
+      "length_token": 251,
+      "source_file": "ttnt\\Lop11\\TH\\lesson8.txt"
+    },
+    "page_content": "TÓM TẮT KIẾN THỨC\n- RAG hoạt động qua ba bước: truy xuất - tìm thông tin, tăng cường - kết hợp thông tin và câu hỏi, sinh câu trả lời - dựa trên câu hỏi và thông tin tìm được.\n- So với câu trả lời từ LLM thường, câu trả lời của LLM có sử dụng RAG có thông tin được cập nhật, tin cậy. Trong câu trả lời cũng được thêm nguồn của những thông tin này.\n- RAG giúp trả lời chính xác hơn nhờ sử dụng thêm dữ liệu bên ngoài (dữ liệu riêng, dữ liệu từ Internet,…). Các dữ liệu này kiểm chứng được nguồn nên câu trả lời đáng tin cậy hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8e80387dd3132d73662a921024cca77ff8a23228",
+      "heading": "Câu hỏi và bài tập",
+      "length": 4506,
+      "length_token": 2077,
+      "source_file": "ttnt\\Lop11\\TH\\lesson8.txt"
+    },
+    "page_content": "- 8.1. Kĩ thuật RAG được thực hiện theo quy trình nào sau đây?\n- A. Truy xuất, tăng cường, sinh câu trả lời.\n- B. Tăng cường, truy xuất, sinh câu trả lời.\n- C. Truy xuất, sinh câu trả lời, tăng cường.\n- D. Tăng cường, sinh câu trả lời, truy xuất.\n- 8.2. Ghép mỗi bước trong kĩ thuật RAG với mô tả những nhiệm vụ cần thực hiện trong bảng sau.\n- 8.3. Trong quy trình RAG, bước nào sau đây giúp mô hình hiểu rõ mối liên hệ giữa thông tin và câu hỏi?\n- A. Bước truy xuất.\n- B. Bước tăng cường.\n- C. Bước sinh câu trả lời.\n- D. A và B là hai phương án đúng.\n- 8.4. Người dùng cần phải làm gì sau đây để có thể thực hiện truy xuất thông tin?\n- A. Mô tả ngữ cảnh chi tiết để mô hình hiểu rõ yêu cầu của người dùng.\n- B. Sử dụng prompt nâng cao để tăng tốc độ sinh câu trả lời.\n- C. Yêu cầu chi tiết về chiều dài và định dạng câu trả lời.\n- D. Xây dựng cơ sở dữ liệu bên ngoài để làm nguồn thông tin.\n- 8.5. Điều kiện nào sau đây giúp việc truy xuất thông tin trong RAG hiệu quả?\n- A. Câu hỏi có từ khoá cụ thể, nguồn dữ liệu bên ngoài chính xác.\n- B. Số lượng dữ liệu bên ngoài phải rất nhiều.\n- C. Bước tăng cường phải được thực hiện tốt.\n- D. Prompt có yêu cầu sử dụng kĩ thuật chuỗi tư duy và một số ví dụ minh hoạ.\n| Bước trong kĩ thuật RAG | Mô tả nhiệm vụ cần thực hiện |\n|---------------------------|-------------------------------------------------------------------------------------------------------------------|\n| a) Truy xuất | 1) Các thông tin liên quan từ kho dữ liệu được đưa vào cùng với câu hỏi để cung cấp thêm ngữ cảnh. |\n| b) Sinh câu trả lời | 2) Mô hình tìm các thông tin liên quan từ kho dữ liệu bên ngoài (dữ liệu riêng, dữ liệu kiểm chứng được nguồn,…). |\n| c) Tăng cường | 3) Mô hình dựa trên cả câu hỏi và thông tin tìm được để tạo ra câu trả lời chính xác và đáng tin cậy hơn. |\n- 8.6. Vì lí do gì sau đây mà LLM có RAG trả lời chính xác và tin cậy hơn LLM thường?\n- A. Tính toán, suy luận lâu hơn trước khi đưa ra câu trả lời.\n- B. Xử lí ngôn ngữ tự nhiên tốt hơn LLM thường.\n- C. Sử dụng thêm dữ liệu bên ngoài kiểm chứng được nguồn.\n- D. Cung cấp thêm dẫn chứng minh hoạ cho câu trả lời.\n- 8.7. Nguồn dữ liệu bên ngoài nào sau đây có thể sử dụng để LLM có RAG có câu trả lời chính xác và tin cậy?\n- A. Các bài viết trên mạng xã hội có lượt chia sẻ cao và phản hồi tích cực.\n- B. Sách giáo khoa, tài liệu chuyên ngành, báo cáo khoa học.\n- C. Các trang web trên Internet.\n- D. Tất cả các nguồn dữ liệu trên.\n- 8.8. So với câu trả lời từ LLM thường, câu trả lời từ LLM có RAG có thêm thành phần nào sau đây?\n- A. Một số ví dụ minh hoạ cho câu trả lời, giúp người dùng dễ hiểu hơn.\n- B. Các bước suy luận trước khi đưa ra câu trả lời cuối cùng.\n- C. Hình ảnh hoặc video theo lựa chọn của người dùng để minh hoạ cho câu trả lời.\n- D. Nguồn có thể kiểm chứng của những thông tin có trong câu trả lời.\n- 8.9. Vì sao LLM có RAG có thể giảm được vấn đề bịa đặt so với LLM thường?\n- A. RAG yêu cầu mô hình không sử dụng bộ dữ liệu huấn luyện trong quá trình tạo câu trả lời.\n- B. RAG thay thế toàn bộ mô hình ngôn ngữ bằng một hệ thống truy xuất dữ liệu, giúp đảm bảo độ chính xác.\n- C. RAG có khả năng truy xuất thông tin từ nguồn dữ liệu được cập nhật bên ngoài, giúp bổ sung thông tin mới cho mô hình.\n- D. RAG giới hạn mô hình chỉ trả lời những câu hỏi đã có sẵn trong bộ dữ liệu huấn luyện, tránh đưa ra nội dung mới.\n- 8.10. Tại sao kĩ thuật RAG cho phép mô hình ngôn ngữ lớn cung cấp thông tin 'mới' mà không cần huấn luyện lại mô hình?\n- A. Vì RAG sử dụng thuật toán tự học cho phép mô hình tự động cập nhật tham số trong quá trình sử dụng.\n- B. Vì RAG sử dụng dữ liệu mới từ bên ngoài thông qua cơ chế truy xuất, nên mô hình không cần thay đổi tham số đã huấn luyện.\n- C. Vì RAG thay thế mô hình ngôn ngữ bằng một hệ thống tìm kiếm thời gian thực, không còn phụ thuộc vào dữ liệu huấn luyện cũ.\n- D. Vì RAG sử dụng thông tin được huấn luyện sẵn nhưng sắp xếp lại theo cách mới để tạo ra câu trả lời cập nhật.\n8.11. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát bi ể u | Đúng | Sai |\n|----------------------------------------------------------------------------------------------------------|--------|-------|\n| a) RAG được dùng để bổ sung nguồn thông tin sau khi LLM sinh ra câu trả lời. | | |\n| b) Ngoài phần nội dung, LLM có RAG còn cung cấp liên kết tới nguồn của những thông tin trong nội dung. | | |\n| c) LLM có RAG cho câu trả lời chính xác và đáng tin cậy nhờ khả năng suy luận tốt hơn so với LLM thường. | | |\n| d) Công cụ Search the web của Chatgpt là một LLM có RAG. | | |"
+  },
+  {
+    "metadata": {
+      "kb_id": 11,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 8,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8954f29e3d37de9d818288dbe2a0c0421a2eeb40",
+      "heading": "Thực hành",
+      "length": 3159,
+      "length_token": 1535,
+      "source_file": "ttnt\\Lop11\\TH\\lesson8.txt"
+    },
+    "page_content": "Nhiệm vụ 8.1: Sử dụng LLM thường để tìm kiếm thông tin và làm báo cáo môn Địa lí\nTrong giờ học môn Địa lí, em cần làm bài báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức. Em sử dụng LLM thường tìm kiếm thông tin và viết báo cáo. Sau đó, em kiểm tra lại các thông tin có trong báo cáo.\n- -sử dụng LLM thường để tìm thông tin và viết bài giới thiệu.\n- -kiểm tra kết quả từ LLM thường.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Chatgpt. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (gemini, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Chatgpt: https://chatgpt.com/.\nBước 2 . Ở chế độ mặc định, nhập prompt: ' Hãy làm báo cáo dài khoảng 150 chữ về sự phát triển công nghiệp của Cộng hoà Liên bang Đức '. Sao chép văn bản phản hồi từ Chatgpt sang phần mềm soạn thảo văn bản.\nWhat can I help with?\n(ảnh chụp màn hình từ Chatgpt (openai) tạo ngày 2/8/2025)\nHình 8.1. Nhập prompt yêu cầu Chatgpt làm báo cáo ở chế độ mặc định\nBước 3. Kiểm tra các thông tin trong kết quả thu được ở Bước 2.\n\n## Câu hỏi:\n\nCÂU HỎI SAU THỰC HÀNH\n1. Thông tin trong Bước 2 gắn với những mốc thời gian nào?\n2. Có cách nào kiểm chứng nhanh chóng các thông tin có trong báo cáo không?\nNhiệm vụ 8.2: Sử dụng LLM có RAG để tìm kiếm thông tin và làm báo cáo môn Địa lí\nTương tự như với Nhiệm vụ 8.1, ở Nhiệm vụ 8.2 em cần làm bài báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức. Tuy nhiên, em sử dụng LLM có RAG để tìm kiếm thông tin và viết báo cáo. Sau đó, em kiểm tra lại các thông tin có trong báo cáo, so sánh kết quả thu được trong Nhiệm vụ 8.2 với kết quả ở Nhiệm vụ 8.1.\n- -sử dụng LLM có RAG để tìm thông tin và viết bài giới thiệu.\n- -kiểm tra kết quả từ LLM có RAG.\n- -so sánh kết quả ở Nhiệm vụ 8.2 với kết quả ở Nhiệm vụ 8.1.\nHướng dẫn\n(phần hướng dẫn dưới đây sử dụng ứng dụng Chatgpt. Các em có thể dựa theo hướng dẫn này để thực hiện trên những ứng dụng có chức năng tương tự (gemini, Claude, Grok,…).)\nBước 1. Khởi động trình duyệt, truy cập ứng dụng Chatgpt: https://chatgpt.com/.\nBước 2. Ở mục Công cụ (tools) chọn Web search . Chế độ này cho phép Chatgpt tra cứu các thông tin trên mạng Internet. Nhờ đó, Chatgpt có thể cập nhật được những thông tin mới nhất.\n√\nWhat can I help with?\n(ảnh chụp màn hình từ Chatgpt (openai) tạo ngày 2/8/2025)\nHình 8.2. Lựa chọn công cụ Web search trong giao diện ứng dụng Chatgpt\nBước 3. Nhập prompt: ' Hãy làm báo cáo dài khoảng 150 chữ về sự phát triển công nghiệp của Cộng hoà Liên bang Đức '. Sao chép văn bản phản hồi từ Chatgpt sang phần mềm soạn thảo văn bản.\nWhat can I help with?\n(ảnh chụp màn hình từ Chatgpt (openai) tạo ngày 2/8/2025)\nHình 8.3. Nhập prompt yêu cầu Chatgpt làm báo cáo ở chế độ Web search Bước 4. Kiểm tra các thông tin trong kết quả thu được ở Bước 3 .\nBước 5. So sánh kết quả ở Nhiệm vụ 8.2 với kết quả ở Nhiệm vụ 8.1.\n\n## Câu hỏi:\n\nCÂU HỎI SAU THỰC HÀNH\n1. Thông tin trong Bước 3 gắn với những mốc thời gian nào?\n2. Có cách nào kiểm chứng nhanh chóng các thông tin có trong báo cáo không?\n3. Kết quả nào có những thông tin mới hơn?\n4. Kết quả nào cho phép nhanh chóng kiểm chứng thông tin? Tại sao?"
+  }
+]

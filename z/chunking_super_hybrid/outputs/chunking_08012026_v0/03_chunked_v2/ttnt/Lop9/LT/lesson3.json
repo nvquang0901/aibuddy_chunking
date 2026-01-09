@@ -1,0 +1,150 @@
+[
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "00fe15e774a98dd0232d0cbc37138083a7b3d194",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 751,
+      "length_token": 354,
+      "title": "",
+      "heading_join": "Mục tiêu + Khởi động",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Mục tiêu"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Mục tiêu:\nBÀI 3. QUYỀN RIÊNG TƯ VÀ QUẢN TRỊ AI\n\n\n\nSau bài học này, em sẽ:\n- Nhận biết được khái niệm quyền riêng tư, các rủi ro cần phòng tránh khi sử dụng AI.\n- Trình bày được khái niệm quản trị AI, các nguyên tắc cơ bản và vai trò của quản trị AI trong việc bảo vệ con người, xã hội.\n\n## Khởi động:\nMinh dùng công cụ AI để chỉnh sửa ảnh chân dung của mình. Một tuần sau, bạn bất ngờ thấy ảnh của mình bị đăng trên một trang web quảng cáo mà không được sự cho phép. Minh lo lắng và hoang mang không biết tại sao lại xảy ra chuyện này.\n1. Chuyện gì đã xảy ra với ảnh của Minh?\n2. Ứng dụng AI có vi phạm quyền riêng tư của Minh không?\n3. Làm thế nào quản lí được AI để bảo vệ người dùng?"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "5d990705594cbae29113b84b8d7c2dff17566f3c",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 990,
+      "length_token": 468,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Khám phá",
+      "parent_chunk_id": "a67e820b30fd6866b8304e7034fae03e6a16c1a4",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Khám phá:\n1. Quyền riêng tư trong AI\na) Khái niệm quyền riêng tư\nQuyền riêng tư là quyền của mỗi cá nhân được kiểm soát việc thu thập, sử dụng và chia sẻ thông tin cá nhân của mình. Những thông tin này có thể bao gồm: họ tên, địa chỉ, số điện thoại, vị trí, lịch sử truy cập Internet, ảnh, giọng nói, thói quen tiêu dùng và hành vi trên mạng xã hội.\nHình 3.1. Quyền riêng tư trong AI\nTrong tình huống Khởi động, hình ảnh cá nhân của Minh đã bị đánh cắp và được chia sẻ công khai trên trang quảng cáo. Đó là hành vi vi phạm quyền riêng tư và trách nhiệm thuộc về công cụ AI khi đã có hành vi xâm phạm, đánh cắp, sử dụng hình ảnh cá nhân của Minh cho mục đích thương mại.\nVới sự phát triển của công nghệ số, khi mọi hoạt động hằng ngày trên không gian mạng đều có thể để lại \"dấu chân số\", quyền riêng tư ngày càng trở nên quan trọng để bảo vệ con người khỏi việc bị giám sát, phân tích hay thao túng mà không có sự đồng ý.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "ec4cb280ab20b32d9643bb4d37ec16ac66b0c11d",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1507,
+      "length_token": 706,
+      "title": "",
+      "heading_join": "Khám phá",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Khám phá",
+      "parent_chunk_id": "a67e820b30fd6866b8304e7034fae03e6a16c1a4",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Khám phá:\n...\nVới sự phát triển của công nghệ số, khi mọi hoạt động hằng ngày trên không gian mạng đều có thể để lại \"dấu chân số\", quyền riêng tư ngày càng trở nên quan trọng để bảo vệ con người khỏi việc bị giám sát, phân tích hay thao túng mà không có sự đồng ý.\nb) Nhận diện các rủi ro cần phòng tránh\nTrong AI, dữ liệu cá nhân giống như \"nhiên liệu\" giúp các hệ thống AI trở nên thông minh và hoạt động hiệu quả hơn. Tuy nhiên, nếu những thông tin này bị sử dụng sai cách hoặc bị lộ ra ngoài, người dùng có thể gặp nguy hiểm vì quyền riêng tư của họ bị xâm phạm.\nHiện nay, việc sử dụng thông tin cá nhân trong các ứng dụng công nghệ, đặc biệt là AI, có nhiều rủi ro mà người dùng cần nhận thức rõ. Nhiều ứng dụng thu thập dữ liệu cá nhân mà không minh bạch, khiến người dùng không biết chính xác thông tin nào đang bị thu thập. Trong một số trường hợp, dữ liệu như giọng nói, hình ảnh có thể bị sử dụng cho các mục đích khác mà không có sự cho phép của người dùng. Một số công ty còn chia sẻ hoặc bán thông tin cho bên thứ ba với mục đích thương mại. Dữ liệu cá nhân có thể trở thành mục tiêu của tấn công mạng, dẫn đến nguy cơ rò rỉ hoặc bị lạm dụng. AI có thể bị sử dụng để giám sát quá mức, gây ảnh hưởng đến người dùng. Vì vậy, người dùng cần thận trọng khi chia sẻ thông tin cá nhân và nên tìm hiểu kĩ các chính sách về quyền riêng tư của các ứng dụng trước khi sử dụng.\nThu thập dữ liệu không minh bạch\nTheo dõi và giám sát quá mức"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "c0b70e897f5ba688a753a09ea3d86b3fbcaafb45",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 2308,
+      "length_token": 1093,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Ghi nhớ:\nChia sẻ hoặc bán dữ liệu cá nhân cho bên thứ ba\nRò rỉ dữ liệu cá nhân\nHình 3.2. Một số rủi ro khi sử dụng AI\n- Mỗi cá nhân đều có quyền bảo vệ thông tin cá nhân của mình khi sử dụng AI.\n- Người dùng cần chủ động trong việc bảo vệ thông tin cá nhân trước những rủi ro mà AI có thể gây ra.\n2. Quản trị AI\nQuản trị AI là quá trình con người thiết lập và thực hiện các quy tắc nhằm theo dõi và kiểm soát hoạt động của AI, đảm bảo AI hoạt động an toàn, công bằng, minh bạch và có thể giải thích được.\nKhi sử dụng AI, cần có sự quản lí chặt chẽ để đảm bảo hệ thống hoạt động đúng mục đích và không gây hại cho người dùng. Bốn nguyên tắc cơ bản trong quản trị AI gồm:\n- -an toàn: AI không gây ra rủi ro hoặc tổn hại người dùng.\n- -công bằng: AI không phân biệt đối xử, thiên vị với bất kì cá nhân hay hội nhóm nào.\n- -minh bạch: người dùng có thể hiểu cách AI đưa ra quyết định.\n- -có thể giải thích: kết quả do AI tạo ra cần có lí do rõ ràng và kiểm chứng được.\nAn toàn: AI không được gây nguy hiểm\nMinh bạch: Người sử dụng cần hiểu cách AI đưa ra quyết định\nCông bằng: AI không được phân biệt đối xử\nCó thể giải thích: Kết quả do AI tạo ra phải có lí do rõ ràng\nHình 3.3. Bốn nguyên tắc quản trị AI\nĐể tránh những rủi ro AI có thể gây ra như trong tình huống của Minh, các ứng dụng cần xin phép rõ ràng trước khi sử dụng hoặc chia sẻ thông tin cá nhân và minh bạch về cách thu thập, lưu trữ dữ liệu. Việc con người giám sát và cho phép người dùng từ chối chia sẻ thông tin cá nhân là cần thiết. Quản trị AI giúp kiểm soát hoạt động của AI, bảo vệ con người khỏi các nguy cơ bị lộ thông tin, phân biệt đối xử và đảm bảo AI được phát triển, sử dụng vì lợi ích chung một cách an toàn và có trách nhiệm.\nHiện nay, nhiều quốc gia trên thế giới đã ban hành quy định để quản trị AI. Liên minh châu Âu đã thông qua Luật AI đầu tiên trên thế giới, yêu cầu các hệ thống AI phải minh bạch, an toàn và có sự giám sát của con người. Hoa Kỳ và Tổ chức Hợp tác và Phát triển kinh tế (OECD) cũng đưa ra các hướng dẫn về đạo đức và trách nhiệm khi phát triển AI. Tại Việt Nam, Chính phủ đã ban hành Chiến lược quốc gia về nghiên cứu, phát triển và ứng dụng Trí tuệ nhân tạo đến năm 2030 và Luật Bảo vệ dữ liệu cá nhân nhằm kiểm soát việc sử dụng thông tin."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "a9ee2186902ea79fadc25e238d55bb1173f103df",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 1265,
+      "length_token": 587,
+      "title": "",
+      "heading_join": "Ghi nhớ + Luyện tập",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Quyền riêng tư bị xâm phạm khi nào?\n- A. Khi người dùng tự đăng ảnh của mình.\n- B. Khi ứng dụng dùng thông tin cá nhân của người dùng mà không thông báo trước.\n- C. Khi người dùng xoá tài khoản của mình.\n- D. Khi người dùng đồng ý chia sẻ dữ liệu với bạn bè.\n2. Mục tiêu của việc quản trị AI là gì?\n- A. Để AI hoạt động tự do, không cần kiểm soát.\n- B. Đảm bảo AI hoạt động an toàn, công bằng và rõ ràng.\n- C. Cho AI tự quyết định mọi việc thay con người.\n- D. Tăng tốc độ xử lí mà không quan tâm đến kết quả.\n3. Trường của Mai sử dụng một nền tảng học tập thông minh có tích hợp AI. Hệ thống yêu cầu học sinh đăng nhập bằng thông tin cá nhân như: họ tên, ngày sinh, địa chỉ, hình ảnh khuôn mặt để 'theo dõi tiến độ học tập'. Sau vài tháng, Mai nhận được email quảng cáo từ một công ty sách, trong đó ghi rõ tên trường, lớp và sở thích học tập của Mai. Mai rất ngạc nhiên vì chưa bao giờ chia sẻ thông tin này cho công ty đó.\n- a) Theo em, ứng dụng học tập có vi phạm quyền riêng tư của Mai không?\n- b) Vì sao việc chia sẻ thông tin cá nhân của học sinh với bên thứ ba là nguy hiểm?\n- c) Nếu em là Mai, em sẽ làm gì để kiểm soát thông tin của mình trên nền tảng học tập đó?"
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 2,
+      "chunk_id": "bc76609186a8eff2f0f3d5206e4e252936512b33",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 167,
+      "length_token": 83,
+      "title": "",
+      "heading_join": "Ghi nhớ",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Ghi nhớ"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Ghi nhớ:\nBốn nguyên tắc quản trị AI là:\n- An toàn;\n- Công bằng;\n- Minh bạch;\n- Có thể giải thích được."
+  },
+  {
+    "metadata": {
+      "kb_id": 9,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v3",
+      "chunk_order": 1,
+      "chunk_id": "9930d1138a0155391978b427ce9223ff4e7ee55f",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 621,
+      "length_token": 295,
+      "title": "",
+      "heading_join": "Vận dụng",
+      "heading_path": "ttnt/Lop9/LT/lesson3/Vận dụng"
+    },
+    "page_content": "[Reference:\"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 9 Bài 3\"]\n### Vận dụng:\nNam sử dụng một ứng dụng AI có chức năng giải bài và giải thích từng bước để làm bài tập môn Toán. Một lần, AI đưa ra đáp án sai nhưng giải thích rất thuyết phục nên Nam đã tin và nộp bài đó. Giáo viên chấm sai và nhắc nhở Nam không nên phụ thuộc hoàn toàn vào máy móc. Nam thấy bối rối vì nghĩ rằng AI luôn đúng.\n- a) Theo em, AI trong tình huống này gặp vấn đề gì?\n- b) Nguyên tắc nào trong quản trị AI cần được thực hiện tốt hơn trong ứng dụng này?\n- c) Nếu em là người thiết kế ứng dụng, em sẽ cải thiện điều gì để tránh người dùng hiểu nhầm?"
+  }
+]

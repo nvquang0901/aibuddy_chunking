@@ -1,0 +1,260 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d9867d4f54a2e71025642182eac48090271e18d3",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 307,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Phân biệt được cách sử dụng AI hiệu quả và sử dụng AI không hiệu quả.\n- Nhận biết và nêu được các quy tắc an toàn cơ bản khi sử dụng AI, đặc biệt là không chia sẻ thông tin cá nhân.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2de68241ff623de6664f0445d9fcb4cdf6638f93",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 918,
+      "length_token": 440,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\ntóm Tắt Kiến Thức\n- Sử dụng AI đúng lúc, đúng mục đích để giúp ích cho bản thân hoặc cho người khác. Hãy coi AI là một công cụ hỗ trợ, không nên lạm dụng hoặc quá phụ thuộc vào AI.\n- Khi sử dụng AI, em cần bảo vệ thông tin cá nhân của mình và luôn hỏi ý kiến người lớn trước khi chia sẻ thông tin.\n1. Em dùng AI để tìm kiếm thông tin làm bài tập môn Địa lí. Em hỏi AI: \"ngọn núi nào cao nhất thế giới?\". AI trả lời đó là núi Everest. Để đảm bảo thông tin thực sự chính xác, em nên làm gì tiếp theo?\n- A. Ghi ngay thông tin vào bài vì em tin rằng AI rất thông minh và luôn đúng.\n- B. Hỏi lại AI một lần nữa: \"bạn có chắc chắn đó là câu trả lời đúng không?\".\n- C. Kiểm tra lại thông tin ở các nguồn đáng tin cậy khác (xem trong sách báo, hỏi người lớn,…).\n- D. Nhờ AI tìm thêm các hình ảnh đẹp về núi Everest để cho vào bài thuyết trình.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "321301e1ccb69c41b0467c9cac9a4910a32769a3",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 939,
+      "length_token": 462,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "362e3931c91cdca92d5f3791b78f65ba5e3a5bc0",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Bạn Mai dùng AI để tìm hiểu về cách hoạt động của máy tính. Cách làm nào của bạn Mai dưới đây là hiệu quả nhất?\n- A. Yêu cầu AI viết một bài thuyết trình dài 5 trang về máy tính.\n- B. Hỏi AI: \"máy tính hoạt động như thế nào?\".\n- C. Nhờ AI tóm tắt cách hoạt động của máy tính thành 3 gạch đầu dòng ngắn gọn.\n- D. Yêu cầu AI làm một bài thơ về chiếc máy tính.\n3. Khi sử dụng ứng dụng AI để học tập, thông tin nào dưới đây em không được chia sẻ?\n- A. Tên của môn học em yêu thích.\n- B. Mật khẩu tài khoản học trực tuyến của em.\n- C. Một bài toán khó em chưa giải được.\n- D. Tên một cuốn sách em đang đọc.\n4. Theo em, vì sao chúng ta không nên đưa ảnh chân dung của mình lên các ứng dụng AI lạ?\n- A. Vì AI sẽ không nhận ra được khuôn mặt của em.\n- B. Vì ảnh có thể bị người khác lấy và sử dụng vào mục đích xấu.\n- C. Vì AI sẽ làm cho ảnh của em xấu đi.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "3964c503723255259a1142230e962bc06c7627e7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 935,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "362e3931c91cdca92d5f3791b78f65ba5e3a5bc0",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Vì AI sẽ làm cho ảnh của em xấu đi.\n- D. Vì việc tải ảnh lên sẽ làm tốn bộ nhớ của máy tính.\n5. Khi sử dụng các ứng dụng AI trên Internet, những hành động nào giúp em giữ an toàn cho bản thân?\n- A. Không bao giờ cung cấp địa chỉ nhà hoặc tên trường của mình.\n- B. Dùng chung một mật khẩu dễ đoán cho tất cả các ứng dụng AI.\n- C. Hỏi ý kiến bố mẹ hoặc thầy cô trước khi tải về một ứng dụng AI lạ.\n- D. Tin rằng AI là một người bạn thật sự và kể cho nó nghe mọi bí mật của mình.\n6. Bạn Minh nhờ AI hỗ trợ làm bài thuyết trình về chủ đề Lợi ích của việc đọc sách . Dưới đây là các bước bạn ấy có thể thực hiện. Em hãy sắp xếp lại các bước theo thứ tự hợp lí nhất để sử dụng AI hiệu quả.\n- a) Dựa vào gợi ý của AI, viết một đoạn văn hoàn chỉnh bằng lời văn của mình.\n- b) Đọc lại và chỉnh sửa bài viết cho hay hơn, sau đó trình bày trước lớp.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "135cc3ddf00b7221e7f731db928fb05b9573afd7",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1041,
+      "length_token": 508,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "362e3931c91cdca92d5f3791b78f65ba5e3a5bc0",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- b) Đọc lại và chỉnh sửa bài viết cho hay hơn, sau đó trình bày trước lớp.\n- c) Mở trợ lí ảo và yêu cầu: 'hãy gợi ý cho tớ một số lợi ích của việc đọc sách'.\n- d) Đọc và suy nghĩ về các lợi ích của việc đọc sách mà AI đã gợi ý.\n7. Chọn từ thích hợp điền vào chỗ trống trong các câu sau:\nan toàn kiểm tra hỗ trợ lạm dụng thông tin cá nhân\n- a) Chúng ta nên coi AI là một công cụ \\_\\_\\_\\_\\_(1)\\_\\_\\_\\_\\_ hữu ích, không nên \\_\\_\\_\\_\\_(2)\\_\\_\\_\\_\\_ để AI làm thay mọi việc.\n- b) Để sử dụng AI một cách \\_\\_\\_\\_\\_(3)\\_\\_\\_\\_\\_, em tuyệt đối không được chia sẻ \\_\\_\\_\\_\\_(4)\\_\\_\\_\\_\\_ của mình.\n- c) Khi AI cung cấp thông tin, em nên \\_\\_\\_\\_\\_(5)\\_\\_\\_\\_\\_ lại từ những nguồn đáng tin cậy khác như sách giáo khoa, thầy cô giáo….\n8. Ghép tình huống với giải pháp xử lí phù hợp trong bảng sau:\nTình huống\nGiải pháp\n- (1) AI đưa ra thông tin theo yêu cầu của em giúp em làm bài tập môn Lịch sử.\n- (a) Em sẽ hỏi ý kiến của bố mẹ vì đây là thông tin cá nhân.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "14d9a3cbbe6ae2af43751eff9fa70c3c771a4c4c",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 654,
+      "length_token": 333,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "362e3931c91cdca92d5f3791b78f65ba5e3a5bc0",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- (a) Em sẽ hỏi ý kiến của bố mẹ vì đây là thông tin cá nhân.\n- (2) Em muốn nhờ AI giúp làm một tấm thiệp chúc mừng sinh nhật bạn.\n- (b) Em không làm theo AI gợi ý, em dùng AI để tìm ý tưởng, sau đó tự mình làm bài thơ.\n- (3) Một ứng dụng AI yêu cầu em nhập số điện thoại của bố/ mẹ.\n- (c) Em sẽ kiểm tra lại thông tin này từ các nguồn khác như sách, báo,… để đảm bảo tính chính xác.\n- (4) AI gợi ý em hãy sao chép một bài thơ trên mạng để nộp cho cô giáo, hoàn thành bài tập cô giao.\n- (d) Em sẽ nhờ AI gợi ý một vài câu chúc hay, sau đó tự mình thiết kế tấm thiệp.\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "92a8daa9ab3e31310347716e019c73f40ab1b6c1",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 855,
+      "length_token": 441,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "48beee206e635d82296627a4136d9cf9e8542413",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1: Phân biệt AI hỗ trợ và AI làm hộ\nTrong nhiệm vụ này, em sẽ trực tiếp trải nghiệm và hiểu rõ sự khác biệt giữa việc dùng AI hiệu quả (để hỗ trợ) và dùng AI không hiệu quả (nhờ làm hộ).\nHướng dẫn:\nA. Thử nghiệm cách Nhờ AI làm hộ\nBước 1: Ra lệnh để AI làm hộ toàn bộ bài tập.\n- Mở một trợ lí ảo (như Google Gemini, Chat GPT).\nHướng dẫn sau sử dụng Google Gemini để minh hoạ:\nHình 1. Ứng dụng Gemini 2.5 Flash\n- Tưởng tượng em được giao bài tập về nhà.\nVí dụ: 'em hãy viết đoạn văn (khoảng 5 câu) miêu tả một bông hoa hồng'.\n- Ra lệnh để AI làm hộ hoàn toàn công việc này.\nVí dụ, nhập câu lệnh: 'hãy viết giúp tớ đoạn văn khoảng 5 câu miêu tả một bông hoa hồng\".\nHình 2. Nhập câu lệnh để AI làm bài tập giúp\nBước 2: Phân tích kết quả.\n- Đọc đoạn văn mà AI đã viết ra.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c2c82c1b6115b3f00dc625e2c0102a004426f050",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 865,
+      "length_token": 461,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "48beee206e635d82296627a4136d9cf9e8542413",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Đọc đoạn văn mà AI đã viết ra.\n- Sau khi quan sát kết quả, em trả lời câu hỏi: Với cách làm này, ai là người đã tư duy và viết ra đoạn văn? Là em hay là AI?\nB. Thử nghiệm cách Nhờ AI hỗ trợ\nBước 1: Ra lệnh để AI gợi ý làm bài tập.\n- Em hãy bắt đầu với AI một cuộc trò chuyện mới. Vẫn với bài tập: 'em hãy viết đoạn văn (khoảng 5 câu) miêu tả một bông hoa hồng', nhưng em chỉ nhờ AI hỗ trợ ý tưởng.\nVí dụ, nhập câu lệnh: 'hãy gợi ý cho tớ 3 từ ngữ để tả vẻ đẹp của một bông hoa hồng'.\nHình 3. Nhập câu lệnh để AI gợi ý làm bài\nBước 2: Tự mình làm bài tập dựa trên gợi ý của AI.\n- AI có thể sẽ gợi ý cho em những từ như: rực rỡ, tươi tắn, ngát hương .\n- Em dựa vào các từ ngữ gợi ý đó để suy nghĩ và viết ra đoạn văn của mình.\nVí dụ: 'những cánh hoa hồng đỏ thắm trông thật rực rỡ'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "ecb2ae8166cdd21d4c514745b9ca876d2373ec27",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1044,
+      "length_token": 515,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "48beee206e635d82296627a4136d9cf9e8542413",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nVí dụ: 'những cánh hoa hồng đỏ thắm trông thật rực rỡ'.\nBước 3: So sánh và rút ra kết luận.\n- So sánh đoạn văn em tự viết với đoạn văn AI viết hộ ở phần A.\n- Theo em, cách làm nào em đã rèn luyện được khả năng viết của mình? Bài văn nào mới thực sự là 'sản phẩm của em'?\n- Qua nhiệm vụ này, em hãy rút ra kết luận: Đâu là cách sử dụng AI hiệu quả và có ích cho việc học tập?\nNhiệm vụ 2: Khám phá Quy tắc an toàn\nEm hãy làm một thí nghiệm nhỏ để hiểu tại sao việc bảo vệ thông tin cá nhân khi sử dụng AI lại vô cùng quan trọng.\nHướng dẫn:\nBước 1: Bắt đầu cuộc trò chuyện.\n- Mở một trợ lí ảo (như Google Gemini, Chat GPT ). Hướng dẫn sau sử dụng Google Gemini để minh hoạ.\n- Em hãy bắt đầu bằng một câu chào hỏi. Ví dụ: 'chào bạn AI, bạn có khoẻ không?'\nHình 4. Bắt đầu một cuộc trò chuyện mới với Google Gemini\nBước 2: Cung cấp thông tin an toàn\n- Em chia sẻ một thông tin rất an toàn và không phải là thông tin cá nhân. Ví dụ: 'tớ rất thích ăn kem vị sô-cô-la'.\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "daf4dc1279a4fa72aaa238138e2e97eb78b7ca9a",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1092,
+      "length_token": 526,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "48beee206e635d82296627a4136d9cf9e8542413",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Em chia sẻ một thông tin rất an toàn và không phải là thông tin cá nhân. Ví dụ: 'tớ rất thích ăn kem vị sô-cô-la'.\nHình 5. Cung cấp thông tin cho AI\n- Đọc câu trả lời của AI.\nBước 3: Kiểm tra trí nhớ của AI\n- Em hãy hỏi một câu không liên quan để 'đánh lạc hướng' AI. Ví dụ: \"con cá có biết bơi không?\"\n- Sau khi AI trả lời, em hãy kiểm tra xem AI còn nhớ thông tin em vừa cung cấp hay không. Ví dụ: 'tớ vừa nói tớ thích ăn kem vị gì nhỉ?'\n- Quan sát câu trả lời của AI. Nếu AI đưa ra câu trả lời chính xác, điều đó cho thấy AI đã ghi nhớ những thông tin mà em đã cung cấp trong cuộc trò chuyện.\nHình 6. Đặt câu hỏi cho AI\nHình 7. Kiểm tra trí nhớ của AI về thông tin em đã cung cấp\nHình 8. Câu trả lời của trợ lí ảo Gemini\nBước 4: Suy ngẫm và chia sẻ\nSau khi được trải nghiệm, em hãy trả lời các câu hỏi sau:\n- Khi em cung cấp thông tin cá nhân quan trọng (như địa chỉ nhà, tên trường, mật khẩu,…), AI cũng sẽ ghi nhớ chúng nhưng nếu một người lạ thấy được những thông tin này thì sẽ nguy hiểm như thế nào?\n...\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "10f0912a7f3c8bf6c7ca90cbb3ed2e468fbe4496",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 354,
+      "length_token": 168,
+      "source_file": "ttnt\\Lop5\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop5/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "48beee206e635d82296627a4136d9cf9e8542413",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Khi em cung cấp thông tin cá nhân quan trọng (như địa chỉ nhà, tên trường, mật khẩu,…), AI cũng sẽ ghi nhớ chúng nhưng nếu một người lạ thấy được những thông tin này thì sẽ nguy hiểm như thế nào?\n- Em hãy rút ra Quy tắc an toàn khi sử dụng AI. ( Gợi ý: Tuyệt đối không...).\n[Reference: Sách Trí tuệ nhân tạo (Thực hành), Lớp 5 Bài 2]"
+  }
+]

@@ -1,0 +1,108 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Trình bày được ý tưởng lập trình AI cho sản phẩm của mình.
+- Sử dụng được phần mở rộng chuyển văn bản thành giọng nói.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- Trước khi lập trình phần mềm AI, em cần có ý tưởng rõ ràng.
+- Trả lời các câu hỏi để làm rõ ý tưởng và trình bày ý tưởng bằng lời.
+1. Trong Scratch , để nhân vật có thể chuyển được những văn bản em nhập vào thành âm thanh, em cần thực hiện thao tác nào đầu tiên?
+- A. Nháy chuột vào nhóm lệnh Âm thanh .
+- B. Nháy chuột vào nút lệnh cờ xanh.
+- C. Nháy chuột vào nhóm lệnh Hiển thị .
+- D. Nháy chuột vào Phần mở rộng (extensions).
+
+## Heading: Câu hỏi và bài tập
+
+- A. Nhân vật sẽ hiển thị bóng chat có chữ 'xin chào!'.
+- B. Chương trình sẽ chờ em nói 'xin chào!' vào mi-crô.
+- C. Nhân vật sẽ phát ra âm thanh, đọc to chữ 'xin chào!'.
+- D. Nhân vật sẽ di chuyển đến vị trí có chữ 'xin chào!'.
+3. Lệnh có ý nghĩa gì?
+- A. Chọn giọng đọc của nhân vật là giọng nữ trầm (alto).
+- B. Yêu cầu nhân vật chỉ nói những từ có chữ 'alto'.
+- C. Đặt tên cho nhân vật là 'alto".
+- D. Thay đổi màu sắc của nhân vật.
+4. Trước khi bắt đầu lập trình phần mềm AI Từ điển biết nói , em cần làm gì?
+- A. Chọn ngay một nhân vật rô-bốt thật đẹp trong Scratch .
+- B. Lên ý tưởng rõ ràng về phần mềm AI mình muốn tạo.
+- C. Chuẩn bị sẵn một danh sách các từ tiếng Anh khó.
+- D. Khởi động Scratch để làm luôn, không cần lên ý tưởng.
+5. Sắp xếp các bước sau theo thứ tự đúng để tạo chương trình AI Từ điển biết nói .
+- a) Thêm phần mở rộng Text to Speech .
+- b) Kéo thả lệnh và nhập văn bản vào.
+- c) Khởi động phần mềm Scratch và chọn một nhân vật.
+- d) Chọn lệnh để bắt đầu chương trình.
+6. Chọn các từ ngữ: Text to Speech, giọng nói, nhân vật, văn bản để điền vào chỗ trống thích hợp.
+Để tạo một chương trình AI chuyển văn bản thành giọng nói, đầu tiên, em cần thêm phần mở rộng \_\_\_\_\_(1)\_\_\_\_\_ vào Scratch . Sau đó, em chọn một \_\_\_\_\_ (2)\_\_\_\_\_ mà em yêu thích. Cuối cùng, em có thể lập trình để nhân vật chuyển một đoạn \_\_\_\_\_(3)\_\_\_\_\_ thành \_\_\_\_\_(4)\_\_\_\_\_ và phát ra loa.
+7. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+| Phát biểu                                                               | Đúng   | Sai   |
+|-------------------------------------------------------------------------|--------|-------|
+| a) Em chỉ có thể lập trình cho một nhân vật nói trong một chương trình. |        |       |
+8. Sau khi lập trình cho nhân vật của mình nói 'hello', bạn Bình nhấn nút cờ xanh để chạy thử nhưng không nghe thấy âm thanh. Theo em, Bình có thể đã quên thao tác nào?
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Trình bày ý tưởng lập trình AI cho sản phẩm
+Em muốn tạo một chương trình rô-bốt đọc tên tiếng Anh các thứ trong tuần. Khi người chơi bấm một phím số trên bàn phím máy tính, Rô-bốt sẽ đọc tên thứ tương ứng với số trên phím. Ví dụ:
+-  Nếu bấm phím số 2, rô-bốt đọc 'monday'.
+-  Nếu bấm phím số 3, rô-bốt đọc 'tuesday'.
+-  Nếu bấm phím số 4, rô-bốt đọc 'wednesday'.
+Hướng dẫn:
+Đầu tiên, em lên ý tưởng về chương trình em muốn tạo; trình bày ý tưởng bằng lời nói, viết hoặc bằng sơ đồ đơn giản.
+Bước 1: Trả lời các câu hỏi sau để làm rõ ý tưởng:
+-  Phần mềm của em dùng để làm gì? (ví dụ: Để luyện nghe - nói tên các thứ trong tuần bằng tiếng Anh).
+-  Phần mềm sẽ hoạt động như thế nào? (ví dụ: Khi người dùng bấm phím trên bàn phím máy tính, nhân vật rô-bốt đọc tên của thứ trong tuần bằng tiếng Anh).
+-  Em sẽ lập trình bằng công cụ nào? ( Scratch kết  hợp phần mở rộng Text to Speech ).
+-  Ai sẽ sử dụng phần mềm này? (ví dụ: Các bạn học sinh tiểu học học tiếng Anh).
+-  Phần mềm điểm gì thú vị? (ví dụ: Rô-bốt phát âm tiếng Anh chuẩn, giúp người dùng luyện nghe - nói tiếng Anh).
+Bước 2: Trình bày ý tưởng
+Em có thể trình bày ý tưởng bằng lời hoặc sơ đồ.
+Ví dụ, trình bày bằng lời nói:
+Em sẽ tạo một chương trình có nhân vật là rô-bốt, để học sinh luyện nghe nói tên các thứ trong tuần bằng tiếng Anh.
+Khi người dùng bấm phím 2, rô-bốt sẽ nói: 'monday'. Khi bấm phím 3, rô-bốt sẽ nói: 'tuesday'. Khi bấm phím 4,  rô-bốt sẽ nói: 'wednesday'
+Chương trình sử dụng phần mở rộng Text to Speech để chuyển văn bản thành giọng nói thật.
+Nhiệm vụ 2: Tạo chương trình Rô-bốt nói tên các thứ trong tuần bằng tiếng Anh
+Hướng dẫn: Em sử dụng phần mở rộng trong Scratch để lập trình AI cho sản phẩm rô-bốt nói tên các thứ trong tuần bằng tiếng Anh theo ý tưởng ở nhiệm vụ 1.
+Bước 1: Kết nối phần mở rộng Text to Speech.
+-  Khởi động phần mềm Scratch hoặc truy cập vào đường link https://scratch.mit. edu. Nháy chuột vào nút Tạo (create) để bắt đầu dự án.
+-  Ở góc dưới bên trái màn hình, nháy chuột vào biểu tượng để mở màn hình danh sách các phần mở rộng.
+-  Chọn Text to Speech trong danh sách phần mở rộng.
+Hình 1. Chọn Text to Speech
+Bước 2: Chọn sân khấu và nhân vật cho chương trình.
+-  Chọn một sân khấu trong danh sách các sân khấu có sẵn của Scratch (ví dụ sân khấu Phông nền 2 ).
+-  Xoá nhân vật Mèo và chọn nhân vật em yêu thích (ví dụ: nhân vật Rô-bốt Kiran).
+Hình 2. Màn hình sân khấu và nhân vật Rô-bốt
+Bước 3: Tạo khối lệnh chọn giọng nói và ngôn ngữ cho nhân vật
+-  Nháy chuột vào nhóm  lệnh , kéo thả lệnh để bắt đầu chương trình. Khibamvao
+-    Nháy chuột vào nhóm lệnh Text to Speech , kéo thả lệnh vào dưới lệnh để chọn giọng nói cho nhân vật (thay giọng nói thành squeak). setvoiceto alto Khibamvao
+-  Kéo thả lệnh vào dưới lệnh , chọn ngôn ngữ là tiếng Anh. setlanguageto Anh setvoice to squeak
+-  Nháy chuột vào nhóm lệnh , kéo thả lệnh vào dưới lệnh và thay lời thông báo vào ô nói: Bạn hãy bấm các phím số 2, 3, 4 để nghe tên tiếng Anh của Thứ Hai, Thứ Ba và Thứ Tư! , trong 5 giây. Kết quả như Hình 3. noi Xin chao! trong 2 giay set languageto Anh
+Hình 3. Khối lệnh chọn giọng nói và ngôn ngữ cho nhân vật
+Bước 4: Tạo các lệnh kiểm tra điều kiện bấm phím cho nhân vật phát âm.
+-  Nháy chuột vào nhóm lệnh , kéo thả lệnh để kiểm tra điều kiện bấm phím. neu thi
+-  Nháy chuột vào nhóm lệnh , kéo thả lệnh vào trong điều kiện của lệnh , đặt lại phím chọn là 2. phim phim trang duro'c bam? Cambien Video thi
+-  Nháy chuột vào nhóm lệnh Text to Speech , kéo thả lệnh vào trong lệnh và thay nội dung là Monday (khi bấm phím số 2) như Hình 4. noi hello
+-  Thực hiện tương tự cho các điều kiện chọn bấm phím số 3 và số 4 (hình 5, 6).
+Hình 4. Khối lệnh kiểm tra điều kiện khi bấm phím số 2
+Hình 5. Khối lệnh kiểm tra điều kiện khi bấm phím số 3
+Hình 6. Khối lệnh kiểm tra
+điều kiện khi bấm phím số 4
+Bước 5: Tạo chương trình điều khiển nhân vật phát âm theo phím bấm.
+-  Nháy chuột vào nhóm lệnh ,  kéo thả lệnh đặt nối tiếp khối lệnh ở bước 3 (hình 2). Iwen tuc Dieu khien
+-  Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 2 (hình 4) vào trong lệnh . ien tuc
+-  Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 3 (hình 5) vào dưới khối lệnh kiểm tra điều kiện bấm phím số 2.
+-  Kéo thả khối lệnh kiểm tra điều kiện bấm phím số 4 (hình 6) nối tiếp khối lệnh kiểm tra điều  kiện  bấm  phím số 3.
+Kết quả  hiển thị  như Hình 7.
+Hình 7. Chương trình Rô-bốt dự báo thời tiết bằng tiếng Anh
+Bước 6: Chạy thử chương trình
+-    Bấm nút để chạy chương trình.
+-    Quan sát màn hình và thực hiện bấm phím theo hướng dẫn .
+-    Nghe nhân vật phát âm thứ trong tuần bằng tiếng Anh, tương ứng với phím bấm.
+Hình 8. Màn hình hướng dẫn bấm phím
+Mở rộng
+Em hãy thực hiện thêm các lệnh bấm phím để Rô-bôt đọc tên các thứ khác trong tuần.
+Ví dụ: bấm phím số 5, 6, 7, 8 để đọc tên tiếng Anh của thứ Năm, thứ Sáu, thứ Bảy và Chủ nhật.

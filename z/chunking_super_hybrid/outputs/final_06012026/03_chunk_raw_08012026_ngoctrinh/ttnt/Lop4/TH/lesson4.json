@@ -1,0 +1,188 @@
+[
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "42f4dbcf070d13344938d8ab14e9966ef479d775",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 383,
+      "length_token": 173,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Trình bày được những cách AI có thể hỗ trợ con người tìm hiểu về cuộc sống xung quanh qua các ví dụ thực tế.\n- Sử dụng được các chức năng của công cụ AI nhận dạng hình ảnh ( Google Ống kính ) để khám phá thông tin về thế giới xung quanh.\ntóm Tắt Kiến Thức"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "022f4755d3ec9616c76a9e0956d1bd5ea7f28ebe",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 642,
+      "length_token": 311,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Tóm tắt kiến thức:\n- AI giúp con người học tập hiệu quả, làm việc nhanh chóng và giải quyết nhiều việc trong cuộc sống hằng ngày.\n- Google Ống kính giúp em tìm hiểu sự vật xung quanh bằng cách phân tích hình ảnh và đưa ra thông tin nhanh chóng.\n1. Bạn Nga dùng một ứng dụng AI nhận dạng hình ảnh để quét hình ảnh một bông hoa lạ trong vườn. Công dụng chính của AI trong tình huống này là gì?\n- A. Làm cho bông hoa có thêm màu sắc mới.\n- B. Giúp Nga biết được tên và các thông tin về loài hoa đó.\n- C. Giúp điện thoại của Nga chụp ảnh đẹp hơn.\n- D. Giúp bông hoa lớn nhanh hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7d9ae35818ecac1faea4a010337f06058cceca6e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1096,
+      "length_token": 533,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "c17773cc191a3f6f527ce019a0f54b6221995ae8",
+      "subchunk_index": 1,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Câu hỏi và bài tập:\n2. Một ứng dụng AI nhận dạng hình ảnh như Google Ống kính có thể giúp em làm những việc nào sau đây?\n- A. Sao chép lại một đoạn văn bản từ trong sách vào điện thoại.\n- B. Nhận diện một món ăn và tìm công thức để nấu món đó.\n- C. Giúp cho điện thoại của em trở nên đẹp hơn.\n- D. Tìm thông tin về một địa danh lịch sử khi em quét hình ảnh của nó.\n3. Bạn Nga đang đi tham quan một khu di tích lịch sử. Nga có thể dùng Google Ống kính để làm những việc hữu ích nào sau đây?\n- A. Quét hình ảnh một bức tượng cổ để tìm đọc thông tin về lịch sử của nó.\n- B. Dịch một bảng giới thiệu được viết bằng tiếng Pháp sang tiếng Việt.\n- C. Quét hình ảnh một món đồ lưu niệm và tìm địa chỉ bán hàng trên mạng.\n- D. Làm cho pin điện thoại của Nga tự động đầy lại khi pin sắp hết.\n4. Chọn từ thích hợp (phân tích, ca-mê-ra, hiển thị) thay thế cho chỗ trống để hoàn thành câu sau:\nđể nhận biết một đồ vật, AI cần dùng \\_\\_(1)\\_\\_ để 'nhìn', sau đó \\_\\_(2)\\_\\_ thông tin tìm được và cuối cùng là \\_\\_(3)\\_\\_ kết quả cho em xem.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "c1036a8360577d7e6fdd405016063f433ffa5066",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1342,
+      "length_token": 653,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "c17773cc191a3f6f527ce019a0f54b6221995ae8",
+      "subchunk_index": 2,
+      "subchunk_total": 2
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Câu hỏi và bài tập:\n...\n4. Chọn từ thích hợp (phân tích, ca-mê-ra, hiển thị) thay thế cho chỗ trống để hoàn thành câu sau:\nđể nhận biết một đồ vật, AI cần dùng \\_\\_(1)\\_\\_ để 'nhìn', sau đó \\_\\_(2)\\_\\_ thông tin tìm được và cuối cùng là \\_\\_(3)\\_\\_ kết quả cho em xem.\n5. Bạn Khoa muốn dùng Google Ống kính để tìm hiểu về một loài hoa được trồng ở trường. Dưới đây là các bước bạn Khoa cần làm, nhưng chúng đang bị sắp xếp lộn xộn. Em hãy giúp bạn Khoa sắp xếp lại các bước này theo đúng thứ tự.\n- A. Chọn Tìm kiếm để ra lệnh cho AI bắt đầu phân tích.\n- B. Mở ứng dụng Google Ống kính .\n- C. đọc và ghi lại kết quả về tên loài hoa mà AI hiển thị trên màn hình.\n- D. hướng ca-mê-ra vào bông hoa sao cho hình ảnh hiện lên thật rõ nét.\n6. Bạn An đang cùng mẹ đi siêu thị. Mẹ của An muốn mua một loại bánh mới nhưng không chắc trong thành phần của bánh có đậu phộng hay không (vì bố của An bị dị ứng với đậu phộng). Nhãn thành phần trên hộp bánh lại được viết bằng tiếng Anh. Theo em, An có thể dùng Google Ống kính với chức năng nào để giúp mẹ một cách nhanh nhất? Vì sao?\n7. Trước đây, khi chưa có công cụ AI nhận dạng hình ảnh, nếu muốn tìm hiểu về một đồ vật lạ, em thường phải làm gì? Theo em, AI đã giúp cho việc khám phá thế giới của chúng ta trở nên khác biệt như thế nào?"
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c5661eaf742c889c02de49f265bc68a84bd25df3",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 836,
+      "length_token": 454,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "21ffeee09400010ca8029c8690b12329e1254cf7",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Thực hành:\nNhiệm vụ 1: Sử dụng Google Ống kính để tìm kiếm thông tin\nTrong nhiệm vụ này, em sẽ học cách sử dụng chức năng tìm kiếm bằng hình ảnh của Google Ống kính để tìm hiểu thông tin về các đồ vật xung quanh.\nHướng dẫn:\nBước 1: Lựa chọn một đồ vật để tìm kiếm.\n- hãy chọn một đồ vật bất kì mà em muốn tìm hiểu.\nVí dụ: một chậu cây, một hộp bút,...\n- đặt đồ vật đó ở nơi có đủ ánh sáng để có thể chụp ảnh rõ nét.\nBước 2: Khởi động \"công cụ thần kì\".\nMở ứng dụng Google Ống Kính trên điện thoại hoặc máy tính bảng.\nHình 1. Ứng dụng Google Ống kính\nBước 3: Tiến hành quét hình ảnh đồ vật.\nMàn hình sẽ chuyển sang giao diện ca-mê-ra. Em hãy hướng ca-mê-ra của thiết bị vào đồ vật đã chuẩn bị (ví dụ: một chậu cây).\nHình 2. Chụp ảnh để tìm kiếm bằng Google Ống kính ►\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "6b1a395bb5573bf83b7903d3a3518434aa60d0fa",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1050,
+      "length_token": 558,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "21ffeee09400010ca8029c8690b12329e1254cf7",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Thực hành:\n...\n- đặt đồ vật đó ở nơi có đủ ánh sáng để có thể chụp ảnh rõ nét. Bước 2: Khởi động \"công cụ thần kì\". Mở ứng dụng Google Ống Kính trên điện thoại hoặc máy tính bảng. Hình 1. Ứng dụng Google Ống kính Bước 3: Tiến hành quét hình ảnh đồ vật. Màn hình sẽ chuyển sang giao diện ca-mê-ra. Em hãy hướng ca-mê-ra của thiết bị vào đồ vật đã chuẩn bị (ví dụ: một chậu cây). Hình 2. Chụp ảnh để tìm kiếm bằng Google Ống kính ►\n- Di chuyển ca-mê-ra sao cho hình ảnh của đồ vật hiện lên rõ nét nhất trên màn hình. Cố gắng giữ tay thật vững để hình không bị rung, mờ.\n- Khi đã có hình ảnh rõ, đẹp, em hãy chạm vào nút có hình chiếc kính lúp ở giữa phía dưới màn hình để ra lệnh cho AI bắt đầu tìm kiếm.\nHình 3. Chọn biểu tượng kính lúp để tìm kiếm bằng Google Ống kính\nBước 4: Khám phá kết quả.\n- Sau vài giây, AI sẽ hiển thị kết quả. Em hãy kéo màn hình từ dưới lên để xem. Em sẽ thấy tên của đồ vật cùng rất nhiều hình ảnh tương tự.\nHình 4. Kết quả tìm kiếm bằng Google Ống kính\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7e504568bbc5afbada9ad5c1b676856a39bddf9e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1310,
+      "length_token": 567,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "21ffeee09400010ca8029c8690b12329e1254cf7",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Thực hành:\n...\n- Sau vài giây, AI sẽ hiển thị kết quả. Em hãy kéo màn hình từ dưới lên để xem. Em sẽ thấy tên của đồ vật cùng rất nhiều hình ảnh tương tự.\nHình 4. Kết quả tìm kiếm bằng Google Ống kính\n- Dựa vào kết quả tìm kiếm, em hãy ghi lại các thông tin chính về đồ vật theo mẫu sau:\n| Thông tin chính | Ví dụ |\n|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Tên đồ vật em quét hình ảnh | Cây sen đá |\n| Thông tin thú vị và hữu ích em tìm được | 1. Những chiếc lá của cây rất dày và mọng nước, giống như đang chứa đầy nước bên trong. 2. Chỉ cần một chiếc lá cây rơi ra thì có thể trồng thành một cây sen đá hoàn toàn mới. |\nNhiệm vụ 2: Sử dụng chức năng Dịch bằng hình ảnh\nTrong nhiệm vụ này, em sẽ học cách dùng Google Ống kính để dịch một đoạn văn bản từ tiếng nước ngoài sang tiếng Việt một cách nhanh chóng.\nHướng dẫn:\nBước 1: Chuẩn bị văn bản cần dịch.\nTìm một câu hoặc một đoạn văn bản ngắn bằng tiếng Anh hoặc một ngôn ngữ em chưa biết.\nVí dụ: một dòng chữ trong sách giáo khoa Tiếng Anh lớp 4, trên nhãn của một đồ vật,...\nBước 2: Chọn chức năng Dịch.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 4,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "299d2b4630aaf1c9b8d84b1778c53ca698d9670e",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1328,
+      "length_token": 675,
+      "source_file": "ttnt\\Lop4\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop4/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "21ffeee09400010ca8029c8690b12329e1254cf7",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 4 Bài 4\"]\n### Thực hành:\n...\nđầy nước bên trong. 2. Chỉ cần một chiếc lá cây rơi ra thì có thể trồng thành một cây sen đá hoàn toàn mới. | Nhiệm vụ 2: Sử dụng chức năng Dịch bằng hình ảnh Trong nhiệm vụ này, em sẽ học cách dùng Google Ống kính để dịch một đoạn văn bản từ tiếng nước ngoài sang tiếng Việt một cách nhanh chóng. Hướng dẫn: Bước 1: Chuẩn bị văn bản cần dịch. Tìm một câu hoặc một đoạn văn bản ngắn bằng tiếng Anh hoặc một ngôn ngữ em chưa biết. Ví dụ: một dòng chữ trong sách giáo khoa Tiếng Anh lớp 4, trên nhãn của một đồ vật,... Bước 2: Chọn chức năng Dịch.\n- Mở ứng dụng Google Ống kính .\n- ở thanh công cụ phía dưới màn hình, em hãy tìm và chọn mục Dịch .\nHình 5. Chức năng Dịch của Google Ống kính\nBước 3: Dịch văn bản bằng ca-mê-ra.\n- hướng ca-mê-ra vào đoạn văn bản em đã chuẩn bị.\n- Em sẽ thấy văn bản tiếng Việt được hiển thị ngay trên màn hình, thay thế cho dòng chữ gốc bằng tiếng Anh.\nVí dụ: I love my school.\nHình 6. Dịch câu tiếng Anh bằng Google Ống kính\nHình 7. Kết quả dịch bằng Google Ống kính\nBước 4: Ghi lại kết quả.\nđọc và viết lại nghĩa tiếng Việt của văn bản mà em vừa dịch được theo mẫu sau:\n| Câu em muốn dịch | Câu tiếng Việt đã dịch |\n|--------------------|--------------------------|\n| ? | ? |\n| ? | ? |\n| ? | ? |\n| ? | ? |\n| ? | ? |"
+  }
+]

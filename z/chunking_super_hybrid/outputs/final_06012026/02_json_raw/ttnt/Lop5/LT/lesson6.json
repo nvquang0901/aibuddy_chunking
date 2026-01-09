@@ -1,0 +1,130 @@
+[
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0784d07ad9c1cf0140637b44b485c759f2e0c0ce",
+      "heading": "Mục tiêu",
+      "length": 159,
+      "length_token": 76,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "BÀI 6. LẬP TRÌNH AI ĐƠN GIẢN\n\n\n\nSau bài học này, em sẽ:\n- Làm được trò chơi đơn giản với AI trong Scratch .\n- Thêm được con vật mới vào chương trình nhận dạng."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "383c543d5cc4837a5f111ff5614021e8b4a7630d",
+      "heading": "Khởi động",
+      "length": 505,
+      "length_token": 241,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "Trong tiết Tin học, An giới thiệu với các bạn một trò chơi mình tự thiết kế. Nhân vật trong trò chơi của An là một chú mèo vàng. An có thể điều khiển mèo bằng chuyển động của tay. Khi An vẫy tay trước Webcam của máy tính, chú mèo nhảy lên và kêu 'meo meo'. Các bạn trong lớp reo lên ngạc nhiên và thích thú.\n\n## Câu hỏi:\n\nHình 1. An giới thiệu trò chơi do mình tự thiết kế.\n- Em thử đoán xem, vì sao An có thể điều khiển mèo bằng chuyển động của tay?\n- Em có muốn tự mình tạo được trò chơi giống An không?"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "04318fe4f9e127fcd1fb7ec47a998d765b0546a0",
+      "heading": "Khám phá",
+      "length": 783,
+      "length_token": 366,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "1. Phần mở rộng trong phần mềm lập trình trực quan Scratch\nChú mèo trong trò chơi nhảy lên và kêu 'meo meo' khi tay của An chuyển động trước Webcam của máy tính. An làm được như vậy là do bạn đã sử dụng phần mềm lập trình trực quan Scratch cho phép sử dụng Phần mở rộng (extensions). Nhờ phần mở rộng này, máy tính có thể \"nhìn\" bằng Webcam và \"nghe\" bằng mi-crô để nhận diện và phân biệt chuyển động hoặc âm thanh từ người chơi.\nCách sử dụng Phần mở rộng:\n- Nháy chuột vào biểu tượng Phần mở rộng (góc dưới cùng bên trái màn hình) như Hình 2.\n- Chọn Cảm biến video (hình 3).\nHình 2. Biểu tượng Phần mở rộng\nHình 3. Biểu tượng Cảm biến video\nTrên giao diện của Scratch xuất hiện nhóm lệnh Cảm biến video .\nHình 4. Biểu tượng nhóm lệnh Cảm biến video.\nHình 5. Nhóm lệnh Cảm biến video"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "ca8d6ab0a9e412956732f08871f0996b00ef14b4",
+      "heading": "Ghi nhớ",
+      "length": 250,
+      "length_token": 109,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "- Phần mở rộng trong Scratch giúp nhân vật nhìn, nghe và phản hồi qua Webcam, mi-crô.\n- Để sử dụng phần mở rộng trong Scratch , nháy chuột vào biểu tượng Phần mở rộng để chọn phần mở rộng cần dùng.\n2. Thực hành: Làm trò chơi AI đơn giản trong Scratch"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "aa99e8a7dce5c4307e7f6994f4193cf0cb6d0524",
+      "heading": "Thực hành",
+      "length": 1792,
+      "length_token": 852,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "Nhiệm vụ: Làm trò chơi với phần mềm Scratch :\n- Nhân vật trong trò chơi là một chú mèo.\n- Chú mèo biết nhảy lên và kêu 'meo meo' khi nhận ra chuyển động trước Webcam máy tính.\nHướng dẫn:\n- a) Sử dụng các lệnh thuộc nhóm lệnh Cảm biến video\nBước 1: Khởi động phần mềm Scratch hoặc truy cập vào link https://scratch. mit.edu\nBước 2: Nháy chuột vào biểu tượng (góc dưới bên trái).\nBước 3: Nháy chuột vào nhóm lệnh\n- Bước 4: Nháy chuột vào nhóm lệnh , kéo thả lệnh sang vùng tạo chương trình. Khibamvao\nBước 5: Kéo thả lệnh trong nhóm lệnh Cảm biến video vào dưới khối lệnh hoàn thành ở bước 4. Đặt chế độ video là 'bật'. movideo bat\nBước 6: Kéo thả lệnh vào dưới khối lệnh hoàn thành ở bước 5. Đặt độ trong suốt thành 50% để đảm bảo nhìn thấy chuyển động trong video và nhìn thấy cả nhân vật trên màn hình. Kết quả như Hình 6. datdo trongsuotcuavideothanh 50\nBước 7: Chọn menu Tập tin , nháy chuột vào Lưu về máy tính để lưu file với tên meonhay vào thư mục của em.\nHình 6. Hình ảnh chương trình sau khi hoàn thành bước 6\nb) Điều khiển nhân vật nhảy khi phát hiện chuyển động Hướng dẫn:\nMở file meonhay đã lưu và lập trình cho nhân vật mèo như sau:\n- Nếu phát hiện chuyển động qua Webcam thì mèo sẽ nhảy lên và kêu, sau đó trở lại vị trí cũ.\n- Dùng khối lặp liên tục để mèo luôn kiểm tra và phản ứng mỗi khi có chuyển động.\nBước 10: Lưu file với tên meonhay vào thư mục của em.\nHình 7. Khối lệnh của chương trình sau khi hoàn thành bước 9.\nc) Chạy thử chương trình và quan sát kết quả\nBước 1: Nháy chuột vào nút lệnh cờ xanh để chạy thử chương trình.\nBước 2: Chuyển động tay trước Webcam để quan sát kết quả.\nHình 8. Hình ảnh trò chơi khi Webcam không phát hiện được chuyển động của tay.\nHình 9. Mèo nhảy lên khi Webcam phát hiện chuyển động của tay.\n3. Thực hành: Thêm nhân vật mới vào trò chơi"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "0e17ed163d720c132f8281ae507c0ce610bd5099",
+      "heading": "Thực hành",
+      "length": 605,
+      "length_token": 307,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "Nhiệm vụ: Em thêm một nhân vật mới vào trò chơi meonhay (ví dụ: một chú ếch) và thực hiện viết lệnh để khi có chuyển động trước Webcam thì hai nhân vật mèo và ếch cùng nhảy lên.\nHướng dẫn:\na) Thêm nhân vật ếch vào trò chơi meonhay\nBước 1: Mở file meonhay.\nBước 2: Nháy chuột vào nút Chọn nhân vật và chọn nhân vật ếch.\nBước 3: Kéo nhân vật ếch đến vị trí cạnh mèo.\nb) Thực hiện các lệnh để nhân vật ếch nhảy lên như nhân vật mèo\nThực hiện các bước theo hướng dẫn như Mục 2b .\nHình 10. Hình ảnh trò chơi sau khi thêm nhân vật ếch.\nHình 11. Mèo và ếch cùng nhảy lên khi Webcam phát hiện chuyển động của tay."
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0b7731588e6c3a1ce98a41bfddaa9734cf8d2a06",
+      "heading": "Luyện tập",
+      "length": 552,
+      "length_token": 265,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "1. Đâu là biểu tượng phần mở rộng Cảm biến video ?\nCam bien\nVideo\nC\nA\nCambienvideo\nNhan dien chuyen dong voi may anh\nB\n2. Khi sử dụng phần mềm Scratch tạo được nhân vật mèo biết nhảy lên khi nhận ra chuyển động, em muốn thêm nhân vật chó và chó cũng nhảy lên. Em sẽ làm gì?\n- A. Vẽ thêm hình nhân vật chó trên nền.\n- B. Thêm nhân vật chó và lập trình giống nhân vật mèo.\n- C. Nhân bản nhân vật mèo và đặt lại tên.\n- D. Chỉ cần thêm nhân vật chó.\n3. Hình dưới đây cho thấy hai nhân vật cùng nhảy khi nhận ra chuyển động. Theo em, vì sao điều này xảy ra?"
+  },
+  {
+    "metadata": {
+      "kb_id": 5,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 6,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "bea3d08683ea00b714fc04fe8c47ad0a3ec02bdf",
+      "heading": "Vận dụng",
+      "length": 498,
+      "length_token": 239,
+      "source_file": "ttnt\\Lop5\\LT\\lesson6.txt"
+    },
+    "page_content": "Em hãy làm một trò chơi AI đơn giản trong Scratch theo yêu cầu sau:\n- Nhân vật trong trò chơi là một chú chó.\n- Chú chó biết nhảy lên và kêu 'gâu gâu' khi nhận ra chuyển động trước Webcam máy tính.\n- Thêm một nhân vật là một chú thỏ vào trò chơi. Chú chó và chú thỏ cùng nhảy lên khi nhận ra chuyển động.\n- A. Vì máy tính nhận ra cả hai nhân vật.\n- B. Vì cả hai nhân vật có khối lệnh giống nhau.\n- C. Vì nhân vật ếch tự nhảy theo nhân vật mèo.\n- D. Vì người chơi đã bấm nút điều khiển hai nhân vật."
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "521555ce5deb6a8ffc65e65702a9bc02e7bbff1c",
+      "heading": "Mục tiêu",
+      "length": 137,
+      "length_token": 66
+    },
+    "page_content": "Sau bài học này, em sẽ:\n- Xác định được vấn đề và phạm vi.\n- Phân tích và thiết kế được giải pháp.\n- Lập được kế hoạch xây dựng sản phẩm."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "bd2525af0cee579a5d09440dc65b077801dd66b6",
+      "heading": "Khởi động",
+      "length": 667,
+      "length_token": 334
+    },
+    "page_content": "KHỞI ĐỘNG\nEm đã biết về quá trình xây dựng trợ lí ảo cho cửa hàng tạp hoá của gia đình An. Từ việc xác định nhu cầu trả lời khách hàng nhanh chóng, đến việc tìm hiểu các công cụ AI để biến ý tưởng thành hiện thực. Đó là một ví dụ điển hình về việc ứng dụng AI để giải quyết vấn đề thực tế.\nGiờ đây, em và nhóm sẽ bắt đầu dự án cuối khoá của riêng mình, các em sẽ tự mình tìm kiếm một vấn đề và lên ý tưởng cho sản phẩm AI.\n1. Trong cuộc sống hằng ngày, hay ở trường học, em có nhận thấy vấn đề nào mà một ứng dụng AI có thể giải quyết hiệu quả không?\n2. Theo em, đâu là những bước đầu tiên và quan trọng nhất để biến một ý tưởng ban đầu về AI thành một dự án khả thi?"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0247b1a78847304e165c37e5fa019da5913d5677",
+      "heading": "Khám phá",
+      "length": 1917,
+      "length_token": 947
+    },
+    "page_content": "1. Xác định vấn đề và phạm vi\na) Phát hiện vấn đề từ thực tiễn\nTrong cuộc sống hằng ngày, xung quanh em luôn tồn tại những khó khăn, bất tiện hoặc tình huống chưa được giải quyết hiệu quả. Đó có thể là việc phải làm thủ công lặp đi lặp lại, những thao tác mất thời gian hay sự thiếu kết nối giữa người và thông tin do họ không thể xử lí khối lượng dữ liệu quá lớn.\nViệc nhận ra những điều đó chính là bước đầu để xác định một vấn đề thực tiễn mà em có thể cải thiện bằng công nghệ. Trong dự án cuối khoá này, em sẽ bắt đầu từ việc quan sát thực tế ở nhà, ở trường hoặc trong cộng đồng để lựa chọn một vấn đề cụ thể, làm nền tảng cho việc phát triển sản phẩm AI.\nb) Phân tích khả năng áp dụng AI\nKhi đã chọn được một vấn đề thực tiễn, em cần phân tích xem AI có thể hỗ trợ bằng cách nào. Hãy suy nghĩ: AI có thể thu thập, xử lí hoặc tạo ra loại thông tin gì để giúp giải quyết vấn đề đó? Ví dụ:\n- Nếu vấn đề liên quan đến việc phải xử lí nhiều câu hỏi lặp lại, AI Agent có thể giúp tự động phản hồi.\n- Nếu vấn đề là cần tạo ra nội dung như hình ảnh, văn bản hoặc lời nói, AI tạo sinh có thể là lựa chọn phù hợp.\nViệc nhận diện được loại thông tin và dữ liệu mà AI có thể xử lí sẽ giúp em đề xuất những ý tưởng sáng tạo và giải pháp đơn giản, hiệu quả.\nc) Xác định loại bài toán và phạm vi giải pháp AI\nDựa vào vấn đề và dữ liệu đã xác định, em cần suy nghĩ xem đây là loại bài toán AI nào: phân loại, tạo sinh nội dung, trả lời tự động hay hỗ trợ ra quyết định? Việc xác định đúng loại bài toán sẽ giúp lựa chọn được công cụ phù hợp và không đi chệch hướng trong quá trình xây dựng sản phẩm.\nĐể đảm bảo sản phẩm AI có thể hoàn thành hiệu quả trong thời gian giới hạn, cần xác định rõ phạm vi của bài toán. Việc tập trung vào những chức năng cốt lõi và đơn giản nhất giúp tránh làm dự án trở nên phức tạp, vượt quá khả năng thực hiện. Đây là bước quan trọng để giữ cho giải pháp khả thi và phù hợp với mục tiêu ban đầu."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "7c5e50caa388bf248f8db71594ec008bad1f1ae9",
+      "heading": "Ghi nhớ",
+      "length": 2289,
+      "length_token": 1135
+    },
+    "page_content": "- Việc quan sát thực tiễn giúp em nhận ra những khó khăn, bất tiện hay nhu cầu chưa được đáp ứng trong cuộc sống. Đây là cơ sở đầu tiên để xác định vấn đề cần giải quyết.\n- Phân tích nguyên nhân giúp em hiểu rõ vì sao vấn đề tồn tại và AI có thể hỗ trợ ở điểm nào. Từ đó, em có thể tìm ra ý tưởng sản phẩm phù hợp.\n- Đánh giá đúng điều kiện thực tế giúp em xác định phạm vi và mức độ yêu cầu hợp lí. Điều này đảm bảo sản phẩm AI khả thi và hiệu quả trong thời gian cho phép.\n2. Phân tích và thiết kế giải pháp\nKhi đã có vấn đề và biết AI có thể hỗ trợ, bước tiếp theo là hình dung rõ ràng sản phẩm của em sẽ có giao diện và hoạt động như thế nào.\nHình 12.1. Kiến trúc cơ bản của một sản phẩm AI\na) Xác định các chức năng chính của sản phẩm AI\nEm hãy nghĩ về những việc cụ thể mà sản phẩm AI của em sẽ làm để giải quyết vấn đề. Đây là những chức năng cốt lõi, ví dụ:\n- Nếu là trợ lí môn học: Trả lời câu hỏi về bài học, tóm tắt nội dung chính.\n- Nếu là trợ lí bán hàng: Kiểm tra tồn kho, gợi ý sản phẩm phù hợp.\nHãy liệt kê các chức năng đơn giản nhất mà sản phẩm bắt buộc phải có để hoạt động hiệu quả.\nb) Lựa chọn công nghệ/công cụ phù hợp\nDựa trên các chức năng đã xác định, em cần chọn \"bộ não\" và \"công cụ\" phù hợp cho AI.\n- -LLM (mô hình ngôn ngữ lớn): Nếu sản phẩm cần hiểu ngôn ngữ tự nhiên, tạo văn bản, thì một LLM là cốt lõi.\n- -RAG (tạo sinh có hỗ trợ truy xuất): Nếu sản phẩm cần trả lời dựa trên kiến thức cụ thể (ví dụ: dữ liệu của cửa hàng, tài liệu học tập), em cần RAG để truy xuất thông tin chính xác (như đã học ở Bài 3).\n- -AI Agent (tác nhân thông minh): Nếu sản phẩm cần tự động lập kế hoạch, sử dụng công cụ để thực hiện nhiều bước phức tạp (ví dụ: tìm kiếm web, gửi thư điện tử), một AI Agent sẽ là lựa chọn phù hợp (như đã học ở Bài 6 và Bài 8).\n- -nền tảng no-code: Các nền tảng như Mindstudio sẽ giúp em kết nối các thành phần này dễ dàng mà không cần lập trình phức tạp.\nc) Thiết kế giao diện và trải nghiệm người dùng (UX/UI cơ bản)\nSản phẩm của em sẽ giao tiếp với người dùng như thế nào? Dù đơn giản, hãy nghĩ về:\n- -cách người dùng tương tác: Bằng văn bản (chatbox), giọng nói, hay nút lệnh?\n- -thông tin hiển thị: Sản phẩm sẽ hiển thị câu trả lời, hình ảnh hay dữ liệu như thế nào?\nMột giao diện thân thiện, dễ sử dụng sẽ giúp sản phẩm của em hiệu quả hơn."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "49b4aeaffb314635a7e769b1106c99a5c5f76133",
+      "heading": "Ghi nhớ",
+      "length": 1829,
+      "length_token": 899
+    },
+    "page_content": "Thiết kế giải pháp là quá trình cụ thể hoá ý tưởng. Em cần xác định rõ các chức năng chính, lựa chọn \"bộ não\" (LLM, RAG, Agent) và \"công cụ\" phù hợp, đồng thời hình dung cách người dùng tương tác với sản phẩm.\n3. Lập kế hoạch xây dựng sản phẩm\nĐể biến ý tưởng và thiết kế thành hiện thực, một kế hoạch rõ ràng là không thể thiếu. Kế hoạch giúp nhóm em đi đúng hướng, sử dụng thời gian hiệu quả và phân chia công việc hợp lí.\na) Phân công công việc\nTrong nhóm, mỗi thành viên cần có vai trò rõ ràng:\n- Ai sẽ là người phụ trách việc thu thập và xử lí dữ liệu?\n- Ai sẽ tập trung vào việc xây dựng logic của Agent/llm?\n- Ai sẽ thiết kế giao diện (nếu có) hoặc chuẩn bị các trường hợp demo? Phân công rõ ràng giúp mọi người biết nhiệm vụ của mình và phối hợp nhịp nhàng.\nb) Lập lịch\nHãy chia nhỏ dự án thành các giai đoạn và đặt ra thời hạn cho mỗi giai đoạn. Ví dụ:\n- -tuần 1: Hoàn thành thu thập dữ liệu và xử lí sơ bộ.\n- -tuần 2: Xây dựng module AI cốt lõi (ví dụ: chức năng trả lời câu hỏi cơ bản).\n- -tuần 3: Kiểm thử các chức năng, gỡ lỗi và tối ưu hoá.\n- -tuần cuối: Chuẩn bị bài trình bày và demo. Việc có các mốc thời gian này giúp cả nhóm theo dõi tiến độ và điều chỉnh kịp thời.\nc) Chuẩn bị\nXác định những gì nhóm em cần để thực hiện dự án:\n- -dữ liệu: Các tệp văn bản (PDF, DOCX), bảng tính, hình ảnh cần thiết.\n- -tài khoản: Tài khoản trên nền tảng Mindstudio hoặc các công cụ cần thiết khác.\n- -kiến thức: Ôn lại kiến thức về RAG, Agent, LLM từ các bài học trước. Sự chuẩn bị kĩ lưỡng về nguồn lực sẽ giúp quá trình xây dựng suôn sẻ hơn.\nd) Lập kế hoạch kiểm thử và gỡ lỗi\nDù chi tiết sẽ được học ở Bài 13, hãy nghĩ sơ bộ về cách nhóm em sẽ kiểm tra sản phẩm:\n- AI có trả lời đúng câu hỏi không?\n- AI có xử lí được các tình huống khác nhau không? Việc lập kế hoạch trước giúp em chủ động trong việc phát hiện và sửa lỗi."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 3,
+      "chunk_id": "8280b071d36e43eff953c70faf6ba74a7439ee0b",
+      "heading": "Ghi nhớ",
+      "length": 233,
+      "length_token": 114
+    },
+    "page_content": "Lập kế hoạch là đặt ra lộ trình rõ ràng. Điều này bao gồm phân công vai trò, xác định thời gian biểu và chuẩn bị đầy đủ nguồn lực. Một kế hoạch tốt sẽ là kim chỉ nam cho nhóm em trong suốt quá trình xây dựng sản phẩm AI.\n4. Thực hành"
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 3,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "90be6f828c3d5e97d00a936430954b63e81dab70",
+      "heading": "Thực hành",
+      "length": 1619,
+      "length_token": 795
+    },
+    "page_content": "Nhiệm vụ: Em và các thành viên trong nhóm thảo luận để giải quyết các vấn đề dưới đây:\na) Xác định vấn đề\nTừ thực tế cuộc sống (ở nhà, trường, cộng đồng), chọn một vấn đề cụ thể mà em tin rằng AI có thể giải quyết.\nb) Đề xuất giải pháp AI\n- Xác định các chức năng chính của sản phẩm AI.\n- Lựa chọn công nghệ/công cụ AI phù hợp (LLM, RAG, Agent, nền tảng no-code).\n- Vẽ sơ đồ đơn giản về cách sản phẩm sẽ hoạt động và tương tác với người dùng.\nc) Lập kế hoạch xây dựng\n- Phân công vai trò cho từng thành viên trong nhóm.\n- Lập thời gian biểu dự kiến cho các giai đoạn chính của dự án.\n- Liệt kê các nguồn lực cần chuẩn bị.\n1. Tại sao việc xác định phạm vi giải pháp AI lại quan trọng trong giai đoạn lập kế hoạch?\n- A. Để làm cho dự án trở nên phức tạp hơn.\n- B. Để đảm bảo rằng dự án khả thi và có thể hoàn thành đúng thời hạn.\n- C. Để có thể bỏ qua bước kiểm thử.\n- D. Để tích hợp càng nhiều công cụ AI càng tốt.\n2. Nếu sản phẩm AI của em cần trả lời câu hỏi dựa trên một bộ tài liệu học tập lớn, công nghệ nào dưới đây sẽ là lựa chọn phù hợp nhất để đảm bảo độ chính xác?\n- A. Chỉ dùng LLM thuần tuý.\n- B. Sử dụng RAG.\n- C. Chỉ dùng công cụ tạo hình ảnh.\n- D. Dùng công cụ dịch thuật.\n3. Giải thích tại sao việc phân công vai trò rõ ràng trong nhóm lại quan trọng khi thực hiện dự án AI.\n1. Em có thể tìm thấy những vấn đề nào trong cộng đồng địa phương của mình mà AI Agent có tiềm năng giải quyết? Hãy đưa ra ít nhất hai ví dụ cụ thể.\n2. Sau khi lập kế hoạch cho dự án cuối khoá của nhóm, em thấy điểm nào là khó khăn nhất trong việc biến ý tưởng thành sản phẩm thực tế? Làm thế nào để nhóm em vượt qua khó khăn đó?"
+  }
+]

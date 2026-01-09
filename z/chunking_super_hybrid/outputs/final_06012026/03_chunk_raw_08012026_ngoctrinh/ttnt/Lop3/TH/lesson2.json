@@ -1,0 +1,260 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "e2f0f4f333e3d3256ed30b36a5e766eda0c176f7",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 339,
+      "length_token": 167,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Mục tiêu:\nBài 2. máy Hiểu Dữ Liệu\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Thực hành ghi nhớ và sắp xếp dữ liệu.\n- Bước đầu tìm được thông tin nhanh theo yêu cầu (như tìm tên, tìm số).\n- Sử dụng được phần mềm thực hành sắp xếp trên một nhóm dữ liệu cho trước."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "47c790e21bb711c757427f764f894d4a7fdf5ab5",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 348,
+      "length_token": 186,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Máy có thể ghi nhớ và sắp xếp dữ liệu giống như con người. Máy làm việc này rất nhanh với độ chính xác cao.\n- Máy có thể tìm kiếm và lọc ra dữ liệu (số, chữ, hình ảnh,...) theo đúng yêu cầu một cách nhanh chóng và chính xác.\nCÂU HỎI VÀ BÀI TẬP"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bbc03b2c08fdce5ce2c39609c1a50762fc1fe3be",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 880,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Câu hỏi và bài tập:\n1. Cho dãy số gồm các số: 4, 9, 2, 8, 1. Nếu máy tính sắp xếp dãy số từ bé đến lớn, dãy số sẽ là:\n- A. 9, 8, 4, 2, 1.\n- B. 1, 2, 4, 8, 9.\n- C. 4, 2, 1, 8, 9.\n2. Bạn Nam đọc tên các bạn trong tổ: 'lan, Mai, Bình, Hưng, An, Dũng, Hoa'. Cô giáo yêu cầu sắp xếp tên các bạn theo thứ tự bảng chữ cái. Em chọn phương án nào?\n- A. Lan, Mai, Bình, Hưng, An, Dũng, Hoa.\n- B. An, Bình, Dũng, Hoa, Hưng, Lan, Mai.\n- C. Hoa, Dũng, An, Lan, Bình, Mai, Hưng.\n3. Một cửa hàng đồ chơi ghi lại số lượng bán được của từng loại đồ chơi trong một ngày ở Bảng 1:\nBảng 1. Bảng số đồ chơi bán được trong ngày\n| Đồ chơi | Số lượng đã bán |\n|-------------|-------------------|\n| Búp bê | 12 |\n| Xe ô tô | 9 |\n| Bộ xếp hình | 15 |\n| Bóng bàn | 6 |\n| Gấu bông | 10 |\nDựa vào bảng trên, em hãy trả lời các câu hỏi sau:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "47f100e3803f7c363008ea4a37fb14a5b937f758",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1134,
+      "length_token": 613,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Câu hỏi và bài tập:\n...\n3. Một cửa hàng đồ chơi ghi lại số lượng bán được của từng loại đồ chơi trong một ngày ở Bảng 1: Bảng 1. Bảng số đồ chơi bán được trong ngày | Đồ chơi | Số lượng đã bán | |-------------|-------------------| | Búp bê | 12 | | Xe ô tô | 9 | | Bộ xếp hình | 15 | | Bóng bàn | 6 | | Gấu bông | 10 | Dựa vào bảng trên, em hãy trả lời các câu hỏi sau:\n- a) Đồ chơi nào bán được nhiều nhất?\n- A. Búp bê.\n- B. Xe ô tô.\n- C. Bộ xếp hình.\n- b) Loại đồ chơi nào bán được ít nhất?\n- A. Xe ô tô.\n- B. Bóng bàn.\n- C. Gấu bông.\n- c) Nếu sắp xếp theo thứ tự từ ít đến nhiều, em chọn đáp án nào?\n- A. Bóng bàn - Xe ô tô - Gấu bông - Búp bê - Bộ xếp hình.\n- B. Bóng bàn - Búp bê - Xe ô tô - Gấu bông - Bộ xếp hình.\n- C. Xe ô tô - Bóng bàn - Gấu bông - Bộ xếp hình - Búp bê.\n- d) Nếu cần trả lời câu hỏi: 'cửa hàng bán được bao nhiêu gấu bông?', em sẽ:\n- A. Đếm lại từng loại.\n- B. Đọc số lượng ở dòng 'gấu bông' trong bảng.\n- C. Hỏi bạn ngồi bên cạnh.\n- e) Nếu dùng máy tính thì việc tìm ra loại đồ chơi bán ít nhất sẽ như thế nào?\n- A. Lâu hơn làm bằng tay.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c314cc0b6d04a25889ba1c6ba499df0d43b421bb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1008,
+      "length_token": 472,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "8603bb4e4ea6980e58f5403b80a6ab08c1b0681a",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Câu hỏi và bài tập:\n...\n- A. Lâu hơn làm bằng tay.\n- B. Cần nhiều người giúp.\n- C. Rất nhanh và chính xác.\n4. Trong cuộc thi Trạng Nguyên Nhí, cô giáo ghi kết quả của các bạn theo danh sách như sau:\nBảng 2. Bảng điểm chuyên cần của các bạn trong lớp\n| Tên học sinh | Điểm |\n|----------------|--------|\n| Duy | 75 |\n| Bình | 92 |\n| Lan | 68 |\n| An | 95 |\n| Mỹ | 59 |\nEm hãy sắp xếp lại danh sách điểm chuyên cần theo thứ tự từ cao đến thấp, rồi ghi lại kết quả vào vở theo mẫu.\n| Tên học sinh | Điểm |\n|----------------|--------|\n| An | 95 |\n| … | … |\n| … | … |\n| … | … |\n| … | … |\nBạn An ghi lại số hoa điểm tốt trong tuần vào bảng như sau:\nBảng 3. Bảng hoa điểm tốt trong tuần\n| Thứ | Số hoa điểm tốt |\n|---------|-------------------|\n| Thứ Hai | 3 |\n| Thứ Ba | 5 |\n| Thứ Tư | 4 |\n| Thứ Năm | 2 |\n| Thứ Sáu | 6 |\nEm hãy quan sát Bảng 3 và cho biết:\n- a) Ngày bạn An nhiều có nhiều hoa điểm tốt nhất.\n- b) Ngày bạn An có ít hoa điểm tốt nhất."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "f109ca61aa1dc32383dd3ff4e1bee6e2e83ca3e2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1035,
+      "length_token": 488,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 1,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n1. Nhiệm vụ 1. So sánh để tìm số lớn nhất, số nhỏ nhất trong một danh sách và viết nhận xét\nMẹ của Mai đi bộ thể dục mỗi ngày. Chiếc đồng hồ thông minh đeo tay sẽ đếm và cho mẹ Mai biết số bước chân đã đi được của từng ngày. Mẹ của Mai đã ghi lại số bước chân đi bộ mỗi ngày trong tuần vào bảng như sau:\nBảng 4. Bảng ghi số bước chân mỗi ngày trong tuần\n| Ngày | Số bước chân |\n|----------|----------------|\n| Thứ Hai | 4 589 |\n| Thứ Ba | 2 105 |\n| Thứ Tư | 3 050 |\n| Thứ Năm | 3 200 |\n| Thứ Sáu | 4 110 |\n| Thứ Bảy | 2 390 |\n| Chủ Nhật | 4 679 |\nEm hãy sử dụng một phần mềm AI phù hợp để so sánh dữ liệu về số bước chân mỗi ngày trong Bảng 4, tìm ra ngày có số bước chân nhiều nhất, ngày có số bước chân ít nhất.\nHướng dẫn: Em mở một phần mềm AI để nhập dữ liệu, đặt câu hỏi và nhận kết quả trả lời. Các bước sau đây dùng AI Buddy để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.\nBước 1: Quan sát bảng số liệu và cho biết các thông tin.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "fd87cc8805db3e90a6483b5a4bb576918780469b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1365,
+      "length_token": 684,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 2,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n...\n3 200 | | Thứ Sáu | 4 110 | | Thứ Bảy | 2 390 | | Chủ Nhật | 4 679 | Em hãy sử dụng một phần mềm AI phù hợp để so sánh dữ liệu về số bước chân mỗi ngày trong Bảng 4, tìm ra ngày có số bước chân nhiều nhất, ngày có số bước chân ít nhất. Hướng dẫn: Em mở một phần mềm AI để nhập dữ liệu, đặt câu hỏi và nhận kết quả trả lời. Các bước sau đây dùng AI Buddy để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự. Bước 1: Quan sát bảng số liệu và cho biết các thông tin.\n- Em dựa vào bảng và trả lời:\n+ Số bước chân nhiều nhất là bao nhiêu?\n+ Số bước chân ít nhất là bao nhiêu?\n- Bước 2: Dùng AI Buddy để thực hiện việc tìm số lớn nhất, nhỏ nhất.\n- Truy cập vào link https://aibud -dy.vn/.\n- Đăng nhập theo tài khoản được cấp (hình 1).\n- Nhập lớp 3 bài 2 thực hành để bắt đầu (hình 2).\nHình 1. Đăng nhập vào tài khoản\nHình 2. Bắt đầu thực hành\n- Chọn Nhiệm vụ 1 (hình 3).\n- Nhập dữ liệu bước chân từ bảng vào ô nhập của AI Buddy: Tìm số nhỏ nhất và lớn nhất: 4 589, 2 105, 3 050, 3 200, 4 110, 2 390, 4 679 (hình 4).\n- Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 5).\nHình 3. Chọn Nhiệm vụ 1\nHình 4. Nhập yêu cầu nhiệm vụ\nHình 5. Kết quả hiển thị trên màn hình\nBước 3: Ghi lại kết quả của máy.\n- Máy sẽ hiển thị số lớn nhất và nhỏ nhất trên màn hình.\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "1acb4eadaaec1ad82f8bf57090853d2308b61428",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1184,
+      "length_token": 562,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 3,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n...\n- Máy sẽ hiển thị số lớn nhất và nhỏ nhất trên màn hình.\n- Em đối chiếu kết quả của máy với kết quả mình đã làm.\nBước 4: Ghi nhận xét về cách làm của em và máy thực hiện.\n- Cách em làm:\n+ Em làm thế nào để tìm được số lớn nhất và nhỏ nhất trong 1 dãy số?\n+ Em có thấy dễ bị nhầm lẫn không? Vì sao?\n- Cách máy làm (AI Buddy):\n+ Máy mất bao lâu để tìm kết quả?\n+ Kết quả máy cho có chính xác không?\n+ Máy có giúp ích gì cho em trong việc thực hiện tìm số không?\nBước 5: Viết câu nhận xét.\n- Dựa vào kết quả, em viết 1 - 2 câu nhận xét. Ví dụ:\n+ Mẹ của Mai đi bộ nhiều nhất vào ngày Chủ Nhật.\n+ Mẹ của Mai đi bộ ít nhất vào ngày Thứ Hai.\nMở rộng:\nCho bảng dữ liệu về số bài tập bạn Minh làm trong tuần như Bảng 5, em hãy thực hiện:\n1. Quan sát số liệu.\n2. Tìm ngày Minh làm bài tập nhiều nhất và ít nhất.\n3. Dùng AI Buddy để kiểm tra lại kết quả.\n4. Viết câu nhận xét.\nBảng 5. Bảng dữ liệu về số bài tập của bạn Minh trong tuần\n| Ngày | Số bài tập đã làm |\n|----------|---------------------|\n| Thứ Hai | 5 |\n| Thứ Ba | 3 |\n| Thứ Tư | 6 |\n| Thứ Năm | 4 |\n| Thứ Sáu | 7 |\n| Thứ Bảy | 2 |\n| Chủ Nhật | 1 |\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "fc2a8ac78b7b53784e529f415bb0a163b313c69b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1135,
+      "length_token": 569,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 4,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n...\n4. Viết câu nhận xét.\nBảng 5. Bảng dữ liệu về số bài tập của bạn Minh trong tuần\n| Ngày | Số bài tập đã làm |\n|----------|---------------------|\n| Thứ Hai | 5 |\n| Thứ Ba | 3 |\n| Thứ Tư | 6 |\n| Thứ Năm | 4 |\n| Thứ Sáu | 7 |\n| Thứ Bảy | 2 |\n| Chủ Nhật | 1 |\n2. Nhiệm vụ 2. Sắp xếp danh sách tên theo thứ tự bảng chữ cái bằng cách làm thủ công và sử dụng máy tính\nLan có danh sách các bạn trong tổ gồm: Mai, Bình, Lan, An, Dũng, Hoa. Lan muốn sử dụng máy để sắp xếp tên các bạn trong tổ theo bảng chữ cái. Em sắp xếp danh sách tên các bạn trong tổ theo bảng chữ cái bằng cách làm thủ công, sau đó, dùng một phần mềm AI để thực hiện việc sắp xếp.\nHướng dẫn:\nBước 1: Sắp xếp thủ công.\n- Em hãy viết tên các bạn ra giấy.\n- Sau đó sắp xếp tên bằng chữ cái đầu tiên theo thứ tự trong bảng chữ cái.\nCâu hỏi gợi ý:\n+ Tên nào bắt đầu bằng chữ cái gần nhất với chữ đầu bảng chữ cái?\n+ Tên nào nên xếp cuối?\nBước 2: Sắp xếp bằng phần mềm AI Buddy và thực hiện theo các thao tác sau:\n- Nhập lớp 3 bài 2 thực hành để mở bài thực hành (tương tự Bước 2 - Nhiệm vụ 1).\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "d7e94152ccc27cd21760ee657b4e2f6dd8530f10",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1086,
+      "length_token": 547,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 5,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n...\n- Nhập lớp 3 bài 2 thực hành để mở bài thực hành (tương tự Bước 2 - Nhiệm vụ 1).\n- Chọn Nhiệm vụ 2 (hình 6).\n- Nhập dữ liệu tên các bạn từ bảng vào ô nhập của AI Buddy:\n- Sắp xếp: Mai, Bình, Lan, An, Dũng, Hoa (hình 7).\nHình 6. Chọn Nhiệm vụ 2\nHình 7. Nhập yêu cầu nhiệm vụ\n- Nhấn Enter và quan sát kết quả AI Buddy hiển thị trên màn hình (hình 8).\nHình 8. Kết quả hiện thị trên màn hình\nBước 3: Ghi lại kết quả của máy\n- Máy sẽ hiển thị danh sách sắp xếp theo thứ tự bảng chữ cái.\n- Em đối chiếu kết quả của máy với kết quả mình đã làm.\nBước 4: Ghi nhận xét về cách làm của em và máy thực hiện\n- Cách em làm:\n+ Em làm thế nào để sắp xếp tên các bạn trong danh sách?\n+ Em có thấy dễ bị nhầm lẫn không? Vì sao?\n- Cách máy làm (AI Buddy):\n+ Máy mất bao lâu để sắp xếp danh sách?\n+ Kết quả máy đưa ra có chính xác không?\n+ Máy có giúp ích gì cho em trong việc sắp xếp không?\nBước 5: Viết câu nhận xét.\nDựa vào kết quả, em viết 1 - 2 câu nhận xét.\nVí dụ: Máy tính sắp xếp nhanh và không nhầm lẫn.\nMở rộng:\n..."
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 2,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "e7d77f64d8461bc5f18169c5d71af5c3efc615d8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 593,
+      "length_token": 286,
+      "source_file": "ttnt\\Lop3\\TH\\lesson2.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson2/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "d5f2a5c05081da2132e96afe69db473507169507",
+      "subchunk_index": 6,
+      "subchunk_total": 6
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 2\"]\n### Thực hành:\n...\n+ Máy có giúp ích gì cho em trong việc sắp xếp không?\nBước 5: Viết câu nhận xét.\nDựa vào kết quả, em viết 1 - 2 câu nhận xét.\nVí dụ: Máy tính sắp xếp nhanh và không nhầm lẫn.\nMở rộng:\n1. Sau khi sắp xếp các tên trong danh sách trên theo A → Z, tên nào đứng đầu danh sách?\n2. Sau khi sắp xếp các tên trong danh sách trên theo Z → A, tên nào đứng cuối danh sách?\n3. Nếu danh sách gồm 20 tên, máy tính có giúp em sắp xếp nhanh hơn không?\n4. Em dùng AI Buddy để sắp xếp tên đồ vật, con vật hoặc môn học em yêu thích."
+  }
+]

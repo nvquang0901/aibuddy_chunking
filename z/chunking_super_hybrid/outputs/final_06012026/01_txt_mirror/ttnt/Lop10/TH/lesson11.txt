@@ -1,0 +1,122 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Sử dụng được một số công cụ trong môi trường phát triển sản phẩm AI như Google Colab.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Một số công cụ lập trình trực tuyến giúp em viết mã và tạo sản phẩm AI ngay trên trình duyệt mà không cần cài đặt phần mềm. Trong đó, Google Colab và Kaggle là những nền tảng miễn phí, dễ sử dụng, cho phép viết và chạy mã Python theo từng bước, hỗ trợ thực hành với AI một cách linh hoạt và thuận tiện.
+- 11.1. Khi thực hiện bài thực hành đầu tiên với Google Colab, bạn Linh quên không nhấn +code mà lại nhập lệnh vào phần ghi chú. Điều nào sau đây sẽ xảy ra khi tiến hành chạy chương trình?
+- A. Chương trình vẫn chạy được như bình thường.
+- B. Không hiển thị kết quả.
+- C. Hiển thị lỗi.
+- D. Không thực thi được lệnh.
+
+## Heading: Câu hỏi và bài tập
+
+- 11.2. Bạn Tuấn vừa truy cập Google Colab nhưng chưa đăng nhập tài khoản Google. Bạn Tuấn không thể thực hiện thao tác nào sau đây?
+- A. Nhập lệnh Python.
+- B. Lưu notebook (sổ tay) vào Google Drive.
+- C. Chạy từng ô mã lệnh.
+- D. Cài đặt thư viện.
+- 11.3. Khi làm quen với Google Colab, bạn Hưng nhấn tổ hợp phím Shift + Enter khi con trỏ đang nằm trong ô mã lệnh. Việc này nhằm mục đích gì sau đây?
+- A. Tạo ghi chú mới.
+- B. Lưu tệp.
+- C. Chạy ô mã lệnh đó.
+- D. Chia sẻ notebook.
+- 11.4. Trong bài thực hành với Gtts, bạn An muốn lưu tệp âm thanh đã tạo thành với tên loimoimoingay.mp3 . Bạn An nên sửa dòng mã nào sau đây để đặt đúng tên tệp?
+- A. Gtts(text= 'lời mời' , lang= 'vi' ).
+- B. speak.save( 'loimoimoingay.mp3' ).
+- C. Audio( 'loimoimoingay.mp3' ).
+- D. print( 'loimoimoingay.mp3' ).
+- 11.5. Trong quá trình sử dụng Google Colab để viết đoạn mã chuyển văn bản thành giọng nói, bạn Hoa nghe thấy tiếng nói không đúng ngôn ngữ. Có thể do bạn Hoa đã:
+- A. Gõ sai tên thư viện.
+- B. Chưa chạy mã.
+- C. Thiếu tệp âm thanh.
+- D. Thiết lập sai mã ngôn ngữ trong Gtts.
+- 11.6. Bạn Duy thay đổi đoạn văn trong thư viện Gtts sang một đoạn rất dài. Kết quả là âm thanh phát ra bị ngắt quãng hoặc không rõ. Điều nên làm là:
+- A. Tăng tốc độ đọc.
+- B. Dùng từ phức tạp hơn.
+- C. Tách thành nhiều câu ngắn, dễ phát âm.
+- D. Xoá phần đầu đoạn văn.
+- 11.7. Trong giao diện của Google Colab, bạn Hương muốn chèn một đoạn ghi chú để mô tả cho đoạn mã phía dưới. Bạn Hương nên chọn nút lệnh nào sau đây trên giao diện phần mềm?
+- A. + Code .
+- B. + Text .
+- C. Add cell below .
+- D. Runtime .
+- 11.8. Trong lúc thao tác trên Kaggle, bạn Quang muốn chia sẻ sản phẩm với thầy cô giáo. Bạn Quang nên dùng thao tác nào sau đây?
+- A. Gửi đường liên kết của notebook sau khi chạy thử.
+- B. Gửi tệp Word đính kèm.
+- C. Gửi tệp Excel để sao chép mã.
+- D. Chụp màn hình kết quả.
+- 11.9. Trong lúc thực hành bài chuyển văn bản thành giọng nói, bạn Mai muốn thay đổi nội dung để phù hợp với lời mời sự kiện. Bạn Mai nên điều chỉnh theo cách nào sau đây?
+- A. Viết lại toàn bộ bằng tiếng Anh.
+- B. Rút ngắn câu, dùng từ dễ đọc.
+- C. Thêm đoạn nhạc nền.
+- D. Bỏ hết dấu câu.
+- 11.10. Khi truy cập Google Colab lần đầu, bạn Nam thấy giao diện có nhiều phần như thanh bảng chọn, phần ghi chú và các ô mã. Để thêm ô lệnh mới, bạn Nam nên:
+- A. Chọn nút + Code ở đầu trang hoặc dưới mỗi ô.
+- B. Chọn File → New .
+- C. Nháy nút phải chuột, chọn Add block .
+- D. Tìm trong phần Markdown .
+- 11.11. Mỗi phát biểu sau đây là đúng hay sai?
+| Phát biểu                                                                                              | Đúng   | Sai   |
+|--------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Google Colab có thể chạy Mãpython trực tiếp màkhông cần cài đặt trên máy tính.                      |        |       |
+| b) Trong Google Colab, mỗi ô lệnh sau khi chạy sẽ tự động lưu vào Drive mà không cần thao tác gì thêm. |        |       |
+- c) Khi dùng thư viện Gtts để chuyển văn bản thành âm thanh, cần có kết nối Internet để hoạt động.
+- d) Kaggle cho phép người dùng thêm cả ô lệnh và ô ghi chú trong cùng một notebook.
+3. 11.12. Em hãy tưởng tượng lớp em sắp tổ chức một buổi chào cờ đầu tuần với chủ đề 'học tập sáng tạo với Trí tuệ nhân tạo'. Em được giao nhiệm vụ sử dụng công cụ Google Colab hoặc Kaggle để tạo một sản phẩm AI đơn giản có thể phát thanh lời chào. Em sẽ thực hiện những bước nào để hoàn thành nhiệm vụ này?
+
+## Heading: Thực hành
+
+Nhiệm vụ 11.1. Viết chương trình tư vấn giờ đi ngủ hợp lí trên Google Colab
+Thực hành viết câu lệnh if  -  elif  -  else trong  Python  thông  qua  việc  tạo  một chương trình đưa ra lời khuyên giống như một trợ lí, từ đó hiểu cách các hệ thống phản hồi theo điều kiện hoạt động.
+Viết một đoạn mã Python sử dụng lệnh if để tạo ra một trợ lí học tập đơn giản. Dựa trên sở thích học tập (ví dụ: học qua video, đọc sách, học nhóm), chương trình sẽ gợi ý hoạt động phù hợp nhất cho người dùng. Đây là việc mô phỏng cách AI cá nhân hoá trải nghiệm học tập cho từng người.
+Hướng dẫn:
+( Hướng dẫn dưới đây sử dụng phần mềm Google Colab. )
+Bước 1. Mở Google Colab (hình 11.1) hoặc Kaggle và tạo một notebook (sổ tay) mới.
+Hình 11.1. Giao diện Google Colab
+Bước 2. Viết đoạn mã sau vào ô mã và chạy.
+```
+style = Input("bạn thích cách học nào? (video / đọc sách / học nhóm): ") if style == "video": Print("gợi ý: Bạn có thể học trên Youtube với các kênh giáo dục uy tín hoặc sử dụng AI để tóm tắt video.") elif style == "đọc sách": Print("gợi ý: Bạn có thể dùng AI để tạo sơ đồ tư duy, tóm tắt sách, hoặc làm quiz sau mỗi chương.") elif style == "học nhóm": Print("gợi ý: Bạn có thể dùng AI để tạo câu hỏi thảo luận, chia vai trò hoặc luyện thuyết trình.") else: Print("vui lòng nhập đúng một trong ba lựa chọn: video / đọc sách / học nhóm.")
+```
+Bước 3. Chạy thử chương trình với các giá trị khác nhau.
+-   Chạy thử chương trình với các đầu vào sau:
+-   Nhập 'video', chương trình sẽ gợi ý học bằng kênh video và công cụ tóm tắt (hình 11.2).
+-   Nhập 'đọc sách', chương trình sẽ gợi ý dùng AI để tạo sơ đồ tư duy hoặc quiz (hình 11.3).
+Hình 11.2. Kết quả khi nhập 'video'
+Hình 11.3 . Kết quả khi nhập 'đọc sách'
+-   Nhập 'học nhóm', chương trình sẽ gợi ý tạo câu hỏi và luyện thuyết trình (hình 11.4).
+-   Nhập  'nghe  podcast',  chương  trình  sẽ  phản  hồi  'vui  lòng  nhập  đúng...' (hình 11.5).
+Hình 11.4. Kết quả khi nhập 'học nhóm'
+Hình 11.5. Kết quả khi nhập 'nghe podcast'
+Bước 4. Điều chỉnh hoặc mở rộng.
+Thêm những trải nghiệm khác và thử chạy lại chương trình.
+Nhiệm vụ 11.2. Thực hành chuyển âm thanh thành văn bản
+Sử dụng công cụ lập trình Google Colab để chuyển một đoạn ghi âm định dạng .mp4 thành văn bản tiếng Việt. Qua đó, em sẽ hiểu cách AI có thể giúp nhận dạng giọng nói và tự động ghi lại nội dung cuộc trò chuyện, bài giảng hoặc lệnh nói.
+Hướng dẫn:
+( Hướng dẫn dưới đây sử dụng phần mềm Google Colab. )
+Bước 1. Chuẩn bị một tệp .mp4 ngắn (dưới 10 giây), trong đó có giọng nói rõ ràng.
+-   Em có thể ghi âm bằng điện thoại hoặc mic của máy tính, nói một câu đơn giản như:
+'em đang học bài trí tuệ nhân tạo trong chương trình lớp 10.'
+-   Hoặc em có thể sử dụng tệp âm thanh có sẵn ở liên kết sau: Https://drive.google.com/drive/folders/1vpxghrb2uiil H6cyeddtjhtxkeprbjqq
+Bước 2. Mở Google Colab, tạo notebook mới và đổi tên thành Speedtotext.ipynb.
+-   Cho đoạn mã:
+-   Sao chép đoạn mã trên vào Colab và chạy để tải tệp âm thanh từ máy tính vào Colab (hình 11.6).
+-   Sau khi tải lên tệp âm thanh thành công sẽ hiển thị giao diện như sau (hình 11.7):
+```
+from google.colab import files uploaded = files.upload() from google.colab import files uploaded = files.upload()
+```
+Hình 11.6. Tải tệp âm thanh vào Colab
+Hình 11.7. Tệp output.mp4 đã có trong danh sách tệp của Colab
+Bước 3. Dán và chạy tiếp đoạn mã sau để chuyển đổi âm thanh và nhận dạng văn bản:
+```
+!pip install pydub Speechrecognition from pydub import Audiosegment import speech_recognition as sr # Chuyển file .mp4 (chỉ chứa âm thanh) thành .wav audio = Audiosegment.from_file('output.mp4', format='mp4') audio.export('output.wav', format='wav') # Nhận dạng giọng nói bằng AI recognizer = Sr.recognizer() with Sr.audiofile('output.wav') as source: audio_data = recognizer.record(source) try: text = recognizer.recognize_google(audio_data, Language='vi-vn') Print('nội dung nhận được:', text) except Sr.unknownvalueerror: Print('không thể nhận dạng âm thanh.') except Sr.requesterror: Print('lỗi kết nối đến dịch vụ nhận dạng.')
+```
+Bước 4. Chạy ô mã và theo dõi kết quả (hình 11.8).
+Hình 11.8. Kết quả chạy ô mã
+-   Thảo luận:
++   Điều gì sẽ xảy ra nếu em nói quá nhanh hoặc có tạp âm lớn?
++   Theo em, AI có thể thay thế việc ghi chép trong lớp học được không?

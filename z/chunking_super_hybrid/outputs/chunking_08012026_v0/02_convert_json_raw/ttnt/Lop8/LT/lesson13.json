@@ -1,0 +1,122 @@
+[
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0c7168e5a52ef1a8f4005fe4e617243ce3fe5700",
+      "heading": "Mục tiêu",
+      "length": 322,
+      "length_token": 162
+    },
+    "page_content": "BÀI 13. PHÁT TRIỂN SẢN PHẨM VÀ TRÌNH BÀY DỰ ÁN\n\n\n\nSau bài học này, em sẽ:\n- Sử dụng được phần mềm kéo thả để lập trình được các chức năng chính của dự án.\n- Kiểm tra được hoạt động của sản phẩm bằng cách dùng thử.\n- Trình bày được ý tưởng, cách làm và kết quả của dự án.\n- Giải thích được dự án giúp ích gì cho người dùng."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "e94c1a662dd63852178fdb99163feb84da94f216",
+      "heading": "Khởi động",
+      "length": 647,
+      "length_token": 324
+    },
+    "page_content": "Với đề tài điều khiển bật/tắt đèn từ xa bằng giọng nói ở bài học trước, em đã xác định được nhu cầu thực tế, đề xuất ý tưởng giải quyết bằng AI và vẽ sơ đồ tương tác cơ bản. Đây là bước khởi đầu quan trọng để thiết kế một sản phẩm có tính ứng dụng cao.\nTrong bài này, em sẽ tiếp tục phát triển ý tưởng đó thành sản phẩm hoàn chỉnh. Để sản phẩm hoạt động tốt, em cần lập trình các chức năng chính, kiểm tra lại hoạt động của từng phần và chuẩn bị cách trình bày để mọi người hiểu rõ dự án của mình.\n1. Theo em, cần làm gì để một sản phẩm vừa dễ sử dụng, vừa chạy tốt?\n2. Nếu là người nghe thì em muốn người trình bày nói điều gì để hiểu được dự án?"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "7628964dd767e5fa521c1a6ac29e559588d73038",
+      "heading": "Khám phá",
+      "length": 69,
+      "length_token": 34
+    },
+    "page_content": "1. Thực hành: Phát triển sản phẩm AI bật/tắt đèn từ xa bằng giọng nói"
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "63e73a1b30231f38330d7c7962b081562b9dc644",
+      "heading": "Thực hành",
+      "length": 5474,
+      "length_token": 2616
+    },
+    "page_content": "Nhiệm vụ: Sử dụng phần mềm lập trình trực quan Scratch và phần mềm học máy Teachable Machine để phát triển sản phẩm AI bật/tắt đèn từ xa bằng giọng nói.\nHướng dẫn:\n(hình ảnh và hướng dẫn sau đây sử dụng phần mềm lập trình trực quan RAISE Playground và phần mềm học máy Teachable Machine.)\nBước 1. Chuẩn bị mô hình AI nhận dạng âm thanh.\nTrong sản phẩm này, em cần sử dụng mô hình nhận dạng âm thanh để nhận lệnh từ người dùng, chẳng hạn yêu cầu 'bật đèn\" hay \"tắt đèn'. Sau khi huấn luyện, em cần kiểm tra lại độ chính xác của mô hình.\nLưu ý: Số lượng mẫu càng nhiều và môi trường càng yên tĩnh sẽ giúp mô hình nhận biết tốt hơn.\nHình 13.1. Mô hình nhận biết lệnh \"tắt đèn\"\nSau khi đã huấn luyện mô hình và kiểm tra kết quả nhận dạng tốt, em cần xuất mô hình để sử dụng trong phần mềm lập trình trực quan.\nỞ mục Preview , chọn Export Model → Update my cloud model → Copy để sao chép đường liên kết tới mô hình, liên kết này được sử dụng trực tuyến trong phần mềm lập trình trực quan.\nHình 13.2. Xuất mô hình dạng đường liên kết để sử dụng trực tuyến\nBước 2. Thiết kế luồng.\nKhi thiết kế cần xây dựng luồng đơn giản nhưng vẫn đảm bảo trải nghiệm của người dùng tốt, dễ sử dụng và thân thiện.\nSau khi thiết kế, vẽ mô tả sẽ giúp luồng nhìn trực quan hơn, qua đó có thể điều chỉnh phù hợp với chương trình (hình 13.3).\nHình 13.3. Luồng hội thoại cho chương trình\nBước 3. Thiết kế nhân vật.\nThiết kế giao diện có thể sử dụng các nhân vật và nền có sẵn được cung cấp bởi phần mềm trực quan. Nếu muốn tuỳ chỉnh giao diện có thể tải ảnh có sẵn lên ( Tải Nhân vật lên - Hình 13.4a) để tạo nhân vật và nền riêng.\na) Tải nhân vật lên\nHình 13.4. Tạo nhân vật\nGiao diện của chương trình có thể như Hình 13.5. Trong đó sử dụng:\n- Nền có sẵn của phần mềm;\n- Nhân vật robot, nhân vật người có sẵn của phần mềm;\n- Nhân vật bóng đèn theo thiết kế có hai trang phục (costum) tương ứng với các hình ảnh bật đèn, tắt đèn như Hình 13.4b.\nHình 13.5. Giao diện chương trình\nb) Nhân vật bóng đèn\nBước 4. Tạo các biến trạng thái để lưu trữ và xử lí: trang\\_thai\\_den và nhan\\_lenh (hình 13.6).\n- Biến trang\\_thai\\_den: dùng lưu trữ thông tin về trạng thái bật/tắt tương ứng của đèn.\n- Biến nhan\\_lenh: dùng lưu trữ thông tin đèn đã thay đổi trạng thái, được sử dụng ở khối lệnh logic của chương trình.\nHình 13.6. Các biến trong chương trình\nBước 5. Gắn mô hình vào phần mềm lập trình trực quan.\nĐể sử dụng được mô hình nhận dạng âm thanh đã huấn luyện, mở phần mềm lập trình trực quan RAISE Playground ở địa chỉ https://playground.raise.mit.edu/.\nChọn Open Playground để tạo dự án Scratch trên RAISE Playground. Nháy chuột chọn để mở danh sách các nhóm lệnh mở rộng. Chọn Teachable Machine (hình 13.7) để thêm mô hình vào chương trình trực quan.\nHình 13.7. Mô tả lựa chọn mô hình\nSau đó sử dụng lệnh use model &lt;url&gt; để gắn liên kết của mô hình đã sao chép ở Bước 1 vào chương trình (hình 13.8).\nHình 13.8. Lệnh giúp gắn mô hình vào chương trình\nBước 6. Sử dụng các lệnh của nhóm lệnh Teachable Machine .\nSau khi đã gắn mô hình vào chương trình để nhận biết yêu cầu từ người dùng, lệnh when model detects... xác định điều kiện nhận dạng lớp từ mô hình nhận dạng âm thanh như sau:\nHình 13.9. Xác định điều kiện nhận dạng lớp\nỨng với hai lớp dữ liệu ta có hai khối lệnh cho nhân vật bóng đèn như Hình 13.10. Các khối lệnh đó dùng để thay đổi trang phục nhân vật và thay đổi giá trị của biến trang\\_thai\\_den và nhan\\_lenh tương ứng với kết quả nhận dạng của mô hình.\n- a) Khối lệnh tắt đèn\nb) Khối lệnh bật đèn\nHình 13.10. Các khối lệnh của nhân vật bóng đèn ứng với kết quả nhận dạng\nBước 7. Xây dựng logic chương trình.\nHình 13.11 là khối lệnh xử lí logic theo biến trạng thái cho nhân vật robot để giúp chương trình giao tiếp với người dùng:\n- Khi mở đầu, chương trình thực hiện chào hỏi người dùng và cài đặt các giá trị mặc định cho các biến đã tạo.\n- Sau đó, chương trình liên tục kiểm tra giá trị của biến trang\\_thai\\_den và nhan\\_lenh. Khi có thay đổi giá trị của biến thì khối lệnh tương ứng được thực hiện.\n- Sau khi đã phản hồi đến người dùng, các biến được đặt lại trạng thái mặc định để phân biệt với trạng thái thay đổi khi người dùng yêu cầu.\nHình 13.11. Cấu trúc đoạn lệnh chính của chương trình\nBước 8. Chạy thử toàn bộ chương trình.\nTuỳ theo kết quả từ mô hình, chương trình sẽ phản hồi thông tin tương ứng như Hình 13.12.\nĐây là bước rất quan trọng nhằm kiểm tra xem chương trình có hoạt động đúng như mong muốn hay không, có cần điều chỉnh thêm gì để chương trình hoạt động tốt không,...\nBước này có thể được thực hiện khi luồng hoàn thiện hoặc khi có thay đổi hoặc khi hoàn thành chương trình.\na) Khi người dùng nói bật đèn\nb) Khi người dùng nói tắt đèn\nHình 13.12. Chạy thử chương trình\n2. Trình bày về dự án\nĐể trình bày dự án cho người khác, em cần nêu được ý tưởng của dự án, cách làm và kết quả của dự án đó.\n- Ý tưởng: Dự án Nhà thông minh là xây dựng một hệ thống, trong đó có thể nhận lệnh bằng giọng nói để điều khiển bật đèn/tắt đèn từ xa.\n- Để hoàn thành dự án, cần thực hiện:\n+ Sử dụng phần mềm học máy để huấn luyện mô hình nhận dạng giọng nói, với các câu lệnh như 'bật đèn', 'tắt đèn',…\n+ Dùng phần mềm kéo thả trực quan để kết nối mô hình vào chương trình.\n+ Thiết kế giao diện để người dùng nói và nhận phản hồi từ hệ thống.\n+ Kiểm tra hoạt động bằng cách thử nói nhiều câu lệnh khác nhau.\n- Kết quả: Dự án nhận dạng được nhiều câu lệnh và phản hồi đúng yêu cầu của người dùng. Ví dụ, khi người dùng nói 'bật đèn' thì đèn sáng lên và có thông báo đã bật đèn."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "0d4f43f82ce49c406bbef7c2b9102cc2e6e3f3a8",
+      "heading": "Ghi nhớ",
+      "length": 750,
+      "length_token": 377
+    },
+    "page_content": "Để xây dựng sản phẩm AI, cần xác định mục tiêu rõ ràng và lập kế hoạch thực hiện. Việc kết hợp mô hình học máy và lập trình kéo thả giúp tạo ra sản phẩm có khả năng nhận lệnh và phản hồi tự động.\n3. Mục đích của dự án\nDự án Nhà thông minh giúp người dùng điều khiển thiết bị trong nhà từ xa bằng giọng nói một cách thuận tiện. Mục đích chính bao gồm:\n- -thuận tiện: Người dùng có thể bật/tắt đèn, điều khiển cửa từ xa bằng giọng nói.\n- -tiết kiệm thời gian và năng lượng: Tự động hoá hoạt động giúp giảm thao tác lặp lại hằng ngày.\n- -tiện lợi với người già và những người có khó khăn khi di chuyển: Hệ thống hỗ trợ điều khiển thiết bị dễ dàng hơn.\nDự án là một ví dụ đơn giản nhưng gần gũi về cách trí tuệ nhân tạo có thể hỗ trợ cuộc sống hằng ngày."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "a8b57281d6ae111efdbe7db7a9d32c916e496908",
+      "heading": "Ghi nhớ",
+      "length": 101,
+      "length_token": 45
+    },
+    "page_content": "Sản phẩm AI có thể hỗ trợ con người thực hiện công việc thuận tiện hơn qua điều khiển bằng giọng nói."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "30ad01cb837850e4939fc492424f51175626d75e",
+      "heading": "Luyện tập",
+      "length": 613,
+      "length_token": 297
+    },
+    "page_content": "1. Mục đích chính của việc huấn luyện mô hình giọng nói trong dự án là gì?\n- A. Để máy tự viết lời thoại.\n- B. Để máy nhận biết và hiểu câu lệnh từ người dùng.\n- C. Để trang trí giao diện đẹp hơn.\n- D. Để kết nối Internet.\n2. Phương án nào sau đây là ưu điểm của dự án Nhà thông minh?\n- A. Giúp robot chơi nhạc.\n- B. Thay thế hoàn toàn con người trong nhà.\n- C. Giúp điều khiển thiết bị trong nhà dễ dàng bằng giọng nói.\n- D. Tăng tốc độ mạng Internet.\n1. Nếu có thêm thời gian, em sẽ bổ sung tính năng gì cho sản phẩm Nhà thông minh của nhóm mình?\n2. Hãy tự triển khai thêm tính năng cảnh báo khi cửa mở quá lâu."
+  },
+  {
+    "metadata": {
+      "kb_id": 8,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 13,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "380d122c6509e67ff81edd2d01efcc0b70b7e544",
+      "heading": "Vận dụng",
+      "length": 2830,
+      "length_token": 1323
+    },
+    "page_content": "BẢNG GIẢI THÍCH THUẬT NGỮ\n| Thuật ngữ | Giải thích | Trang |\n|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|---------|\n| C Chatbot | Trợ lí ảo dựa trên AI được thiết kế để tương tác với người dùng bằng ngôn ngữ tự nhiên, mô phỏng các cuộc trò chuyện giống con người. | 12 |\n| G Giao diện người dùng (UI) | Phần hiển thị trên thiết bị hoặc ứng dụng để người dùng nhìn thấy và thao tác, gồm nút, hình, chữ. 12 | |\n| K Kịch bản hội thoại | Lời thoại chi tiết giữa chatbot và người dùng trong từng tình huống cụ thể. | 38 |\n| L Luồng hội thoại | Trình tự các bước hỏi - đáp giữa chatbot và người dùng theo logic hợp lí. | 29 |\n| N Nhận dạng cảm xúc | Khả năng của máy tính hoặc hệ thống AI phát hiện và hiểu được cảm xúc của con người qua giọng nói, nét mặt, cử chỉ hoặc cách viết. | 48 |\n| P Phản hồi | Thông tin được (người hoặc máy) gửi lại cho hệ thống AI sau một hành động, giúp AI đánh giá và điều chỉnh để hoạt động tốt hơn. | 6 |\n| Tính cách của chatbot | Cách chatbot thể hiện qua lời nói và phản hồi, có thể thân thiện, hài hước hoặc nghiêm túc. | 40 |\n| Trải nghiệm người dùng (UX) | Cảm nhận của người dùng khi sử dụng một sản phẩm: có dễ hiểu, dễ dùng, thoải mái không. | 14 |\n| Trạng thái (state) | Vị trí hoặc tình huống hiện tại trong cuộc hội thoại, giúp chatbot nhớ điều đã xảy ra trước đó. | 29 |\n| Tương tác người - máy | Cách con người giao tiếp, điều khiển hoặc nhận phản hồi từ máy, như nói chuyện, bấm nút. | 6 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: VŨ THỊ VÂN - ĐOÀN NGỌC LÂM\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 8\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-..."
+  }
+]

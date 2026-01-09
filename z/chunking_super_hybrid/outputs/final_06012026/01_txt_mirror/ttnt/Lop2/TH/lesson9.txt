@@ -1,0 +1,84 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Nêu được lí do máy phân loại sai khi thiếu hình ảnh.
+- Nêu được ví dụ cho thấy kết quả phân loại của máy khác nhau khi có ít và nhiều hình ảnh mẫu.
+-   Làm quen với cách máy phân loại hình ảnh qua các bước vẽ tay trên công cụ Autodraw của Google.
+
+## Heading: Tóm tắt kiến thức
+
+tóm Tắt Kiến Thức
+- Máy sẽ phân loại sai nếu gặp hình ảnh chưa từng được học hoặc hình ảnh quá tối, mờ và không nhìn rõ mặt.
+- Khi được học thêm nhiều ảnh khác nhau của cùng một sự vật, máy sẽ phân loại đúng.
+1. Máy phân loại sai khi nào?
+- A. Khi học nhiều hình ảnh mẫu.
+- B. Khi gặp hình ảnh chưa từng học.
+- C. Khi học những hình ảnh rất rõ.
+
+## Heading: Câu hỏi và bài tập
+
+2. Bạn Nam dạy máy một hình ảnh rất rõ ràng của con thỏ. Bạn Hoa dạy máy một hình ảnh bị mờ và tối của con thỏ. Máy sẽ học tốt hơn từ hình nào?
+- A. Hình của bạn Nam.
+- B. Hình của bạn Hoa.
+- C. Cả hai hình như nhau.
+3. Bạn An dạy máy một hình con mèo màu trắng cụp tai đang nằm. Sau đó, máy xem hình con mèo màu đen đang chạy, và máy không nhận ra. Vì sao máy không nhận ra con mèo đen đó?
+- A. Vì mèo chạy quá nhanh.
+- B. Vì máy chưa học đủ các hình con mèo.
+- C. Vì máy chỉ nhận dạng được màu trắng.
+4. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu dưới đây:
+5. Chọn từ thích hợp ( mờ, học, sai ) thay cho chỗ trống trong mỗi câu sau.
+6. Hãy sắp xếp các bước dưới đây theo đúng thứ tự để dạy máy nhận dạng con chó.
+- A. Kiểm tra kết quả nhận dạng của máy sau lần học đầu tiên.
+- B. Cho máy học từ một hình ảnh đầu tiên về con chó.
+- C. Nếu máy nhận dạng sai thì cho máy học thêm nhiều hình con chó khác nhau.
+- D. Kiểm tra lại kết quả nhận dạng của máy sau khi đã cho máy học thêm.
+7. Hãy kể một tình huống máy phân loại sai vì chưa được học đủ hình ảnh. Em sẽ làm gì để máy phân loại đúng hơn?
+| Phát biểu                                                                | Đúng   | Sai   |
+|--------------------------------------------------------------------------|--------|-------|
+| a) Máy luôn luôn phân loại đúng mọi hình ảnh.                            |        |       |
+| b) Nếu hình ảnh không nhìn rõ mặt, máy có thể phân loại sai.             |        |       |
+| c) Máy cần học nhiều hình ảnh của cùng một sự vật để phân loại đúng hơn. |        |       |
+-  Máy có thể phân loại \_\_\_\_\_(1)\_\_\_\_\_ khi gặp hình ảnh chưa từng được học.
+-  Khi xem hình ảnh con gấu quá tối hoặc quá \_\_\_\_\_(2)\_\_\_\_, máy có thể phân loại sai.
+-  Không nên chọn hình ảnh con mèo không rõ mặt để cho máy \_\_\_\_\_(3)\_\_\_\_.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Vẽ và nhận diện con vật trên công cụ Autodraw
+Vẽ một con mèo trên công cụ Autodraw của Google theo từng bước (hình cơ bản; thêm chi tiết tai, mắt, râu,…) cho đến khi máy đoán ra.
+Hướng dẫn:
+Hình 2. Màn hình để thực hiện thao tác vẽ
+Bước 2: Chọn bút vẽ thông minh và vẽ một vòng tròn thể hiện đầu con mèo (hình 3). #+
+Hình 3. Vẽ một vòng tròn
+Bước 3: Quan sát có hình con mèo trong dãy các hình gợi ý phía trên không (hình 4).
+O（○
+Hình 4. Dãy các hình gợi ý của máy
+Bước 4: Nếu máy chưa đoán được:
+-   Vẽ thêm hai cái tai trên vòng tròn và quan sát dãy các hình gợi ý ở phía trên (hình 5a).
+-   Vẽ thêm hai con mắt, cái mũi và quan sát dãy các hình gợi ý ở phía trên (hình 5b).
+-   Vẽ thêm râu mèo và quan sát dãy các hình gợi ý ở phía trên (hình 5c).
+Hình 5. Hình con mèo mà em chọn
+Hình 5b. Vẽ thêm mắt, mũi
+Hình 5c. Vẽ thêm râu mèo
+Mỗi lần vẽ thêm, dãy hình gợi ý của máy thay đổi để đoán đúng hơn.
+Bước 5: Tổng kết.
+Trả lời câu hỏi: Khi máy đoán sai hoặc chưa đoán được hình con mèo, em cần làm gì?
+Nhiệm vụ 2: Vẽ và nhận diện phương tiện giao thông trên công cụ Autodraw
+Vẽ một ô tô tải trên công cụ Autodraw của Google theo từng bước (hình chữ nhật; thêm bánh xe, ca-bin, thùng xe,…) cho đến khi máy đoán ra.
+Hướng dẫn:
+Bước 1: Thực hiện tương tự như Bước 1 - Nhiệm vụ 1 để thực hiện thao tác vẽ.
+- Bước 2: Chọn bút vẽ thông minh và vẽ một hình chữ nhật dài thể hiện thân xe tải (hình 6).
+Hình 6. Vẽ một hình chữ nhật dài thể hiện thân xe tải
+Bước 3: Quan sát có hình ô tô tải trong dãy các hình gợi ý phía trên không (hình 7)
+Hình 7. Dãy các hình gợi ý của máy
+Bước 4: Nếu máy chưa đoán được:
+-   Vẽ thêm 2 - 3 bánh xe tròn ở dưới hình chữ nhật và quan sát dãy các hình gợi ý ở phía trên (hình 8a).
+Hình 8a. Vẽ thêm bánh xe
+-   Vẽ thêm 1 hình vuông nhỏ ở đầu xe làm ca-bin và quan sát dãy các hình gợi ý ở phía trên (hình 8b).
+-   Vẽ thêm 1 hình chữ nhật ở phía sau làm thùng hàng và quan sát dãy các hình gợi ý ở phía trên (hình 8c).
+Hình 8b. Vẽ thêm ca-bin
+Hình 8c. Vẽ thêm thùng hàng
+Mỗi lần vẽ thêm, hãy quan sát dãy hình gợi ý của máy để xem máy đã đoán ra ô tô tải hay chưa.
+Bước 5: Tổng kết.
+Em hãy trả lời câu hỏi:
+Khi máy đoán sai hoặc chưa đoán được hình ô tô tải, em cần làm gì?

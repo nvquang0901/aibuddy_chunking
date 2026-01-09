@@ -1,0 +1,107 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "486fb321d384205039a47b22765dd0caa965402c",
+      "heading": "Mục tiêu",
+      "length": 288,
+      "length_token": 143
+    },
+    "page_content": "BÀI 11. SỰ THIÊN VỊ CỦA AI\n林爪\n\n\n\nSau bài học này, em sẽ:\n- Hiểu rằng máy thông minh không có cảm xúc nhưng đôi khi cũng có thể đưa ra kết quả thiên vị (chưa công bằng), do cách con người dạy hoặc do thiếu thông tin.\n- Nhận ra được các tình huống mà máy thông minh đưa ra kết quả thiên vị."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "53c0cba378ea778f49bdb815c882db5610922cab",
+      "heading": "Khởi động",
+      "length": 452,
+      "length_token": 220
+    },
+    "page_content": "Ngày nay, trong các trận đá bóng, người ta sử dụng máy thông minh để theo dõi cách chơi và chấm điểm cho cầu thủ. Trong trận bóng vừa rồi, cầu thủ Hùng được máy chấm cao điểm nhất đội vì ghi được bàn thắng.\nHình 1. Máy thông minh chỉ tính điểm cho cầu thủ vừa ghi bàn thắng.\n\n## Câu hỏi:\n\n- Theo em, nếu chỉ dựa vào số bàn thắng để chấm điểm thì đã công bằng chưa?\nVì sao?\n- Ngoài việc ghi bàn, cầu thủ còn có những đóng góp nào khác cần được ghi nhận?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "af3512fb19c52cadee81d33f75136db09613455d",
+      "heading": "Khám phá",
+      "length": 984,
+      "length_token": 506
+    },
+    "page_content": "1. Nhận diện tình huống máy đưa ra kết quả không công bằng\nMáy thông minh trong ví dụ trên đã thiên vị cầu thủ ghi bàn. Nhiều máy thông minh khác cũng có thể đưa ra những kết quả thiên vị.\nDũng dạy chiếc máy nhận dạng con mèo để mỗi khi thấy mèo thì máy sẽ lấy ra một ít thức ăn. Khi dạy, Dũng chỉ dùng các hình ảnh mèo màu trắng (hình 2). Nhờ vậy, máy nhận ra mèo trắng khá tốt. Nhưng đến lúc một con mèo đen đứng trước máy, chiếc máy lại không lấy ra thức ăn. Trên màn hình hiện ra kí hiệu màu đỏ mang nghĩa \"không nhận ra\" (hình 3).\nHình 2. Các ví dụ mà Dũng sử dụng để dạy máy.\nHình 3. Máy không nhận dạng được mèo đen là con mèo.\nNhư vậy, chiếc máy đã đưa ra kết quả chưa công bằng: chỉ nhận ra mèo trắng, nhưng không nhận ra mèo đen cũng là mèo.\n\n## Câu hỏi:\n\nChọn câu trả lời đúng:\nVì sao chiếc máy không lấy ra thức ăn khi con mèo đen đứng phía trước?\n- A. Vì mèo đen không đáng yêu bằng mèo trắng.\n- B. Vì máy hết thức ăn.\n- C. Vì máy không nhận dạng được mèo đen là con mèo."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "d1b820ee60981f046fca8e0944694093fbb64815",
+      "heading": "Ghi nhớ",
+      "length": 697,
+      "length_token": 361
+    },
+    "page_content": "Máy móc thông minh cũng có sự thiên vị. Điều này có thể khiến cho máy đưa ra các quyết định sai.\n2. Dạy máy đủ thông tin để không thiên vị\nNếu Dũng cho máy học cả hình mèo trắng và mèo đen (với nhiều tư thế khác nhau), thì máy sẽ hiểu rằng: Con mèo có thể có nhiều màu lông khác nhau. Dù trắng hay đen thì đều là mèo.\nKhi đó, chiếc máy sẽ không bỏ sót con mèo nào và sẽ lấy ra thức ăn cho cả mèo trắng, mèo đen (hình 4).\nHình 4. Máy đã nhận dạng được mèo đen là con mèo.\nChọn câu trả lời đúng:\nTheo em, Dũng cần làm gì để máy thông minh nhận ra được cả mèo trắng và mèo đen?\n- A. Chỉ cho máy xem thêm hình mèo trắng.\n- B. Cho máy xem thêm hình mèo trắng và mèo đen.\n- C. Không cần dạy thêm gì nữa."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 2,
+      "chunk_id": "8a6f5214dabd364d239d0ca8d29296cde3ec3c8c",
+      "heading": "Ghi nhớ",
+      "length": 81,
+      "length_token": 41
+    },
+    "page_content": "Sự thiên vị của máy móc là do các ví dụ dùng để dạy máy chưa đầy đủ.\n\n## Câu hỏi:"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "401bc2daed30a3869360fc12d90e24b163b0e7de",
+      "heading": "Luyện tập",
+      "length": 902,
+      "length_token": 439
+    },
+    "page_content": "1. Trong thư viện của trường, cô thủ thư nhờ một máy thông minh gợi ý sách cho học sinh lớp 3 mượn. Máy được dạy từ dữ liệu cũ, trong đó nhiều học sinh trước đây thường mượn truyện cổ tích. Vì vậy, khi các bạn tìm sách, máy chỉ gợi ý toàn truyện cổ tích. Các bạn muốn đọc truyện khoa học, truyện trinh thám hay truyện tranh thì không được gợi ý.\nChọn câu trả lời đúng: Theo em, những nhận xét nào dưới đây là đúng?\n- A. Máy gợi ý công bằng vì tất cả đều được đọc cổ tích.\n- B. Máy có thể thiên vị cho truyện cổ tích, vì dữ liệu dạy nó thiên về loại sách đó.\n- C. Máy làm vậy vì nó thích truyện cổ tích hơn các loại sách khác.\n2. Chọn Đúng hoặc Sai cho mỗi câu sau:\n- A. Máy móc không bao giờ thiên vị.\n- B. Sự thiên vị của máy móc có thể gây hại tới người dùng.\n- C. Dạy máy học từ các ví dụ không đầy đủ có thể khiến máy móc thiên vị.\n3. Hãy nêu ví dụ về sự thiên vị của máy thông minh trong đời sống."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 11,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "92701a2935f761e2f7d8d464500c1ed17ee65b93",
+      "heading": "Vận dụng",
+      "length": 310,
+      "length_token": 152
+    },
+    "page_content": "Trong lớp, có một chiếc máy phát kẹo thông minh. Máy sẽ phát kẹo khi nhìn thấy học sinh giơ tay. Máy nhận ra các bạn đeo kính nên phát kẹo. Các bạn không đeo kính giơ tay thì máy lại không phát kẹo.\n- Máy đã phát kẹo công bằng chưa? Vì sao?\n- Em có ý tưởng nào để máy không bỏ sót các bạn không đeo kính không?"
+  }
+]

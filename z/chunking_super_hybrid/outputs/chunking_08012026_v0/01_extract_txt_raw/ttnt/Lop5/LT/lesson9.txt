@@ -1,0 +1,88 @@
+BÀI 9. DẠY MÁY HỌC
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Huấn luyện được mô hình AI dựa trên dữ liệu nhập vào.
+- Thực hành phân loại dữ liệu sau khi máy học.
+
+## Heading: Khởi động
+
+Sau  khi  nhóm  dự  án của  An  thu  thập  và nhập dữ liệu vào phần  mềm  học  máy ( Teachable Machine ), thầy giáo hướng dẫn các bạn dạy máy (huấn luyện máy) để hoàn thành mô hình AI ghi nhớ và  phân  loại  biển  báo giao thông.
+Các bạn cho mô hình nhận dạng một số biển báo mới và quan sát kết quả phân loại biển báo của máy.
+
+## Heading: Câu hỏi
+
+Hình 1. Nhóm dự án dạy máy học.
+Theo em, máy sẽ học như thế nào để nhận biết được sự khác nhau giữa các nhóm biển báo?
+
+## Heading: Khám phá
+
+Sau khi đã nhập các dữ liệu thu thập được vào phần mềm học máy, em tiến hành dạy máy học để máy có thể ghi nhớ và nhận biết các loại dữ liệu đó.
+Em cung cấp cho máy nhiều hình ảnh biển báo thuộc từng nhóm khác nhau. Máy ghi nhớ đặc điểm riêng của mỗi nhóm như màu sắc, hình dạng,... Nhờ đó, máy học được sự khác nhau giữa các nhóm biển báo để có thể phân loại đúng.
+1. Thực hành dạy máy học trên phần mềm Teachable Machine
+
+## Heading: Thực hành
+
+Nhiệm vụ: Dạy máy học.
+Hướng dẫn:
+Bước 1: Mở mô hình Phân loại biển báo đã lưu trên máy
+- Truy cập trang web Teachable Machine tại địa chỉ: https://teachablemachine.withgoogle.com/
+-  Trên  màn  hình  của Teachable  Machine ,  nháy chuột vào nút Get Started (bắt đầu) như Hình 2.
+-  Nháy chuột vào nút Open an existing project from a file (mở một dự án hiện có từ tập tin) để mở file mô hình đã lưu trên máy tính (hình 3).
+-  Tìm và chọn file Phân loại biển báo.tm đã lưu trong máy tính, nháy chuột vào nút Open để mở mô hình.
+Hình 2. Nút lệnh Get Started
+Hình 3. Mở dự án đã lưu trên phần mềm học máy
+Bước 2: Dạy máy học
+-  Nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học (hình 4a), nút lệnh Train Model chuyển thành Training … (đang huấn luyện)  thể hiện quá trình học của máy (hình 4b).
+Hình 4. Dạy máy học
+Bước 3: Thử nghiệm mô hình
+-  Khi quá trình học kết thúc, phần mềm sẽ hiển thị phần Preview (xem trước). Em có thể thử nghiệm kết quả mô hình đã được huấn luyện theo các thao tác sau:
+-  Chuyển Input (nhập vào) từ OFF sang ON.
+-  Nháy chuột vào nút lệnh File (tải ảnh có sẵn).
+Hình 5. Chọn ảnh để thử nghiệm mô hình
+-  Nháy chuột vào nút lệnh như trong Hình 6 để tải hình ảnh có sẵn từ máy tính.
+-  Quan sát kết quả máy nhận dạng ảnh ở Hình 7a, em thấy máy nhận dạng đúng loại biển báo (hình 7b).
+Hình 6. Tải hình ảnh có sẵn từ máy tính lên mô hình để thử nghiệm
+a) Ảnh thử nghiệm mô hình
+b) Kết quả máy phân loại
+Hình 7. Kết quả máy phân loại biển báo nguy hiểm
+2. Thực hành phân loại dữ liệu sau khi máy học
+
+## Heading: Thực hành
+
+Nhiệm vụ: Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để kiểm tra xem máy có thể học và nhận dạng được các biển báo không.
+Hướng dẫn:
+Sau khi thử nghiệm mô hình ở Mục 1 , em thao tác trên phần Preview để kiểm tra kết quả phân loại của máy theo 2 cách: sử dụng hình ảnh có sẵn trong máy tính và hình ảnh chụp qua Webcam.
+Bước 1: Phân loại dữ liệu với hình ảnh có sẵn trong máy tính
+-  Thực hiện các thao tác như hướng dẫn ở Bước 3, Mục 1 để kiểm tra (hình 8a), mô hình sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 8b).
+a) Ảnh dùng để kiểm tra
+b) Kết quả máy phân loại
+Hình 8. Kết quả máy phân loại biển báo cấm
+-  Em có thể sử dụng thêm một số hình ảnh biển báo khác để kiểm tra kết quả máy phân loại.
+Bước 2: Phân loại dữ liệu với hình ảnh qua Webcam
+-    Chuyển Input từ  OFF thành ON, nháy chuột vào Webcam (hình 9).
+-  Đưa hình ảnh ra trước Webcam (hình  10a).  Máy  sẽ  phân  loại hình  ảnh  và  phản  hồi  kết  quả phân  loại  dựa  trên  dữ  liệu  đã học (hình 10b).
+-    Em  có  thể  sử  dụng  thêm  một số  hình  vẽ  biển  báo  khác  để kiểm  tra  xem  máy  có  nhận dạng được hình đó không.
+Hình 9. Nháy chuột vào Webcam
+a) Hình vẽ dùng để kiểm tra
+lenh
+b) Kết quả máy phân loại
+Hình 10. Kết quả máy phân loại biển báo hiệu lệnh
+
+## Heading: Luyện tập
+
+1. Sắp xếp các bước dạy máy học theo đúng trình tự:
+- A. Kiểm tra mô hình đã được huấn luyện bằng hình ảnh hoặc Webcam.
+- B. Thu thập dữ liệu và phân loại thành từng lớp dữ liệu.
+- C. Dạy máy học ( Train ) với dữ liệu đã nhập.
+- D. Nhập dữ liệu vào phần mềm học máy.
+2. Chọn Train Model hoặc Webcam thay vào hình * trong các câu sau:
+-  Sau khi nhập dữ liệu vào phần mềm, cần nháy chuột vào nút * để máy bắt đầu học.
+-  Em có thể kiểm tra mô hình bằng cách đưa hình ảnh trước * .
+
+## Heading: Vận dụng
+
+Sau khi dạy máy học, em hãy ghi lại các nội dung sau:
+1. Em thử nghiệm bằng loại hình ảnh nào (hình vẽ/ ảnh chụp,...), bằng cách nào (tải hình ảnh có sẵn trong máy/ qua Webcam).
+2. Kết quả máy phân loại cho mỗi hình ảnh.

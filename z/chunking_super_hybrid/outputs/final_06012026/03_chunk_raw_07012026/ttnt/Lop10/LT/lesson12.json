@@ -1,0 +1,541 @@
+[
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ec1da6959e692c62d519247c58129cd90a340c9d",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 835,
+      "length_token": 397,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "### Mục tiêu:\n\n## Khởi động:\nSắp tới, trường tổ chức cuộc thi tranh biện với chủ đề 'trí tuệ nhân tạo có làm giảm khả năng sáng tạo của học sinh?'. Nhóm bạn An được giao xây dựng một dự án truyền thông nhỏ để giới thiệu về cuộc thi đến toàn khối. Để triển khai ý tưởng, các bạn đã sử dụng một công cụ AI tạo sinh để đặt các câu hỏi xây dựng dự án. Dựa trên các gợi ý nhận được, nhóm kiểm tra lại nội dung, viết lại theo cách diễn đạt riêng và sử dụng một công cụ tạo ảnh để thiết kế hình minh hoạ cho áp phích.\n1. Có thể dùng AI tạo sinh để làm gì khi cần xây dựng ý tưởng cho một dự án truyền thông như trên?\n2. Ngoài việc hỗ trợ nội dung, em có thể sử dụng AI để tạo ra những yếu tố minh hoạ nào cho một sản phẩm dự án?\n3. Em hãy dùng AI để tạo một sản phẩm truyện tranh.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "687cb94e0463fda312a33ecebb799754ee8a02b6",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 248,
+      "length_token": 112,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài học này, em sẽ:\n- Trình bày được quy trình thực hiện sản phẩm và cách sử dụng AI tạo sinh.\n- Thực hiện được một sản phẩm sáng tạo kết hợp LLM và công cụ AI tạo ảnh.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "a8ed0895c1425242603d96cae3904fa26f47f35b",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 924,
+      "length_token": 440,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "0de6f7aac11cc876c3bf769df3a4dc4b9ed4d735",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n1. Quy trình sử dụng AI tạo sinh để hỗ trợ sáng tạo sản phẩm cá nhân\nTrong tình huống Khởi động, nhóm của An dùng AI tạo sinh để xây dựng nội dung truyền thông cho cuộc thi tranh biện. Nhóm xác định mục tiêu, đặt câu hỏi rõ ràng, rồi chỉnh sửa lại nội dung cho phù hợp với học sinh Trung học phổ thông.\nHình 12.1. AI tạo sinh hỗ trợ gợi ý ý tưởng cho viết truyện và thiết kế dự án\nCách làm này cho thấy AI có thể hỗ trợ hiệu quả trong phát triển ý tưởng nếu dùng đúng cách. Để khai thác AI tạo sinh hiệu quả trong sáng tạo, em cần thực hiện theo một quy trình đảm bảo đạt được hiệu quả mong muốn.\na) Quy trình\nBước 1. Xác định mục tiêu sáng tạo.\nBước đầu tiên này rất quan trọng vì giúp em biết rõ mình cần tạo ra sản phẩm gì, phục vụ mục đích gì, dành cho ai. Khi có mục tiêu rõ ràng, em sẽ dễ dàng đặt câu hỏi đúng và khai thác AI đúng hướng.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "dba3bd179df31809a301dec2a0da9751a604b2a0",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1250,
+      "length_token": 606,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "0de6f7aac11cc876c3bf769df3a4dc4b9ed4d735",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nBước đầu tiên này rất quan trọng vì giúp em biết rõ mình cần tạo ra sản phẩm gì, phục vụ mục đích gì, dành cho ai. Khi có mục tiêu rõ ràng, em sẽ dễ dàng đặt câu hỏi đúng và khai thác AI đúng hướng.\nVí dụ: Nhóm bạn An xác định mục tiêu là giới thiệu cuộc thi tranh biện và gây hứng thú cho học sinh toàn khối. Các bạn thống nhất tạo các nội dung như: khẩu hiệu, bài đăng mạng xã hội, kịch bản video,...\nBước 2. Tương tác có định hướng với AI tạo sinh.\nBước này giúp em tiết kiệm thời gian và nhận được kết quả phù hợp hơn. Việc đưa ra prompt rõ ràng, cụ thể sẽ giúp AI hiểu đúng yêu cầu và hỗ trợ em hiệu quả trong sáng tạo.\nVí dụ: Sau khi xác định mục tiêu, nhóm bạn An nhập prompt cụ thể: 'viết khẩu hiệu truyền cảm hứng cho cuộc thi tranh biện với chủ đề: Trí tuệ nhân tạo có làm giảm khả năng sáng tạo của học sinh?' . Nhóm tiếp tục yêu cầu gợi ý poster, tiêu đề, mô tả ngắn hấp dẫn. Các phản hồi được đánh giá và lựa chọn theo tiêu chí gần gũi với học sinh.\nBước 3. Kiểm tra và hiệu chỉnh nội dung đầu ra.\nViệc kiểm tra và chỉnh sửa là cần thiết để đảm bảo nội dung AI tạo ra phù hợp với bối cảnh sử dụng, đúng văn hoá học đường và có chất lượng tốt. Đồng thời,\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "d9e5b92b0c47bb98eda5b535ddeb9296e25a0aa9",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1156,
+      "length_token": 563,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "0de6f7aac11cc876c3bf769df3a4dc4b9ed4d735",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nĐồng thời,\nđây cũng là cơ hội để em thể hiện quan điểm và phong cách riêng của mình trong sản phẩm.\nVí dụ: Tiếp theo, nhóm bạn An rà soát các ý tưởng được gợi ý để đảm bảo phù hợp văn hoá học đường và thông tin chính xác. Một số từ ngữ được điều chỉnh lại cho dễ hiểu với học sinh Trung học phổ thông và bổ sung thêm phong cách cá nhân của các bạn.\nb) Đảm bảo vấn đề đạo đức và trách nhiệm khi sử dụng A I\nKhi sử dụng AI hỗ trợ sáng tạo, em cần có trách nhiệm với nội dung mình tạo ra. Việc trích dẫn nguồn, chỉnh sửa kết quả AI và không sao chép nguyên văn giúp em phát triển kĩ năng tư duy, đồng thời tránh vi phạm đạo đức học tập.\nVí dụ: Sau Bước 3, nhóm bạn An chỉ sử dụng nội dung đã được biên tập lại, không sao chép nguyên văn. Trong các ấn phẩm, ghi rõ trong phần giới thiệu: 'có sử dụng ý tưởng hỗ trợ từ AI'.\nQuá trình thực hiện giúp em phát triển kĩ năng cá nhân. Em sẽ rèn luyện được nhiều kĩ năng như đặt câu hỏi, chọn lọc nội dung, đánh giá phản hồi và kể chuyện bằng hình ảnh. AI là công cụ hỗ trợ, còn việc sáng tạo và thể hiện ý tưởng là phần việc của em.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "44529afe354876b4cac7c884e25fdf9c91e25531",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 601,
+      "length_token": 292,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Khám phá",
+      "heading_join": "Khám phá",
+      "parent_chunk_id": "0de6f7aac11cc876c3bf769df3a4dc4b9ed4d735",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Khám phá:\n...\nQuá trình thực hiện giúp em phát triển kĩ năng cá nhân. Em sẽ rèn luyện được nhiều kĩ năng như đặt câu hỏi, chọn lọc nội dung, đánh giá phản hồi và kể chuyện bằng hình ảnh. AI là công cụ hỗ trợ, còn việc sáng tạo và thể hiện ý tưởng là phần việc của em.\nVí dụ: Qua quá trình làm việc, nhóm bạn An học được cách sử dụng prompt hiệu quả và đánh giá phản hồi từ AI. Các bạn cũng luyện tập cách kết hợp công nghệ với tư duy sáng tạo con người. Kết quả là sản phẩm truyền thông có dấu ấn cá nhân và phù hợp thực tế trường học.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "735627192580dd6113a665331c3fe35b7ee019bb",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 382,
+      "length_token": 180,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể thực hiện một sản phẩm sáng tạo có sử dụng AI, em cần xác định rõ mục tiêu, tương tác có định hướng với AI, kiểm tra và chỉnh sửa kết quả đầu ra, đảm bảo đạo đức khi sử dụng công cụ và phát triển kĩ năng cá nhân trong quá trình thực hiện.\n2. Thực hành: Xây dựng truyện tranh với sự hỗ trợ của AI tạo sinh\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2d8af3ad323a2ee875aa7d19c7df93a28e5f9a8c",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1061,
+      "length_token": 497,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 1,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ: Sử dụng AI tạo sinh xây dựng truyện tranh gồm 5 trang, kể lại một giấc mơ trong đó em gặp phiên bản tương lai của chính mình từ tình huống sau:\nBạn Linh là học sinh lớp 10. Gần đây, Linh hay suy nghĩ về nghề nghiệp của mình trong tương lai. Có lần trong khi ngủ, Linh mơ thấy hình ảnh của chính mình trong tương lai đang tự tin sáng tạo cùng AI. Giấc mơ ấy khiến Linh nhận ra tầm quan trọng của việc làm chủ công nghệ. Khi tỉnh dậy, Linh đã nhớ lại giấc mơ của mình và nảy ra ý tưởng dùng AI tạo sinh để viết lại câu chuyện trong giấc mơ đó thành truyện tranh. Linh thầm nghĩ, tác phẩm sáng tạo cùng AI của mình khi hoàn thành sẽ trở thành món quà truyền cảm hứng cho cả lớp. Linh bắt đầu tìm hiểu quy trình để thực hiện sáng tạo tác phẩm của mình.\nHướng dẫn:\nĐể thực hiện truyện tranh, em có thể kết hợp hai công cụ đã học:\n- Sử dụng Gemini (mô hình ngôn ngữ lớn - LLM) để xây dựng nội dung, viết lời thoại, mô tả từng cảnh và tạo prompt phù hợp cho công cụ AI tạo ảnh.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "46e39bb553cfb7fbd694c4bae15f218ce7ec4400",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1122,
+      "length_token": 528,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 2,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\n- Sử dụng Gemini (mô hình ngôn ngữ lớn - LLM) để xây dựng nội dung, viết lời thoại, mô tả từng cảnh và tạo prompt phù hợp cho công cụ AI tạo ảnh.\n- Sử dụng Chatgpt để tạo hình ảnh minh hoạ cho từng trang truyện.\nBước 1. Viết kịch bản truyện.\nCung cấp thông tin để AI tạo sinh tạo bố cục truyện tranh từ ý tưởng của Linh. Prompt tham khảo:\nTạo một truyện tranh kĩ thuật số gồm 5 trang, kể lại hành trình nhận thức của một nữ sinh trung học về vai trò của AI, nhấn mạnh thông điệp: 'AI không phải là mối đe doạ, mà là công cụ hỗ trợ. Quan trọng là con người cần chủ động học hỏi, thích nghi để làm chủ công nghệ.'\nDữ liệu đầu vào:\n- Nhân vật chính là Linh, nữ sinh lớp 10 người Việt Nam, tóc dài buộc gọn phía sau, mặc đồng phục học sinh hiện đại.\n- Linh cảm thấy mông lung về tương lai và có nhiều băn khoăn về tác động của AI đối với nghề nghiệp, học tập.\n- Trong một giấc mơ, Linh thấy mình lạc vào thế giới nơi công nghệ và AI hiện diện khắp nơi.\n- Cô gặp chính mình trong tương lai - một người tự tin, đang làm việc, sáng tạo cùng AI.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "0c5acf84c2d015acd843c48b5e4b269e257a7f57",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1023,
+      "length_token": 486,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 3,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\n- Cô gặp chính mình trong tương lai - một người tự tin, đang làm việc, sáng tạo cùng AI.\n- Cuộc gặp gỡ giúp Linh nhận ra rằng AI không thay thế con người, mà cần được con người làm chủ, định hướng.\n- Khi tỉnh dậy, Linh quyết định bắt đầu hành trình mới, kể lại giấc mơ ấy bằng một truyện tranh bằng cách kết hợp công nghệ.\nThông tin bổ sung:\n- Phong cách: bán hiện thực (semi-realistic), màu sắc tươi sáng, cảm xúc rõ nét.\n- Hình ảnh nhân vật cần được giữ nhất quán qua các trang (ngoại hình, tóc, trang phục).\n- AI tự đề xuất bố cục hợp lí cho từng trang để truyền tải tốt nhất thông điệp cốt lõi.\n- Lời thoại và biểu cảm cần thể hiện rõ sự chuyển biến tâm lí của nhân vật chính.\n- Có thể thêm câu nói chủ đề xuất hiện rõ nét trong truyện.\nSau khi có được kết quả từ AI, em có thể điều chỉnh (nếu cần) hoặc lưu lại nội dung 5 trang đã có được từ AI.\nBước 2. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo ảnh trang 1.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "4df2817e84f4a74ea2ab71951b168f36d95f940b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1163,
+      "length_token": 542,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 4,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\nBước 2. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo ảnh trang 1.\n- Sử dụng Chatgpt để tạo prompt vẽ hình ảnh cho trang 1:\n+ Em sử dụng Chatgpt để tạo prompt phù hợp với nội dung truyện tranh, nhằm tạo ra hình ảnh cho trang đầu tiên.\n+ Trong trường hợp kết quả trả về chưa phù hợp, em cần điều chỉnh lại prompt.\n- Tạo hình ảnh từ prompt đã hoàn chỉnh: Em sử dụng công cụ tạo ảnh bằng AI để tạo hình ảnh dựa trên prompt vừa tạo.\n- Kiểm tra và điều chỉnh lại prompt (nếu cần):\n+ Nếu hình ảnh tạo ra chưa thể hiện đúng đặc điểm nhân vật hoặc chưa phù hợp với nội dung truyện, em cần quay lại và chỉnh sửa prompt.\n+ Ví dụ: Trong truyện, bạn Linh có mái tóc đen, dài và thường buộc tóc lên. Nếu AI tạo ra hình ảnh bạn Linh với tóc thả, em cần bổ sung mô tả chi tiết vào prompt để đảm bảo hình ảnh đúng với nhân vật.\n- Tạo lại hình ảnh (nếu cần):\nSau khi điều chỉnh prompt, em tiếp tục tạo lại hình ảnh. Khi đã có kết quả ưng ý, em chuyển sang thực hiện hình ảnh cho trang tiếp theo (trang 2). Em có thể để tiếp tục điều chỉnh đến khi đạt được kết quả mong muốn.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "69cd4c4d5ff15f46ba56a47ae6ad175bf389be91",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1287,
+      "length_token": 605,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 5,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\nSau khi điều chỉnh prompt, em tiếp tục tạo lại hình ảnh. Khi đã có kết quả ưng ý, em chuyển sang thực hiện hình ảnh cho trang tiếp theo (trang 2). Em có thể để tiếp tục điều chỉnh đến khi đạt được kết quả mong muốn.\nHình 12.2. Hình ảnh trang 1 trong câu chuyện của bạn Linh\nBước 3. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo ảnh trang 2.\n- Sử dụng Chatgpt để tạo prompt vẽ hình ảnh cho trang 2:\n+ Em sử dụng Chatgpt để tạo prompt phù hợp với nội dung của truyện tranh, nhằm tạo ra hình ảnh minh hoạ cho trang thứ hai.\n+ Nếu kết quả trả về chưa phù hợp với nội dung hoặc chưa phản ánh đúng ý tưởng truyện, em cần điều chỉnh lại prompt.\n+ Ví dụ trong trang 2 em cần có nhiều khung thay vì 1 ảnh như trang 1, em cần bổ sung số lượng khung và chi tiết các khung nếu muốn.\n+ Khi cảm thấy prompt đã rõ ràng, đầy đủ và hợp lí, em chuyển sang bước tạo hình ảnh.\n- Tạo hình ảnh từ prompt đã hoàn chỉnh:\nEm sử dụng công cụ tạo ảnh bằng AI để tạo hình ảnh dựa trên prompt đã được điều chỉnh ở bước trước.\n- Kiểm tra và điều chỉnh prompt (nếu cần):\nSau khi tạo ảnh, em cần quan sát kĩ và đối chiếu với hình ảnh trang 1 để đảm bảo sự thống nhất về nội dung và nhân vật. Cụ thể, em cần lưu ý:\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "0dab3e2da9b17a27e33e3cfdec3373efeb062d4d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1091,
+      "length_token": 542,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 6,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\nSau khi tạo ảnh, em cần quan sát kĩ và đối chiếu với hình ảnh trang 1 để đảm bảo sự thống nhất về nội dung và nhân vật. Cụ thể, em cần lưu ý:\n+ Mô tả chi tiết nhân vật chính để đảm bảo sự đồng bộ giữa các trang (ví dụ: trang phục, kiểu tóc, sắc thái khuôn mặt,…).\n+ Mô tả nhân vật phụ (nếu có) sao cho phù hợp với nội dung truyện.\n+ Bổ sung lời thoại hoặc chú thích nếu cần thiết để ảnh rõ ràng, dễ hiểu.\n+ Chọn phong cách hình ảnh phù hợp với toàn bộ truyện tranh.\n- Tạo lại hình ảnh:\nSau khi đã điều chỉnh prompt, em tiến hành tạo lại hình ảnh. Khi có được kết quả ưng ý, em tiếp tục thực hiện hình ảnh cho trang tiếp theo.\nHình 12.3. Hình ảnh trang 2 trong câu chuyện của bạn Linh\nBước 4. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo nội dung trang 3.\nTrong bước này, em thực hiện lại các bước nhỏ như đã làm ở bước 3 để tạo nội dung cho trang 3. Đồng thời, cần quan sát kĩ để đảm bảo hình ảnh ở trang 3 được thể hiện nhất quán với hai trang trước. Một số yếu tố cần lưu ý bao gồm:\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "7ec242a74dbcb4b52a7754fdab542d6d51a77758",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1135,
+      "length_token": 562,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 7,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\nTrong bước này, em thực hiện lại các bước nhỏ như đã làm ở bước 3 để tạo nội dung cho trang 3. Đồng thời, cần quan sát kĩ để đảm bảo hình ảnh ở trang 3 được thể hiện nhất quán với hai trang trước. Một số yếu tố cần lưu ý bao gồm:\n- Mô tả chi tiết nhân vật chính và nhân vật phụ: đảm bảo trang phục, kiểu tóc, biểu cảm và tư thế giống với hình ảnh ở các trang 1 và 2, chiều cao của hai nhân vật cần phù hợp.\n- Bối cảnh truyện cần phù hợp với nội dung của trang 3, có thể là không gian làm việc, màu sắc tổng thể.\n- Bổ sung lời thoại, hành động hoặc nét mặt để tăng tính biểu cảm cho nhân vật.\n- Lựa chọn phong cách hình ảnh phù hợp và nhất quán với toàn bộ truyện.\nHình 12.4. Hình ảnh trang 3 trong câu chuyện của bạn Linh\nBước 5. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo ảnh trang 4.\nEm tiếp tục thực hiện các bước như đã làm ở trang 3 để tạo hình ảnh cho trang 4. Trong bước này, cần lưu ý một số điểm sau:\n- Giữ sự nhất quán về tạo hình của các nhân vật với ba trang trước, bao gồm trang phục, kiểu tóc, nét mặt và tư thế.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 8,
+      "chunk_id": "3d86ef297141ec5bad9705ee4442a25e7e846cf8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1052,
+      "length_token": 506,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 8,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\n- Giữ sự nhất quán về tạo hình của các nhân vật với ba trang trước, bao gồm trang phục, kiểu tóc, nét mặt và tư thế.\n- Trang 4 thường là cao trào của câu chuyện, vì vậy cần thể hiện rõ cảm xúc, hành động hoặc tương tác giữa các nhân vật nhằm truyền tải nội dung một cách rõ ràng và sinh động.\n- Lựa chọn bố cục hình ảnh phù hợp để thể hiện được mạch truyện một cách dễ hiểu, có thể kết hợp thêm lời thoại hoặc biểu cảm nhân vật để tăng tính thuyết phục.\n- Nếu xuất hiện thêm nhân vật phụ hoặc yếu tố mới, em cần mô tả rõ ràng trong prompt để đảm bảo hình ảnh chính xác và hài hoà với tổng thể câu chuyện.\nHình 12.5. Hình ảnh trang 4 trong câu chuyện của bạn Linh\nBước 6. Tương tác có định hướng với AI và kiểm tra, hiệu chỉnh kết quả tạo ảnh trang 5.\nTrang 5 là trang kết của truyện tranh, thường mang tính tổng kết, truyền thông điệp hoặc thể hiện kết quả của câu chuyện. Em tiếp tục thực hiện các bước tương tự như ở những trang trước, đồng thời chú ý các điểm sau:\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 9,
+      "chunk_id": "44b4516805436372b62e339f3f22f71e83286988",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1140,
+      "length_token": 555,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 9,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\nTrang 5 là trang kết của truyện tranh, thường mang tính tổng kết, truyền thông điệp hoặc thể hiện kết quả của câu chuyện. Em tiếp tục thực hiện các bước tương tự như ở những trang trước, đồng thời chú ý các điểm sau:\n- Duy trì sự thống nhất về tạo hình, bối cảnh và phong cách hình ảnh với toàn bộ truyện tranh.\n- Nếu có lời thoại kết thúc hoặc thông điệp, cần bổ sung vào prompt để AI tạo ra hình ảnh phù hợp.\n- Hình ảnh kết thúc nên thể hiện rõ cảm xúc tích cực (vui vẻ, tự tin, gắn kết,…) để gây ấn tượng tốt và giúp người xem hiểu rõ thông điệp của truyện.\nHình 12.6. Hình ảnh trang 5 trong câu chuyện của bạn Linh\nBước 7. Biên tập lời dẫn cho truyện\nSau khi đã hoàn thành các hình ảnh minh hoạ cho các trang truyện, em tiến hành biên tập phần lời dẫn để bổ sung cho mỗi khung truyện, giúp câu chuyện trở nên mạch lạc, dễ hiểu và truyền tải được thông điệp rõ ràng.\nMột số lưu ý khi biên tập lời dẫn:\n- Lời dẫn cần ngắn gọn, rõ ràng và phù hợp với nội dung từng khung hình. Em có thể viết dưới dạng lời kể, lời thoại nhân vật hoặc chú thích (nếu cần).\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 10,
+      "chunk_id": "338ccdeb11560788f84e629329947012f24bf79f",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 965,
+      "length_token": 499,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "dee8bd0a185d31c53d4221958e003dd5304f38cf",
+      "subchunk_index": 10,
+      "subchunk_total": 10
+    },
+    "page_content": "### Thực hành:\n...\n- Lời dẫn cần ngắn gọn, rõ ràng và phù hợp với nội dung từng khung hình. Em có thể viết dưới dạng lời kể, lời thoại nhân vật hoặc chú thích (nếu cần).\n- Giữ đúng giọng điệu phù hợp với truyện. Ví dụ, nếu truyện mang tính nhẹ nhàng, cảm xúc thì lời dẫn nên mềm mại, gần gũi; nếu truyện hài hước thì lời dẫn có thể dí dỏm, sinh động.\n- Lời dẫn cần bám sát hành động, cảm xúc của nhân vật và mạch truyện. Không nên viết quá dài hoặc vượt quá những gì hình ảnh đang thể hiện.\n- Đảm bảo lời dẫn giữa các trang có sự liên kết. Em nên đọc lại toàn bộ truyện để kiểm tra xem các đoạn chuyển cảnh, lời thoại và kết thúc có trôi chảy, hợp lí chưa.\n- Sử dụng ngôn ngữ trong sáng, dễ hiểu, phù hợp với lứa tuổi học sinh. Tránh dùng từ ngữ quá phức tạp hoặc mang tính suy luận cao.\nSau khi biên tập xong, em có thể người khác đọc lại toàn bộ lời dẫn để góp ý, chỉnh sửa và hoàn thiện truyện tranh.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "6ad35073bfd228acd94eef008260d66a20edcc6f",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 751,
+      "length_token": 369,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "### Ghi nhớ:\n\n## Luyện tập:\n1. Khi tạo truyện tranh bằng AI, để nhân vật chính xuất hiện nhất quán trong nhiều trang, em nên làm gì?\n- A. Dùng các mô tả ngắn và đơn giản như 'một cô gái' để AI linh hoạt hơn.\n- B. Dùng hình ảnh mẫu hoặc mô tả chi tiết nhất quán về ngoại hình, trang phục và phong cách của nhân vật.\n- C. Dùng từ khoá 'random' để tạo sự đa dạng.\n- D. Không cần thiết, AI sẽ tự hiểu.\n2. Nếu AI sinh ra hình ảnh có chữ nằm đè lên nhân vật, em nên:\n- A. Chấp nhận vì đó là ngẫu nhiên.\n- B. Thêm mô tả rõ ràng về vị trí chữ trong prompt, ví dụ: 'không đặt chữ trên áo nhân vật'.\n- C. Xoá prompt cũ và viết lại hoàn toàn prompt mới.\n- D. Sửa bằng cách cắt hình trong phần mềm vẽ.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f3521292e107ac9316e527c0a352c756ee54e734",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 316,
+      "length_token": 148,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "### Ghi nhớ:\nĐể thực hiện một sản phẩm sáng tạo có sử dụng AI, em cần xác định rõ mục tiêu, tương tác có định hướng với AI, kiểm tra và chỉnh sửa kết quả đầu ra, đảm bảo đạo đức khi sử dụng công cụ và phát triển kĩ năng cá nhân trong quá trình thực hiện.\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "98256443469dd0627105e99e5b2a1cd1d101a489",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1256,
+      "length_token": 482,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "f37e4cea5ca93a4b29ed76c18c96e34601883ab4",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\nEm hãy sử dụng công cụ AI tạo sinh (chẳng hạn như Chatgpt, công cụ tạo ảnh bằng văn bản) để tạo một truyện tranh ngắn (từ 3 đến 5 trang) kể về câu chuyện em tự sáng tác.\nYêu cầu:\n- Có cốt truyện rõ ràng, truyền cảm hứng tích cực;\n- Tối thiểu 3 trang, tối đa 5 trang;\n- Gửi kèm lời thoại hoặc lời dẫn ngắn cho mỗi trang.\nBẢNG GIẢI THÍCH THUẬT NGỮ\n| Thuật ngữ | Giải thích | Trang |\n|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|\n| A AI tạo sinh (generative AI) | Loại trí tuệ nhân tạo có khả năng tạo ra nội dung mới dạng văn bản, hình ảnh, âm thanh, video, mã chương trình,... | 11 |\n| B Bịa đặt (hallucination) | Hiện tượng AI tạo sinh tạo ra thông tin sai lệch nhưng có thể thấy đúng hoặc hợp lí, dù không có dữ liệu hỗ trợ. | 47 |\n| G Giả mạo (deepfake) | Sử dụng AI để tạo ra hình ảnh, video hoặc âm thanh, khiến người xem tưởng rằng ai đó đã nói hoặc làm điều gì đó mà họ thực tế chưa từng làm. | 47 |\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "b25d8578dafac26d5a1c9f4322a5ba21b298e213",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1273,
+      "length_token": 626,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "f37e4cea5ca93a4b29ed76c18c96e34601883ab4",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\n| G Giả mạo (deepfake) | Sử dụng AI để tạo ra hình ảnh, video hoặc âm thanh, khiến người xem tưởng rằng ai đó đã nói hoặc làm điều gì đó mà họ thực tế chưa từng làm. | 47 |\n| Mạng nơ-ron nhân tạo | Hệ thống phần mềm mô phỏng cách hoạt động của não người, gồm nhiều 'nút' (gọi là nơ-ron nhân tạo) kết nối với nhau. | 8 |\n| M Mạng nơ-ron tích chập (CNN) | Một loại mạng nơ-ron nhân tạo, được thiết kế chủ yếu để xử lí hình ảnh. Nó có thể tự động tìm ra các đặc điểm thông tin như hình dạng, màu sắc trong ảnh, hoặc âm thanh trong dữ liệu giọng nói, bằng cách xử lí dữ liệu có cấu trúc dạng lưới hoặc chuỗi. | 9 |\n| Thiên vị (bias) | AI đưa ra kết quả không công bằng, nghiêng về một phía, do dữ liệu mà nó học bị thiếu cân bằng hoặc sai lệch. | 51 |\n| T Trí tuệ nhân tạo (AI - Artificial Intelligence) | Ngành khoa học và công nghệ giúp máy móc có thể suy nghĩ, học tập và giải quyết vấn đề giống con người. | 6 |\n| X Xử lí ngôn ngữ tự nhiên (NLP) | Lĩnh vực của trí tuệ nhân tạo giúp máy tính hiểu, phân tích và tạo ra ngôn ngữ của con người, như tiếng Việt hay tiếng Anh. Nhờ NLP, máy có thể dịch văn bản, trả lời câu hỏi, kiểm tra chính tả hay trò chuyện với người dùng như Chatgpt. | 8 |\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5be8c06ddacfcc26cb2323f6a2e96ecb50a16f9f",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 1111,
+      "length_token": 559,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "f37e4cea5ca93a4b29ed76c18c96e34601883ab4",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\n| 8 |\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: LƯU THẾ SƠN - NGUYỄN THANH GIANG Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LƯU THẾ SƠN - NGUYỄN THANH GIANG\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\n...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  },
+  {
+    "metadata": {
+      "kb_id": 10,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 12,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "1405130e428c8d10201345c9cf8bf525879c10eb",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 595,
+      "length_token": 287,
+      "source_file": "ttnt\\Lop10\\LT\\lesson12.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop10/LT/lesson12/Vận dụng",
+      "heading_join": "Vận dụng",
+      "parent_chunk_id": "f37e4cea5ca93a4b29ed76c18c96e34601883ab4",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Vận dụng:\n...\nTất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTRÍ TUỆ NHÂN TẠO LỚP 10\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 10 Bài 12]"
+  }
+]

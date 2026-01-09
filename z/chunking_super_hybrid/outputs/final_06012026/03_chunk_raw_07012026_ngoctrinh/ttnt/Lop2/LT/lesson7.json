@@ -1,0 +1,193 @@
+[
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b5bdb24cf4393e1378369ea6036530ae47ea2f64",
+      "heading": [
+        "Mục tiêu",
+        "Khởi động"
+      ],
+      "length": 682,
+      "length_token": 326,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Mục tiêu + Khởi động",
+      "heading_join": "Mục tiêu + Khởi động"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Mục tiêu:\n\n## Khởi động:\nCô giáo em có một chiếc máy thông minh đã được dạy để phân loại hai loài thú cưng: chó và mèo, tên là 'máy phân loại thú cưng'. Truy cập link hoặc quét mã QR:\nHttps://teachablemachine.withgoogle.com/models/hh4fd89qb/\nKhi cô giáo đưa hình ảnh con chó, con mèo cho máy phân loại, kết quả như sau (hình 1, Hình 2):\na) Cô giáo có ảnh con chó.\nb) Kết quả máy phân loại con chó\n\n## Câu hỏi:\n\nHình 1. Máy nhận dạng đúng con chó.\nOutput\nCon cho\nCon meo\n99%\nHình 2. Máy nhận dạng đúng con mèo. a) Cô giáo có ảnh con mèo. b) Kết quả máy phân loại con mèo\nVì sao máy có thể nhận dạng đúng từng con vật?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "c11b50ef2818f3f49d0269740dd0d425ca9a64af",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 345,
+      "length_token": 169,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Mục tiêu:\nBÀI 7. KHI NÀO MÁY PHÂN LOẠI SAI?\n?\nO\n\n\n\nSau bài học này, em sẽ:\n- Nêu được lí do máy phân loại sai khi thiếu hình ảnh.\n- Nêu được ví dụ cho thấy kết quả phân loại của máy khác nhau khi có ít và nhiều hình ảnh mẫu.\n- Nêu được lí do máy phân loại sai khi thiếu hình ảnh."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "45d45b9d3d1acf82569d86ac3a9b20a6e2c27410",
+      "heading": [
+        "Khám phá"
+      ],
+      "length": 1013,
+      "length_token": 507,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Khám phá",
+      "heading_join": "Khám phá"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Khám phá:\n1. Máy có thể phân loại sai nếu học thiếu hình ảnh\nMáy có thể phân loại đúng hình ảnh các con vật dựa trên các đặc điểm về hình dáng, kích thước và màu sắc của chúng.\nSau khi máy nhận ra đúng hình ảnh con chó và con mèo, cô giáo đưa cho máy xem thêm một bức ảnh con mèo, xung quanh con mèo này có nhiều đồ vật khác (hình 3 a).\nKết quả: Máy nhận dạng đó là con chó (hình 3 b) - máy đã phân loại sai.\na) Cô giáo có ảnh con mèo.\nb) Kết quả máy phân loại\nHình 3. Máy nhận dạng con mèo là con chó.\nTiếp theo, máy được yêu cầu phân loại hình ảnh con mèo nằm ngửa, ảnh mờ và không rõ mặt (hình 4 a). Máy cho ra kết quả phân loại không chắc chắn con vật trong ảnh là chó hay mèo (hình 4 b).\na) Cô giáo có ảnh con mèo nằm ngửa, ảnh mờ, không rõ mặt.\nb) Kết quả máy phân loại\nHình 4. Máy không nhận dạng chắc chắn con vật trong ảnh là chó hay mèo.\n\n## Câu hỏi:\n\nTheo em, vì sao trong Hình 4 b, máy không chắc chắn con vật trong ảnh là chó hay mèo?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dfdff2203619b0b9b632a832974eadc14b0631cc",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 580,
+      "length_token": 286,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Ghi nhớ:\nMáy sẽ phân loại sai nếu gặp hình ảnh chưa từng được học hoặc hình ảnh quá tối, mờ và không nhìn rõ mặt.\n2. Máy phân loại đúng hơn nếu được học thêm nhiều hình ảnh\nMáy được học thêm các hình ảnh mới của con mèo:\nHình 5. Các hình ảnh khác của con mèo mà máy được học thêm.\nSau khi máy được học thêm nhiều hình ảnh mới của con mèo, cô giáo cho máy thực hiện lại việc phân loại hình ảnh con mèo nằm ngửa. Kết quả, máy phân loại đúng (hình 6).\n\n## Câu hỏi:\n\nTheo em, vì sao lần này máy phân loại đúng con mèo?"
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "4b6c4bb84a6a0d1e621e452dc1b94cbaacbe9f54",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 726,
+      "length_token": 352,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Ghi nhớ:\nKhi được học thêm nhiều ảnh khác nhau của cùng một sự vật, máy sẽ phân loại đúng.\nHình 6. Máy phân loại đúng con mèo.\n3. Máy phân loại có thể bị nhầm lẫn\nHình 7. Ảnh con vật bị mờ.\nKhi quan sát ảnh bị mờ (hình 7), em vẫn có thể đoán đúng con vật trong ảnh là con chó, dựa vào kinh nghiệm và trí nhớ của em.\nNhưng máy thì sao?\nCô giáo sử dụng 'máy phân loại động vật' để cho máy xem ảnh con vật ở Hình 7.\nTruy cập link hoặc quét mã QR:\nhttps://teachablemachine.withgoogle.com/models/vml-b0zro/\nKết quả phân loại như sau:\nHình 8. Máy phân loại không đúng.\nKết quả cho thấy, máy phân loại sai, hình con chó nhưng máy lại phân loại thành con mèo (hình 8)."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7604241ad68b8ed059cf6d17f535a6b2f2fad502",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 788,
+      "length_token": 389,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Ghi nhớ:\nKhi gặp hình ảnh mới lạ hoặc không rõ ràng, con người vẫn nhận ra được sự vật, nhưng máy thì dễ bị nhầm lẫn.\n\n## Câu hỏi:\n\nQuan sát Hình 7, hãy cho biết:\n- Đó là ảnh con vật nào?\n- Nếu đưa ảnh này cho máy phân loại, em đoán máy có thể nhận ra được con vật không? Vì sao?\n4. Kết quả phân loại của máy khi đưa thêm hình ảnh mới\nChiếc máy chưa nhận ra con chó trong ảnh (hình 7) vì ảnh bị mờ. Để máy phân loại đúng, chúng ta phải cho máy học thêm nhiều hình ảnh về con chó.\nHình 9. Các hình ảnh để cho máy học thêm về con chó.\nSau khi dạy cho máy học thêm bằng nhiều hình ảnh khác nhau của con chó (hình 9), chúng ta cho máy phân loại lại với hình ảnh con chó bị mờ (hình 7). Kết quả máy đã phân loại đúng (hình 10)."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "2bf7a63a9c898103137ca7ab5ec0a3bb0ef8b20c",
+      "heading": [
+        "Ghi nhớ",
+        "Luyện tập"
+      ],
+      "length": 657,
+      "length_token": 320,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Ghi nhớ + Luyện tập",
+      "heading_join": "Ghi nhớ + Luyện tập"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Ghi nhớ:\n\n## Luyện tập:\n1. Quan sát kết quả máy phân loại trong Hình 11. Trong mỗi trường hợp, máy phân loại đúng hay sai? Vì sao?\n2. Trong Hình 12 có các hình ảnh con chó dùng để dạy máy phân loại.\nHình 11. Máy phân loại động vật\nHình 12. Các hình ảnh con chó máy được học.\nSau khi dạy máy xong, theo em, hình ảnh nào dưới đây sẽ được máy phân loại đúng? Vì sao?\nHình 13. Các hình ảnh cần phân loại.\n3. Chọn đáp án đúng: Vì sao máy có thể phân loại sai?\n- A. Vì máy không thông minh bằng con người.\n- B. Vì máy chưa từng được học hình ảnh đó.\n- C. Vì máy không nhớ được các hình ảnh đã học."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "8efc258abad3e81a5ca7258297a455b18ebdaf61",
+      "heading": [
+        "Ghi nhớ"
+      ],
+      "length": 228,
+      "length_token": 117,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Ghi nhớ",
+      "heading_join": "Ghi nhớ"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Ghi nhớ:\nMuốn máy phân loại đúng, cần dạy máy bằng nhiều hình ảnh khác nhau của sự vật.\nHình 10. Máy phân loại đúng là 'chó' sau khi học thêm hình ảnh về con chó."
+  },
+  {
+    "metadata": {
+      "kb_id": 2,
+      "subject": "ttnt",
+      "types": "LT",
+      "lesson": 7,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "cbb41db47534a95da3d7d978ec5c46304006947c",
+      "heading": [
+        "Vận dụng"
+      ],
+      "length": 489,
+      "length_token": 258,
+      "source_file": "ttnt\\Lop2\\LT\\lesson7.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop2/LT/lesson7/Vận dụng",
+      "heading_join": "Vận dụng"
+    },
+    "page_content": "[Reference: \"Sách Trí tuệ nhân tạo (Lý thuyết), Lớp 2 Bài 7\"]\n### Vận dụng:\nChọn một con vật mà em thích (ví dụ: con chó, con gà, con mèo,...) và thực hiện yêu cầu:\n1. Tìm hoặc vẽ ít nhất 3 hình ảnh khác nhau về con vật đó (ví dụ: khác về màu sắc, tư thế, góc chụp,...).\n2. Với 3 hình ảnh em vừa tìm hoặc vẽ, nếu chỉ đưa 1 hình ảnh cho máy học, theo em, máy có nhận dạng được con vật không? Vì sao?\n3. Nếu đưa cả 3 hình ảnh đó cho máy học, theo em, máy có phân loại đúng hơn không? Vì sao?"
+  }
+]

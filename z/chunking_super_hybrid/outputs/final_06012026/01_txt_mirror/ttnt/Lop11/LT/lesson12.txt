@@ -1,0 +1,78 @@
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Hiểu được text-to-video và image-to-video là gì.
+- Giải thích được vì sao tạo video AI chưa phổ biến như tạo ảnh.
+- Sử dụng được công cụ tạo video AI.
+
+## Heading: Khởi động
+
+Hải muốn tạo video mô tả dao động của một con lắc đơn. Hải sử dụng prompt:
+"tạo một video mô tả hoạt động của con lắc đơn, bên dưới là đồ thị thể hiện li độ của con lắc đơn theo thời gian. Tỉ lệ khung hình 16:9, phong cách hiện thực, ánh sáng vàng. Không nhạc nền. Không tiếng ồn".
+Sau khoảng 3 phút, Hải có được một video dài 8 giây. Tuy nhiên, phần đồ thị li độ không chính xác. Bên cạnh đó, do tính năng bị giới hạn, Hải chỉ có thể tạo tối đa 3 video một ngày.
+Em hãy cho biết:
+1. Khi cần tạo video, Hải đã làm gì?
+2. Sau khoảng bao lâu thì Hải có được kết quả? Ngoài ra, Hải còn gặp khó khăn gì khi tạo video bằng mô hình ngôn ngữ lớn?
+
+## Heading: Khám phá
+
+1. Sử dụng mô hình ngôn ngữ lớn để tạo video
+a) Tạo video bằng prompt mô tả
+Trong phần Khởi động, Hải đã sử dụng mô hình ngôn ngữ lớn tạo video theo nội dung mong muốn. Để tạo video bằng LLM bằng prompt mô tả (text-to-video), ta cần cung cấp các thông tin như nội dung video, các thông số về tỉ lệ khung hình, phong cách, ánh sáng và nêu rõ các yếu tố không muốn có trong video. Sử dụng LLM giúp tiết kiệm thời gian và chi phí, không yêu cầu thiết bị, kĩ năng về ghi hình và chỉnh sửa video.
+Hình 12.1. Video con lắc đơn được tạo bằng LLM
+
+## Heading: Ghi nhớ
+
+LLM có thể tạo  video  theo  yêu  cầu  của  người  dùng bằng prompt mô tả. Tạo video bằng LLM giúp tiết kiệm thời gian và chi phí cho người sử dụng.
+b) Tạo video bằng prompt mô tả và ảnh tĩnh
+Ngoài việc tạo video bằng prompt mô tả, người dùng còn có thể tạo video từ một hoặc nhiều ảnh tĩnh (image-to-video). Khi đó, LLM sẽ thêm sự chuyển động vào các ảnh được cung cấp để tạo video. Việc sử dụng ảnh tĩnh khi tạo video giúp em dễ kiểm soát nội dung, phong cách và khung cảnh nhờ ảnh gốc. Thời gian tạo video cũng ngắn hơn do yêu cầu tính toán ít hơn so với chỉ dùng prompt mô tả (chỉ thêm chuyển động vào ảnh). Ngoài ra, em cũng có thể cung cấp thêm prompt mô tả để làm rõ hơn yêu cầu.
+Hình 12.2. Video được tạo từ ảnh bằng LLM
+
+## Heading: Ghi nhớ
+
+LLM có thể tạo video từ ảnh tĩnh, có thể sử dụng thêm prompt mô tả để hỗ trợ. Việc tạo video từ ảnh giúp dễ kiểm  soát  nội  dung,  phong  cách,  khung  cảnh  và  tiết kiệm được thời gian tạo video.
+2. Hạn chế và tiềm năng của việc tạo video bằng mô hình ngôn ngữ lớn
+Trong phần Khởi động, video được tạo bằng LLM có thời lượng chỉ là 8 giây, thời gian chờ lâu hơn so với tạo ảnh và số lượng video được tạo bị giới hạn. Đồ thị li độ của con lắc cũng không chính xác. Tạo video bằng LLM bị giới hạn về thời lượng và số video được tạo do yêu cầu tài nguyên tính toán lớn. Ngoài ra, tạo video bằng LLM khó duy trì sự nhất quán về bối cảnh, mỗi lần tạo video thường ra các kết quả khác nhau. Việc tạo các chuyển động phức tạp và kiểm soát chi tiết cũng gặp nhiều khó khăn.
+Tuy nhiên, tạo video bằng LLM có tiềm năng rất lớn trong việc làm phim ngắn, video quảng cáo hoặc tạo nội dung học tập nhanh. Nhờ LLM có thể tự động viết kịch bản, tạo khung cảnh và chuyển động, em có thể sản xuất video chất lượng trong vài phút với chi phí thấp hơn nhiều so với tự quay video.
+
+## Heading: Ghi nhớ
+
+Tạo video bằng LLM hiện nay còn một số hạn chế về tài nguyên tính toán, duy trì sự nhất quán và tạo các chi tiết phức tạp. Tuy nhiên, phương pháp này có tiềm năng rất lớn trong làm phim ngắn, video quảng cáo hoặc tạo nội dung học tập nhanh.
+3. Thực hành
+(hướng  dẫn  sau  đây  sử  dụng  ứng dụng Google AI Studio.)
+
+## Heading: Thực hành
+
+Nhiệm vụ: Tạo video từ prompt mô tả.
+Hướng dẫn
+Bước 1. Mở  trình  duyệt  web  và  truy cập vào trang web:
+https://aistudio.google.com/.
+Hình 12.3. Giao diện Google AI Studio
+Bước 2. Nháy chuột chọn nút Generate Media , tiếp theo chọn Veo (hình 12.4).
+Hình 12.4. Chọn công cụ Veo
+Bước 3. Lựa chọn thời lượng video, tỉ lệ khung hình 16 : 9 ở khung bên phải.
+Bước 4. Nhập prompt "tạo một video mô tả hoạt động của con lắc đơn, bên dưới là đồ thị thể hiện li độ của con lắc đơn theo thời gian. Phong cách hiện thực, ánh sáng vàng". và điền nội dung "không nhạc nền. Không tiếng ồn" vào ô Prompt phủ định và nhấn tổ hợp phím Ctrl + Enter .
+Hình 12.5. Giao diện công cụ Veo để tạo video
+Bước 5. Lưu video về máy tính.
+
+## Heading: Luyện tập
+
+1. Text-to-video là gì?
+- A. Tạo video từ ảnh tĩnh.
+- C. Tạo thuyết minh từ cho video.
+- B. Tạo video từ prompt mô tả.
+- D. Quay phim theo kịch bản có sẵn.
+2. Trong image-to-video, mục đích chính khi đưa thêm ảnh vào là gì?
+- A. Giảm thời gian tạo video.
+- B. Giữ nguyên phong cách, tông màu, bối cảnh mong muốn.
+- C. Thay thế prompt văn bản.
+- D. Tăng độ dài video.
+3. Tạo video bằng LLM gặp những khó khăn gì?
+- A. Giới hạn tài nguyên tính toán.
+- B. Khó duy trì tính nhất quán.
+- C. Khó tạo chuyển động phức tạp, chi tiết.
+- D. Cả ba phương án trên.
+
+## Heading: Vận dụng
+
+Sử dụng LLM, tạo video từ một ảnh tuỳ chọn (ảnh gia đình, động vật, giao thông,…).

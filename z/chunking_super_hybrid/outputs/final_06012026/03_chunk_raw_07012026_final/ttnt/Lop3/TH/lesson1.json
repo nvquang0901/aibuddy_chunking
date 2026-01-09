@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "320261a9973d544cd4bb08c1dbc6f83d9192b0f5",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 304,
+      "length_token": 141,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Chỉ ra được dữ liệu từ những tình huống quen thuộc trong cuộc sống.\n- Ghi lại được dữ liệu bằng cách quan sát và đếm.\n- Đọc được dữ liệu được mô tả bằng hình ảnh (biểu đồ cột).\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "bff52e8605f5ff41c3fcc7615d84129aff540f11",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 539,
+      "length_token": 264,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Kết quả khi quan sát, đếm, hỏi,… được em ghi lại dưới dạng số, dạng chữ hay hình ảnh đều là dữ liệu.\n- Em có thể ghi lại dữ liệu dưới dạng số, chữ hoặc hình ảnh. Ghi lại dữ liệu giúp em dễ dàng ghi nhớ và chia sẻ thông tin.\n1. Ví dụ nào dưới đây là dữ liệu giúp em biết môn học mà lớp mình thích nhất?\n- A. Danh sách các môn học được học trong tuần.\n- B. Số bạn trong lớp thích học từng môn.\n- C. Thời khoá biểu các môn học trong lớp.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "298a4291e955636eea90897dcbeb95f99a047270",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1012,
+      "length_token": 451,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n2. Khi muốn biết môn học yêu thích của từng bạn, em nên làm gì?\n- A. Tự đoán theo ý mình.\n- B. Nhìn bảng điểm của các bạn.\n- C. Hỏi từng bạn và ghi lại câu trả lời.\n3. Em muốn biết trong lớp có bao nhiêu bạn mang ô đi học vào một ngày mưa. Em nên làm cách nào để thu thập dữ liệu đúng?\n- A. Tự nghĩ ra một con số.\n- B. Hỏi một bạn rồi đoán số còn lại.\n- C. Quan sát và đếm số bạn mang ô.\n4. Ghép mỗi tình huống với một cách ghi dữ liệu tương ứng.\n5. Ghép mỗi dữ liệu thu thập được với một loại câu hỏi phù hợp.\n| Tình huống | Cách ghi dữ liệu |\n|--------------------------------------|---------------------------------------------------------------------|\n| 1. Em đếm được 6 cái ghế trong lớp. | a) Lập bảng các môn học và số lượng học sinh yêu thích của mỗi môn. |\n| 2. Em hỏi các bạn thích môn học nào. | b) Viết: 'sân trường có 6 cây phượng, 8 cây bằng lăng'. |\n| 3. Em quan sát số cây trong sân. | c) Vẽ 6 chiếc ghế. |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "28423b0445eb654be3f046e1bc25bcc1b118ff8f",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1001,
+      "length_token": 481,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| 3. Em quan sát số cây trong sân. | c) Vẽ 6 chiếc ghế. |\n| Dữ liệu thu thập | Câu hỏi phù hợp |\n|----------------------------------------|-----------------------------------------------------|\n| 1. Số bạn thích chơi cầu lông | a) Em có bao nhiêu cái bút chì? |\n| 2. Số lượng bút chì mà em đang sử dụng | b) Ngày nào nóng nhất trong tuần? |\n| 3. Ngày nóng nhất trong tuần | c) Lớp em có bao nhiêu bạn thích chơi môn cầu lông? |\n6. Dựa vào tình huống dưới đây, em hãy thực hiện yêu cầu: Lớp 3A tổ chức cuộc khảo sát về môn thể thao yêu thích của các bạn trong lớp. Kết quả được ghi lại bằng biểu đồ cột như sau:\n- Cột thể hiện môn bóng đá cao nhất.\n- Cột thể hiện môn cầu lông thấp nhất.\n- Cột thể hiện môn bơi lội và môn bóng rổ bằng nhau.\nHình 1. Biểu đồ Môn thể thao yêu thích của các bạn trong lớp\nGhép mỗi chiều cao cột biểu đồ với ý nghĩa phù hợp.\nChiều cao cột biểu đồ\n1. Cột cao nhất\n2. Cột thấp nhất\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "73ae769ae393fffdfef478e70b79a346092ef99e",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 954,
+      "length_token": 458,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n2. Cột thấp nhất\n3. Cột bằng nhau\nÝ nghĩa\n- a) Môn thể thao được ít người chọn.\n- b) Hai môn thể thao được chọn bằng nhau.\n- c) Môn thể thao được chọn nhiều nhất.\n7. Ghép mỗi cách ghi dữ liệu với ví dụ phù hợp.\n8. Dưới đây là bảng dữ liệu khảo sát loại trái cây được các bạn học sinh lớp 3A yêu thích. Quan sát bảng dữ liệu và trả lời các câu hỏi:\n- a) Có bao nhiêu bạn trong lớp chọn quả măng cụt?\n- A. 1.\n- B. 2.\n- C. 3.\n| Loại dữ liệu | Ví dụ |\n|-------------------------------|---------------------------------------------------|\n| 1. Ghi dữ liệu bằng số và chữ | a) Vẽ biểu đồ thể hiện số bạn chọn từng loại quả. |\n| 2. Ghi dữ liệu bằng chữ | b) Ghi '5 bạn chọn táo'. |\n| 3. Ghi dữ liệu bằng hình ảnh | c) Viết: 'món được chọn nhiều nhất là táo'. |\n- b) Số bạn chọn dưa hấu nhiều hơn số bạn chọn chuối là bao nhiêu?\n- A. 1 bạn.\n- B. 2 bạn.\n- C. Bằng nhau.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "c87c50553d2e9e15d38707fbea17b263d1c28b45",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 203,
+      "length_token": 108,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "117fc54ec96586f91f1ce47356c51890440e274d",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Bằng nhau.\n- c) Loại trái cây nào được nhiều bạn yêu thích nhất?\n- A. Dưa hấu.\n- B. Dứa.\n- C. Loại quả khác.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9dd45623dc66d9c22abee8616ad47a68f1d86f18",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 975,
+      "length_token": 445,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Ghi chép dữ liệu về phương tiện đến trường của các bạn.\nCô giáo muốn biết các bạn trong lớp thường đi học bằng phương tiện gì. Cô giáo giao nhiệm vụ cho mỗi bạn tự thu thập và ghi lại dữ liệu để chuẩn bị cho tiết học sắp tới.\nEm hãy hỏi các bạn trong lớp để thu thập dữ liệu, rồi ghi lại dữ liệu theo các bước sau:\nHướng dẫn:\nBước 1: Đặt câu hỏi để thu thập dữ liệu\nViết các câu hỏi để thu thập thông tin.\n- Bước 2: Ghi tên các phương tiện sẽ thu thập thông tin.\n- Bước 3: Hỏi 5 - 10 bạn trong lớp và ghi lại câu trả lời của từng người ra giấy.\n- Bước 4: Lập bảng ghi dữ liệu đã thu thập được.\nLập bảng theo mẫu sau và ghi số lượng vào cột Số người chọn tương ứng với loại phương tiện.\n| Phương tiện | Số người chọn |\n|---------------|-----------------|\n| Xe đạp | ? |\n| Xe máy | ? |\n| Ô tô | ? |\n| Đi bộ | ? |\n| Xe buýt | ? |\nBước 5: Viết 1 - 2 câu nhận xét từ bảng dữ liệu của em.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "420ea01ef3f157ae32dea4918adedecad78f2400",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 960,
+      "length_token": 497,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nBước 5: Viết 1 - 2 câu nhận xét từ bảng dữ liệu của em.\nVí dụ:\n- Số bạn đi xe đạp đến trường là nhiều nhất.\n- Không bạn nào đi bộ đến trường.\n- Em hãy hỏi các bạn trong lớp về một chủ đề như: loại thú cưng yêu thích, màu sắc yêu thích hoặc món ăn yêu thích.\n- Sau đó, em thực hiện các bước thu thập và ghi lại dữ liệu giống như bài tập về phương tiện đến trường.\nNhiệm vụ 2. Đọc biểu đồ dữ liệu về đồ dùng học tập\nNhóm của bạn Hoa khảo sát số lượng đồ dùng học tập của các bạn trong tổ. Kết quả được ghi lại bằng biểu đồ cột như sau:\n- Kết quả:\n+ Bút chì: 6 cái\n+ Tẩy: 2 cái\n+ Thước kẻ: 5 cái\n+ Bút mực: 4 cái\n- Biểu đồ:\nHình 2. Biểu đồ Số đồ dùng học tập\nEm hãy quan sát biểu đồ và thực hiện các bước sau:\nHướng dẫn:\nBước 1: Đọc tên biểu đồ\nEm hãy quan sát dòng chữ ở phía trên cùng của biểu đồ để xác định tên biểu đồ. Tên biểu đồ giúp em biết nội dung mà biểu đồ thể hiện.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "c17c4f15404b9139551ba3842ca6ffdcfcbb706b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1023,
+      "length_token": 507,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nEm hãy quan sát dòng chữ ở phía trên cùng của biểu đồ để xác định tên biểu đồ. Tên biểu đồ giúp em biết nội dung mà biểu đồ thể hiện.\nVí dụ:\nTên biểu đồ là \"số đồ dùng học tập của học sinh tổ 1\", cho biết số lượng các loại đồ dùng học tập mà các bạn trong tổ 1 đang có.\nBước 2: Đọc tên các trục của biểu đồ.\nEm hãy quan sát hai trục của biểu đồ:\n- Trục ngang (nằm ở dưới cùng của biểu đồ) ghi tên các loại đồ dùng học tập của học sinh tổ 1.\n- Trục dọc (nằm bên trái biểu đồ) cho biết số lượng đồ dùng học tập của học sinh tổ 1.\nBước 3: Quan sát chiều cao của các cột trong biểu đồ.\nMỗi cột biểu thị số lượng của một loại đồ dùng. Em hãy nhìn xem cột nào cao nhất, cột nào thấp nhất. Cột càng cao thì loại đồ dùng đó càng nhiều.\nBước 4: So sánh và nhận xét các cột của biểu đồ.\n- Cột càng cao thì số lượng đồ dùng càng nhiều.\n- Quan sát để xem mỗi cột tương ứng với số bao nhiêu.\nBước 5: Viết 1 - 2 câu nêu nhận xét từ bảng dữ liệu của em.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 1,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "73914219de18344d41800b8a625bcde217c4c62b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 412,
+      "length_token": 210,
+      "source_file": "ttnt\\Lop3\\TH\\lesson1.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson1/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "7497f1dbd3e4e19ac2f6b5ceb98de8a63873e74a",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Thực hành:\n...\nBước 5: Viết 1 - 2 câu nêu nhận xét từ bảng dữ liệu của em.\nVí dụ:\n- Bút chì là đồ dùng học tập được sử dụng nhiều nhất.\n- Tẩy là đồ dùng học tập được sử dụng ít nhất.\nMở rộng:\nQuan sát biểu đồ tranh trong hình 3 và thực hiện các bước đọc biểu đồ như hướng dẫn trên.\nHình 3. Biểu đồ tranh về môn thể thao yêu thích của các bạn tổ 2\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 1\"]"
+  }
+]

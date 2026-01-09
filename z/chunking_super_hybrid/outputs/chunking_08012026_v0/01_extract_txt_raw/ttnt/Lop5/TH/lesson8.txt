@@ -1,0 +1,111 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Huấn luyện được mô hình AI dựa trên dữ liệu nhập vào.
+- Thực hành phân loại dữ liệu sau khi máy học.
+1. Trong phần mềm Teachable Machine , sau khi đã nhập đủ dữ liệu, em cần thực hiện thao tác nào để máy bắt đầu quá trình học?
+- A. Nháy chuột vào nút lệnh Upload (tải lên).
+- B. Nháy chuột vào nút lệnh Train Model (huấn luyện mô hình).
+- C. Nháy chuột vào nút lệnh Get Started (bắt đầu).
+- D. Nháy chuột vào nút lệnh Add a class (thêm lớp).
+2. Khi quá trình huấn luyện kết thúc, phần nào sẽ hiển thị để em có thể kiểm tra kết quả của máy?
+- A. Phần Preview (xem trước).
+- B. Phần Class (lớp).
+- C. Phần Get Started (bắt đầu).
+- D. Phần Download (tải về).
+
+## Heading: Câu hỏi và bài tập
+
+3. Mục đích chính của việc huấn luyện mô hình (train Model) là gì?
+- A. Để xoá tất cả dữ liệu đã nhập vào.
+- B. Để máy ghi nhớ, nhận biết các dữ liệu đã cho, từ đó nhận dạng được những hình ảnh mới.
+- C. Để thêm các lớp (class) dữ liệu mới vào chương trình.
+- D. Để lưu dự án về máy tính.
+4. Trong phần Preview (xem trước), có hai cách chính để đưa hình ảnh vào thử nghiệm mô hình. Đó là hai cách nào?
+- A. (1) Đưa hình ảnh ra trước Webcam và (2) Đổi tên ảnh có sẵn trên máy tính .
+- B. (1) Tải ảnh có sẵn trên máy tính và (2) Đưa hình ảnh ra trước Webcam .
+- C. (1) Vẽ trực tiếp và (2) Sao chép ảnh có sẵn trên máy tính .
+- D. (1) Đổi tên ảnh có sẵn trên máy tính và (1) Tải ảnh có sẵn trong máy tính .
+5. An huấn luyện máy xong, nhưng khi thử nghiệm, máy nhận dạng sai một hình ảnh. Theo em, vì sao máy nhận dạng sai?
+- A. An đã nhấn nút Train Model quá nhanh.
+- B. Dữ liệu dùng để dạy máy chưa đủ đa dạng hoặc có ảnh bị mờ, bị xếp nhầm lớp.
+- C. Máy tính của An không có Webcam.
+- D. An đã quên lưu dự án về máy.
+6. Ghép mỗi nút lệnh hoặc tùy chọn ở cột A với chức năng phù hợp ở cột B.
+A
+Nút lệnh / Tùy chọn
+- (1) Nút Train Model
+- (2) Tùy chọn File (trong mục Input)
+- (3) Tùy chọn Webcam (trong mục Input )
+- (4) Nút Open an existing project from a file
+B Chức năng
+- (a) Cách để kiểm tra máy bằng hình ảnh trực tiếp.
+- (b) Bắt đầu quá trình dạy cho máy học từ các dữ liệu đã nhập.
+- (c)  Để  mở  một  file  mô  hình  đã  lưu  trên máy tính.
+- (d)  Cách  để  kiểm  tra  máy  bằng  một  tệp ảnh có sẵn trong máy tính.
+7. Sắp xếp các bước sau theo đúng trình tự của quy trình dạy và kiểm tra máy học.
+- a) Nhấn nút Train Model và chờ cho quá trình huấn luyện hoàn tất.
+- b) Mở dự án và kiểm tra xem các lớp dữ liệu đã được nhập đầy đủ chưa.
+- c) Dùng Webcam hoặc File để đưa một hình ảnh mới vào và kiểm tra kết quả máy dự đoán.
+- d) Chuyển mục Input sang chế độ ON.
+8. Chọn phương án Đúng hoặc Sai cho mỗi phát biểu sau:
+9. Chọn các từ ngữ: Webcam, huấn luyện, Preview, dự án để điền vào chỗ trống phù hợp.
+10. Bình đã huấn luyện xong mô hình phân biệt "chó" và "mèo". Khi thử nghiệm bằng Webcam, máy nhận đúng hình ảnh chó, nhưng khi đưa hình mèo vào thì máy vẫn phân biệt là "chó". Theo em, Bình nên kiểm tra lại điều gì trong dự án của mình để khắc phục lỗi này?
+11. Em hãy hướng dẫn một người bạn cách kiểm tra mô hình sau khi đã huấn luyện xong, bằng cách sử dụng một tệp ảnh có sẵn trong máy tính.
+12. Em hãy giải thích tại sao một chiếc máy (sau khi được huấn luyện) có thể nhận ra một bức ảnh về "biển báo cấm" mà nó chưa từng được học trước đây.
+| Phát biểu                                                                                                     | Đúng   | Sai   |
+|---------------------------------------------------------------------------------------------------------------|--------|-------|
+| a) Sau khi được huấn luyện, máy chỉ nhận ra được chính xác những ảnh đã được dùng để dạy máy.                 |        |       |
+| b) Quá trình huấn luyện (training) diễn ra ngay lập tức, không tốn thời gian.                                 |        |       |
+| c) Nếu muốn huấn luyện thêm dữ liệu bổ sung vào một lớp, phải nháy chuột vào Train Model lại để máy học thêm. |        |       |
+| d) Phần Preview (xem trước) dùng để kiểm tra kết quả sau khi máy đã học xong.                                 |        |       |
+Để bắt đầu dạy máy học, em cần mở một \_\_\_\_\_\_\_(1)\_\_\_\_\_\_ đã được chuẩn bị sẵn. Sau đó, em nháy chuột vào nút Train Model để \_\_\_\_\_\_\_(2)\_\_\_\_\_\_ cho máy học các dữ liệu. Khi máy học xong, phần \_\_\_\_\_\_\_(3)\_\_\_\_\_\_ sẽ hiện ra để em kiểm tra kết quả. Em có thể bật \_\_\_\_\_\_\_(4)\_\_\_\_\_\_ lên để kiểm tra xem máy có nhận ra một hình ảnh hay không.
+
+## Heading: Thực hành
+
+Nhiệm vụ 1: Thực hành huấn luyện mô hình AI dựa trên dữ liệu Hướng dẫn:
+Sau khi đã nhập các dữ liệu thu thập được vào phần mềm học máy, chúng ta cần tiến hành dạy máy học để máy có thể ghi nhớ và nhận biết các loại dữ liệu đó.
+Bước 1: Mở mô hình đã lưu trên máy.
+Trên màn hình của Teachable Machine , nháy chuột vào nút Get Started (bắt đầu) như Hình 1.
+Hình 1. Nút lệnh Get Started
+-  Nháy chuột vào nút Open an existing project from a file (mở một dự án hiện có từ tập tin) để mở file mô hình đã lưu trên máy tính (hình 2).
+-  Tìm và chọn file Phân loại đồ ăn.tm đã lưu trong máy tính (ở bài thực hành 7), nháy chuột vào nút Open để mở mô hình.
+Hình 2. Mở dự án đã lưu trên phần mềm học máy
+Bước 2: Dạy máy học.
+-  Nháy chuột vào nút Train Model (huấn luyện mô hình) để dạy máy học (hình 3a), nút lệnh Train Model chuyển thành Training … (đang huấn luyện) thể hiện quá trình học của máy (hình 3b).
+Hình 3. Dạy máy học
+Bước 3: Thử nghiệm mô hình.
+-  Khi quá trình học kết thúc, phần mềm sẽ hiển thị phần Preview (xem trước). Em có thể thử nghiệm kết quả mô hình đã được huấn luyện theo các thao tác sau:
+- 1) Chuyển Input (nhập vào) từ OFF sang ON.
+- 2) Nháy chuột vào nút lệnh File (tải ảnh có sẵn).
+Hình 4. Chọn ảnh để thử nghiệm mô hình
+-  Nháy chuột vào nút lệnh như trong Hình 5 để tải hình ảnh có sẵn từ máy tính.
+-  Quan sát kết quả máy nhận dạng ảnh ở Hình 6a, em thấy máy nhận dạng đúng loại đồ ăn không tốt cho sức khoẻ (hình 6b).
+- a) Ảnh thử nghiệm mô hình
+Hình 5. Tải ảnh có sẵn từ máy tính lên mô hình để thử nghiệm
+Doan totcho
+surc khoe
+Doan totcho
+khong surc
+khoe
+b) Kết quả máy phân loại
+Hình 6. Kết quả máy phân loại đồ ăn vặt
+Nhiệm vụ 2: Thực hành phân loại dữ liệu sau khi máy học
+Sử dụng mô hình đã được huấn luyện trên phần mềm học máy để kiểm tra xem máy có thể học và nhận dạng được đồ ăn không.
+Hướng dẫn: Sau khi thử nghiệm mô hình ở mục 1, em thao tác trên phần Preview để kiểm tra kết quả phân loại của máy theo 2 cách: sử dụng hình ảnh có sẵn trong máy tính và hình ảnh chụp qua Webcam.
+25%
+75%
+Bước 1: Phân loại dữ liệu với hình ảnh có sẵn trong máy tính.
+Thực hiện các thao tác như hướng dẫn ở Bước 3, Nhiệm vụ 1 với hình ảnh để kiểm tra (hình 7a), mô hình sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 7b).
+- a) Ảnh dùng để kiểm tra
+b) Kết quả máy phân loại
+Hình 7. Kết quả máy phân loại đồ ăn vặt ngô chiên giòn
+Bước 2: Phân loại dữ liệu với hình ảnh qua Webcam.
+-  Chuyển Input từ OFF thành ON, nháy chuột vào Webcam (hình 8).
+-  Đưa hình ảnh ra trước Webcam (hình 9a).
+Hình 8. Nháy chuột vào Webcam
+-  Máy sẽ phân loại hình ảnh và phản hồi kết quả phân loại dựa trên dữ liệu đã học (hình 9b).
+- a) Ảnh dùng để kiểm tra
+B)kết quả máy phân loại
+Hình 9. Kết quả máy phân loại quả thanh long
+Em có thể sử dụng thêm một số hình ảnh đồ ăn khác để kiểm tra xem máy có nhận dạng và phân loại được đồ ăn đó không.

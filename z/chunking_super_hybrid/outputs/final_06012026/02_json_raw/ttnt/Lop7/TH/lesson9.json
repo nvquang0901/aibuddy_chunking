@@ -1,0 +1,66 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "b8c96c35a84d61a70b57eb3a3365bbeace6cfd64",
+      "heading": "Mục tiêu",
+      "length": 333,
+      "length_token": 171,
+      "source_file": "ttnt\\Lop7\\TH\\lesson9.txt"
+    },
+    "page_content": "BÀI 9. TÌM QUY LUẬT BẰNG Trực QUAN HOÁ DỮ LIỆU\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Biết sử dụng biểu đồ để trực quan hoá dữ liệu đã thu thập.\n- Nhận biết được quy luật, xu hướng của dữ liệu ẩn trong dữ liệu thông qua hình ảnh.\n- Giải thích được vì sao biểu đồ giúp máy (và con người) học tốt hơn.\nTÓM TẮT KIẾN THỨC"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "efa0c3ad73cf6ef5066350b3032a50f0b9c7156c",
+      "heading": "Tóm tắt kiến thức",
+      "length": 333,
+      "length_token": 157,
+      "source_file": "ttnt\\Lop7\\TH\\lesson9.txt"
+    },
+    "page_content": "- Biểu đồ giúp thể hiện trực quan mối liên hệ giữa hai đại lượng. Khi các điểm có xu hướng đi lên hoặc đi xuống, ta có thể dự đoán giá trị chưa biết dựa vào xu hướng đó.\n- Khi dữ liệu có xu hướng rõ ràng, ta có thể dùng biểu đồ để ước đoán giá trị chưa biết. Đường xu hướng là đường thể hiện quy luật tổng quát mà dữ liệu đang mô tả."
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "a49d2dd86d16d5cfa300b253c0d3da25d5200a8e",
+      "heading": "Câu hỏi và bài tập",
+      "length": 3188,
+      "length_token": 1517,
+      "source_file": "ttnt\\Lop7\\TH\\lesson9.txt"
+    },
+    "page_content": "9.1. Biểu đồ Scatter giúp chúng ta làm gì?\n- A. Trang trí dữ liệu đẹp mắt.\n- B. Làm cho dữ liệu ngắn hơn.\n- C. Sắp xếp dữ liệu theo thứ tự.\n- D. Nhìn rõ xu hướng giữa các đại lượng.\n3. 9.2. Khi vẽ biểu đồ Scatter, hai trục ngang và dọc thường biểu diễn điều gì?\n- A. Hai đại lượng cần so sánh hoặc tìm mối liên hệ.\n- B. Hai giá trị phần trăm khác nhau trong dữ liệu.\n- C. Hai màu khác nhau của dữ liệu.\n- D. Số lần lặp lại của cùng một giá trị.\n8. 9.3. Vì sao nên dùng biểu đồ thay vì chỉ quan sát bảng số liệu?\n- A. Vì biểu đồ luôn chính xác hơn số liệu.\n- B. Vì biểu đồ giúp dễ dàng quan sát và nhận ra xu hướng, mối quan hệ giữa các đại lượng.\n- C. Vì bảng số liệu thường bị sai.\n- D. Vì biểu đồ có nhiều màu nên dễ học thuộc hơn.\n13. 9.4. Cho biểu đồ Scatter về mối quan hệ giữa số lần tâng bóng liên tiếp và số giờ luyện tập.\nHình 9.1. Biểu đồ Scatter biểu diễn mối quan hệ giữa số lần tâng bóng liên tiếp và số giờ luyện tập\nQuan sát biểu đồ ta thấy mỗi điểm biểu diễn mối quan hệ giữa số giờ luyện tập và số lần tâng bóng liên tiếp. Các điểm nằm gần nhau và có xu hướng đi lên từ trái sang phải. Điều đó có nghĩa là gì?\n- A. Dữ liệu có xu hướng tăng: số giờ luyện tập càng nhiều thì tâng bóng càng tốt.\n- B. Các điểm không liên quan gì đến nhau.\n- C. Dữ liệu đang giảm dần.\n- D. Dữ liệu không thay đổi theo số giờ luyện tập.\n5. 9.5. Theo dữ liệu được biểu diễn trong Hình 9.1, nếu một người luyện tập 6 giờ, em dự đoán người đó sẽ tâng bóng được khoảng:\n- A. 10 lần.\n- B. 20 lần.\n- C. 28 lần.\n- D. 3 lần.\n10. 9.6. Nếu chỉ quan sát bảng số liệu, em khó nhận ra điều gì mà biểu đồ lại giúp thấy ngay?\n- A. Ai đã làm bảng số liệu.\n- B. Dữ liệu được ghi bằng bút màu gì.\n- C. Bảng số liệu có bao nhiêu dòng.\n- D. Dữ liệu nào cao nhất hoặc thấp nhất.\n15. 9.7. Mỗi phát biểu sau là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|---------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Nếu các điểm trên biểu đồ nằm gần một đường đi lên từ trái sang phải thì ta có thể nói dữ liệu có xu hướng tăng. | | |\n| b) Biểu đồ giúp ta nhìn thấy xu hướng dữ liệu rõ ràng hơn so với bảng số liệu thông thường. | | |\n| c) Phần mềm bảng tính như Google Trang tính hoặc Excel có thể dùng để vẽ biểu đồ Scatter. | | |\n| d) Biểu đồ Scatter (biểu đồ tán xạ) luôn nối các điểm lại với nhau để tạo thành một đường. | | |\n- 9.8. Hãy giải thích ngắn gọn: Vì sao biểu đồ giúp ta nhận ra xu hướng dễ hơn so với bảng số liệu?\n- 9.9. Cho bảng dữ liệu thể hiện mối quan hệ giữa số giờ luyện tập và số lần thực hiện cú đánh ghi điểm trong môn cầu lông (bảng 9.1).\n- a) Quan sát bảng dữ liệu và dự đoán xu hướng (tăng/giảm/không rõ ràng).\n- b) Dữ liệu này có xu hướng gì? Nếu luyện tập 5 giờ, em đoán sẽ ghi điểm thành công bao nhiêu lần?\n- 9.10. Em hãy nêu một ví dụ trong thực tế mà em có thể sử dụng biểu đồ để theo dõi sự thay đổi theo thời gian (hoặc theo hai đại lượng liên quan).\nBảng 9.1. Bảng dữ liệu thể hiện mối quan hệ giữa số giờ luyện tập và số lần đánh ghi điểm thành công\n| Giờ luyện tập | Số lần đánh ghi điểm thành công |\n|-----------------|-----------------------------------|\n| 1 | 4 |\n| 2 | 6 |\n| 3 | 9 |\n| 4 | 11 |"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 9,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "29f8ed873ec7ed200f5222415f43c231b812d7c3",
+      "heading": "Thực hành",
+      "length": 4203,
+      "length_token": 2012,
+      "source_file": "ttnt\\Lop7\\TH\\lesson9.txt"
+    },
+    "page_content": "Nhiệm vụ 9.1. Vẽ biểu đồ từ dữ liệu đã có\nEm sẽ được làm quen với cách biểu diễn dữ liệu dạng bảng sang dạng hình ảnh trực quan bằng cách vẽ biểu đồ Scatter. Việc trực quan hoá dữ liệu giúp em dễ dàng quan sát xu hướng tăng hoặc giảm của dữ liệu. Đây là bước đầu để em nhận ra các quy luật ẩn trong dữ liệu và dự đoán điều sẽ xảy ra tiếp theo.\nEm sẽ thực hành với bảng dữ liệu sau:\nBảng 9.2. Số giờ được nhận ánh nắng mỗi ngày và chiều cao tăng thêm của cây sau 7 ngày\n| Số giờ nhận ánh nắng mỗi ngày (giờ) | 3 | 4,5 | 5 | 6,5 | 7 |\n|---------------------------------------|-----|-------|------|-------|------|\n| Chiều cao tăng thêm sau 7 ngày (cm) | 6,5 | 9 | 10,1 | 12,6 | 13,8 |\nHướng dẫn:\n(hướng dẫn sau đây sử dụng phần mềm Google Trang tính.)\nBước 1. Mở công cụ Google Trang tính, sau đó nhập dữ liệu như trong Bảng 9.2 thành dạng hai cột (hình 9.2):\nHình 9.2. Bảng dữ liệu nhập vào Google Trang tính\n| | A | B |\n|----|-------------------------------------|-------------------------------------|\n| 1 | S6 gio nhan anh nang moi ngay (gio) | Chieu cao tang them sau 7 ngay (cm) |\n| 2 | 3 | 6,5 |\n| 3 | 4,5 | 9 |\n| 4 | 5 | 10,1 |\n| 5 | 6,5 | 12,6 |\n| 9 | 7 | 13,8 |\nBước 2. Vẽ biểu đồ.\n- Chọn vùng dữ liệu (hình 9.3):\n- Trên thanh công cụ, chọn Chèn → Biểu đồ (hình 9.4a). Trong thẻ Thiết lập của Trình chỉnh sửa biểu đồ , chọn loại biểu đồ là Biểu đồ tán xạ (biểu đồ Scatter) (hình 9.4b).\nHình 9.3. Chọn vùng dữ liệu\n| | A | B |\n|----|-------------------------------------|-------------------------------------|\n| 1 | S6 gio nhan anh nang moi ngay (gio) | Chieu cao tang them sau 7 ngay (cm) |\n| 2 | 3 | 6,5 |\n| 3 | 4,5 | 9 |\n| 4 | 5 | 10,1 |\n| 5 | 6,5 | 12,6 |\n| 9 | 7 | 13,8 |\nHình 9.4. Các bước tạo biểu đồ Scatter\n- Kết quả có thể như Hình 9.5:\nHình 9.5. Biểu đồ Scatter\n- Sau khi vẽ xong biểu đồ Scatter, em hãy trả lời các câu hỏi sau:\n+ Em có thấy biểu đồ dễ quan sát hơn bảng số liệu không?\n+ Biểu đồ giúp em thấy điều gì?\nNhiệm vụ 9.2. Phân tích xu hướng dự đoán\nGiả sử em là trợ lí trong Ban tổ chức Giải chạy Marathon của trường. Ban tổ chức đang cần dự đoán số lượng học sinh đăng kí tham gia trong các tuần tiếp theo để chuẩn bị áo, nước uống và huy hiệu. Em được giao nhiệm vụ phân tích dữ liệu số lượng học sinh đăng kí theo tuần của 4 tuần gần nhất (bảng 9.3), tìm ra xu hướng tăng/giảm và ước lượng số đăng kí của tuần tới.\nBảng 9.3. Bảng dữ liệu số lượng học sinh đăng kí trong 4 tuần gần nhất\n| Tuần | 1 | 2 | 3 | 4 |\n|---------------------|-----|-----|-----|-----|\n| Số học sinh đăng kí | 25 | 32 | 40 | 45 |\nHướng dẫn:\nBước 1. Quan sát bảng dữ liệu số học sinh đăng kí theo tuần và trả lời câu hỏi: Em có nhận xét gì về sự thay đổi số học sinh đăng kí qua các tuần?\nBước 2. Vẽ biểu đồ Scatter và thêm đường xu hướng.\n- Em sẽ làm quen với 'đường xu hướng' - một công cụ biểu diễn quy luật chung của dữ liệu trên biểu đồ.\n- Dựa vào bảng dữ liệu đã cho, em tạo biểu đồ Scatter thể hiện số lượng học sinh đăng kí theo tuần (xem hướng dẫn cách vẽ biểu đồ ở Nhiệm vụ 9.1).\n- Sau đó, em thêm đường xu hướng vào biểu đồ để nhận ra quy luật tăng/giảm.\n- Hướng dẫn thêm đường xu hướng vào biểu đồ: Chọn Tùy chỉnh → Chuỗi (hình 9.6a). Sau đó tìm và tích chọn vào Đường chiều hướng (hình 9.6b).\na)\nb)\nHình 9.6. Các bước thêm đường xu hướng vào biểu đồ\n- Biểu đồ sau khi thêm đường xu hướng như Hình 9.7:\nHình 9.7. Biểu đồ Scatter có đường xu hướng\n- Quan sát biểu đồ và trả lời các câu hỏi sau:\n+ Em thấy đường xu hướng đi lên hay đi xuống?\n+ Đường xu hướng thể hiện điều gì về dữ liệu?\nBước 3. Dự đoán số học sinh tuần 5 và giải thích\nQuan sát đường xu hướng, em ước lượng số học sinh đăng kí ở tuần 5 bằng cách trả lời các câu hỏi sau:\n- Em dự đoán tuần 5 sẽ có bao nhiêu học sinh đăng kí?\n- Em đã dựa vào đâu để đưa ra con số đó?\n- Nếu tuần 5 thực tế có 55 học sinh đăng kí, em có thấy dự đoán của mình gần đúng không? Tại sao có sai lệch?\n- Nếu không có biểu đồ, em có dễ đưa ra dự đoán như vậy không?\nBước 4. Rút ra nhận xét về vai trò của biểu đồ.\nEm trả lời các câu hỏi sau để hiểu vì sao biểu đồ (và đường xu hướng) giúp máy hoặc con người dự đoán tốt hơn:\n- Biểu đồ có giúp em nhìn thấy xu hướng nhanh hơn không?\n- Theo em, máy tính khi học từ dữ liệu có cần biểu đồ không? Vì sao?"
+  }
+]

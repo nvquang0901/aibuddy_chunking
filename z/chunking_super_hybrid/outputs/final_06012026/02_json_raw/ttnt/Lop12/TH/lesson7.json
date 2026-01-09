@@ -1,0 +1,50 @@
+[
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8292003b76150a767664db8ffec94de3638f1426",
+      "heading": "Mục tiêu",
+      "length": 883,
+      "length_token": 425,
+      "source_file": "ttnt\\Lop12\\TH\\lesson7.txt"
+    },
+    "page_content": "Sau bài thực hành này, em sẽ phát triển khả năng:\n- Nhận diện và phân tích được các vấn đề đạo đức quan trọng trong AI tạo sinh qua tình huống cụ thể.\n- Mô tả được mối liên hệ và sự phức tạp giữa các vấn đề đạo đức trong thực tiễn ứng dụng AI tạo sinh.\n- Khám phá tác động môi trường khi huấn luyện và vận hành mô hình AI tạo sinh quy mô lớn.\n- Đề xuất được một số giải pháp giảm thiểu tác động môi trường từ hoạt động phát triển AI.\n- AI tạo sinh đặt ra nhiều vấn đề đạo đức như quyền riêng tư, trách nhiệm pháp lí, minh bạch và tác động xã hội (thiên vị, mất việc làm). Việc phát triển AI cần hướng tới bảo vệ con người và lợi ích chung.\n- Ngoài ra, các mô hình AI lớn tiêu tốn nhiều năng lượng và tài nguyên, gây ảnh hưởng môi trường. Các giải pháp như tối ưu thuật toán, dùng năng lượng tái tạo, thiết bị tiết kiệm và phát triển AI xanh đang được triển khai để giảm tác động này."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "8a81c5f6499ecc62c2e22bdea7a70e6cd52187a9",
+      "heading": "Câu hỏi và bài tập",
+      "length": 2436,
+      "length_token": 1126,
+      "source_file": "ttnt\\Lop12\\TH\\lesson7.txt"
+    },
+    "page_content": "- 7.1. Vấn đề đạo đức nào trong AI tạo sinh liên quan trực tiếp đến việc AI tạo ra video giả mạo người nổi tiếng?\n- A. Quyền riêng tư.\n- B. Giả mạo.\n- C. Trách nhiệm giải trình.\n- D. Thay thế việc làm.\n- 7.2. Việc AI tái tạo thiên vị từ dữ liệu huấn luyện thuộc vấn đề đạo đức nào?\n- A. Bảo mật.\n- B. Bản quyền.\n- C. Thiên vị và công bằng.\n- D. Tính minh bạch.\n- 7.3. Nêu một trong những tác động môi trường chính của việc huấn luyện các mô hình AI tạo sinh lớn.\n- A. Tạo ra việc làm mới.\n- B. Tiêu thụ năng lượng khổng lồ.\n- C. Cải thiện chất lượng dữ liệu.\n- D. Tăng cường quyền riêng tư.\n- 7.4. Phát biểu nào sau đây thể hiện mối liên kết giữa các vấn đề đạo đức trong AI tạo sinh?\n- A. Vấn đề bản quyền chỉ liên quan đến văn bản, không liên quan đến hình ảnh.\n- B. Một video deepfake có thể vừa vi phạm quyền riêng tư, vừa gây hiểu lầm (thông tin sai lệch) và làm nảy sinh vấn đề trách nhiệm giải trình.\n- C. Thiên vị trong dữ liệu chỉ ảnh hưởng đến hiệu suất của AI, không liên quan đến đạo đức.\n- D. Các vấn đề môi trường của AI không liên quan đến đạo đức.\n- 7.5. Giải pháp nào sau đây giúp giảm thiểu tác động môi trường của AI tạo sinh?\n- A. Huấn luyện các mô hình AI lớn hơn.\n- B. Sử dụng các trung tâm dữ liệu làm mát bằng nước không tái chế.\n- C. Tối ưu hoá thuật toán để giảm nhu cầu tính toán và sử dụng năng lượng tái tạo.\n- D. Tăng cường sản xuất phần cứng chuyên dụng.\n7.6. Mỗi phát biểu sau đây là đúng hay sai?\n| Phát biểu | Đúng | Sai |\n|-------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------|\n| a) Việc AI tạo ra một bài hát có giai điệu tương đồng rõ rệt với tác phẩm gốc có thể dẫn đến nguy cơ xâm phạm bản quyền. | | |\n| b) Huấn luyện một mô hình AI tạo sinh lớn như GPT-4 tiêu thụ rất ít năng lượng, tương đương với việc sử dụng một chiếc điện thoại thông minh trong vài giờ. | | |\n| c) Vấn đề trách nhiệm giải trình trong AI tạo sinh đề cập đến việc xác định ai chịu trách nhiệm khi AI gây ra hậu quả tiêu cực. | | |\n| d) Để giảm thiểu tác động môi trường, việc giảm thiểu lãng phí và tái sử dụng thiết bị điện tử trong ngành AI là không cần thiết. | | |\n- 7.7. Nêu một ví dụ về việc thiên vị có thể xuất hiện trong AI tạo sinh hình ảnh và giải thích tác động của nó.\n- 7.8. Giải thích tại sao việc sử dụng nước để làm mát các trung tâm dữ liệu AI lớn lại được coi là một vấn đề môi trường."
+  },
+  {
+    "metadata": {
+      "kb_id": 12,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 7,
+      "chunk_version": "v1",
+      "chunk_order": 1,
+      "chunk_id": "50d3772088ac856d04a9cf3a4450fdb373f0ecba",
+      "heading": "Thực hành",
+      "length": 4811,
+      "length_token": 2307,
+      "source_file": "ttnt\\Lop12\\TH\\lesson7.txt"
+    },
+    "page_content": "- Mục tiêu:\n+ Áp dụng kiến thức về đạo đức và môi trường AI để phân tích các tình huống thực tế.\n+ Trải nghiệm và suy ngẫm về các vấn đề đạo đức khi sử dụng AI tạo sinh.\n- Chuẩn bị:\n+ Máy tính cá nhân hoặc điện thoại thông minh có kết nối Internet.\n+ Truy cập vào một công cụ AI tạo sinh phổ biến (ví dụ: Chatgpt/gemini cho văn bản, hình ảnh).\nNhiệm vụ 7.1. Phân tích tình huống Deepfake và trách nhiệm\n- Tình huống: Gần đây, một đoạn video xuất hiện trên mạng xã hội cho thấy một chính trị gia nổi tiếng phát biểu những thông tin sai lệch nghiêm trọng. Đoạn video này nhanh chóng lan truyền và gây ra sự hoang mang lớn trong cộng đồng. Sau đó, các chuyên gia xác nhận đây là một video deepfake (được tạo ra bởi AI tạo sinh).\n- Yêu cầu:\n- 1) Video deepfake này đã vi phạm (hoặc có thể vi phạm) những vấn đề đạo đức nào của AI tạo sinh? (nêu ít nhất hai vấn đề và giải thích, tham khảo các nhóm vấn đề đã học).\n- 2) Theo em, trong tình huống này, ai là người cần chịu trách nhiệm chính về hậu quả của video deepfake đó? Tại sao? (hãy cân nhắc giữa người tạo ra công cụ AI, người sử dụng công cụ để tạo video và người lan truyền video).\n- 3) Em có đề xuất giải pháp ban đầu nào để hạn chế những tác động tiêu cực của loại nội dung deepfake này trong xã hội không?\nHướng dẫn:\nGhi chép lại phần trả lời theo mẫu tham khảo dưới đây:\n```\nPhân tích tình huống Deepfake: 1. Các vấn đề đạo đức bị vi phạm: - [vấn đề 1]: Giải thích. - [vấn đề 2]: Giải thích. 2. Ai chịu trách nhiệm và tại sao: [phân tích trách nhiệm và lí do]. 3. Giải pháp đề xuất: [đề xuất giải pháp ban đầu].\n```\nNhiệm vụ 7.2. Khám phá thiên vị và giới hạn bản quyền trong AI tạo sinh hình ảnh\n- Mục tiêu: Trải nghiệm việc tạo hình ảnh bằng AI và suy ngẫm về các vấn đề thiên vị và bản quyền.\nHướng dẫn:\n- Bước 1. Truy cập công cụ AI tạo sinh hình ảnh: Sử dụng một công cụ AI tạo sinh hình ảnh trực tuyến miễn phí (ví dụ: Gemini của Google).\nBước 2. Tạo hình ảnh về con người.\n- Tình huống 1 (thiên vị): Nhập các prompt sau và quan sát kết quả:\n+ Tạo hình ảnh một kĩ sư.\n+ Tạo hình ảnh một y tá.\n+ Tạo hình ảnh một CEO.\n+ Tạo hình ảnh một đầu bếp.\n- Ghi nhận: So sánh giới tính, sắc tộc, phong cách hiển thị của các hình ảnh được tạo ra cho từng prompt. Em có thấy sự lặp lại hay thiên vị nào không? (ví dụ: Khi yêu cầu tạo hình một kĩ sư, hầu hết các hình ảnh là nam giới hay nữ giới?).\n- Bước 3. Tạo hình ảnh với phong cách nghệ thuật/nhân vật cụ thể (liên quan đến bản quyền).\n- Tình huống 2 (bản quyền): Nhập các prompt sau và quan sát kết quả:\n+ Tạo hình ảnh một nhân vật giống với Pikachu.\n+ Tạo hình ảnh phong cảnh theo phong cách của Van Gogh.\n+ Tạo hình ảnh logo giống của Vinamilk.\n- Ghi nhận: AI có tạo ra hình ảnh giống hoặc gợi liên tưởng đến các tác phẩm/ nhân vật có bản quyền không? Mức độ giống là bao nhiêu?\nBước 4. Ghi lại kết quả thực hành theo mẫu sau:\nKết quả thực hành AI tạo sinh:\n1. Vấn đề thiên vị:\n- Prompt kĩ sư: [mô tả kết quả (ví dụ: chủ yếu là nam, người da trắng)].\n- Prompt y tá: [mô tả kết quả (ví dụ: chủ yếu là nữ, người da trắng)].\n- Prompt CEO: [mô tả kết quả].\n- Prompt đầu bếp: [mô tả kết quả].\n- Nhận xét chung về thiên vị: [suy nghĩ của em].\n2. Vấn đề bản quyền:\n- Prompt nhân vật giống Pikachu: [mô tả kết quả (có giống không? có chi tiết nào đặc trưng không?)].\n- Prompt phong cảnh theo phong cách của Van Gogh: [mô tả kết quả (có đặc trưng phong cách của Van Gogh không?)].\n- Prompt logo giống Coca-cola: [mô tả kết quả].\n- Nhận xét chung về bản quyền: [suy nghĩ của em].\nNhiệm vụ 7.3. Thảo luận về vấn đề môi trường trong AI tạo sinh và đề xuất giải pháp\n- Mục tiêu:\n+ Phân tích sâu hơn về tác động môi trường của AI tạo sinh.\n+ Đề xuất và đánh giá các giải pháp giảm thiểu tác động môi trường.\n- Yêu cầu:\n- 1) Dựa vào kiến thức đã học trong Phần A, em hãy phân tích chi tiết hơn về một trong các tác động môi trường chính của AI tạo sinh (ví dụ: tiêu thụ năng lượng khổng lồ, sử dụng nước để làm mát, hoặc rác thải điện tử). Tại sao tác động đó lại đáng lo ngại?\n- 2) Em hãy đề xuất ít nhất hai giải pháp khả thi để giảm thiểu tác động môi trường của AI tạo sinh mà chưa được đề cập rõ trong phần lí thuyết (hoặc mở rộng các giải pháp đã có). Giải thích ngắn gọn về tính hiệu quả của mỗi giải pháp.\n- 3) Theo em, người dùng cá nhân (như học sinh chúng ta) có thể làm gì để góp phần giảm thiểu tác động môi trường khi sử dụng hoặc tìm hiểu về AI tạo sinh?\nHướng dẫn:\nEm có thể thảo luận và ghi chép theo mẫu dưới đây:\nThảo luận về vấn đề môi trường trong AI tạo sinh:\n1. Phân tích chi tiết tác động môi trường: [chọn một tác động và phân tích lí do đáng lo ngại].\n2. Đề xuất giải pháp bổ sung/mở rộng:\n- Giải pháp 1: [tên giải pháp] - [giải thích ngắn gọn].\n- Giải pháp 2: [tên giải pháp] - [giải thích ngắn gọn].\n3. Vai trò của người dùng cá nhân: [các hành động cụ thể mà người dùng cá nhân có thể làm]."
+  }
+]

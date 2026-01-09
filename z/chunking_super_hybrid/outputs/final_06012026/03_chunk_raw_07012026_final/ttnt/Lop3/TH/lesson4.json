@@ -1,0 +1,236 @@
+[
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "b3007ca747ec7f962e61a240812e98cb90d2c282",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 321,
+      "length_token": 158,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nBài 4. Ôn Tập: Dữ Liệu Và cách Sử Dụng\n\n\n\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Làm được biểu đồ tranh từ dữ liệu cho trước.\n- Trả lời được câu hỏi so sánh dựa trên biểu đồ.\n- Hiểu được dữ liệu là nguyên liệu để máy đưa ra dự đoán.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "dc8c6c58b025aec8d7f2a8a9a9d0ffa2f064a471",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 357,
+      "length_token": 187,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTóm TẮT Kiến THỨC\n- Biểu đồ tranh là một cách để ghi lại dữ liệu, giúp chúng ta: Dễ dàng nhìn thấy và đếm số lượng của từng loại đồ vật, sự vật, nhanh chóng tìm ra loại nào nhiều hơn, ít hơn hay bằng nhau.\n- Dữ liệu là nguyên liệu để máy đưa ra dự đoán.\nCÂU HỎI VÀ BÀI TẬP\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "478d7dc88a6f4d4890cf267d2b44560b2fdd9d2a",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 939,
+      "length_token": 465,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 1,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n1. Em có thể ghi lại dữ liệu bằng cách nào?\n- A. Ghi lại dưới dạng số, chữ hoặc hình ảnh.\n- B. Tô màu vào dữ liệu.\n- C. Ghi nhớ trong đầu.\n2. Theo em, vì sao chúng ta nên dùng biểu đồ tranh thay vì chỉ viết số?\n- A. Vì biểu đồ tranh có hình ảnh đẹp hơn viết số.\n- B. Vì biểu đồ tranh dễ chia sẻ cho bạn bè.\n- C. Vì biểu đồ tranh giúp em dễ thấy và so sánh số lượng của từng loại.\n3. Khi quan sát biểu đồ tranh về các loại đồ vật, em có thể biết thông tin gì?\n- A. Tên người đã lập biểu đồ đó.\n- B. Có bao nhiêu đồ vật thuộc mỗi loại.\n- C. Công dụng của của các đồ vật đó.\n4. Nếu em thấy hai cột trong biểu đồ tranh có số lượng biểu tượng bằng nhau, điều đó cho biết thông tin gì?\n- A. Số lượng của hai loại bằng nhau.\n- B. Một loại nhiều hơn loại kia.\n- C. Không thể biết loại nào nhiều hơn.\n5. Em cần làm gì để máy có thể nhận dạng đúng một đồ vật?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "21a3376893ce28e3cc7ff5b6f2c97a97a8754acb",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1163,
+      "length_token": 528,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 2,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n5. Em cần làm gì để máy có thể nhận dạng đúng một đồ vật?\n- A. Cho máy xem đồ vật một lần rồi để máy nhớ.\n- B. Cung cấp cho máy nhiều dữ liệu rõ ràng và chính xác về đồ vật đó.\n- C. Chơi trò chơi nhận dạng đồ vật cùng máy.\n6. Trong buổi tham quan thuỷ cung ở công viên đại dương, bạn An đã quan sát và ghi lại bảng dữ liệu về các loài sinh vật biển sống trong rạn san hô. Em hãy đọc bảng dữ liệu của bạn An (bảng 1), sau đó trả lời các câu hỏi và thực hiện các yêu cầu sau:\n- Có tất cả bao nhiêu loại sinh vật biển trong rạn san hô?\n- Loại sinh vật biển nào có số lượng nhiều nhất?\n- Loại sinh vật biển nào có số lượng ít nhất?\n- Vẽ biểu đồ tranh cho bảng dữ liệu của bạn An.\nBảng 1. Số lượng các loại sinh vật biển trong rạn san hô\n| Tên loại sinh vật biển | Số lượng |\n|--------------------------|------------|\n| Cá | 8 con |\n| Cua | 5 con |\n| Rùa biển | 6 con |\n| Nhím biển | 3 con |\n7. Bạn An muốn dạy máy biết cách nhận diện các loài cá. An đưa cho máy xem 10 hình ảnh cá màu vàng. Sau đó, An cho máy nhận dạng một loài cá khác trong một bức hình mới. Em cho biết:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "cf9a8968ab11e96faedb6e2219eb6c14e70ae2f0",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 833,
+      "length_token": 405,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "96e73b6dd0af9343e3869b70532fc48851fef780",
+      "subchunk_index": 3,
+      "subchunk_total": 3
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n7. Bạn An muốn dạy máy biết cách nhận diện các loài cá. An đưa cho máy xem 10 hình ảnh cá màu vàng. Sau đó, An cho máy nhận dạng một loài cá khác trong một bức hình mới. Em cho biết:\n- a) Nếu loài cá mới cần nhận dạng có màu xanh, máy có thể nhận ra cá màu xanh không?\n- A. Có.\n- B. Không.\n- b) Để máy học tốt hơn và nhận dạng được các loại cá có màu khác nhau, bạn An cần làm gì?\n- A. Đưa thật nhiều hình ảnh của các loại cá có màu khác nhau cho máy xem.\n- B. Chỉ cần nói tên con cá cho máy.\n- C. Cho máy xem thêm các hình ảnh về cá màu vàng.\n8. Em hãy quan sát biểu đồ tranh dưới đây và viết 2 - 3 câu nhận xét của em về biểu đồ đó.\nGợi ý: Em có thể so sánh số lượng, nêu loại nào nhiều nhất, ít nhất.\nHình 1. Biểu đồ số lượng một số con vật\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "33b6271b77a7174dc673df8579169bb13bab9bc9",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 911,
+      "length_token": 450,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 1,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\nNhiệm vụ 1. Thực hành quan sát tranh, thu thập dữ liệu và vẽ biểu đồ tranh\nTrong hình dưới đây có các đồ vật quen thuộc như bàn, ghế, quạt trần và quạt treo tường. Em hãy đếm số lượng từng loại đồ vật trong hình và vẽ một biểu đồ tranh để thể hiện số lượng các đồ vật em vừa đếm.\nHình 2. Tranh khung cảnh lớp học\nHướng dẫn:\nBước 1: Quan sát và đếm số lượng các đồ vật trong hình.\nĐếm số lượng bàn, ghế, quạt trần, quạt treo tường.\nBước 2: Lập bảng ghi lại vào vở số đồ vật em đếm được như bảng dưới đây:\nBảng 2. Số lượng đồ vật trong lớp học\n| Đồ vật | Số lượng |\n|-----------------|------------|\n| Bàn học | ? |\n| Ghế ngồi | ? |\n| Quạt trần | ? |\n| Quạt treo tường | ? |\nBước 3: Vẽ biểu đồ tranh từ bảng dữ liệu em ghi lại được ở bước 2.\n- Em hãy dùng vở để vẽ biểu đồ tranh.\n- Mỗi loại đồ vật em chọn một biểu tượng riêng để vẽ.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "d1aec74185bcdcc7f0f248215013e70a403dd4ea",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 957,
+      "length_token": 478,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 2,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Mỗi loại đồ vật em chọn một biểu tượng riêng để vẽ.\n- Em có thể tô màu cho biểu đồ bằng bút chì màu để biểu đồ thêm sinh động và dễ nhìn.\nBước 4: Đưa ra nhận xét về biểu đồ vừa vẽ.\n- Loại đồ vật nào có số lượng nhiều nhất?\n- Loại đồ vật nào có số lượng ít nhất?\n- Có hai loại đồ vật nào có số lượng bằng nhau không?\nMở rộng\n1. Quan sát các đồ vật trong lớp học của em.\n2. Đếm số lượng từng loại đồ vật (như bàn, ghế, bảng, quạt,...).\n3. Lập bảng ghi lại số lượng các đồ vật em đã đếm được.\n4. Vẽ biểu đồ tranh thể hiện số lượng các đồ vật đó.\nNhiệm vụ 2. Nhận biết dữ liệu là nguyên liệu để máy đưa ra dự đoán\nEm muốn dạy máy phân biệt giữa các nhóm đồ vật khác nhau, ví dụ như phương tiện giao thông, các loài động vật, trái cây hoặc các món đồ chơi. Hãy chọn một chủ đề và chuẩn bị hình ảnh để dạy máy học. Sau đó, dùng hình ảnh mới kiểm tra kết quả nhận dạng của máy.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "7d1878e9d52ec37e137edad3229988b2125215d2",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1238,
+      "length_token": 599,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 3,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\nEm muốn dạy máy phân biệt giữa các nhóm đồ vật khác nhau, ví dụ như phương tiện giao thông, các loài động vật, trái cây hoặc các món đồ chơi. Hãy chọn một chủ đề và chuẩn bị hình ảnh để dạy máy học. Sau đó, dùng hình ảnh mới kiểm tra kết quả nhận dạng của máy.\nHướng dẫn: Em thu thập dữ liệu, mở một công cụ AI để nhập cho máy nhận dạng đồ chơi mới, kiểm tra kết quả và đánh giá kết quả của máy.\nCác bước sau đây dùng phần mềm học máy và mô hình nhận dạng đồ chơi thú bông và đồ chơi mô hình ở Bài 3 để minh hoạ. Nếu dùng công cụ khác, em có thể thực hiện tương tự.\nBước 1: Chọn một chủ đề.\nEm chọn một chủ đề mà em muốn dạy máy học.\nVí dụ: phương tiện giao thông, động vật, đồ vật, trái cây, hoa,...\nBước 2: Chuẩn bị dữ liệu.\n- Em chọn những đối tượng phù hợp với chủ đề.\nVí dụ: Chủ đề đồ chơi: gấu bông, mèo bông, mô hình Pikachu,....\n- Em vẽ, chụp ảnh hoặc tìm hình ảnh của các đối tượng trong chủ đề.\nHình 3. Nhóm dữ liệu theo một số chủ đề\n- Ghi lại thông tin các đối tượng vào bảng.\n- Bước 3: Phân loại hình ảnh các đối tượng theo nhóm.\n- Truy cập vào link https:// aibuddy.vn/.\n- Nhấn chuột vào biểu tượng phía trên góc phải màn hình (hình 4). 8:\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "afaf79fd5b75770022076c9077adf912e35c0228",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1000,
+      "length_token": 493,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 4,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n- Nhấn chuột vào biểu tượng phía trên góc phải màn hình (hình 4). 8:\n| Tên đối tượng | Nhóm phân loại |\n|-----------------|------------------|\n| Gấu bông | Đồ chơi thú bông |\n| Pikachu | Đồ chơi mô hình |\nHình 4. Biểu tượng chọn mô-đun\n- Chọn mô-đun Sense Learner (học AI qua huấn luyện mô hình) (hình 5).\n- Thêm lớp dữ liệu (hình 6).\n+ Lớp dữ liệu 1: Đồ chơi thú bông.\n+ Lớp dữ liệu 2: Đồ chơi mô hình.\n- Thêm hình ảnh của các đối tượng vào từng lớp dữ liệu (hình 7).\nHình 5. Thêm hình ảnh của các loại đồ chơi vào các lớp dữ liệu tương ứng\nHình 6. Thêm lớp dữ liệu\nHình 7. Thêm hình ảnh của các loại đồ chơi vào các lớp dữ liệu tương ứng\n- Mỗi nhóm phải có nhiều hình ảnh rõ ràng, đa dạng để máy học tốt hơn. Bước 4: Sử dụng một ảnh mới để cho máy nhận dạng và quan sát kết quả (hình 8).\nHình 8. Máy dự đoán kết quả với một hình ảnh mới\n- Cho máy xem hình ảnh đó và trả lời:\n+ Máy đoán hình ảnh đó thuộc nhóm nào?\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 3,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 4,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "63066ff01f0c07e309d9703296dd71bd29b462d7",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 171,
+      "length_token": 89,
+      "source_file": "ttnt\\Lop3\\TH\\lesson4.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop3/TH/lesson4/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "8a89efae818a35c758998e7157058c7e9d10920a",
+      "subchunk_index": 5,
+      "subchunk_total": 5
+    },
+    "page_content": "### Thực hành:\n...\n+ Máy đoán hình ảnh đó thuộc nhóm nào?\n+ Máy đoán đúng hay sai?\n+ Vì sao máy đoán như vậy?\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 3 Bài 4\"]"
+  }
+]

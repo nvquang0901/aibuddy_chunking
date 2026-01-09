@@ -1,0 +1,308 @@
+[
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "7c23ac70ad66655269e26988612fc0d33ad65dc7",
+      "heading": [
+        "Mục tiêu"
+      ],
+      "length": 382,
+      "length_token": 185,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Mục tiêu",
+      "heading_join": "Mục tiêu"
+    },
+    "page_content": "### Mục tiêu:\nSau bài thực hành này, em sẽ phát triển khả năng:\n- Vận dụng được kiến thức đã học để thực hiện một dự án ứng dụng Học máy đơn giản.\n- Trình bày được ý tưởng và quá trình thực hiện dự án của nhóm.\n- Kết nối kiến thức AI với thực tiễn cuộc sống.\n- Làm việc nhóm, thuyết trình và phản biện ý tưởng sáng tạo.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "d1da04486ac0fb930602d2f618fad0c574f01069",
+      "heading": [
+        "Tóm tắt kiến thức"
+      ],
+      "length": 528,
+      "length_token": 281,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Tóm tắt kiến thức",
+      "heading_join": "Tóm tắt kiến thức"
+    },
+    "page_content": "### Tóm tắt kiến thức:\nTÓM TẮT KIẾN THỨC\n- Khi bắt đầu một dự án AI, cần xác định rõ chủ đề, mô tả sản phẩm, đối tượng sử dụng, các chức năng chính, lựa chọn công nghệ,... Ngoài ra, cần đảm bảo dữ liệu đầy đủ, công bằng, phù hợp với người dùng.\n- 13.1. Khi thực hiện một dự án Học máy đơn giản, bước nào sau đây là không thể thiếu?\n- A. Vẽ hình minh hoạ thật đẹp.\n- B. Dự đoán ngẫu nhiên kết quả.\n- C. Thu thập và phân tích dữ liệu.\n- D. Trang trí phần mềm bắt mắt.\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "9d5d3f5c7c1984b5799b15df77c3e7440dca53cf",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 948,
+      "length_token": 463,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fca0171035513036d799b7fb32294c0352679d02",
+      "subchunk_index": 1,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n- 13.2. Kĩ năng nào sau đây là cần thiết khi làm việc nhóm trong một dự án Học máy?\n- A. Lắng nghe, góp ý và thuyết phục người khác.\n- B. Từ chối mọi ý kiến không giống mình.\n- C. Luôn nói theo ý mình.\n- D. Tránh làm việc với các bạn khác để đỡ mâu thuẫn.\n- 13.3. Trong Học máy, điểm khác nhau giữa Học có giám sát và học không giám sát là gì?\n- A. Học có giám sát thì kết quả luôn chính xác.\n- B. Học không giám sát chỉ dành cho người lớn.\n- C. Cả hai đều cần giáo viên giám sát khi dùng.\n- D. Học có giám sát cần dữ liệu có nhãn, học không giám sát thì không cần nhãn.\n- 13.4. Câu nào sau đây mô tả đúng về Học không giám sát trong Học máy?\n- A. Máy học dựa vào dữ liệu đã được gán nhãn rõ ràng.\n- B. Máy tự nhóm các dữ liệu lại theo đặc điểm chung.\n- C. Máy chỉ học khi có người hướng dẫn từng bước.\n- D. Máy chỉ học khi có kết quả đúng sai ngay lập tức.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f4ef0fb717539d2c1a66417fb788e2a29b7e5b0b",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 972,
+      "length_token": 479,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fca0171035513036d799b7fb32294c0352679d02",
+      "subchunk_index": 2,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- D. Máy chỉ học khi có kết quả đúng sai ngay lập tức.\n- 13.5. Nhóm em làm sản phẩm 'gợi ý món ăn theo sở thích'. Phát biểu nào sau đây không phù hợp để trình bày sản phẩm?\n- A. Dự án này giúp người dùng chọn món ăn phù hợp.\n- B. Sản phẩm này có thể nói chuyện với người dùng.\n- C. Chúng em không cần học gì vẫn làm được.\n- D. Chúng em sử dụng dữ liệu từ bạn bè để huấn luyện máy.\n- 13.6. Khi nhóm em trình bày dự án, phần nào sau đây giúp người nghe dễ hiểu nhất?\n- A. Dùng từ ngữ phức tạp, chuyên sâu.\n- B. Giới thiệu rõ mục tiêu, cách làm, kết quả.\n- C. Nói thật nhanh để tiết kiệm thời gian.\n- D. Không cần trình chiếu hoặc hình ảnh.\n- 13.7. Để máy có thể dự đoán đúng trong một sản phẩm Học máy đơn giản, nhóm em cần làm gì?\n- A. Dùng thật nhiều màu sắc trong giao diện.\n- B. Nhập dữ liệu huấn luyện phù hợp và đa dạng.\n- C. Sao chép dữ liệu từ Internet mà không kiểm tra.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "a10a063219301e127e1a33091d753975da3349f2",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 1102,
+      "length_token": 498,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fca0171035513036d799b7fb32294c0352679d02",
+      "subchunk_index": 3,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n- C. Sao chép dữ liệu từ Internet mà không kiểm tra.\n- D. Thêm âm thanh vui nhộn để gây chú ý.\n- 13.8. Lí do nào sau đây cho thấy việc kết nối kiến thức AI với thực tiễn cuộc sống là quan trọng?\n- A. Vì AI giúp em có thể đạt điểm cao.\n- B. Vì AI sẽ thay thế tất cả công việc.\n- C. Vì nhờ việc kết nối đó giúp em hiểu AI dùng để giải quyết vấn đề thực tế.\n- D. Vì thầy cô giáo yêu cầu em làm như vậy.\n- 13.9. Mỗi phát biểu sau đây là đúng hay sai?\n- 13.10. Em hãy trình bày ý tưởng cho một sản phẩm sử dụng Học máy giúp ích cho trường học hoặc gia đình em.\n- 13.11. Em hãy nêu một tình huống trong đời sống mà AI có thể giúp ích và giải thích ngắn gọn cách mà sản phẩm AI đó hoạt động.\n| Phát biểu | Đúng | Sai |\n|-----------------------------------------------------------------------------------------------------|--------|-------|\n| a) Trong một dự án Học máy, chỉ cần giao diện đẹp là máy sẽ dự đoán đúng. | | |\n| b) Nếu dữ liệu huấn luyện không đa dạng, AI có thể dự đoán sai hoặc không công bằng. | | |\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "5300f6564b1300958a31c8b506c56513dc46a913",
+      "heading": [
+        "Câu hỏi và bài tập"
+      ],
+      "length": 394,
+      "length_token": 192,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Câu hỏi và bài tập",
+      "heading_join": "Câu hỏi và bài tập",
+      "parent_chunk_id": "fca0171035513036d799b7fb32294c0352679d02",
+      "subchunk_index": 4,
+      "subchunk_total": 4
+    },
+    "page_content": "### Câu hỏi và bài tập:\n...\n| b) Nếu dữ liệu huấn luyện không đa dạng, AI có thể dự đoán sai hoặc không công bằng. | | |\n| c) Khi làm việc nhóm, việc lắng nghe ý kiến các thành viên sẽ giúp nhóm làm việc hiệu quả hơn. | | |\n| d) AI có thể giúp con người giải quyết các vấn đề thực tế như gợi ý lịch học, phân loại thư rác,... | | |\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 1,
+      "chunk_id": "ac6005b7f5e947e30c5d4d8799420deecffc2c4d",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 951,
+      "length_token": 456,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 1,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\nNội dung thực hành của bài học này sử dụng phần mềm Scratch.\nNhiệm vụ 13.1. Gợi ý trò chơi phù hợp\n- Thiết kế một nhân vật tư vấn (ví dụ: Cô Mèo) trong Scratch để mô phỏng một chatbot sử dụng AI. Nhân vật sẽ đặt một số câu hỏi để tìm hiểu thói quen chơi game (trò chơi điện tử) của người dùng, như:\n+ Bạn thường chơi game lúc nào?\n+ Bạn thích nhân vật dễ thương hay ngầu?\n+ Bạn thường chơi một mình hay với bạn bè?\n+ Bạn thích thể loại trò chơi nào nhất?\n- Sau khi thu thập thông tin, chương trình sẽ:\n+ Phân loại người dùng để gợi ý loại trò chơi phù hợp (học không giám sát).\n+ Dự đoán độ tuổi người dùng dựa trên sở thích và hành vi chơi game (học có giám sát).\n- Cuối cùng, em sẽ mô tả lại ý tưởng, trình bày cách hoạt động của chatbot và giải thích vì sao chương trình này được coi là một hệ thống AI đơn giản.\nHướng dẫn:\nBước 1. Tạo các biến để lưu trữ thông tin.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 2,
+      "chunk_id": "f5e4219bea665adc7f98a22a96553b0a8627fa35",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1086,
+      "length_token": 468,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 2,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nBước 1. Tạo các biến để lưu trữ thông tin.\n| Tên biến | Kiểu dữ liệu | Loại biến | Mô tả |\n|----------------------|----------------|-------------|-------------------------------------|\n| phong_cach_choi_game | Văn bản | Đầu vào | Lưu cách chơi: một mình/ hay nhóm. |\n| tao_hinh_nhan_vat | Văn bản | Đầu vào | Lưu loại nhân vật người dùng thích. |\n| the_loai_game | Văn bản | Đầu vào | Lưu loại game người dùng thích. |\n| thoi_gian_choi_game | Văn bản | Đầu vào | Lưu thời điểm người dùng chơi game. |\n| tuoi_du_doan | Văn bản | Đầu ra | Kết quả dự đoán độ tuổi. |\n| goi_y_game | Văn bản | Đầu ra | Kết quả game phù hợp được chọn. |\nBước 2. Tách đoạn chương trình thành khối lệnh con trong Khối của tôi .\n- Mở mục Khối của tôi ở thanh công cụ bên trái (màu hồng) → Tạo một khối (hình 13.1). Đặt tên cho khối (ví dụ: Thu thập thông tin ), sau đó chọn OK (hình 13.2).\n- Khối lệnh mới Thu thập thông tin xuất hiện trong danh sách Khối của tôi (hình 13.3).\nHình 13.1 . Tạo khối lệnh mới trong Khối của tôi\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 3,
+      "chunk_id": "5c986cf82c9eab2958fe7cb181f49b95cdc918b8",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1011,
+      "length_token": 473,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 3,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nHình 13.1 . Tạo khối lệnh mới trong Khối của tôi\nHình 13.2. Đặt tên cho khối lệnh mới\nHình 13.3. Các khối lệnh đã tạo trong nhóm Khối của tôi\nBước 3. Xây dựng đoạn chương trình Thu thập thông tin.\n- Sử dụng lệnh hỏi ... và đợi để đặt câu hỏi cho người dùng.\n- Dùng lệnh đặt ... thành để gán giá trị cho các biến.\n- Ví dụ:\nhỏi Bạn thích chơi game khi nào? (sáng/chiều/tối) và đợi\nđặt thoi\\_gian\\_choi\\_game thành trả lời\nNếu người dùng nhập 'tối' thì giá trị 'tối' được lưu vào biến thoi\\_gian\\_choi\\_game.\n- Sử dụng các biến: thoi\\_gian\\_choi\\_game; the\\_loai\\_game; tao\\_hinh\\_nhan\\_vat; phong\\_cach\\_choi\\_game.\n- Mục tiêu của đoạn chương trình này là giúp AI nhận dạng người dùng.\n- Tạo khối lệnh mới khối Thu thập thông tin như sau:\nHình 13.4. Đoạn chương trình thu thập thông tin\nBước 4. Xây dựng đoạn chương trình Phân loại trò chơi .\n- Dựa vào giá trị của biến the\\_loai\\_game thì phân loại ra nhóm trò chơi tương ứng.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 4,
+      "chunk_id": "f1a439ed54cb64523feceeea40acd9b7c105dcc6",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1045,
+      "length_token": 502,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 4,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Dựa vào giá trị của biến the\\_loai\\_game thì phân loại ra nhóm trò chơi tương ứng.\n- Dùng lệnh nếu ... thì ... nếu không thì... để kiểm tra từng trường hợp cụ thể.\n- Ví dụ:\n```\nnếu the_loai_game = 'giải đố' thì đặt goi_y_game thành ' Sudoku, Matching Puzzle '\n```\nNếu người dùng chọn giải đố , thì biến goi\\_y\\_game sẽ được gán là một gợi ý trò chơi thuộc thể loại giải đố.\n- Gợi ý:\n+ Mỗi loại trò chơi tương ứng với một số tên trò chơi.\n+ Trò chơi có thể được viết thẳng bằng văn bản hoặc lấy từ danh sách.\n+ Đây là bước 'phân loại đầu ra' dựa trên một đặc điểm đầu vào cụ thể.\n- Tương tự như khối lệnh ở Hình 13.4, tạo khối lệnh mới Phân loại trò chơi như sau:\nHình 13.5. Đoạn chương trình phân loại trò chơi\nBước 5. Xây dựng khối lệnh Dự đoán độ tuổi .\n- Dùng tổ hợp các điều kiện: giờ chơi, sở thích nhân vật, thể loại yêu thích.\n- Dùng các khối logic kết hợp: và hoặc, nếu ... thì ... để kiểm tra điều kiện. Gán kết quả dự đoán vào biến tuổi\\_dự\\_đoán.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 5,
+      "chunk_id": "3346cfabe7e2fccdda2bb4716fc7f0de404f6c60",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 1111,
+      "length_token": 520,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 5,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n- Dùng các khối logic kết hợp: và hoặc, nếu ... thì ... để kiểm tra điều kiện. Gán kết quả dự đoán vào biến tuổi\\_dự\\_đoán.\n- Ví dụ: nếu thoi\\_gian\\_choi\\_game = tối và the\\_loai\\_game = hành động thì đặt tuoi\\_du\\_doan thành 13 tuổi trở lên '\nNếu người dùng chơi game buổi tối và thích hành động suy ra bạn có thể lớn tuổi hơn.\n- Ý tưởng: Nhân vật Cô Mèo có thể học từ dữ liệu quá khứ để biết rằng một số sở thích thường liên quan đến một nhóm tuổi nhất định.\n- Đây là cách đơn giản để em hiểu ý tưởng 'một đầu ra dự đoán từ nhiều yếu tố đầu vào'.\n- Tương tự như khối lệnh ở Hình 13.4 và Hình 13.5, tạo khối lệnh mới Dự đoán độ tuổi như sau:\nBước 6. Ghép các đoạn chương trình với nhau để tạo thành chương trình hoàn chỉnh.\nHình 13.6. Đoạn chương trình Dự đoán độ tuổi\n- Chương trình Scratch hoàn chỉnh có thể như sau:\n- Sau khi chạy chương trình, em hãy trả lời các câu hỏi sau:\n1. Mỗi đoạn chương trình có vai trò gì?\n2. Biến đầu vào và đầu ra có được sử dụng đúng cách không?\n3. Hãy chỉ ra bước phân loại và bước dự đoán.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 6,
+      "chunk_id": "9c8aab7039ab024eb887a50a8de7ae2c992a716b",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 956,
+      "length_token": 486,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 6,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\n3. Hãy chỉ ra bước phân loại và bước dự đoán.\n4. Hãy trình bày cách 'chatbot học từ thông tin người dùng'.\nHình 13.7. Chương trình hoàn chỉnh\nTrân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.\nChịu trách nhiệm xuất bản:\nChủ tịch Hội đồng thành viên - Tổng Giám đốc NGUYỄN TIẾN THANH\nChịu trách nhiệm nội dung:\nTổng biên tập PHẠM VĨNH THÁI\nTổ chức và chịu trách nhiệm bản thảo:\nPhó Tổng biên tập VŨ TRUNG CHÍNH\nPhó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ\nTổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI\nBiên tập nội dung: LƯU THẾ SƠN - HOÀNG THỊ THANH Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LƯU THẾ SƠN - HOÀNG THỊ THANH\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\n...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  },
+  {
+    "metadata": {
+      "kb_id": 7,
+      "subject": "ttnt",
+      "types": "TH",
+      "lesson": 13,
+      "chunk_version": "v2",
+      "chunk_order": 7,
+      "chunk_id": "25b117435729eca0bdfdb2891851eb69b1b1f0fb",
+      "heading": [
+        "Thực hành"
+      ],
+      "length": 763,
+      "length_token": 364,
+      "source_file": "ttnt\\Lop7\\TH\\lesson13.txt",
+      "title": "",
+      "heading_path": "ttnt/Lop7/TH/lesson13/Thực hành",
+      "heading_join": "Thực hành",
+      "parent_chunk_id": "2a6cc4d6ce87048630f631a30f61503539cd4ae3",
+      "subchunk_index": 7,
+      "subchunk_total": 7
+    },
+    "page_content": "### Thực hành:\n...\nBản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nXuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.\nTHỰC HÀNH TRÍ TUỆ NHÂN TẠO LỚP 7\nMã số: ...\nIn ………… bản, (QĐ ………) khổ 19 x 26,5 cm.\nĐơn vị in:……………………………………………\nCơ sở in:……………………………………………\nSố ĐKXB: .../CXBIPH/.../GD\nSố QĐXB: .../…………… ngày ... tháng ... năm ...…\nIn xong và nộp lưu chiểu quý …… năm ……\nMã số ISBN: 978-604-0-...\n[Reference: \"Sách Trí tuệ nhân tạo (Thực hành), Lớp 7 Bài 13\"]"
+  }
+]

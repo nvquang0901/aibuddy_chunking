@@ -1,0 +1,63 @@
+BÀI 6. MÁY HIỂU EM QUA TỪ KHOÁ
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Nhận biết được máy hiểu em qua những từ em nói.
+- Sử dụng được đúng từ khoá trong câu hỏi để máy trả lời.
+
+## Heading: Khởi động
+
+Toàn đi vào bàn học. Toàn nói: 'bật  đèn!',  đèn  thông  minh  tự động bật sáng.
+
+## Heading: Câu hỏi
+
+Hình 1. Đèn thông minh tự động bật khi Toàn nói 'bật đèn!'.
+-  Toàn đã nói từ khoá gì để đèn bật sáng?
+-  Theo em, nếu Toàn nói: 'tớ muốn sáng.', đèn có bật không?
+
+## Heading: Khám phá
+
+1. Máy hiểu những từ quan trọng
+Khi Toàn nói 'bật đèn!', máy nghe những từ như 'bật' và 'đèn' để hiểu điều Toàn nói. Máy hiểu lời nói qua những từ trong câu.
+Hình 2. Đèn bật sáng khi nghe yêu cầu của Toàn.
+
+## Heading: Câu hỏi
+
+Duy nói gì để máy chụp ảnh?
+Hình 4. Ti vi tự động bật khi Nam yêu cầu.
+
+## Heading: Ghi nhớ
+
+Máy hiểu em qua những từ quan trọng trong câu nói.
+Hình 3. Duy ra lệnh cho chiếc máy ảnh thông minh.
+
+## Heading: Câu hỏi
+
+Nam nói gì để ti vi tự bật lên?
+2. Trò chơi 'máy hiểu - máy không hiểu'
+a)
+b)
+Hình 6. Nam yêu cầu máy mở nhạc.
+Cách chơi:
+Bước 1: Giáo viên nói to một câu lệnh có hoặc không có từ khoá cho máy.
+Bước 2:
+-  Học sinh đưa tay lên cao nếu đó là câu có từ khoá giúp máy hiểu được và làm theo yêu cầu.
+-  Học sinh xua tay nếu câu đó không có từ khoá, máy không hiểu được.
+1. Chọn  phương  án  đúng: Khi  muốn  bật  quạt,  em sẽ dùng từ khoá nào?
+- A. Bật quạt!
+- B. Tăng tốc!
+- C. Tắt quạt!
+2. Quan sát tranh và tìm từ khoá  trong  câu  hỏi  của bạn Nam.
+
+## Heading: Luyện tập
+
+Hình 5. Trò chơi 'máy hiểu - máy không hiểu'
+
+## Heading: Vận dụng
+
+1. Kể với bạn bên cạnh về chiếc máy thông minh mà em mơ ước:
+- Đó là chiếc máy gì?
+- Chiếc máy đó có thể làm gì?
+2. Viết 2 - 3 câu lệnh em sẽ nói với chiếc máy mơ ước của mình.
+Ví dụ: Mở loa!; Đóng rèm!;...

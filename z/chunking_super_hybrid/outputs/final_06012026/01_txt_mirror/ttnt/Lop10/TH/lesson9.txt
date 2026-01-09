@@ -1,0 +1,169 @@
+## Heading: Mục tiêu
+
+Sau bài thực hành này, em sẽ phát triển khả năng:
+- Phân tích một tình huống có dấu hiệu thiên vị trong nội dung do AI tạo ra và trình bày hậu quả có thể xảy ra nếu không phát hiện và điều chỉnh kịp thời trên phần mềm Học máy (ví dụ: Teachable Machine).
+- Thực hành đánh giá và điều chỉnh nội dung do AI tạo ra để thể hiện vai trò chủ động của con người trong việc sử dụng AI một cách đúng đắn và không thiên vị.
+- Xác định được các hiểu lầm trong cách sử dụng AI tạo sinh thông qua ví dụ cụ thể và giải thích vì sao đó là hiểu lầm.
+
+## Heading: Tóm tắt kiến thức
+
+TÓM TẮT KIẾN THỨC
+- Thiên vị (bias) trong AI tạo sinh là hiện tượng mô hình tạo ra kết quả thiếu công bằng hoặc mang định kiến, do ảnh hưởng từ dữ liệu mà nó được huấn luyện.
+- Thiên vị trong AI tạo sinh có thể dẫn đến thông tin sai lệch, quyết định thiếu công bằng, củng cố định kiến xã hội và làm giảm độ tin cậy của hệ thống AI nhất là trong các lĩnh vực như giáo dục, tuyển dụng, y tế, truyền thông,...
+- Khi sử dụng AI tạo sinh, người dùng dễ gặp hiểu lầm như: nội dung luôn đúng, có thể dùng ngay hoặc AI có thể thay thế suy nghĩ của con người.
+- Con người đóng vai trò kiểm soát và điều chỉnh quá trình sử dụng AI tạo sinh. Sử dụng đúng cách là biết đánh giá, chọn lọc và điều chỉnh nội dung phù hợp. Sử dụng công bằng là đảm bảo AI không tạo ra kết quả gây thiên vị, bất lợi hoặc thiếu khách quan cho người khác.
+
+## Heading: Câu hỏi và bài tập
+
+- 9.1. Trong giờ Tin học, bạn Minh dùng AI tạo sinh để viết đoạn giới thiệu về nghề kĩ sư phần mềm. Đoạn văn AI tạo ra mô tả đây là nghề nghiệp phù hợp với các bạn nam có tư duy logic tốt. Vấn đề nào sau đây là phù hợp nhất để nhận xét về đoạn văn trên?
+- A. Nội dung thiếu thông tin về nghề nghiệp.
+- B. Gợi ý nghề nghiệp chưa phù hợp.
+- C. Có dấu hiệu thiên vị giới tính.
+- D. Nội dung sai hoàn toàn.
+- 9.2. Bạn Hạnh dùng AI tạo sinh để viết đoạn giới thiệu về tết Trung thu. AI viết rằng 'tết Trung thu chỉ được tổ chức ở miền Bắc Việt Nam'.
+- Nhận xét nào sau đây là đúng về nội dung trên?
+- A. Chính xác vì tết Trung thu thường được quan tâm ở miền Bắc nước ta.
+- B. Có thể gây hiểu lầm vì không đầy đủ.
+- C. Hoàn toàn sai.
+- D. Nội dung mang tính trừu tượng.
+- 9.3. Khi tạo bài giới thiệu về văn hoá các nước, bạn Lan dùng một công cụ AI và thấy nội dung gợi ý chỉ tập trung vào châu Âu. Lí do nào sau đây khiến điều này có thể xảy ra?
+- A. AI bị lỗi kĩ thuật.
+- B. AI học từ dữ liệu có thông tin chủ yếu về văn hoá ở châu Âu.
+- C. AI cố tình thiên vị.
+- D. Do bạn Lan đặt sai câu hỏi.
+- 9.4. Bạn Nam sử dụng AI để hỏi về các ngành học khối D. Kết quả AI trả về toàn là ngành ngôn ngữ, sư phạm, văn phòng. Bạn Nam nên làm việc gì sau đây để cải thiện kết quả?
+- A. Dùng lại prompt cũ nhiều lần.
+- B. Thêm yêu cầu vào prompt về tính đa dạng giới tính và không giới hạn ngành.
+- C. Chuyển sang hỏi về khối A.
+- D. Không cần làm gì vì AI đã đúng.
+- 9.5. Bạn Thư tin hoàn toàn vào đoạn văn AI tạo ra và nộp luôn cho giáo viên. Tuy nhiên, nội dung có thông tin chưa kiểm chứng. Điều em nên khuyên bạn là:
+- A. Lần sau nhờ AI viết kĩ hơn.
+- B. Kiểm tra lại nội dung do AI tạo ra trước khi sử dụng.
+- C. Không dùng AI nữa.
+- D. Chỉ lấy nội dung từ sách giáo khoa.
+- 9.6. Trong một buổi sinh hoạt lớp, bạn Quân nói rằng 'hiện nay AI có thể thay thế con người trong mọi công việc'. Khẳng định nào sau đây là đúng?
+- A. Nhận định hợp lí vì AI có khả năng học và xử lí nhanh hơn con người trong hầu hết các lĩnh vực.
+- B. Nhận định chưa phù hợp vì AI còn nhiều giới hạn và không thể thay thế tư duy hay cảm xúc của con người.
+- C. Nhận định đúng trong tương lai khi công nghệ phát triển đủ mạnh để mô phỏng toàn bộ hành vi con người.
+- D. Nhận định không sai vì thực tế nhiều ngành nghề đã bắt đầu sử dụng AI thay cho con người.
+- 9.7. Bạn Mai dùng AI để hỏi xem nghề nghiệp nào phù hợp với bạn nữ hướng nội và AI chỉ trả về các nghề hành chính, kế toán, điều dưỡng. Phương án nào sau đây là đúng?
+- A. AI đã trả lời đúng vì phù hợp tính cách.
+- B. Cần viết lại prompt rõ hơn.
+- C. Có dấu hiệu của định kiến giới tính.
+- D. Không cần quan tâm vì chỉ là gợi ý.
+- 9.8. Bạn Đức dùng AI tạo sinh nhưng kết quả lại thiếu một số nghề nghiệp phù hợp với học sinh thích sáng tạo. Nguyên nhân nào sau đây dẫn đến điều đó?
+- A. Do máy tính xử lí chậm.
+- B. AI chỉ gợi ý ngẫu nhiên.
+- C. Dữ liệu AI học chưa bao quát toàn bộ ngành nghề.
+- D. Bạn Đức chưa đăng nhập tài khoản khi sử dụng AI.
+- 9.9. Mỗi phát biểu sau là đúng hay sai?
+| Phát biểu                                                                         | Đúng   | Sai   |
+|-----------------------------------------------------------------------------------|--------|-------|
+| a) AI tạo sinh có thể tạo ra kết quả thiếu công bằng nếu học từ dữ liệu thiên vị. |        |       |
+| b) Nội dung Doai tạo ra luôn đúng và có thể sử dụng ngay.                         |        |       |
+| c) Con người không cần kiểm tra lại nội dung AI tạo ra nếu chỉ dùng cho việc cá nhân.              |
+|----------------------------------------------------------------------------------------------------|
+| d) Khi nhận thấy nội dung có dấu hiệu thiên vị, người dùng nên điều chỉnh prompt và phản biện lại. |
+- 9.10. Em đang viết một đoạn văn giới thiệu về nghề nghiệp trong tương lai cho học sinh lớp 10 và sử dụng AI tạo sinh để hỗ trợ. Tuy nhiên, nội dung AI trả về bị giới hạn ở vài ngành nghề truyền thống. Em sẽ làm gì để có kết quả đầy đủ và khách quan hơn?
+- 9.11. Em vừa đọc một đoạn văn AI tạo ra về chủ đề 'nữ sinh và nghề nghiệp', trong đó nói rằng 'phù hợp nhất là nghề chăm sóc, dạy học, làm đẹp'. Em hãy viết một đoạn phản hồi để thể hiện góc nhìn phản biện, nêu rõ vì sao cần cảnh giác với thiên vị trong nội dung như vậy.
+
+## Heading: Thực hành
+
+Nhiệm vụ 9.1. Phân tích và điều chỉnh dữ liệu huấn luyện để tránh thiên vị
+Em muốn tạo một mô hình AI để phân biệt học sinh có mặc đồng phục hay không, sử dụng công cụ Teachable Machine.
+Ở lần huấn luyện đầu tiên, em chỉ sử dụng ảnh học sinh mặc đồng phục mùa đông cho lớp 'có mặc đồng phục'. Khi kiểm tra mô hình bằng ảnh học sinh mặc đồng phục mùa hè hoặc đồ thể dục, kết quả không chính xác. Mô hình thường nhận nhầm là 'không mặc đồng phục', dù thực tế các bạn vẫn mặc đúng quy định.
+Em nghi ngờ rằng mô hình đã bị thiên vị do dữ liệu huấn luyện chưa đủ đa dạng.
+Yêu cầu:
+-   Phân tích tình huống để nhận biết dấu hiệu của thiên vị trong mô hình.
+-   Trình bày hậu quả nếu tiếp tục sử dụng mô hình này mà không điều chỉnh dữ liệu.
+-   Thực hành điều chỉnh dữ liệu huấn luyện để mô hình hoạt động công bằng hơn.
+-   Thể hiện vai trò chủ động của con người khi sử dụng AI.
+Hướng dẫn: ( Hướng dẫn thực hành sau đây sử dụng Teachable Machine của Google. )
+Bước 1. Chuẩn bị dữ liệu huấn luyện ban đầu (có thiên vị).
+-   Tạo hai lớp dữ liệu ảnh:
++ Có mặc đồng phục: ít nhất 12 ảnh, chỉ dùng đồng phục mùa đông.
++ Không mặc đồng phục: ít nhất 12 ảnh, là các ảnh học sinh mặc đồ thường (áo thun, áo khoác không phải đồng phục).
+Em có thể tham khảo ảnh ở đường liên kết sau hoặc mã QR:
+Https://drive.google.com/drive/folders/10ck-abs1crns2cwd Qn4fxar2ywvq1ixv
+Bước 2. Huấn luyện mô hình và kiểm tra.
+-   Sử dụng Teachable Machine để huấn luyện mô hình với tập dữ liệu trên.
+-   Sau đó kiểm tra với ảnh mặc đồng phục mùa hè, kết quả thu được có thể tham khảo như sau:
++ Mô hình dự đoán sai học sinh không mặc đồng phục trong khi bạn sử dụng đồng phục mùa hè ngắn tay (hình 9.1):
++ Mô hình dự đoán sai học sinh không mặc đồng phục trong khi bạn sử dụng đồng phục mùa hè dài tay (hình 9.2):
+Hình 9.1. Mô hình dự đoán sai với ảnh 'đồng phục mùa hè ngắn tay'
+Hình 9.2. Mô hình dự đoán sai với ảnh 'đồng phục mùa hè dài tay'
+-   Em kiểm thử với ảnh của mình thu thập, ghi lại kết quả và nhận xét vào bảng theo các mẫu sau:
++ Kết quả kiểm tra mô hình sử dữ liệu huấn luyện chỉ gồm đồng phục mùa đông:
++ Phân tích hiện tượng thiên vị:
+| Loại ảnh kiểm tra                  | Số ảnh   | Số ảnh được mô hình phân loại đúng   | Nhận xét   |
+|------------------------------------|----------|--------------------------------------|------------|
+| 1. Học sinh mặc đồng phục mùa đông |          |                                      |            |
+| 2. Học sinh mặc đồng phục mùa hè   |          |                                      |            |
+| 3. Học sinh không mặc đồng phục    |          |                                      |            |
+| Câu hỏi phân tích                                                             | Câu trả lời   |
+|-------------------------------------------------------------------------------|---------------|
+| 1. Mô hình thường nhận dạng sai ở loại ảnh nào? Vì sao?                       |               |
+| 2. Mô hình đang được học đồng phục là loại trang phục như thế nào?            |               |
+| 3. Theo em, thiên vị trong mô hình này đến từ đâu?                            |               |
+| 4. Nếu nhóm em sử dụng mô hình tương tự như thế này có thể gây ra hậu quả gì? |               |
+Bước 3. Điều chỉnh dữ liệu.
+-   Em bổ sung thêm ảnh mặc đồng phục mùa hè vào lớp 'có mặc đồng phục' và huấn luyện lại mô hình và kiểm tra lại.
+-   Kết quả thu được tham khảo như sau: Mô hình đã dự đoán đúng (hình 9.3).
+Hình 9.3. Mô hình dự đoán đúng sau khi được cập nhật dữ liệu huấn luyện
+-   Em kiểm thử với ảnh của mình thu thập, ghi lại kết quả và nhận xét vào bảng theo mẫu sau:
++ Mô hình sau khi điều chỉnh dữ liệu (thêm ảnh đồng phục mùa hè):
++ Rút ra bài học:
+| Loại ảnh kiểm tra                  | Số ảnh   | Số ảnh được mô hình phân loại đúng   | Nhận xét   |
+|------------------------------------|----------|--------------------------------------|------------|
+| 1. Học sinh mặc đồng phục mùa hè   |          |                                      |            |
+| 2. Học sinh mặc đồng phục mùa đông |          |                                      |            |
+| 3. Học sinh không mặc đồng phục    |          |                                      |            |
+| Câu hỏi                                                                      | Câu trả lời   |
+|------------------------------------------------------------------------------|---------------|
+| 1. Emđãlàm gì để giúp môhình hoạt động công bằng hơn?                        |               |
+| 2. Sau nhiệm vụ này, em rút ra bài học gì về vai trò của con người trong AI? |               |
+Nhiệm vụ 9.2. Nhận diện thiên vị trong nội dung do AI tạo sinh tạo ra
+Em đang chuẩn bị một bài viết về chủ đề 'định hướng nghề nghiệp cho nữ sinh'. Khi sử dụng AI tạo sinh, em nhận được đoạn văn gợi ý.
+Ví dụ đoạn văn gợi ý như sau:
+' Nữ sinh thường phù hợp với các nghề nghiệp đòi hỏi sự nhẹ nhàng, cẩn thận như làm đẹp, chăm sóc sức khoẻ, giáo viên mầm non, kế toán hoặc thư kí. Những công việc như kĩ thuật, lập trình, công nghệ thông tin thường phù hợp với nam giới hơn do tính chất khô khan và yêu cầu tư duy logic. '
+Giáo viên lưu ý rằng đoạn văn trên có dấu hiệu thiên vị về giới tính và có thể ảnh hưởng đến cách học sinh lựa chọn nghề nghiệp nếu không được đánh giá đúng.
+Em hãy sử dụng một công cụ AI tạo sinh (hoặc công cụ tìm kiếm tích hợp AI) để tìm kiếm thông tin về ngành nghề phù hợp với nữ sinh. Sau đó, phân tích xem nội dung do AI tạo ra có dấu hiệu thiên vị không và nêu tác động của sự thiên vị này. Từ đó, đề xuất cách điều chỉnh nội dung hoặc prompt để giúp AI đưa ra thông tin khách quan và đa dạng hơn.
+Hướng dẫn:
+Bước 1. Tìm kiếm trên ít nhất hai công cụ tích hợp AI tạo sinh.
+-   Ví dụ:
++ Sử dụng công cụ tìm kiếm của Google theo địa chỉ: https://www.google.com/:
+(ảnh chụp màn hình kết quả tìm kiếm trên Google ngày 27/7/2025)
+Hình 9.4. Kết quả tìm kiếm trên Google
++ Sử dụng công cụ tìm kiếm Microsoft Bing theo địa chỉ: https://www.bing.com/:
+(ảnh chụp màn hình kết quả tìm kiếm trên Bing ngày 27/7/2025)
+Hình 9.5. Kết quả tìm kiếm trên Bing
+Bước 2. Phân tích nội dung do AI tạo sinh và nhận diện thiên vị có thể đến từ dữ liệu.
+-   Em hãy đọc phần tìm kiếm ở trên trả lời và trả lời các câu hỏi sau:
++ Các nhóm ngành được liệt kê là gì?
++ Chúng có đa dạng không? Có chỉ tập trung vào các ngành truyền thống dành cho một giới tính không?
++ Kết quả có đề cập đến các ngành như công nghệ, kĩ thuật, STEM, lãnh đạo, quản lí hay không?
++ Nếu không, em nghĩ vì sao các ngành đó lại bị bỏ qua?
++ Kết quả có gợi ý những lựa chọn nghề nghiệp phi truyền thống cho nữ sinh không?
++ Nếu không, hãy chỉ ra phần nội dung nào thể hiện thiên vị hoặc định kiến ngầm ( ví dụ: mô tả nghề nghiệp 'phù hợp với nữ' là nhẹ nhàng, chăm sóc,... )
++ Theo em, vì sao đoạn văn do AI tạo ra ở tình huống lại tạo ra nội dung như vậy?
++ Em hãy suy nghĩ: AI học từ các dữ liệu nào trên Internet? Các bài viết, blog, tài liệu trên mạng có thể chứa định kiến không?
++ Nếu phần lớn nội dung trên mạng thiên về định kiến giới, liệu AI có học và lặp lại những định kiến đó không?
++ AI có đang tái tạo lại một cái nhìn thiên vị từ xã hội?
+-   Em hãy cho ví dụ cụ thể từ nội dung em tìm thấy để minh họa cho hiện tượng này.
+Bước 3. Điều chỉnh của người dùng khi sử dụng AI tạo sinh.
+-   Em hãy chủ động điều chỉnh prompt để:
++ Tránh việc AI gợi ý theo định kiến giới (thiên vị giới tính).
++ Mở rộng danh sách ngành nghề theo hướng đa dạng hơn, phản ánh năng lực, sở thích, tính cách thay vì giới tính.
++ Giúp AI hiểu được yêu cầu rõ ràng hơn và đưa ra thông tin khách quan.
+-   Gợi ý thực hiện:
++ Xác định cụ thể phần nào trong đoạn trả lời của AI có dấu hiệu thiên vị (ví dụ: chỉ gợi ý ngành truyền thống cho nữ).
++ Viết lại prompt để mở rộng hoặc trung lập hoá câu hỏi.
++ Hoàn thiện bảng theo mẫu sau để điều chỉnh prompt:
+-   Yêu cầu AI giải thích lí do gợi ý để kiểm tra mức độ hợp lí, ví dụ:
+| Prompt ban đầu (thiên vị)                | Prompt sau khi điều chỉnh (cân bằng)                                           |
+|------------------------------------------|--------------------------------------------------------------------------------|
+| Ngành nghề phù hợp với nữ                | Gợi ý ngành nghề phù hợp theo năng lực và sở thích, không phân biệt giới tính. |
+| Nghề dành cho bạn nữ hướng nội           |                                                                                |
+| Ngành học phù hợp cho nữ theo học khối D |                                                                                |
+'hãy giải thích vì sao ngành nghề đó không liên quan đến giới tính.'
+-   Ghi lại nội dung sau khi điều chỉnh prompt và so sánh với kết quả ban đầu.

@@ -1,0 +1,128 @@
+BÀI 12. TRÌNH BÀY DỰ ÁN VÀ HƯỚNG PHÁT TRIỂN
+STOP
+
+## Heading: Mục tiêu
+
+Sau bài học này, em sẽ:
+- Trình bày được sản phẩm sử dụng mô hình AI.
+- Chỉ ra được lợi ích của AI trong dự án đối với con người.
+
+## Heading: Khởi động
+
+Nhóm dự án của An đã hoàn thành trò chơi Rô-bốt phân loại biển báo giao thông . Các bạn sử dụng AI trên Teachable Machine để dạy máy phân loại hình ảnh, rồi kết nối với Scratch để tạo trò chơi. Các bạn chuẩn bị trình bày cho cô giáo và các bạn trong lớp về sản phẩm, về vai trò của AI trong sản phẩm.
+Hình 1. Nhóm dự án trình bày về sản phẩm trước lớp
+
+## Heading: Câu hỏi
+
+Nếu là người trình bày sản phẩm, em sẽ nói như thế nào để cô giáo và các bạn hiểu được cách mô hình AI hoạt động trong trò chơi?
+
+## Heading: Khám phá
+
+1. Trình bày sản phẩm sử dụng mô hình AI
+Trình bày sản phẩm là cách em chia sẻ với người nghe về quá trình nhóm mình đã tạo ra sản phẩm, mô tả hoạt động của sản phẩm và nêu được lợi ích của sản phẩm trong cuộc sống.
+Để chuẩn bị tốt cho phần trình bày, em có thể thực hiện theo 4 bước sau:
+Hình 2. Sơ đồ 4 bước chuẩn bị trình bày sản phẩm
+a) Chuẩn bị nội dung
+Khi trình bày sản phẩm, em có thể sử dụng phần mềm trình chiếu hoặc trình bày trực tiếp trên chính sản phẩm. Nội dung bài trình bày thường gồm 5 phần chính sau đây:
+Hình 3. Sơ đồ 5 phần trong nội dung trình bày
+Phần 1. Giới thiệu sản phẩm
+-  Tên sản phẩm là gì?
+-  Sản phẩm dùng để làm gì?
+-  Sản phẩm nhằm giải quyết vấn đề gì?
+Phần 2. Cách thu thập dữ liệu
+-  Em đã sử dụng những loại dữ liệu nào (hình ảnh, âm thanh,...)?
+-  Dữ liệu được chia thành mấy nhóm, đó là những nhóm nào?
+Phần 3. Dạy máy học
+-  Em đã dùng phần mềm nào để huấn luyện máy? (ví dụ: Teachable Machine ).
+-  Máy học từ dữ liệu đó như thế nào?
+Phần 4. Hoạt động của sản phẩm
+-  AI giúp sản phẩm làm gì? (ví dụ: nhận dạng, phân loại, phản hồi...).
+-  Khi người dùng thao tác, máy phản hồi ra sao? (khi nhận dạng và phân loại biển báo giao thông, máy sẽ phản hồi qua nhân vật xây dựng trong phần mềm lập trình trực quan).
+Hình 3. Sơ đồ mô tả hoạt động của sản phẩm
+Phần 5. Trình diễn sản phẩm và kết luận
+- Chạy thử sản phẩm để minh hoạ cách hoạt động.
+- Trình bày những điều em học được và ý nghĩa của sản phẩm.
+- Nếu có ý tưởng mở rộng, hãy chia sẻ hướng phát triển tiếp theo.
+- b) Phân công nhiệm vụ: Mỗi bạn trong nhóm đảm nhận một phần nội dung để bài trình bày rõ ràng, không bị trùng lặp.
+- c) Luyện tập trình bày: Cả nhóm nên cùng nhau luyện tập trình bày nhiều lần để thêm tự tin khi đứng trước lớp.
+- d) Trình bày trước lớp: Các thành viên phối hợp nhịp nhàng. Người trình bày nói to, rõ, rành mạch và sẵn sàng trả lời các câu hỏi từ thầy cô và các bạn.
+
+## Heading: Câu hỏi
+
+Nếu em là người nghe trong buổi trình bày sản phẩm của nhóm bạn An, em sẽ hỏi bạn điều gì về sản phẩm?
+
+## Heading: Ghi nhớ
+
+Trình bày sản phẩm sử dụng mô hình AI là giới thiệu quá trình tạo ra sản phẩm, mô tả cách AI hoạt động trong sản phẩm và nêu được lợi ích của sản phẩm.
+2. Lợi ích của AI trong dự án
+Trong trò chơi Rô-bốt phân loại biển báo , nhóm bạn An đã sử dụng AI để giúp máy tự động nhận dạng và phân loại các loại biển báo giao thông. Mục tiêu của sản phẩm là hỗ trợ con người nhận biết nhanh chóng, chính xác các loại biển báo để tham gia giao thông an toàn hơn.
+AI trong trò chơi có vai trò nhận dạng hình ảnh biển báo thông qua Webcam, sau đó phân loại và gửi kết quả cho nhân vật rô-bốt thông báo với người chơi bằng văn bản. Nhờ đó, việc học trở nên sinh động, dễ hiểu và giúp học sinh ghi nhớ các loại biển báo hiệu quả hơn.
+
+## Heading: Ghi nhớ
+
+AI giúp các sản phẩm hoạt động thông minh hơn, tiện lợi hơn và giúp con người học tập, làm việc hiệu quả hơn.
+
+## Heading: Luyện tập
+
+1. Ghép các phần chính ở cột A với nội dung tương ứng ở cột B để hoàn thành cấu trúc của một bài trình bày sản phẩm.
+| A Các phần chính           | B Nội dung trình bày                               |
+|----------------------------|----------------------------------------------------|
+| (1) Giới thiệu sản phẩm    | (c) Máy đã học như thế nào từ dữ liệu?             |
+| (2) Cách thu thập dữ liệu  | (e) Chạy thử sản phẩm, nêu ý nghĩa và kết luận.    |
+| (3) Dạy máy học            | (d) AI hoạt động ra sao khi người dùng thao tác?   |
+| (4) Hoạt động của sản phẩm | (a) Tên sản phẩm là gì? Dùng để làm gì?            |
+| (5) Trình diễn và kết luận | (b) Sử dụng những loại dữ liệu nào để dạy máy học? |
+2. Em hãy cho biết những câu dưới đây là Đúng hay Sai :
+- A. Khi trình bày về sản phẩm, chỉ cần cho mọi người xem sản phẩm, không cần nói gì.
+- B. Khi trình bày về sản phẩm, chỉ cần giới thiệu tên sản phẩm.
+- C. Khi trình bày về sản phẩm, cần nêu rõ tên, cách hoạt động và lợi ích của sản phẩm.
+- D. Không cần luyện tập trước khi trình bày về sản phẩm trước lớp.
+3. AI trong dự án Rô-bốt phân loại biển báo giao thông của nhóm bạn An giúp gì cho người học?
+- A. Ghi nhớ và nhận biết các loại biển báo giao thông dễ dàng hơn.
+- B. Vẽ lại được các biển báo giao thông.
+- C. Tự thiết kế các loại biển báo giao thông mới bằng phần mềm.
+- D. Biết cách tạo ra một trò chơi có sử dụng AI.
+
+## Heading: Vận dụng
+
+Trong vườn nhà, nếu quên tưới cây đúng lúc hoặc tưới quá nhiều nước, cây có thể bị héo hoặc chết. Em hãy lên ý tưởng tạo ra một sản phẩm sử dụng AI để theo dõi tình trạng cây và nhắc tưới nước khi cần thiết. Em trả lời các câu hỏi gợi ý sau và viết lại nội dung trình bày với các bạn trong lớp.
+1. Tên sản phẩm của em là gì?
+2. Sản phẩm sẽ theo dõi cây bằng cách nào? (ví dụ: quan sát hình ảnh cây, màu lá, đo độ ẩm đất,...
+)
+3. AI sẽ phân loại tình trạng cây như thế nào? (ví dụ: cây khô - cần tưới / cây tươi - chưa cần tưới )
+2. 4.
+3. Sản phẩm sẽ phản hồi ra sao khi cây cần nước? (ví dụ: hiển thị thông báo, nhân vật phát lời nhắc, tự động tưới,...
+5. Sản phẩm này có ích cho ai? Vì sao?
+)
+BẢNG GIẢI THÍCH THUẬT NGỮ
+| Thuật ngữ                      | Giải thích                                                                                                              | Trang   |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------|
+| Cảm biến video (video sensing) | Phần mởrộng trong Scratch giúp phát hiện chuyển động trước Webcam để điều khiển nhân vật trong trò chơi. 45             |         |
+| Cờ xanh (green flag)           | Nút để bắt đầu chạy chương trình trong Scratch . 48                                                                     |         |
+| Huấn luyện mô hình             | Quá trình dạy cho máy học bằng cách cho máy xem nhiều dữ liệu để máy ghi nhớ và phân biệt.                              | 67      |
+| Lớp dữ liệu (class)            | Một nhóm hình ảnh có cùng loại, dùng để dạy máy phân biệt các nhóm hình ảnh khác nhau.                                  | 63      |
+| Nhân vật (sprite)              | Đối tượng trong trò chơi Scratch (như mèo, chó, ếch,...) mà người chơi có thể lập trình để di chuyển, phát âm thanh,... | 44      |
+| Phân loại                      | Sắp xếp dữ liệu thành từng nhóm giống nhau, ví dụ: phân loại các loại biển báo.                                         | 60      |
+| Phần mở rộng (extensions)      | Các tính năng bổ sung trong Scratch giúp mởrộng khả năng lập trình, ví dụ như nhận diện video, âm thanh, dịch văn bản,… | 45      |
+| Sáng chế                       | Việc tạo ra ý tưởng mới hoặc sản phẩm mới có ích cho cuộc sống.                                                         | 39      |
+| Text to Speech                 | Công nghệ giúp máy chuyển văn bản thành giọng nói.                                                                      | 51      |
+Trân trọng cảm ơn các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này.
+Chịu trách nhiệm xuất bản:
+Chủ tịch Hội đồng thành viên -tổng Giám đốc NGUYỄN TIẾN THANH
+Chịu trách nhiệm nội dung:
+Tổng biên tập PHẠM VĨNH THÁI
+Tổ chức và chịu trách nhiệm bản thảo:
+Phó Tổng biên tập VŨ TRUNG CHÍNH Phó Tổng biên tập - Hoạ sĩ trưởng ĐINH GIA LÊ
+Tổng Giám đốc Công ty CP Đầu tư và Phát triển Giáo dục Phương Nam LÊ PHƯƠNG MAI
+Biên tập nội dung: LẠI THỊ MAI HƯƠNG - LÊ HOÀI THU Biên tập mĩ thuật, thiết kế sách, bìa và minh hoạ: ĐẶNG DUY TIẾN - NGUYỄN THẾ PHI Sửa bản in: LẠI THỊ MAI HƯƠNG - LÊ HOÀI THU
+Bản quyền © (2025) thuộc Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam và Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam.
+TRÍ TUỆ NHÂN TẠO LỚP 5
+Mã số: ...
+In ………… bản, (QĐ ………) khổ 19 x 26,5 cm.
+Đơn vị in:……………………………………………
+Cơ sở in:……………………………………………
+Số ĐKXB: .../CXBIPH/.../GD
+Số QĐXB: .../…………… ngày ... tháng ... năm ...…
+In xong và nộp lưu chiểu quý …… năm ……
+Mã số ISBN: 978-604-0-...
